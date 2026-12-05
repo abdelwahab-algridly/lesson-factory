@@ -148,6 +148,10 @@ WORDS9 = [
      "الـ ß بتتنطق س قوية، والكلمة مركبة: Straße شارع وBahn خط"),
     ("Entschuldigung", "آسف / لو سمحت", "إنت · شول · دي · غونغ",
      "أطول كلمة في الدرس. الـ SCH في النص ش، والـ G في الآخر خفيفة زي ng"),
+    ("Bahnhof", "محطة القطر", "بان · هوف",
+     "كلمة مركبة: Bahn قطر وHof ساحة. الـ H في النص بتتفصل، والـ F في الآخر خفيفة"),
+    ("Apotheke", "صيدلية", "آ · بو · تيه · كه",
+     "الـ PH في النص بتتنطق ف، والـ E في الآخر خفيفة زي كه"),
     ("Freund", "صاحب", "فرويند",
      "الـ EU بتتنطق أوي، والـ D في الآخر بتتحول لت: فروينت"),
 ]
@@ -160,6 +164,9 @@ SENT10 = [
     ("Ich komme aus Ägypten", "أنا من مصر", "aus معناها من. Ägypten هي مصر"),
     ("Wie geht's?", "إزيك؟", "اختصار Wie geht es dir. الرد الشائع: Danke, gut"),
     ("Auf Wiedersehen", "مع السلامة", "الوداع الرسمي. بين الأصحاب بيقولوا Tschüss"),
+    ("Woher kommst du?", "أنت منين؟", "بترد عليها بـ Ich komme aus … وتحط البلد"),
+    ("Danke, gut", "شكراً، كويس", "الرد المعتاد على Wie geht's. لو مش كويس بتقول Nicht so gut"),
+    ("Tschüss", "سلام", "وداع خفيف بين الأصحاب، مش في الشغل الرسمي"),
 ]
 
 
@@ -284,6 +291,17 @@ def build_letters(num, title, items):
     for w in words[:3]:
         blocks.append(("target", "%s: %s. %s." % (w["word"], spell(w["word"]), w["word"]),
                        "%s → %s" % (w["word"], spell(w["word"])), "board", {"extra_pause": 2.5}))
+    for k in items:
+        if k in VOWELS:
+            long_w, long_tr, short_w, short_tr, label = VOWELS[k]
+            blocks.append(("target", "%s … %s … %s." % (long_w, short_w, long_w),
+                           "%s · %s · %s" % (long_w, short_w, long_w), "board", {"extra_pause": 3.0}))
+            blocks.append(("narration",
+                           "اسمع الفرق: %s، %s طويلة، معناها %s. و%s، %s قصيرة، معناها %s. "
+                           "المدة لوحدها بتغير الكلمة، فخد بالك من طول الحرف." % (
+                               long_w, label.split(" مقابل ")[0], long_tr, short_w,
+                               label.split(" مقابل ")[-1], short_tr),
+                           "فرق المدة", "board"))
     blocks.extend(quiz_blocks(pairs))
     rule = (LETTERS.get(items[0]) or SOUNDS.get(items[0]))["note"]
     blocks.extend(tail_blocks(" و".join(items), rule, "الكلمات الست"))
@@ -329,6 +347,16 @@ def build_sentences(num, title, _items):
                        "%s = %s" % (de, ar), "board"))
         blocks.append(("target", de_sentence(de), de, "board", {"extra_pause": 1.5}))
         blocks.append(("target", de_sentence(de) + " " + de_sentence(de), de, "board", {"extra_pause": 2.0}))
+    blocks.append(("narration",
+                   "قبل المحادثة، قاعدة مهمة: du للشخص القريب أو في سنك أو أصغر، وSie للرسمي والكبير والغريب. "
+                   "لو مش متأكد، استخدم Sie، لأن الغلط في الناحية دي بيتحس. "
+                   "عشان كده Wie heißt du بين الأصحاب، وWie heißen Sie في الشغل والبنك والمطار.",
+                   "du ولا Sie؟", "board"))
+    blocks.append(("narration",
+                   "ونفس الحكاية في الوداع: Auf Wiedersehen في أي مكان رسمي، وTschüss بين الأصحاب. "
+                   "ولو حد قالك Wie geht's، الرد الجاهز Danke, gut، يعني شكراً كويس، "
+                   "ولو تعبان بتقول Nicht so gut، يعني مش أوي.",
+                   "الرد على إزيك", "board"))
     blocks.append(("narration",
                    "تعالى نركبهم في محادثة صغيرة. أنا هسأل، وأنت تجاوب بصوت عالي. "
                    "أنا: Guten Tag. أنت: Guten Tag. أنا: Wie heißt du? أنت: Ich heiße … "

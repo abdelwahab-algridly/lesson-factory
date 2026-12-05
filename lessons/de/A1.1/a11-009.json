@@ -231,12 +231,72 @@
   {
    "n": 30,
    "speaker": "narration",
-   "text": "الكلمة رقم 8: Freund، معناها صاحب. الكلمة دي مقاطعها فرويند. هقراها مقطع مقطع، وأنت تكرر بعدي.",
-   "onscreen": "Freund = صاحب",
+   "text": "الكلمة رقم 8: Bahnhof، معناها محطة القطر. الكلمة دي مقاطعها بان، هوف. هقراها مقطع مقطع، وأنت تكرر بعدي.",
+   "onscreen": "Bahnhof = محطة القطر",
    "card": "board"
   },
   {
    "n": 31,
+   "speaker": "target",
+   "text": "بان … هوف.",
+   "onscreen": "بان · هوف",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 32,
+   "speaker": "target",
+   "text": "Bahnhof.",
+   "onscreen": "Bahnhof",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 33,
+   "speaker": "narration",
+   "text": "خد بالك: كلمة مركبة: Bahn قطر وHof ساحة. الـ H في النص بتتفصل، والـ F في الآخر خفيفة.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 34,
+   "speaker": "narration",
+   "text": "الكلمة رقم 9: Apotheke، معناها صيدلية. الكلمة دي مقاطعها آ، بو، تيه، كه. هقراها مقطع مقطع، وأنت تكرر بعدي.",
+   "onscreen": "Apotheke = صيدلية",
+   "card": "board"
+  },
+  {
+   "n": 35,
+   "speaker": "target",
+   "text": "آ … بو … تيه … كه.",
+   "onscreen": "آ · بو · تيه · كه",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 36,
+   "speaker": "target",
+   "text": "Apotheke.",
+   "onscreen": "Apotheke",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "خد بالك: الـ PH في النص بتتنطق ف، والـ E في الآخر خفيفة زي كه.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 38,
+   "speaker": "narration",
+   "text": "الكلمة رقم 10: Freund، معناها صاحب. الكلمة دي مقاطعها فرويند. هقراها مقطع مقطع، وأنت تكرر بعدي.",
+   "onscreen": "Freund = صاحب",
+   "card": "board"
+  },
+  {
+   "n": 39,
    "speaker": "target",
    "text": "فرويند.",
    "onscreen": "فرويند",
@@ -244,7 +304,7 @@
    "extra_pause": 2.0
   },
   {
-   "n": 32,
+   "n": 40,
    "speaker": "target",
    "text": "Freund.",
    "onscreen": "Freund",
@@ -252,14 +312,14 @@
    "extra_pause": 1.5
   },
   {
-   "n": 33,
+   "n": 41,
    "speaker": "narration",
    "text": "خد بالك: الـ EU بتتنطق أوي، والـ D في الآخر بتتحول لت: فروينت.",
    "onscreen": "خد بالك",
    "card": "board"
   },
   {
-   "n": 34,
+   "n": 42,
    "speaker": "wordlist",
    "text": "قايمة كلمات الدرس. هقراها كلها مرة واحدة بسرعة طبيعية، وبعدين نرجع للصعب.",
    "onscreen": "كلمات الدرس",
@@ -292,7 +352,7 @@
    ]
   },
   {
-   "n": 35,
+   "n": 43,
    "speaker": "target",
    "text": "Schule · Wasser · Brötchen · Krankenhaus · Flughafen · Straßenbahn.",
    "onscreen": "Schule · Wasser · Brötchen · Krankenhaus · Flughafen · Straßenbahn",
@@ -300,7 +360,7 @@
    "extra_pause": 3.0
   },
   {
-   "n": 36,
+   "n": 44,
    "speaker": "quiz",
    "text": "سؤال رقم 1: كلمة Schule معناها إيه؟",
    "onscreen": "Schule = ؟",
@@ -312,14 +372,14 @@
    ]
   },
   {
-   "n": 37,
+   "n": 45,
    "speaker": "narration",
    "text": "الإجابة الصح: مدرسة. مقاطعها شو وله.",
    "onscreen": "الإجابة: مدرسة",
    "card": "board"
   },
   {
-   "n": 38,
+   "n": 46,
    "speaker": "quiz",
    "text": "سؤال رقم 2: كلمة Wasser معناها إيه؟",
    "onscreen": "Wasser = ؟",
@@ -331,14 +391,14 @@
    ]
   },
   {
-   "n": 39,
+   "n": 47,
    "speaker": "narration",
    "text": "الإجابة الصح: مية. مقاطعها ڤا وسر.",
    "onscreen": "الإجابة: مية",
    "card": "board"
   },
   {
-   "n": 40,
+   "n": 48,
    "speaker": "quiz",
    "text": "سؤال رقم 3: كلمة Brötchen معناها إيه؟",
    "onscreen": "Brötchen = ؟",
@@ -350,14 +410,14 @@
    ]
   },
   {
-   "n": 41,
+   "n": 49,
    "speaker": "narration",
    "text": "الإجابة الصح: عيش صغير. مقاطعها بروت وخن.",
    "onscreen": "الإجابة: عيش صغير",
    "card": "board"
   },
   {
-   "n": 42,
+   "n": 50,
    "speaker": "quiz",
    "text": "سؤال رقم 4: كلمة Krankenhaus معناها إيه؟",
    "onscreen": "Krankenhaus = ؟",
@@ -369,14 +429,14 @@
    ]
   },
   {
-   "n": 43,
+   "n": 51,
    "speaker": "narration",
    "text": "الإجابة الصح: مستشفى. مقاطعها كران وكن وهاوس.",
    "onscreen": "الإجابة: مستشفى",
    "card": "board"
   },
   {
-   "n": 44,
+   "n": 52,
    "speaker": "quiz",
    "text": "سؤال رقم 5: كلمة Flughafen معناها إيه؟",
    "onscreen": "Flughafen = ؟",
@@ -388,28 +448,28 @@
    ]
   },
   {
-   "n": 45,
+   "n": 53,
    "speaker": "narration",
    "text": "الإجابة الصح: مطار. مقاطعها فلوغ وها وفن.",
    "onscreen": "الإجابة: مطار",
    "card": "board"
   },
   {
-   "n": 46,
+   "n": 54,
    "speaker": "narration",
    "text": "خلينا نلخص. النهاردة خدنا تلات كلمات طويلة وقاعدة التقطيع. القاعدة اللي لازم تفتكرها: الـ SCH في أول الكلمة بتتنطق ش، والـ LE في الآخر خفيفة زي له. ولو نسيت حاجة، ارجع للدقيقة اللي شرحناها فيها، مش للدرس كله.",
    "onscreen": "التلخيص",
    "card": "board"
   },
   {
-   "n": 47,
+   "n": 55,
    "speaker": "narration",
    "text": "واجبك: اكتب كلمات الدرس في ورقة، واقرا كل واحدة عشر مرات بصوت عالي، وسجل نفسك بالموبايل واسمع التسجيل. التسجيل هو أسرع مدرس مجاني عندك.",
    "onscreen": "واجبك",
    "card": "board"
   },
   {
-   "n": 48,
+   "n": 56,
    "speaker": "narration",
    "text": "في الدرس الجاي هنكمل من غير ما نرجع لورا. لو الدرس ده فادك، كمّل، لأن كل صوت هتظبطه هيفتح لك عشرين كلمة جديدة تقراها لوحدك.",
    "onscreen": "الدرس الجاي",
