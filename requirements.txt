@@ -4,3 +4,4 @@ arabic-reshaper==3.0.0
 python-bidi==0.6.6
 requests==2.32.3
 piper-tts==1.2.0
+mutagen==1.47.0

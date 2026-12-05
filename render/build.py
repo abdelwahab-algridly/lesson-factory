@@ -36,8 +36,13 @@ DUR_RE = re.compile(r"Duration:\s*(\d+):(\d+):(\d+\.?\d*)")
 
 
 def probe_duration(path):
-    """Duration in seconds. ffprobe first; ffmpeg's own header parse as a fallback,
-    because some runners ship ffmpeg without ffprobe on PATH."""
+    """Duration in seconds. Read the mp3 header in Python first (no external tool),
+    then ffprobe, then ffmpeg's own header parse."""
+    try:
+        from mutagen.mp3 import MP3
+        return float(MP3(path).info.length)
+    except Exception:  # noqa: BLE001
+        pass
     try:
         p = run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                  "-of", "csv=p=0", path])
@@ -111,6 +116,10 @@ def main():
         b["_audio"] = os.path.join(audio_dir, "%s-%s.mp3" % (lesson["id"], key))
         items.append({"text": text, "voice": voice, "rate": rate, "path": b["_audio"]})
     synth_many(items, concurrency=args.tts_concurrency)
+    sample = items[0]["path"] if items else None
+    print("voice: %d clips requested, sample=%s size=%s" % (
+        len(items), sample, os.path.getsize(sample) if sample and os.path.exists(sample) else "missing"),
+        flush=True)
     for i, b in enumerate(blocks):
         if not (b.get("text") or "").strip():
             silence(b["_audio"], float(b.get("pause_sec") or 1.2))
