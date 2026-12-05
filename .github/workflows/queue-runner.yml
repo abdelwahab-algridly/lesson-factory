@@ -30,6 +30,14 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r requirements.txt
+      - name: Install ffmpeg
+        run: |
+          set -e
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -1
       - name: Run queue slot ${{ matrix.slot }}
         env:
           WORKER_URL: ${{ secrets.WORKER_URL }}

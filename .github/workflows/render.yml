@@ -42,10 +42,15 @@ jobs:
       - name: Install python deps
         run: pip install -r requirements.txt
 
-      - name: Check ffmpeg
+      - name: Install ffmpeg
         run: |
+          set -e
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
           ffmpeg -version | head -1
-          command -v ffprobe || echo "no ffprobe on this runner (build.py falls back to ffmpeg)"
+          ffprobe -version | head -1
 
       - name: Piper voices (offline fallback)
         run: |
