@@ -21,7 +21,7 @@
   {
    "n": 2,
    "speaker": "narration",
-   "text": "الجملة رقم 1: Guten Tag، معناها نهارك سعيد. تحية رسمية تنفع في أي وقت بالنهار، في الشغل أو في المحل.",
+   "text": "الجملة رقم 1: Guten Tag. معناها نهارك سعيد. تحية رسمية تنفع في أي وقت بالنهار، في الشغل أو في المحل",
    "onscreen": "Guten Tag = نهارك سعيد",
    "card": "board"
   },
@@ -44,7 +44,7 @@
   {
    "n": 5,
    "speaker": "narration",
-   "text": "الجملة رقم 2: Guten Morgen، معناها صباح الخير. بتتقال من الصبح لحد حوالي الساعة عشر.",
+   "text": "الجملة رقم 2: Guten Morgen. معناها صباح الخير. بتتقال من الصبح لحد حوالي الساعة عشر",
    "onscreen": "Guten Morgen = صباح الخير",
    "card": "board"
   },
@@ -67,14 +67,14 @@
   {
    "n": 8,
    "speaker": "narration",
-   "text": "الجملة رقم 3: Wie heißt du?، معناها اسمك إيه؟. سؤال مباشر لشخص في سنك أو أصغر. لو رسمي بتقول Wie heißen Sie?.",
+   "text": "الجملة رقم 3: Wie heißt du?. معناها اسمك إيه؟ سؤال مباشر لشخص في سنك أو أصغر. لو رسمي بتقول Wie heißen Sie?",
    "onscreen": "Wie heißt du? = اسمك إيه؟",
    "card": "board"
   },
   {
    "n": 9,
    "speaker": "target",
-   "text": "Wie heißt du?.",
+   "text": "Wie heißt du?",
    "onscreen": "Wie heißt du?",
    "card": "board",
    "extra_pause": 1.5
@@ -82,7 +82,7 @@
   {
    "n": 10,
    "speaker": "target",
-   "text": "Wie heißt du?. Wie heißt du?.",
+   "text": "Wie heißt du? Wie heißt du?",
    "onscreen": "Wie heißt du?",
    "card": "board",
    "extra_pause": 2.0
@@ -90,14 +90,14 @@
   {
    "n": 11,
    "speaker": "narration",
-   "text": "الجملة رقم 4: Ich heiße …، معناها اسمي …. بتحط اسمك مكان النقط: Ich heiße Ahmed.",
+   "text": "الجملة رقم 4: Ich heiße …. معناها اسمي …. بتحط اسمك مكان النقط: Ich heiße Ahmed",
    "onscreen": "Ich heiße … = اسمي …",
    "card": "board"
   },
   {
    "n": 12,
    "speaker": "target",
-   "text": "Ich heiße ….",
+   "text": "Ich heiße …",
    "onscreen": "Ich heiße …",
    "card": "board",
    "extra_pause": 1.5
@@ -105,7 +105,7 @@
   {
    "n": 13,
    "speaker": "target",
-   "text": "Ich heiße …. Ich heiße ….",
+   "text": "Ich heiße … Ich heiße …",
    "onscreen": "Ich heiße …",
    "card": "board",
    "extra_pause": 2.0
@@ -113,7 +113,7 @@
   {
    "n": 14,
    "speaker": "narration",
-   "text": "الجملة رقم 5: Ich komme aus Ägypten، معناها أنا من مصر. aus معناها من. Ägypten هي مصر.",
+   "text": "الجملة رقم 5: Ich komme aus Ägypten. معناها أنا من مصر. aus معناها من. Ägypten هي مصر",
    "onscreen": "Ich komme aus Ägypten = أنا من مصر",
    "card": "board"
   },
@@ -136,14 +136,14 @@
   {
    "n": 17,
    "speaker": "narration",
-   "text": "الجملة رقم 6: Wie geht's?، معناها إزيك؟. اختصار Wie geht es dir. الرد الشائع: Danke, gut.",
+   "text": "الجملة رقم 6: Wie geht's?. معناها إزيك؟ اختصار Wie geht es dir. الرد الشائع: Danke, gut",
    "onscreen": "Wie geht's? = إزيك؟",
    "card": "board"
   },
   {
    "n": 18,
    "speaker": "target",
-   "text": "Wie geht's?.",
+   "text": "Wie geht's?",
    "onscreen": "Wie geht's?",
    "card": "board",
    "extra_pause": 1.5
@@ -151,7 +151,7 @@
   {
    "n": 19,
    "speaker": "target",
-   "text": "Wie geht's?. Wie geht's?.",
+   "text": "Wie geht's? Wie geht's?",
    "onscreen": "Wie geht's?",
    "card": "board",
    "extra_pause": 2.0
@@ -159,7 +159,7 @@
   {
    "n": 20,
    "speaker": "narration",
-   "text": "الجملة رقم 7: Auf Wiedersehen، معناها مع السلامة. الوداع الرسمي. بين الأصحاب بيقولوا Tschüss.",
+   "text": "الجملة رقم 7: Auf Wiedersehen. معناها مع السلامة. الوداع الرسمي. بين الأصحاب بيقولوا Tschüss",
    "onscreen": "Auf Wiedersehen = مع السلامة",
    "card": "board"
   },
@@ -197,96 +197,96 @@
   {
    "n": 25,
    "speaker": "quiz",
-   "text": "سؤال رقم 1: كلمة Guten Tag معناها إيه؟",
-   "onscreen": "Guten Tag = ؟",
+   "text": "سؤال رقم 1: إزاي تقول «نهارك سعيد» بالألماني؟",
+   "onscreen": "نهارك سعيد = ؟",
    "card": "quiz",
    "options": [
-    "نهارك سعيد",
-    "صباح الخير",
-    "اسمك إيه؟"
+    "Guten Tag",
+    "Guten Morgen",
+    "Wie heißt du?"
    ]
   },
   {
    "n": 26,
    "speaker": "narration",
-   "text": "الإجابة الصح: نهارك سعيد. وكلمة Guten Tag بتتنطق Guten Tag.",
-   "onscreen": "الإجابة: نهارك سعيد",
+   "text": "الإجابة: Guten Tag. قولها كاملة بصوت عالي.",
+   "onscreen": "الإجابة: Guten Tag",
    "card": "board"
   },
   {
    "n": 27,
    "speaker": "quiz",
-   "text": "سؤال رقم 2: كلمة Guten Morgen معناها إيه؟",
-   "onscreen": "Guten Morgen = ؟",
+   "text": "سؤال رقم 2: إزاي تقول «صباح الخير» بالألماني؟",
+   "onscreen": "صباح الخير = ؟",
    "card": "quiz",
    "options": [
-    "صباح الخير",
-    "نهارك سعيد",
-    "اسمك إيه؟"
+    "Guten Morgen",
+    "Guten Tag",
+    "Wie heißt du?"
    ]
   },
   {
    "n": 28,
    "speaker": "narration",
-   "text": "الإجابة الصح: صباح الخير. وكلمة Guten Morgen بتتنطق Guten Morgen.",
-   "onscreen": "الإجابة: صباح الخير",
+   "text": "الإجابة: Guten Morgen. قولها كاملة بصوت عالي.",
+   "onscreen": "الإجابة: Guten Morgen",
    "card": "board"
   },
   {
    "n": 29,
    "speaker": "quiz",
-   "text": "سؤال رقم 3: كلمة Wie heißt du? معناها إيه؟",
-   "onscreen": "Wie heißt du? = ؟",
+   "text": "سؤال رقم 3: إزاي تقول «اسمك إيه» بالألماني؟",
+   "onscreen": "اسمك إيه؟ = ؟",
    "card": "quiz",
    "options": [
-    "اسمك إيه؟",
-    "نهارك سعيد",
-    "صباح الخير"
+    "Wie heißt du?",
+    "Guten Tag",
+    "Guten Morgen"
    ]
   },
   {
    "n": 30,
    "speaker": "narration",
-   "text": "الإجابة الصح: اسمك إيه؟. وكلمة Wie heißt du? بتتنطق Wie heißt du?.",
-   "onscreen": "الإجابة: اسمك إيه؟",
+   "text": "الإجابة: Wie heißt du?. قولها كاملة بصوت عالي.",
+   "onscreen": "الإجابة: Wie heißt du?",
    "card": "board"
   },
   {
    "n": 31,
    "speaker": "quiz",
-   "text": "سؤال رقم 4: كلمة Ich heiße … معناها إيه؟",
-   "onscreen": "Ich heiße … = ؟",
+   "text": "سؤال رقم 4: إزاي تقول «اسمي …» بالألماني؟",
+   "onscreen": "اسمي … = ؟",
    "card": "quiz",
    "options": [
-    "اسمي …",
-    "نهارك سعيد",
-    "صباح الخير"
+    "Ich heiße …",
+    "Guten Tag",
+    "Guten Morgen"
    ]
   },
   {
    "n": 32,
    "speaker": "narration",
-   "text": "الإجابة الصح: اسمي …. وكلمة Ich heiße … بتتنطق Ich heiße ….",
-   "onscreen": "الإجابة: اسمي …",
+   "text": "الإجابة: Ich heiße …. قولها كاملة بصوت عالي.",
+   "onscreen": "الإجابة: Ich heiße …",
    "card": "board"
   },
   {
    "n": 33,
    "speaker": "quiz",
-   "text": "سؤال رقم 5: كلمة Ich komme aus Ägypten معناها إيه؟",
-   "onscreen": "Ich komme aus Ägypten = ؟",
+   "text": "سؤال رقم 5: إزاي تقول «أنا من مصر» بالألماني؟",
+   "onscreen": "أنا من مصر = ؟",
    "card": "quiz",
    "options": [
-    "أنا من مصر",
-    "نهارك سعيد",
-    "صباح الخير"
+    "Ich komme aus Ägypten",
+    "Guten Tag",
+    "Guten Morgen"
    ]
   },
   {
    "n": 34,
    "speaker": "narration",
-   "text": "الإجابة الصح: أنا من مصر. وكلمة Ich komme aus Ägypten بتتنطق Ich komme aus Ägypten.",
-   "onscreen": "الإجابة: أنا من مصر",
+   "text": "الإجابة: Ich komme aus Ägypten. قولها كاملة بصوت عالي.",
+   "onscreen": "الإجابة: Ich komme aus Ägypten",
    "card": "board"
   },
   {

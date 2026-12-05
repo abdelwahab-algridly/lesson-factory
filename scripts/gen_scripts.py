@@ -130,6 +130,9 @@ NAMES = {
     "Ü": "أو أوملاوت", "ß": "إس تسيت",
 }
 
+COUNT = {3: "تلات", 4: "أربع", 5: "خمس", 6: "ست", 7: "سبع", 8: "تمن",
+         9: "تسع", 10: "عشر", 11: "إحداشر", 12: "اتناشر"}
+
 WORDS9 = [
     ("Schule", "مدرسة", "شو · له",
      "الـ SCH في أول الكلمة بتتنطق ش، والـ LE في الآخر خفيفة زي له"),
@@ -160,6 +163,12 @@ SENT10 = [
 ]
 
 
+def de_sentence(text):
+    """Add a full stop unless the phrase already ends in punctuation."""
+    t = text.rstrip()
+    return t if t[-1:] in "?!.…" else t + "."
+
+
 def spell(word):
     """Letter names for a German word, for the spelling drill."""
     return " · ".join(NAMES.get(c.upper(), c.upper()) for c in word)
@@ -172,12 +181,12 @@ def seg_letter(key, item, first, last):
         "نبدأ بـ %s. اسمه في الألماني %s، وصوته %s. أول كلمة: %s، يعني %s." % (key, item["name"], item["sound"], item["word"], item["tr"]),
         "الحرف اللي بعده %s. بيتقال %s، وصوته %s. مثال: %s، يعني %s." % (key, item["name"], item["sound"], item["word"], item["tr"]),
         "تعالى على %s. اسمه %s، وصوته %s. وكلمة %s معناها %s." % (key, item["name"], item["sound"], item["word"], item["tr"]),
-    ][(sum(ord(c) for c in str(key)) % 3)]
+    ][0 if first else (1 if last else 2)]
     big = "%s %s" % (key, key.lower()) if len(key) == 1 else key
     blocks = [
         ("letter", lead, "%s — %s" % (key, item["sound"]), "letter",
          {"big": big, "heading": "صوت الحرف: " + item["sound"], "onscreen": "%s = %s" % (item["word"], item["tr"])}),
-        ("target", "%s." % item["word"], item["word"], "letter",
+        ("target", de_sentence(item["word"]), item["word"], "letter",
          {"big": big, "heading": "قول معايا", "onscreen": "%s — %s" % (item["word"], item["tr"]), "extra_pause": 1.5}),
         ("target", "%s … %s." % (item["word"], " · ".join(item["more"])),
          " · ".join([item["word"]] + item["more"]), "board", {"extra_pause": 2.0}),
@@ -186,9 +195,11 @@ def seg_letter(key, item, first, last):
          "%s → %s" % (" · ".join(c.upper() for c in item["word"] if c.isalpha()), item["word"]),
          "board", {"extra_pause": 2.0}),
         ("narration",
-         "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. "
-         "قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على %s بصوت عالي." % item["word"],
-         "تدريب التهجية", "board"),
+         "%s فيها %s حروف. أول حرف %s، وبعده %s. اسمع التهجية، وبعدين هجّيها لوحدك بصوت عالي." % (
+             item["word"], COUNT.get(len(item["word"]), str(len(item["word"]))),
+             NAMES.get(item["word"][0].upper(), item["word"][0]),
+             " و".join(NAMES.get(c.upper(), c.upper()) for c in item["word"][1:] if c.isalpha())),
+         "تهجّي بنفسك", "board"),
     ]
     return blocks
 
@@ -212,24 +223,40 @@ def tail_blocks(items_txt, rule, words6):
 
 
 def quiz_blocks(pairs):
-    """Five questions: word to meaning, with the other lessons' meanings as options."""
+    """Five questions: word to meaning, wrong options taken from the other items."""
     out = []
     trs = [p[1] for p in pairs]
-    for q, (word, tr) in enumerate(pairs[:5]):
+    for q, p in enumerate(pairs[:5]):
+        word, tr = p[0], p[1]
+        why = p[2] if len(p) > 2 else ""
         wrong = [t for t in trs if t != tr][:2]
         while len(wrong) < 2:
             wrong.append("كلمة تانية")
         out.append(("quiz", "سؤال رقم %d: كلمة %s معناها إيه؟" % (q + 1, word),
                     "%s = ؟" % word, "quiz", {"options": [tr] + wrong}))
-        out.append(("narration", "الإجابة الصح: %s. وكلمة %s بتتنطق %s." % (tr, word, word),
+        out.append(("narration", ("الإجابة الصح: %s. %s" % (tr, why)).strip(),
                     "الإجابة: " + tr, "board"))
+    return out
+
+
+def quiz_reverse(pairs):
+    """Lesson 10: the Arabic meaning is asked, the German phrase is the answer."""
+    out = []
+    des = [p[0] for p in pairs]
+    for q, (de, ar, _note) in enumerate(pairs[:5]):
+        wrong = [d for d in des if d != de][:2]
+        q_ar = ar.rstrip("؟? ").strip()
+        out.append(("quiz", "سؤال رقم %d: إزاي تقول «%s» بالألماني؟" % (q + 1, q_ar),
+                    "%s = ؟" % ar, "quiz", {"options": [de] + wrong}))
+        out.append(("narration", "الإجابة: %s. قولها كاملة بصوت عالي." % de,
+                    "الإجابة: " + de, "board"))
     return out
 
 
 def build_letters(num, title, items):
     blocks = [("title",
                "أهلاً بيك في الدرس رقم %d. النهاردة هنكمل طريق النطق الألماني، وهناخد %d حاجات جديدة، "
-               "وكل واحدة هنجربها بالصوت ونكررها، وهنغنيها كمان حرف حرف. قبل ما نبدأ، مراجعة سريعة على اللي فات."
+               "وكل واحدة هنجربها بالصوت، ونكررها، وهنتهجّاها حرف حرف زي ما بتعمل في التليفون."
                % (num, len(items)),
                "الدرس %d: %s" % (num, title), "title", {"sub": "A1.1 · النطق"})]
     pairs = []
@@ -238,7 +265,7 @@ def build_letters(num, title, items):
         if not item:
             continue
         blocks.extend(seg_letter(key, item, i == 0, i == len(items) - 1))
-        pairs.append((item["word"], item["tr"]))
+        pairs.append((item["word"], item["tr"], "وفيها صوت الـ %s اللي خدناه فوق." % key))
 
     words = [{"word": (LETTERS.get(k) or SOUNDS.get(k))["word"],
               "tr": (LETTERS.get(k) or SOUNDS.get(k))["tr"]} for k in items
@@ -254,9 +281,9 @@ def build_letters(num, title, items):
         blocks.append(("target", " · ".join(w["word"] for w in part) + ".",
                        " · ".join(w["word"] for w in part), "wordlist",
                        {"rows": part, "extra_pause": 2.5}))
-    blocks.append(("target",
-                   " · ".join(spell(w["word"]) for w in words[:3]),
-                   "تهجّي: " + " / ".join(w["word"] for w in words[:3]), "board", {"extra_pause": 2.5}))
+    for w in words[:3]:
+        blocks.append(("target", "%s: %s. %s." % (w["word"], spell(w["word"]), w["word"]),
+                       "%s → %s" % (w["word"], spell(w["word"])), "board", {"extra_pause": 2.5}))
     blocks.extend(quiz_blocks(pairs))
     rule = (LETTERS.get(items[0]) or SOUNDS.get(items[0]))["note"]
     blocks.extend(tail_blocks(" و".join(items), rule, "الكلمات الست"))
@@ -284,7 +311,8 @@ def build_words(num, title, _items):
                    "كلمات الدرس", "wordlist", {"rows": words}))
     blocks.append(("target", " · ".join(w["word"] for w in words) + ".",
                    " · ".join(w["word"] for w in words), "wordlist", {"extra_pause": 3.0}))
-    blocks.extend(quiz_blocks([(w, t) for w, t, _, _ in WORDS9]))
+    blocks.extend(quiz_blocks([(w, t, "مقاطعها %s." % sy.replace(" · ", " و"))
+                               for w, t, sy, _ in WORDS9]))
     blocks.extend(tail_blocks("تلات كلمات طويلة وقاعدة التقطيع", WORDS9[0][3], "كلمات الدرس"))
     return blocks, title
 
@@ -297,10 +325,10 @@ def build_sentences(num, title, _items):
                "الدرس %d: %s" % (num, title), "title", {"sub": "A1.1 · أول كلام"})]
     for i, (de, ar, note) in enumerate(SENT10):
         blocks.append(("narration",
-                       "الجملة رقم %d: %s، معناها %s. %s." % (i + 1, de, ar, note),
+                       "الجملة رقم %d: %s. معناها %s %s" % (i + 1, de, ar.rstrip("؟. ") + ("؟" if ar.rstrip().endswith("؟") else "."), note),
                        "%s = %s" % (de, ar), "board"))
-        blocks.append(("target", "%s." % de, de, "board", {"extra_pause": 1.5}))
-        blocks.append(("target", "%s. %s." % (de, de), de, "board", {"extra_pause": 2.0}))
+        blocks.append(("target", de_sentence(de), de, "board", {"extra_pause": 1.5}))
+        blocks.append(("target", de_sentence(de) + " " + de_sentence(de), de, "board", {"extra_pause": 2.0}))
     blocks.append(("narration",
                    "تعالى نركبهم في محادثة صغيرة. أنا هسأل، وأنت تجاوب بصوت عالي. "
                    "أنا: Guten Tag. أنت: Guten Tag. أنا: Wie heißt du? أنت: Ich heiße … "
@@ -310,7 +338,7 @@ def build_sentences(num, title, _items):
                    "Guten Tag. Wie heißt du? Ich heiße Ahmed. Ich komme aus Ägypten. Auf Wiedersehen.",
                    "Guten Tag · Wie heißt du? · Ich heiße … · Ich komme aus … · Auf Wiedersehen",
                    "board", {"extra_pause": 3.0}))
-    blocks.extend(quiz_blocks([(de, ar) for de, ar, _ in SENT10]))
+    blocks.extend(quiz_reverse([(de, ar, note) for de, ar, note in SENT10]))
     blocks.extend(tail_blocks("سبع جمل للتحية والتعريف بالنفس",
                               "التحية الرسمية Guten Tag تنفع في أي وقت بالنهار، وبين الأصحاب Tschüss",
                               "الجمل السبع"))
