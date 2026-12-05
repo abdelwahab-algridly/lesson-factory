@@ -1,0 +1,193 @@
+"""Build one lesson video from a lesson JSON file.
+
+    python render/build.py --lesson lessons/de/A1.1/a11-001.json --out out/a11-001.mp4
+
+Pipeline per lesson:
+  1. voice: one mp3 per block with edge-tts, several clips in parallel
+  2. cards: one PNG per block, drawn with Pillow
+  3. blocks: ffmpeg makes a short mp4 per block (static card + moving mouth)
+  4. concat: all blocks joined into one 1280x720 mp4
+  5. check: ffprobe duration, written to a .meta.json next to the output
+"""
+import argparse
+import json
+import os
+import subprocess
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+from tts import synth_many, cache_key  # noqa: E402
+from cards import render_card, render_assets, W, H  # noqa: E402
+
+
+def run(cmd):
+    p = subprocess.run(cmd, capture_output=True, text=True)
+    if p.returncode != 0:
+        raise RuntimeError("command failed: %s\n%s" % (" ".join(cmd[:6]), p.stderr[-1500:]))
+    return p
+
+
+def probe_duration(path):
+    p = run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+             "-of", "csv=p=0", path])
+    try:
+        return float(p.stdout.strip())
+    except ValueError:
+        return 0.0
+
+
+def silence(path, seconds):
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
+         "-t", "%.3f" % seconds, "-c:a", "libmp3lame", "-b:a", "96k", path])
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--lesson", required=True)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--config", default="languages.json")
+    ap.add_argument("--cache", default=".cache")
+    ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--fps", type=int, default=12)
+    ap.add_argument("--tts-concurrency", type=int, default=6)
+    ap.add_argument("--limit", type=int, default=0, help="only build the first N blocks (smoke test)")
+    ap.add_argument("--cards-only", action="store_true")
+    args = ap.parse_args()
+
+    t_start = time.time()
+    with open(args.lesson, encoding="utf-8") as fh:
+        lesson = json.load(fh)
+    with open(args.config, encoding="utf-8") as fh:
+        lang = json.load(fh)[lesson["lang"]]
+
+    os.makedirs(os.path.dirname(os.path.abspath(args.out)) or ".", exist_ok=True)
+    work = os.path.join(args.cache, "work", lesson["id"])
+    audio_dir = os.path.join(args.cache, "audio")
+    os.makedirs(audio_dir, exist_ok=True)
+    os.makedirs(work, exist_ok=True)
+
+    blocks = lesson["blocks"]
+    if args.limit:
+        blocks = blocks[:args.limit]
+    v_narr = lesson.get("voice", {}).get("narration") or lang["narration_voice"]
+    v_targ = lesson.get("voice", {}).get("target") or lang["target_voice"]
+
+    # ---------- 1. voice ----------
+    t = time.time()
+    items = []
+    for i, b in enumerate(blocks):
+        text = (b.get("text") or "").strip()
+        b["_audio"] = os.path.join(audio_dir, "%s-%03d.mp3" % (lesson["id"], i))
+        if not text:
+            continue
+        voice = v_targ if b.get("speaker") == "target" else v_narr
+        rate = b.get("rate") or "+0%"
+        b["_voice"] = voice
+        b["_rate"] = rate
+        key = cache_key(text, voice, rate)
+        b["_audio"] = os.path.join(audio_dir, "%s-%s.mp3" % (lesson["id"], key))
+        items.append({"text": text, "voice": voice, "rate": rate, "path": b["_audio"]})
+    synth_many(items, concurrency=args.tts_concurrency)
+    for i, b in enumerate(blocks):
+        if not (b.get("text") or "").strip():
+            silence(b["_audio"], float(b.get("pause_sec") or 1.2))
+    tts_sec = time.time() - t
+
+    # ---------- 2. pacing ----------
+    for b in blocks:
+        b["_dur"] = max(0.4, probe_duration(b["_audio"]))
+    speech = sum(b["_dur"] for b in blocks)
+    target = float(lesson.get("duration_target_sec") or 600)
+    n = len(blocks)
+    gap = (target - speech) / n if speech < target else 0.15
+    gap = max(0.10, min(gap, 2.5))
+    for b in blocks:
+        b["_total"] = b["_dur"] + gap + float(b.get("extra_pause") or 0)
+
+    # ---------- 3. cards ----------
+    t = time.time()
+    for i, b in enumerate(blocks):
+        png = os.path.join(work, "card-%03d.png" % i)
+        render_card(b, lesson, lang, i + 1, n).save(png)
+        b["_card"] = png
+    base, mouth, eyes = render_assets()
+    mouth_png = os.path.join(work, "mouth.png")
+    eyes_png = os.path.join(work, "eyes.png")
+    mouth.save(mouth_png)
+    eyes.save(eyes_png)
+    cards_sec = time.time() - t
+
+    if args.cards_only:
+        print(json.dumps({"cards": [b["_card"] for b in blocks]}, indent=1))
+        return
+
+    # ---------- 4. blocks ----------
+    t = time.time()
+    fps = args.fps
+
+    def encode(i):
+        b = blocks[i]
+        out = os.path.join(work, "block-%03d.mp4" % i)
+        dur = b["_total"]
+        vf = ("[0:v][1:v]overlay=0:0:enable='lt(mod(t,0.28),0.14)'[a];"
+              "[a][2:v]overlay=0:0:enable='lt(mod(t,4.3),0.13)'[v]")
+        run(["ffmpeg", "-y", "-loglevel", "error",
+             "-loop", "1", "-framerate", str(fps), "-i", b["_card"],
+             "-i", mouth_png, "-i", eyes_png, "-i", b["_audio"],
+             "-filter_complex", vf,
+             "-map", "[v]", "-map", "3:a",
+             "-af", "apad",
+             "-t", "%.3f" % dur,
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
+             "-pix_fmt", "yuv420p", "-r", str(fps), "-g", str(fps * 2),
+             "-video_track_timescale", "12800",
+             "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k",
+             out])
+        return out
+
+    with ThreadPoolExecutor(max_workers=args.workers) as ex:
+        parts = list(ex.map(encode, range(len(blocks))))
+    encode_sec = time.time() - t
+
+    # ---------- 5. concat ----------
+    t = time.time()
+    listfile = os.path.join(work, "list.txt")
+    with open(listfile, "w", encoding="utf-8") as fh:
+        for p in parts:
+            fh.write("file '%s'\n" % os.path.abspath(p))
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0",
+         "-i", listfile, "-c", "copy", "-movflags", "+faststart", args.out])
+    concat_sec = time.time() - t
+
+    final = probe_duration(args.out)
+    total = time.time() - t_start
+    meta = {
+        "lesson": lesson["id"],
+        "title": lesson.get("title"),
+        "blocks": n,
+        "speech_sec": round(speech, 1),
+        "gap_sec": round(gap, 2),
+        "duration_sec": round(final, 1),
+        "in_window": 540 <= final <= 660,
+        "size_mb": round(os.path.getsize(args.out) / 1e6, 1),
+        "tts_sec": round(tts_sec, 1),
+        "cards_sec": round(cards_sec, 1),
+        "encode_sec": round(encode_sec, 1),
+        "concat_sec": round(concat_sec, 1),
+        "total_sec": round(total, 1),
+        "workers": args.workers,
+        "fps": fps,
+    }
+    with open(os.path.splitext(args.out)[0] + ".meta.json", "w", encoding="utf-8") as fh:
+        json.dump(meta, fh, ensure_ascii=False, indent=2)
+    print(json.dumps(meta, ensure_ascii=False))
+    if not meta["in_window"]:
+        print("WARNING: duration %ss outside 540-660s" % meta["duration_sec"], file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,411 @@
+{
+ "id": "a11-002",
+ "title": "الحروف الألمانية: F · G · H · I · J · K",
+ "lang": "de",
+ "level": "A1.1",
+ "teacher": "teacher_f1",
+ "voice": {
+  "narration": "ar-EG-SalmaNeural",
+  "target": "de-DE-KatjaNeural"
+ },
+ "duration_target_sec": 600,
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "أهلاً بيك في الدرس التاني. النهاردة هنكمل الحروف من F لـ K، وهنقابل حروف بتتنطق عكس اللي مكتوب، وهنبدأ نقرا كلمات من تلات حروف. قبل ما نبدأ، مراجعة سريعة على درس فات.",
+   "onscreen": "الدرس 2: الحروف من F لـ K",
+   "card": "title",
+   "sub": "F · G · H · I · J · K"
+  },
+  {
+   "n": 2,
+   "speaker": "narration",
+   "text": "مراجعة في عشر ثواني: الألماني الحرف فيه صوت ثابت، والـ A والـ E ليهم مدة طويلة وقصيرة، والـ B في آخر الكلمة بتتحول لپ، والـ D في آخر الكلمة بتتحول لت. لو فاكرهم، إحنا جاهزين.",
+   "onscreen": "مراجعة سريعة",
+   "card": "board"
+  },
+  {
+   "n": 3,
+   "speaker": "letter",
+   "text": "نبدأ بحرف F. اسمه إف، وصوته ف زي العربي بالظبط. Fisch، يعني سمكة. سهلة، مش كده؟",
+   "onscreen": "Fisch = سمكة",
+   "card": "letter",
+   "big": "F f",
+   "heading": "صوت الحرف: ف"
+  },
+  {
+   "n": 4,
+   "speaker": "target",
+   "text": "F. Fisch.",
+   "onscreen": "F — Fisch",
+   "card": "letter",
+   "big": "F f",
+   "heading": "قول معايا",
+   "extra_pause": 1.0
+  },
+  {
+   "n": 5,
+   "speaker": "narration",
+   "text": "بس خد بالك من حاجة: الحرف V في الألماني بيتنطق ف كمان، مش ڤ. فكلمة Vater، يعني أب، بتتنطق Fater. وكلمة vier، يعني أربعة، بتتنطق fier.",
+   "onscreen": "V = ف",
+   "card": "board"
+  },
+  {
+   "n": 6,
+   "speaker": "target",
+   "text": "Vater … vier.",
+   "onscreen": "Vater · vier",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 7,
+   "speaker": "letter",
+   "text": "الحرف التاني G. اسمه جيه، وصوته ج زي الجيم المصرية في جمل. Garten، يعني جنينة.",
+   "onscreen": "Garten = جنينة",
+   "card": "letter",
+   "big": "G g",
+   "heading": "صوت الحرف: ج"
+  },
+  {
+   "n": 8,
+   "speaker": "target",
+   "text": "G. Garten.",
+   "onscreen": "G — Garten",
+   "card": "letter",
+   "big": "G g",
+   "heading": "قول معايا",
+   "extra_pause": 1.0
+  },
+  {
+   "n": 9,
+   "speaker": "narration",
+   "text": "وعندنا هنا نفس حكاية الـ B والـ D، بس بشكل مختلف: الـ G في آخر الكلمة بتتحول لصوت خفيف شبه الخاء. Tag، يعني يوم، بتتنطق Tach. ولو الـ G جت في وسط الكلمة بعد حرف ساكن، بتبقى كاف.",
+   "onscreen": "G في آخر الكلمة",
+   "card": "board"
+  },
+  {
+   "n": 10,
+   "speaker": "target",
+   "text": "Tag … Tach.",
+   "onscreen": "Tag → Tach",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 11,
+   "speaker": "letter",
+   "text": "الحرف التالت H. اسمه ها، وصوته ه زي العربي. Haus، يعني بيت.",
+   "onscreen": "Haus = بيت",
+   "card": "letter",
+   "big": "H h",
+   "heading": "صوت الحرف: ه"
+  },
+  {
+   "n": 12,
+   "speaker": "target",
+   "text": "H. Haus.",
+   "onscreen": "H — Haus",
+   "card": "letter",
+   "big": "H h",
+   "heading": "قول معايا",
+   "extra_pause": 1.0
+  },
+  {
+   "n": 13,
+   "speaker": "narration",
+   "text": "وفيه وظيفة تانية للـ H، وهي مهمة جداً: لو جت بعد حرف متحرك، مش بتتنطق خالص، وبتخلي الحرف اللي قبلها طويل. زي Zahl، يعني رقم، بتتنطق Tsal. والـ A بتبقى طويلة.",
+   "onscreen": "H صامتة تطول الحرف",
+   "card": "board"
+  },
+  {
+   "n": 14,
+   "speaker": "target",
+   "text": "Zahl … Zahn.",
+   "onscreen": "Zahl · Zahn",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 15,
+   "speaker": "letter",
+   "text": "الحرف الرابع I. اسمه إي، وصوته إ قصيرة زي في كلمة ist، يعني هو. وفي نفس الوقت ممكن تكون طويلة زي في Kino، يعني سينما.",
+   "onscreen": "ist = هو",
+   "card": "letter",
+   "big": "I i",
+   "heading": "إ قصيرة أو طويلة"
+  },
+  {
+   "n": 16,
+   "speaker": "target",
+   "text": "ist … Kino.",
+   "onscreen": "ist — Kino",
+   "card": "letter",
+   "big": "I i",
+   "heading": "قول معايا",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 17,
+   "speaker": "narration",
+   "text": "أشهر غلطة مع الـ I: نطقها زي الإنجليزي آي. لأ. الألماني بيقول إ. كلمة Fisch مش Faish، دي Fish. خليها إ قصيرة وسريعة.",
+   "onscreen": "مش آي، دي إ",
+   "card": "board"
+  },
+  {
+   "n": 18,
+   "speaker": "target",
+   "text": "Fisch … Kino … ist.",
+   "onscreen": "Fisch · Kino · ist",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 19,
+   "speaker": "letter",
+   "text": "الحرف الخامس J. اسمه يوت، وصوته ي زي العربي، مش ج. Ja، يعني أيوه. وJahr، يعني سنة.",
+   "onscreen": "Ja = أيوه",
+   "card": "letter",
+   "big": "J j",
+   "heading": "صوت الحرف: ي"
+  },
+  {
+   "n": 20,
+   "speaker": "target",
+   "text": "J. Ja. Jahr.",
+   "onscreen": "Ja — Jahr",
+   "card": "letter",
+   "big": "J j",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 21,
+   "speaker": "narration",
+   "text": "الـ J من الحروف اللي بتضحك الناس، لأن الإنجليزي اللي بيتكلم ألماني بيقول جيم، والألماني مش فاهم. خليها ي من أول يوم: Ja، Jahr، jung يعني صغير.",
+   "onscreen": "J = ي مش ج",
+   "card": "board"
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "Ja … Jahr … jung.",
+   "onscreen": "Ja · Jahr · jung",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 23,
+   "speaker": "letter",
+   "text": "آخر حرف النهاردة: K. اسمه كا، وصوته ك. Katze، يعني قطة.",
+   "onscreen": "Katze = قطة",
+   "card": "letter",
+   "big": "K k",
+   "heading": "صوت الحرف: ك"
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "K. Katze.",
+   "onscreen": "K — Katze",
+   "card": "letter",
+   "big": "K k",
+   "heading": "قول معايا",
+   "extra_pause": 1.0
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "وفيه حاجة مهمة: الألماني بيعمل فرق واضح بين الكاف اللي بتطلع من الزور والكاف العادية. كلمة Kaffee يعني قهوة، وKuchen يعني كيكة. اسند الكاف على سقف الحلق.",
+   "onscreen": "الكاف الألمانية",
+   "card": "board"
+  },
+  {
+   "n": 26,
+   "speaker": "target",
+   "text": "Kaffee … Kuchen.",
+   "onscreen": "Kaffee · Kuchen",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 27,
+   "speaker": "wordlist",
+   "text": "تعالى نقرا ست كلمات جديدة. كلها من الحروف اللي خدناها النهاردة ومعاها كلمة من الدرس اللي فات.",
+   "onscreen": "ست كلمات جديدة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Fisch",
+     "tr": "سمكة"
+    },
+    {
+     "word": "Garten",
+     "tr": "جنينة"
+    },
+    {
+     "word": "Haus",
+     "tr": "بيت"
+    },
+    {
+     "word": "Ja",
+     "tr": "أيوه"
+    },
+    {
+     "word": "Katze",
+     "tr": "قطة"
+    },
+    {
+     "word": "Kino",
+     "tr": "سينما"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "speaker": "target",
+   "text": "Fisch. Garten. Haus.",
+   "onscreen": "Fisch · Garten · Haus",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Fisch",
+     "tr": "سمكة"
+    },
+    {
+     "word": "Garten",
+     "tr": "جنينة"
+    },
+    {
+     "word": "Haus",
+     "tr": "بيت"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 29,
+   "speaker": "target",
+   "text": "Ja. Katze. Kino.",
+   "onscreen": "Ja · Katze · Kino",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Ja",
+     "tr": "أيوه"
+    },
+    {
+     "word": "Katze",
+     "tr": "قطة"
+    },
+    {
+     "word": "Kino",
+     "tr": "سينما"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 30,
+   "speaker": "narration",
+   "text": "دلوقتي أول مرة نقرا كلمات من غير ما نشرح حرف حرف. هقرا الكلمة، وانت حاول تقراها بعدي من غير ما تبص على الترجمة. الكلمات: Haus و Fisch و Katze.",
+   "onscreen": "اقرا لوحدك",
+   "card": "board"
+  },
+  {
+   "n": 31,
+   "speaker": "target",
+   "text": "Haus … Fisch … Katze.",
+   "onscreen": "Haus · Fisch · Katze",
+   "card": "board",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 32,
+   "speaker": "narration",
+   "text": "تمام. لو عرفت تقراها، يبقى انت فعلاً بدأت تقرا ألماني، مش بتحفظ. ودي الحاجة اللي بتفرق بين اللي بيتعلم واللي بيحفظ.",
+   "onscreen": "انت بدأت تقرا",
+   "card": "board"
+  },
+  {
+   "n": 33,
+   "speaker": "quiz",
+   "text": "سؤال المراجعة الأول: حرف J بيتنطق إيه في كلمة Ja؟",
+   "onscreen": "Ja = ؟",
+   "card": "quiz",
+   "options": [
+    "ج",
+    "ي",
+    "خ"
+   ]
+  },
+  {
+   "n": 34,
+   "speaker": "narration",
+   "text": "الإجابة الصح: ي. Ja يعني أيوه، وبتتنطق Ya.",
+   "onscreen": "الإجابة: ي",
+   "card": "board"
+  },
+  {
+   "n": 35,
+   "speaker": "quiz",
+   "text": "سؤال تاني: كلمة Tag بتتنطق إزاي؟",
+   "onscreen": "Tag = ؟",
+   "card": "quiz",
+   "options": [
+    "Tag بالج",
+    "Tach بالخ",
+    "Tak"
+   ]
+  },
+  {
+   "n": 36,
+   "speaker": "narration",
+   "text": "الإجابة الصح: Tach، لأن الـ G في آخر الكلمة بتخف لصوت قريب من الخاء.",
+   "onscreen": "الإجابة: Tach",
+   "card": "board"
+  },
+  {
+   "n": 37,
+   "speaker": "quiz",
+   "text": "آخر سؤال: كلمة Vater، الـ V بتتنطق إيه؟",
+   "onscreen": "Vater",
+   "card": "quiz",
+   "options": [
+    "ڤ",
+    "ف",
+    "ب"
+   ]
+  },
+  {
+   "n": 38,
+   "speaker": "narration",
+   "text": "الإجابة الصح: ف. Vater بتتنطق Fater، يعني أب.",
+   "onscreen": "الإجابة: ف",
+   "card": "board"
+  },
+  {
+   "n": 39,
+   "speaker": "narration",
+   "text": "تلات نقط قبل ما نقفل. أولاً: V بتتنطق ف، وJ بتتنطق ي، وZ بتتنطق تس. ثانياً: الـ H بعد الحرف المتحرك بتطوله ومبتتنطقش. ثالثاً: G في آخر الكلمة بتخف.",
+   "onscreen": "التلخيص",
+   "card": "board"
+  },
+  {
+   "n": 40,
+   "speaker": "narration",
+   "text": "واجبك: اقرا الكلمات الست بصوت عالي، وسجل نفسك بالموبايل، واسمع التسجيل وقارن. التسجيل هو أسرع طريقة تكتشف غلطك بنفسك من غير مدرس.",
+   "onscreen": "واجبك: سجل نفسك",
+   "card": "board"
+  },
+  {
+   "n": 41,
+   "speaker": "narration",
+   "text": "الدرس الجاي هو أهم درس في المستوى كله: الأصوات المركبة. sch و ch و ei و ie و au. الحروف دي هي اللي بتخلي الألماني يبان ألماني. متفوتهوش.",
+   "onscreen": "الدرس الجاي: الأصوات المركبة",
+   "card": "title",
+   "sub": "sch · ch · ei · ie · au"
+  }
+ ]
+}

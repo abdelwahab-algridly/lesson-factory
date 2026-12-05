@@ -1,0 +1,14 @@
+{
+  "de": {
+    "code": "de",
+    "level": "A1.1",
+    "name_ar": "الألمانية",
+    "name_native": "Deutsch",
+    "narration_voice": "ar-EG-SalmaNeural",
+    "target_voice": "de-DE-KatjaNeural",
+    "teacher": "teacher_f1",
+    "video_prefix": "a11",
+    "lesson_count": 220,
+    "footer": "مصنع الدروس · A1.1"
+  }
+}
