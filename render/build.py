@@ -40,6 +40,13 @@ def probe_duration(path):
         return 0.0
 
 
+def probe_safe(path):
+    try:
+        return probe_duration(path)
+    except Exception:  # noqa: BLE001
+        return 0.0
+
+
 def silence(path, seconds):
     run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo",
          "-t", "%.3f" % seconds, "-c:a", "libmp3lame", "-b:a", "96k", path])
@@ -99,7 +106,17 @@ def main():
 
     # ---------- 2. pacing ----------
     for b in blocks:
-        b["_dur"] = max(0.4, probe_duration(b["_audio"]))
+        b["_dur"] = probe_safe(b["_audio"])
+    # a clip that failed to synthesize gets a second, patient chance here
+    bad = [b for b in blocks if b["_dur"] <= 0.05 and (b.get("text") or "").strip()]
+    for b in bad:
+        synth_many([{"text": b["text"], "voice": b["_voice"], "rate": b["_rate"], "path": b["_audio"]}], concurrency=1)
+        b["_dur"] = probe_safe(b["_audio"])
+    still = [b["n"] for b in bad if b["_dur"] <= 0.05]
+    if still:
+        raise RuntimeError("no audio for blocks %s (tts kept failing)" % still)
+    for b in blocks:
+        b["_dur"] = max(0.4, b["_dur"])
     speech = sum(b["_dur"] for b in blocks)
     target = float(lesson.get("duration_target_sec") or 600)
     n = len(blocks)
