@@ -11,6 +11,7 @@ Pipeline per lesson:
 """
 import argparse
 import json
+import re
 import os
 import subprocess
 import sys
@@ -31,13 +32,24 @@ def run(cmd):
     return p
 
 
+DUR_RE = re.compile(r"Duration:\s*(\d+):(\d+):(\d+\.?\d*)")
+
+
 def probe_duration(path):
-    p = run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
-             "-of", "csv=p=0", path])
+    """Duration in seconds. ffprobe first; ffmpeg's own header parse as a fallback,
+    because some runners ship ffmpeg without ffprobe on PATH."""
     try:
+        p = run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                 "-of", "csv=p=0", path])
         return float(p.stdout.strip())
-    except ValueError:
-        return 0.0
+    except Exception:  # noqa: BLE001
+        pass
+    p = subprocess.run(["ffmpeg", "-hide_banner", "-i", path], capture_output=True, text=True)
+    m = DUR_RE.search(p.stderr or "")
+    if not m:
+        raise RuntimeError("cannot read duration of %s: %s" % (path, (p.stderr or "")[-300:]))
+    h, mm, ss = m.groups()
+    return int(h) * 3600 + int(mm) * 60 + float(ss)
 
 
 def probe_safe(path):
