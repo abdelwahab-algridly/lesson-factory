@@ -60,7 +60,7 @@ def main():
     ap.add_argument("--cache", default=".cache")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--fps", type=int, default=12)
-    ap.add_argument("--tts-concurrency", type=int, default=6)
+    ap.add_argument("--tts-concurrency", type=int, default=3)
     ap.add_argument("--limit", type=int, default=0, help="only build the first N blocks (smoke test)")
     ap.add_argument("--cards-only", action="store_true")
     args = ap.parse_args()
