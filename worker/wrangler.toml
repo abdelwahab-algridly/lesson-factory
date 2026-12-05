@@ -1,0 +1,14 @@
+name = "lesson-factory"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lesson-factory-db"
+database_id = "PLACEHOLDER"
+
+[vars]
+REPO = "abdelwahab-algridly/lesson-factory"
+RELEASE_TAG = "videos-de"
+SITE_NAME = "مصنع الدروس"

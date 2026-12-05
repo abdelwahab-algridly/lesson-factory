@@ -3,15 +3,16 @@ name: render-lessons
 on:
   workflow_dispatch:
     inputs:
-      lessons:
-        description: 'Lesson ids, comma separated, no spaces (a11-001,a11-002)'
+      lessons_json:
+        description: 'JSON array of lesson ids'
         required: true
+        default: '["a11-001"]'
       lang:
         description: 'Language code'
         required: true
         default: 'de'
       publish:
-        description: 'Upload finished videos to the GitHub release'
+        description: 'Upload finished videos to the GitHub release (true/false)'
         required: true
         default: 'true'
       workers:
@@ -30,7 +31,7 @@ jobs:
       fail-fast: false
       max-parallel: 20
       matrix:
-        lesson: ${{ fromJSON(format('["{0}"]', replace(replace(github.event.inputs.lessons, ' ', ''), ',', '","'))) }}
+        lesson: ${{ fromJSON(github.event.inputs.lessons_json) }}
     steps:
       - uses: actions/checkout@v4
 
@@ -44,28 +45,28 @@ jobs:
       - name: Check ffmpeg
         run: ffmpeg -version | head -1
 
-      - name: Render ${{ matrix.lesson }}
+      - name: Render
         run: |
           set -o pipefail
           time python render/build.py \
             --lesson lessons/${{ github.event.inputs.lang }}/A1.1/${{ matrix.lesson }}.json \
             --out out/${{ matrix.lesson }}.mp4 \
-            --workers ${{ github.event.inputs.workers }} | tee out/meta.log
+            --workers ${{ github.event.inputs.workers }}
 
       - name: Verify duration
-        run: |
-          ffprobe -v error -show_entries format=duration,size -of default=nw=1 out/${{ matrix.lesson }}.mp4
+        run: ffprobe -v error -show_entries format=duration,size -of default=nw=1 out/${{ matrix.lesson }}.mp4
 
       - name: Publish to release
-        if: ${{ github.event.inputs.publish == 'true' }}
+        if: github.event.inputs.publish == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LANGCODE: ${{ github.event.inputs.lang }}
         run: |
-          TAG="videos-${{ github.event.inputs.lang }}"
+          TAG="videos-$LANGCODE"
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" \
-            --title "Lesson videos (${{ github.event.inputs.lang }})" \
-            --notes "Auto-published by the render workflow. Nothing here is ever deleted."
-          gh release upload "$TAG" out/${{ matrix.lesson }}.mp4 --clobber
+            --title "Lesson videos ($LANGCODE)" \
+            --notes "Published by the render workflow. Nothing here is ever deleted."
+          gh release upload "$TAG" "out/${{ matrix.lesson }}.mp4" --clobber
 
       - name: Save timings
         if: always()
@@ -81,6 +82,6 @@ jobs:
           {
             echo "### ${{ matrix.lesson }}"
             echo '```'
-            cat out/${{ matrix.lesson }}.meta.json 2>/dev/null || echo "no meta"
+            cat "out/${{ matrix.lesson }}.meta.json" 2>/dev/null || echo "no meta"
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
