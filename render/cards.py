@@ -6,8 +6,11 @@ teacher character. No external images, no real people's photos or voices.
 import os
 from PIL import Image, ImageDraw, ImageFont
 
-import arabic_reshaper
-from bidi.algorithm import get_display
+from PIL import features
+import re
+
+HAS_RAQM = features.check("raqm")
+AR_RE = re.compile(r"[\u0600-\u06FF]")
 
 W, H = 1280, 720
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -42,10 +45,33 @@ def font(size, bold=False):
 
 
 def ar(text):
-    """Shape + bidi a mixed Arabic/Latin string so Pillow draws it correctly."""
-    if not text:
-        return ""
-    return get_display(arabic_reshaper.reshape(str(text)))
+    """The text as written. Shaping and bidi happen once, inside draw, by Raqm."""
+    return "" if not text else str(text)
+
+
+def direction_of(text):
+    return "rtl" if AR_RE.search(text or "") else "ltr"
+
+
+class Canvas:
+    """Draws text one way only: Raqm shapes Arabic and runs bidi itself.
+
+    Nothing upstream reshapes, reverses or reorders a string. If a font or build
+    ever loses Raqm we stop loudly instead of drawing broken letters.
+    """
+
+    def __init__(self, draw):
+        self._d = draw
+
+    def text(self, xy, text, font=None, fill=None, anchor=None, **kw):
+        if not HAS_RAQM:
+            raise RuntimeError("Pillow has no Raqm: Arabic cannot be shaped")
+        s = "" if text is None else str(text)
+        self._d.text(xy, s, font=font, fill=fill, anchor=anchor,
+                     direction=direction_of(s), language="ar")
+
+    def __getattr__(self, name):
+        return getattr(self._d, name)
 
 
 def wrap(text, fnt, maxw):
@@ -219,7 +245,7 @@ def _heading(d, text, y, size=40, fill=None):
 def render_card(block, lesson, lang, index, total):
     """Return an RGB card image for one block."""
     im = _gradient()
-    d = ImageDraw.Draw(im)
+    d = Canvas(ImageDraw.Draw(im))
     _header(d, lesson, lang, index, total)
     _board(d)
     kind = block.get("card", "board")
@@ -257,7 +283,7 @@ def render_card(block, lesson, lang, index, total):
             d.text((BCX - f_b.getlength(t) / 2, y), t, font=f_b, fill=GREEN)
             y += blh
         if hl:
-            y += 10
+            y += 26
             for ln in hl:
                 t = ar(ln)
                 d.text((BCX - f_h.getlength(t) / 2, y), t, font=f_h, fill=INK)
@@ -308,11 +334,11 @@ def render_card(block, lesson, lang, index, total):
         for i, opt in enumerate(opts):
             d.rounded_rectangle([BX0, y + 4, BX1, y + opt_h - 6], radius=16,
                                 fill=(240, 246, 242), outline=(206, 218, 210), width=2)
-            d.ellipse([BX1 - 58, y + (opt_h - 6) / 2 - 16, BX1 - 26, y + (opt_h - 6) / 2 + 16],
-                      fill=GOLD)
+            cy = y + (opt_h - 6) / 2
+            d.ellipse([BX1 - 60, cy - 19, BX1 - 22, cy + 19], fill=GOLD)
             bt = badge[i]
-            fb = font(26, True)
-            d.text((BX1 - 42 - fb.getlength(bt) / 2, y + (opt_h - 6) / 2 - 17), bt, font=fb, fill=WHITE)
+            fb = font(30, True)
+            d.text((BX1 - 41, cy - 2), bt, font=fb, fill=WHITE, anchor="mm")
             t = ar(opt)
             d.text((BX1 - 78 - f_o.getlength(t), y + (opt_h - 6 - f_o.size) / 2), t, font=f_o, fill=INK)
             y += opt_h
