@@ -178,6 +178,44 @@ def render_assets():
     return _LAYERS
 
 
+BX0, BX1 = 74, 854          # board inner box
+BCX = (BX0 + BX1) / 2
+BCY = 396
+
+
+def _fit(lines, maxw, maxh, start, bold=False, ratio=1.34, min_size=24):
+    """Shrink the font until every wrapped line fits the box."""
+    size = start
+    while size > min_size:
+        f = font(size, bold)
+        wrapped = []
+        for ln in lines:
+            wrapped.extend(wrap(ln, f, maxw))
+        if len(wrapped) * size * ratio <= maxh and all(f.getlength(ar(w)) <= maxw for w in wrapped):
+            return f, wrapped, size * ratio
+        size -= 2
+    f = font(min_size, bold)
+    wrapped = []
+    for ln in lines:
+        wrapped.extend(wrap(ln, f, maxw))
+    return f, wrapped, min_size * ratio
+
+
+def _center(d, wrapped, f, lh, cy, fill, cx=BCX):
+    y = cy - (len(wrapped) * lh) / 2 + (lh - f.size) / 2
+    for ln in wrapped:
+        t = ar(ln)
+        d.text((cx - f.getlength(t) / 2, y), t, font=f, fill=fill)
+        y += lh
+
+
+def _heading(d, text, y, size=40, fill=None):
+    f = font(size, True)
+    t = ar(text)
+    d.text((BCX - f.getlength(t) / 2, y), t, font=f, fill=fill or GREEN)
+    return y + size * 1.3
+
+
 def render_card(block, lesson, lang, index, total):
     """Return an RGB card image for one block."""
     im = _gradient()
@@ -187,81 +225,114 @@ def render_card(block, lesson, lang, index, total):
     kind = block.get("card", "board")
     onscreen = block.get("onscreen") or ""
     heading = block.get("heading") or ""
-    bx0, bx1 = 84, 844          # board inner width
-    maxw = bx1 - bx0
+    maxw = BX1 - BX0
+    maxh = 430
 
     if kind == "title":
-        f_t = font(62, True)
-        lines = wrap(onscreen, f_t, maxw)
-        lh = 84
-        block_h = len(lines) * lh + (70 if block.get("sub") else 0)
-        y = 396 - block_h / 2
+        f_t, lines, lh = _fit([onscreen], maxw, 300, 76, bold=True, ratio=1.25)
+        sub = block.get("sub") or ""
+        sub_h = 64 if sub else 0
+        total = len(lines) * lh + sub_h + 24
+        y = BCY - total / 2
         for ln in lines:
             t = ar(ln)
-            d.text(((44 + 884) / 2 - f_t.getlength(t) / 2, y), t, font=f_t, fill=GREEN)
+            d.text((BCX - f_t.getlength(t) / 2, y), t, font=f_t, fill=GREEN)
             y += lh
-        sub = block.get("sub") or ""
         if sub:
-            s = ar(sub)
-            d.text(((44 + 884) / 2 - font(30).getlength(s) / 2, y - 6), s,
-                   font=font(30), fill=MUTED)
-            y += 44
-        d.rectangle([(44 + 884) / 2 - 70, y + 6, (44 + 884) / 2 + 70, y + 13], fill=GOLD)
+            f_s = font(34)
+            t = ar(sub)
+            d.text((BCX - f_s.getlength(t) / 2, y + 6), t, font=f_s, fill=MUTED)
+            y += sub_h
+        d.rectangle([BCX - 80, y + 14, BCX + 80, y + 21], fill=GOLD)
 
     elif kind == "letter":
         big = block.get("big") or onscreen
-        f_big = font(140, True)
-        t = big
-        d.text(((44 + 884) / 2 - f_big.getlength(t) / 2, 150), t, font=f_big, fill=GREEN)
-        y = 372
-        if heading:
-            h = ar(heading)
-            d.text(((44 + 884) / 2 - font(34, True).getlength(h) / 2, y), h,
-                   font=font(34, True), fill=INK)
-            y += 56
-        for ln in wrap(onscreen, font(30), maxw)[:4]:
-            t2 = ar(ln)
-            d.text(((44 + 884) / 2 - font(30).getlength(t2) / 2, y), t2, font=font(30), fill=INK)
-            y += 44
+        f_b, bl, blh = _fit([big], 720, 230, 200, bold=True, ratio=1.15)
+        f_h, hl, hlh = _fit([heading], 720, 70, 46, bold=True) if heading else (None, [], 0)
+        f_w, wl, wlh = _fit([onscreen], 720, 90, 40) if onscreen else (None, [], 0)
+        total = len(bl) * blh + (len(hl) * hlh + 16 if hl else 0) + (len(wl) * wlh if wl else 0)
+        y = BCY - total / 2
+        for ln in bl:
+            t = ln
+            d.text((BCX - f_b.getlength(t) / 2, y), t, font=f_b, fill=GREEN)
+            y += blh
+        if hl:
+            y += 10
+            for ln in hl:
+                t = ar(ln)
+                d.text((BCX - f_h.getlength(t) / 2, y), t, font=f_h, fill=INK)
+                y += hlh
+        for ln in wl:
+            t = ar(ln)
+            d.text((BCX - f_w.getlength(t) / 2, y), t, font=f_w, fill=MUTED)
+            y += wlh
 
     elif kind == "wordlist":
-        if heading:
-            d.text((bx0, 150), ar(heading), font=font(34, True), fill=GREEN)
         rows = block.get("rows") or []
-        y = 214
-        for i, row in enumerate(rows[:6]):
+        top = 150
+        if heading:
+            top = _heading(d, heading, top, 40) + 8
+        avail = 636 - top
+        n = max(1, len(rows))
+        row_h = min(104, avail / n)
+        size = int(min(46, row_h * 0.46))
+        f_w = font(size, True)
+        f_t = font(int(size * 0.86))
+        y = top + (avail - row_h * n) / 2
+        for i, row in enumerate(rows):
             if i % 2 == 0:
-                d.rounded_rectangle([bx0 - 12, y - 8, bx1 + 8, y + 62], radius=14,
-                                    fill=(246, 249, 246))
+                d.rounded_rectangle([BX0 - 10, y + 4, BX1 + 10, y + row_h - 4], radius=14,
+                                    fill=(243, 247, 244))
             word = row.get("word", "")
             tr = ar(row.get("tr", ""))
-            d.text((bx0 + 8, y + 2), word, font=font(34, True), fill=GREEN)
-            d.text((bx1 - 22 - font(28).getlength(tr), y + 8), tr, font=font(28), fill=INK)
-            y += 78
+            ty = y + (row_h - f_w.size) / 2 - 2
+            d.text((BX0 + 6, ty), word, font=f_w, fill=GREEN)
+            d.text((BX1 - 12 - f_t.getlength(tr), ty + 3), tr, font=f_t, fill=INK)
+            y += row_h
 
     elif kind == "quiz":
-        d.text((bx0, 150), ar(heading or "سؤال"), font=font(32, True), fill=GOLD)
-        y = 206
-        for ln in wrap(onscreen, font(34, True), maxw)[:3]:
-            d.text((bx0, y), ar(ln), font=font(34, True), fill=INK)
-            y += 52
+        f_q, ql, qlh = _fit([onscreen], maxw, 200, 56, bold=True)
+        opts = (block.get("options") or [])[:4]
+        badge = ["أ", "ب", "ج", "د"]
+        opt_h = min(92, 330 / max(1, len(opts)))
+        f_o = font(int(min(40, opt_h * 0.44)))
+        total = (len(ql) * qlh) + (30 if heading else 0) + opt_h * len(opts) + 10
+        y = BCY - total / 2
+        if heading:
+            y = _heading(d, heading, y, 34, GOLD) + 6
+        for ln in ql:
+            t = ar(ln)
+            d.text((BCX - f_q.getlength(t) / 2, y), t, font=f_q, fill=INK)
+            y += qlh
         y += 10
-        for i, opt in enumerate((block.get("options") or [])[:4]):
-            d.rounded_rectangle([bx0, y, bx1 - 40, y + 58], radius=14,
-                                fill=(240, 245, 241), outline=(206, 216, 210), width=2)
-            d.text((bx0 + 16, y + 10), ["أ", "ب", "ج", "د"][i] + ")", font=font(24, True), fill=GOLD)
-            d.text((bx1 - 60 - font(26).getlength(ar(opt)), y + 12), ar(opt),
-                   font=font(26), fill=INK)
-            y += 70
+        for i, opt in enumerate(opts):
+            d.rounded_rectangle([BX0, y + 4, BX1, y + opt_h - 6], radius=16,
+                                fill=(240, 246, 242), outline=(206, 218, 210), width=2)
+            d.ellipse([BX1 - 58, y + (opt_h - 6) / 2 - 16, BX1 - 26, y + (opt_h - 6) / 2 + 16],
+                      fill=GOLD)
+            bt = badge[i]
+            fb = font(26, True)
+            d.text((BX1 - 42 - fb.getlength(bt) / 2, y + (opt_h - 6) / 2 - 17), bt, font=fb, fill=WHITE)
+            t = ar(opt)
+            d.text((BX1 - 78 - f_o.getlength(t), y + (opt_h - 6 - f_o.size) / 2), t, font=f_o, fill=INK)
+            y += opt_h
 
     else:  # board
+        f_b, bl, blh = _fit([onscreen], maxw, maxh, 60, ratio=1.42)
+        head_h = 0
         if heading:
-            d.text((bx0, 152), ar(heading), font=font(36, True), fill=GREEN)
-        y = 216
-        lines = wrap(onscreen, font(33), maxw)
-        for ln in lines[:11]:
-            d.text((bx0, y), ar(ln), font=font(33), fill=INK)
-            y += 44
+            f_h = font(44, True)
+            head_h = 66
+        total = len(bl) * blh + head_h
+        y = BCY - total / 2
+        if heading:
+            t = ar(heading)
+            d.text((BCX - f_h.getlength(t) / 2, y), t, font=f_h, fill=GREEN)
+            y += head_h
+        for ln in bl:
+            t = ar(ln)
+            d.text((BCX - f_b.getlength(t) / 2, y), t, font=f_b, fill=INK)
+            y += blh
 
     base, _mouth, _eyes = render_assets()
     im = im.convert("RGBA")
