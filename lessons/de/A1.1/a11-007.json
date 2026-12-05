@@ -1,0 +1,461 @@
+{
+ "id": "a11-007",
+ "title": "الحرف القصير والحرف الطويل: a · e · i · o · u",
+ "lang": "de",
+ "level": "A1.1",
+ "teacher": "teacher_f1",
+ "voice": {
+  "narration": "ar-EG-SalmaNeural",
+  "target": "de-DE-KatjaNeural"
+ },
+ "duration_target_sec": 600,
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "أهلاً بيك في الدرس رقم 7. النهاردة هنكمل طريق النطق الألماني، وهناخد 5 حاجات جديدة، وكل واحدة هنجربها بالصوت ونكررها، وهنغنيها كمان حرف حرف. قبل ما نبدأ، مراجعة سريعة على اللي فات.",
+   "onscreen": "الدرس 7: الحرف القصير والحرف الطويل: a · e · i · o · u",
+   "card": "title",
+   "sub": "A1.1 · النطق"
+  },
+  {
+   "n": 2,
+   "speaker": "letter",
+   "text": "تعالى على A. اسمه آه، وصوته آه مفتوحة. وكلمة Apfel معناها تفاحة.",
+   "onscreen": "Apfel = تفاحة",
+   "card": "letter",
+   "big": "A a",
+   "heading": "صوت الحرف: آه مفتوحة"
+  },
+  {
+   "n": 3,
+   "speaker": "target",
+   "text": "Apfel.",
+   "onscreen": "Apfel — تفاحة",
+   "card": "letter",
+   "big": "A a",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 4,
+   "speaker": "target",
+   "text": "Apfel … Name · Mann.",
+   "onscreen": "Apfel · Name · Mann",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 5,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ A ليها مدة: طويلة زي Name، وقصيرة زي Mann، والمدة بتغير المعنى.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 6,
+   "speaker": "target",
+   "text": "آه · بيه · إف · إيه · إل … Apfel.",
+   "onscreen": "A · P · F · E · L → Apfel",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 7,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Apfel بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 8,
+   "speaker": "letter",
+   "text": "نبدأ بـ E. اسمه في الألماني إيه، وصوته إ مفتوحة. أول كلمة: Elefant، يعني فيل.",
+   "onscreen": "Elefant = فيل",
+   "card": "letter",
+   "big": "E e",
+   "heading": "صوت الحرف: إ مفتوحة"
+  },
+  {
+   "n": 9,
+   "speaker": "target",
+   "text": "Elefant.",
+   "onscreen": "Elefant — فيل",
+   "card": "letter",
+   "big": "E e",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 10,
+   "speaker": "target",
+   "text": "Elefant … Bett · Beet.",
+   "onscreen": "Elefant · Bett · Beet",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 11,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ E تلات حالات: طويلة زي Beet، قصيرة زي Bett، وخفيفة في الآخر زي bitte.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 12,
+   "speaker": "target",
+   "text": "إيه · إل · إيه · إف · آه · إن · تيه … Elefant.",
+   "onscreen": "E · L · E · F · A · N · T → Elefant",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 13,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Elefant بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 14,
+   "speaker": "letter",
+   "text": "الحرف اللي بعده I. بيتقال إي، وصوته إ. مثال: ist، يعني هو.",
+   "onscreen": "ist = هو",
+   "card": "letter",
+   "big": "I i",
+   "heading": "صوت الحرف: إ"
+  },
+  {
+   "n": 15,
+   "speaker": "target",
+   "text": "ist.",
+   "onscreen": "ist — هو",
+   "card": "letter",
+   "big": "I i",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 16,
+   "speaker": "target",
+   "text": "ist … Kino · Fisch.",
+   "onscreen": "ist · Kino · Fisch",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 17,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ I مش آي زي الإنجليزي، دي إ قصيرة أو طويلة.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 18,
+   "speaker": "target",
+   "text": "إي · إس · تيه … ist.",
+   "onscreen": "I · S · T → ist",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 19,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على ist بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 20,
+   "speaker": "letter",
+   "text": "الحرف اللي بعده O. بيتقال أو، وصوته أو. مثال: Obst، يعني فاكهة.",
+   "onscreen": "Obst = فاكهة",
+   "card": "letter",
+   "big": "O o",
+   "heading": "صوت الحرف: أو"
+  },
+  {
+   "n": 21,
+   "speaker": "target",
+   "text": "Obst.",
+   "onscreen": "Obst — فاكهة",
+   "card": "letter",
+   "big": "O o",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "Obst … Sohn · Sonne.",
+   "onscreen": "Obst · Sohn · Sonne",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ O طويلة زي Sohn وقصيرة زي Sonne، والبُق مستدير.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "أو · بيه · إس · تيه … Obst.",
+   "onscreen": "O · B · S · T → Obst",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Obst بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 26,
+   "speaker": "letter",
+   "text": "الحرف اللي بعده U. بيتقال أو، وصوته أو مضمومة. مثال: Uhr، يعني ساعة.",
+   "onscreen": "Uhr = ساعة",
+   "card": "letter",
+   "big": "U u",
+   "heading": "صوت الحرف: أو مضمومة"
+  },
+  {
+   "n": 27,
+   "speaker": "target",
+   "text": "Uhr.",
+   "onscreen": "Uhr — ساعة",
+   "card": "letter",
+   "big": "U u",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 28,
+   "speaker": "target",
+   "text": "Uhr … Mutter · gut.",
+   "onscreen": "Uhr · Mutter · gut",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 29,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ U طويلة زي Uhr وقصيرة زي Mutter، والشفتين مستديرين.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 30,
+   "speaker": "target",
+   "text": "أو · ها · إر … Uhr.",
+   "onscreen": "U · H · R → Uhr",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 31,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Uhr بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 32,
+   "speaker": "wordlist",
+   "text": "تعالى نلم الكلمات اللي خدناها في قايمة واحدة. هقرا كل كلمة، وأسيبك تكرر ورايا.",
+   "onscreen": "كلمات الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Apfel",
+     "tr": "تفاحة"
+    },
+    {
+     "word": "Elefant",
+     "tr": "فيل"
+    },
+    {
+     "word": "ist",
+     "tr": "هو"
+    },
+    {
+     "word": "Obst",
+     "tr": "فاكهة"
+    },
+    {
+     "word": "Uhr",
+     "tr": "ساعة"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "speaker": "target",
+   "text": "Apfel · Elefant.",
+   "onscreen": "Apfel · Elefant",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Apfel",
+     "tr": "تفاحة"
+    },
+    {
+     "word": "Elefant",
+     "tr": "فيل"
+    }
+   ],
+   "extra_pause": 2.5
+  },
+  {
+   "n": 34,
+   "speaker": "target",
+   "text": "ist · Obst · Uhr.",
+   "onscreen": "ist · Obst · Uhr",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "ist",
+     "tr": "هو"
+    },
+    {
+     "word": "Obst",
+     "tr": "فاكهة"
+    },
+    {
+     "word": "Uhr",
+     "tr": "ساعة"
+    }
+   ],
+   "extra_pause": 2.5
+  },
+  {
+   "n": 35,
+   "speaker": "target",
+   "text": "آه · بيه · إف · إيه · إل · إيه · إل · إيه · إف · آه · إن · تيه · إي · إس · تيه",
+   "onscreen": "تهجّي: Apfel / Elefant / ist",
+   "card": "board",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 36,
+   "speaker": "quiz",
+   "text": "سؤال رقم 1: كلمة Apfel معناها إيه؟",
+   "onscreen": "Apfel = ؟",
+   "card": "quiz",
+   "options": [
+    "تفاحة",
+    "فيل",
+    "هو"
+   ]
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "الإجابة الصح: تفاحة. وكلمة Apfel بتتنطق Apfel.",
+   "onscreen": "الإجابة: تفاحة",
+   "card": "board"
+  },
+  {
+   "n": 38,
+   "speaker": "quiz",
+   "text": "سؤال رقم 2: كلمة Elefant معناها إيه؟",
+   "onscreen": "Elefant = ؟",
+   "card": "quiz",
+   "options": [
+    "فيل",
+    "تفاحة",
+    "هو"
+   ]
+  },
+  {
+   "n": 39,
+   "speaker": "narration",
+   "text": "الإجابة الصح: فيل. وكلمة Elefant بتتنطق Elefant.",
+   "onscreen": "الإجابة: فيل",
+   "card": "board"
+  },
+  {
+   "n": 40,
+   "speaker": "quiz",
+   "text": "سؤال رقم 3: كلمة ist معناها إيه؟",
+   "onscreen": "ist = ؟",
+   "card": "quiz",
+   "options": [
+    "هو",
+    "تفاحة",
+    "فيل"
+   ]
+  },
+  {
+   "n": 41,
+   "speaker": "narration",
+   "text": "الإجابة الصح: هو. وكلمة ist بتتنطق ist.",
+   "onscreen": "الإجابة: هو",
+   "card": "board"
+  },
+  {
+   "n": 42,
+   "speaker": "quiz",
+   "text": "سؤال رقم 4: كلمة Obst معناها إيه؟",
+   "onscreen": "Obst = ؟",
+   "card": "quiz",
+   "options": [
+    "فاكهة",
+    "تفاحة",
+    "فيل"
+   ]
+  },
+  {
+   "n": 43,
+   "speaker": "narration",
+   "text": "الإجابة الصح: فاكهة. وكلمة Obst بتتنطق Obst.",
+   "onscreen": "الإجابة: فاكهة",
+   "card": "board"
+  },
+  {
+   "n": 44,
+   "speaker": "quiz",
+   "text": "سؤال رقم 5: كلمة Uhr معناها إيه؟",
+   "onscreen": "Uhr = ؟",
+   "card": "quiz",
+   "options": [
+    "ساعة",
+    "تفاحة",
+    "فيل"
+   ]
+  },
+  {
+   "n": 45,
+   "speaker": "narration",
+   "text": "الإجابة الصح: ساعة. وكلمة Uhr بتتنطق Uhr.",
+   "onscreen": "الإجابة: ساعة",
+   "card": "board"
+  },
+  {
+   "n": 46,
+   "speaker": "narration",
+   "text": "خلينا نلخص. النهاردة خدنا A وE وI وO وU. القاعدة اللي لازم تفتكرها: الـ A ليها مدة: طويلة زي Name، وقصيرة زي Mann، والمدة بتغير المعنى. ولو نسيت حاجة، ارجع للدقيقة اللي شرحناها فيها، مش للدرس كله.",
+   "onscreen": "التلخيص",
+   "card": "board"
+  },
+  {
+   "n": 47,
+   "speaker": "narration",
+   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرا كل واحدة عشر مرات بصوت عالي، وسجل نفسك بالموبايل واسمع التسجيل. التسجيل هو أسرع مدرس مجاني عندك.",
+   "onscreen": "واجبك",
+   "card": "board"
+  },
+  {
+   "n": 48,
+   "speaker": "narration",
+   "text": "في الدرس الجاي هنكمل من غير ما نرجع لورا. لو الدرس ده فادك، كمّل، لأن كل صوت هتظبطه هيفتح لك عشرين كلمة جديدة تقراها لوحدك.",
+   "onscreen": "الدرس الجاي",
+   "card": "title",
+   "sub": "إلى اللقاء"
+  }
+ ]
+}

@@ -1,0 +1,518 @@
+{
+ "id": "a11-005",
+ "title": "الحروف الألمانية: R · S · T · U · V · W",
+ "lang": "de",
+ "level": "A1.1",
+ "teacher": "teacher_f1",
+ "voice": {
+  "narration": "ar-EG-SalmaNeural",
+  "target": "de-DE-KatjaNeural"
+ },
+ "duration_target_sec": 600,
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "أهلاً بيك في الدرس رقم 5. النهاردة هنكمل طريق النطق الألماني، وهناخد 6 حاجات جديدة، وكل واحدة هنجربها بالصوت ونكررها، وهنغنيها كمان حرف حرف. قبل ما نبدأ، مراجعة سريعة على اللي فات.",
+   "onscreen": "الدرس 5: الحروف الألمانية: R · S · T · U · V · W",
+   "card": "title",
+   "sub": "A1.1 · النطق"
+  },
+  {
+   "n": 2,
+   "speaker": "letter",
+   "text": "الحرف اللي بعده R. بيتقال إر، وصوته ر. مثال: Rot، يعني أحمر.",
+   "onscreen": "Rot = أحمر",
+   "card": "letter",
+   "big": "R r",
+   "heading": "صوت الحرف: ر"
+  },
+  {
+   "n": 3,
+   "speaker": "target",
+   "text": "Rot.",
+   "onscreen": "Rot — أحمر",
+   "card": "letter",
+   "big": "R r",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 4,
+   "speaker": "target",
+   "text": "Rot … Rad · Reise.",
+   "onscreen": "Rot · Rad · Reise",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 5,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ R الألمانية من الزور، قريبة من الغين الخفيفة في أول الكلمة.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 6,
+   "speaker": "target",
+   "text": "إر · أو · تيه … Rot.",
+   "onscreen": "R · O · T → Rot",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 7,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Rot بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 8,
+   "speaker": "letter",
+   "text": "تعالى على S. اسمه إس، وصوته ز في الأول، س في الآخر. وكلمة Sonne معناها شمس.",
+   "onscreen": "Sonne = شمس",
+   "card": "letter",
+   "big": "S s",
+   "heading": "صوت الحرف: ز في الأول، س في الآخر"
+  },
+  {
+   "n": 9,
+   "speaker": "target",
+   "text": "Sonne.",
+   "onscreen": "Sonne — شمس",
+   "card": "letter",
+   "big": "S s",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 10,
+   "speaker": "target",
+   "text": "Sonne … Haus · sagen.",
+   "onscreen": "Sonne · Haus · sagen",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 11,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ S في أول الكلمة قبل متحرك بتتنطق ز، وفي آخر الكلمة س.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 12,
+   "speaker": "target",
+   "text": "إس · أو · إن · إن · إيه … Sonne.",
+   "onscreen": "S · O · N · N · E → Sonne",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 13,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Sonne بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 14,
+   "speaker": "letter",
+   "text": "نبدأ بـ T. اسمه في الألماني تيه، وصوته ت. أول كلمة: Tag، يعني يوم.",
+   "onscreen": "Tag = يوم",
+   "card": "letter",
+   "big": "T t",
+   "heading": "صوت الحرف: ت"
+  },
+  {
+   "n": 15,
+   "speaker": "target",
+   "text": "Tag.",
+   "onscreen": "Tag — يوم",
+   "card": "letter",
+   "big": "T t",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 16,
+   "speaker": "target",
+   "text": "Tag … Tisch · Tante.",
+   "onscreen": "Tag · Tisch · Tante",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 17,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ T زي العربي، ومتخلطها بالـ D.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 18,
+   "speaker": "target",
+   "text": "تيه · آه · جيه … Tag.",
+   "onscreen": "T · A · G → Tag",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 19,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Tag بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 20,
+   "speaker": "letter",
+   "text": "الحرف اللي بعده U. بيتقال أو، وصوته أو مضمومة. مثال: Uhr، يعني ساعة.",
+   "onscreen": "Uhr = ساعة",
+   "card": "letter",
+   "big": "U u",
+   "heading": "صوت الحرف: أو مضمومة"
+  },
+  {
+   "n": 21,
+   "speaker": "target",
+   "text": "Uhr.",
+   "onscreen": "Uhr — ساعة",
+   "card": "letter",
+   "big": "U u",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "Uhr … Mutter · gut.",
+   "onscreen": "Uhr · Mutter · gut",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ U طويلة زي Uhr وقصيرة زي Mutter، والشفتين مستديرين.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "أو · ها · إر … Uhr.",
+   "onscreen": "U · H · R → Uhr",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Uhr بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 26,
+   "speaker": "letter",
+   "text": "تعالى على V. اسمه فاو، وصوته ف. وكلمة Vater معناها أب.",
+   "onscreen": "Vater = أب",
+   "card": "letter",
+   "big": "V v",
+   "heading": "صوت الحرف: ف"
+  },
+  {
+   "n": 27,
+   "speaker": "target",
+   "text": "Vater.",
+   "onscreen": "Vater — أب",
+   "card": "letter",
+   "big": "V v",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 28,
+   "speaker": "target",
+   "text": "Vater … vier · Vogel.",
+   "onscreen": "Vater · vier · Vogel",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 29,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ V غالباً ف، وفي كلمات أجنبية بس بتتنطق ڤ.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 30,
+   "speaker": "target",
+   "text": "فاو · آه · تيه · إيه · إر … Vater.",
+   "onscreen": "V · A · T · E · R → Vater",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 31,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Vater بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 32,
+   "speaker": "letter",
+   "text": "نبدأ بـ W. اسمه في الألماني فيه، وصوته ڤ. أول كلمة: Wasser، يعني مياه.",
+   "onscreen": "Wasser = مياه",
+   "card": "letter",
+   "big": "W w",
+   "heading": "صوت الحرف: ڤ"
+  },
+  {
+   "n": 33,
+   "speaker": "target",
+   "text": "Wasser.",
+   "onscreen": "Wasser — مياه",
+   "card": "letter",
+   "big": "W w",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 34,
+   "speaker": "target",
+   "text": "Wasser … Wein · warm.",
+   "onscreen": "Wasser · Wein · warm",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 35,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ W بتتنطق ڤ، مش و. Wasser = ڤاسر.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 36,
+   "speaker": "target",
+   "text": "فيه · آه · إس · إس · إيه · إر … Wasser.",
+   "onscreen": "W · A · S · S · E · R → Wasser",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Wasser بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 38,
+   "speaker": "wordlist",
+   "text": "تعالى نلم الكلمات اللي خدناها في قايمة واحدة. هقرا كل كلمة، وأسيبك تكرر ورايا.",
+   "onscreen": "كلمات الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Rot",
+     "tr": "أحمر"
+    },
+    {
+     "word": "Sonne",
+     "tr": "شمس"
+    },
+    {
+     "word": "Tag",
+     "tr": "يوم"
+    },
+    {
+     "word": "Uhr",
+     "tr": "ساعة"
+    },
+    {
+     "word": "Vater",
+     "tr": "أب"
+    },
+    {
+     "word": "Wasser",
+     "tr": "مياه"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "speaker": "target",
+   "text": "Rot · Sonne · Tag.",
+   "onscreen": "Rot · Sonne · Tag",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Rot",
+     "tr": "أحمر"
+    },
+    {
+     "word": "Sonne",
+     "tr": "شمس"
+    },
+    {
+     "word": "Tag",
+     "tr": "يوم"
+    }
+   ],
+   "extra_pause": 2.5
+  },
+  {
+   "n": 40,
+   "speaker": "target",
+   "text": "Uhr · Vater · Wasser.",
+   "onscreen": "Uhr · Vater · Wasser",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Uhr",
+     "tr": "ساعة"
+    },
+    {
+     "word": "Vater",
+     "tr": "أب"
+    },
+    {
+     "word": "Wasser",
+     "tr": "مياه"
+    }
+   ],
+   "extra_pause": 2.5
+  },
+  {
+   "n": 41,
+   "speaker": "target",
+   "text": "إر · أو · تيه · إس · أو · إن · إن · إيه · تيه · آه · جيه",
+   "onscreen": "تهجّي: Rot / Sonne / Tag",
+   "card": "board",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 42,
+   "speaker": "quiz",
+   "text": "سؤال رقم 1: كلمة Rot معناها إيه؟",
+   "onscreen": "Rot = ؟",
+   "card": "quiz",
+   "options": [
+    "أحمر",
+    "شمس",
+    "يوم"
+   ]
+  },
+  {
+   "n": 43,
+   "speaker": "narration",
+   "text": "الإجابة الصح: أحمر. وكلمة Rot بتتنطق Rot.",
+   "onscreen": "الإجابة: أحمر",
+   "card": "board"
+  },
+  {
+   "n": 44,
+   "speaker": "quiz",
+   "text": "سؤال رقم 2: كلمة Sonne معناها إيه؟",
+   "onscreen": "Sonne = ؟",
+   "card": "quiz",
+   "options": [
+    "شمس",
+    "أحمر",
+    "يوم"
+   ]
+  },
+  {
+   "n": 45,
+   "speaker": "narration",
+   "text": "الإجابة الصح: شمس. وكلمة Sonne بتتنطق Sonne.",
+   "onscreen": "الإجابة: شمس",
+   "card": "board"
+  },
+  {
+   "n": 46,
+   "speaker": "quiz",
+   "text": "سؤال رقم 3: كلمة Tag معناها إيه؟",
+   "onscreen": "Tag = ؟",
+   "card": "quiz",
+   "options": [
+    "يوم",
+    "أحمر",
+    "شمس"
+   ]
+  },
+  {
+   "n": 47,
+   "speaker": "narration",
+   "text": "الإجابة الصح: يوم. وكلمة Tag بتتنطق Tag.",
+   "onscreen": "الإجابة: يوم",
+   "card": "board"
+  },
+  {
+   "n": 48,
+   "speaker": "quiz",
+   "text": "سؤال رقم 4: كلمة Uhr معناها إيه؟",
+   "onscreen": "Uhr = ؟",
+   "card": "quiz",
+   "options": [
+    "ساعة",
+    "أحمر",
+    "شمس"
+   ]
+  },
+  {
+   "n": 49,
+   "speaker": "narration",
+   "text": "الإجابة الصح: ساعة. وكلمة Uhr بتتنطق Uhr.",
+   "onscreen": "الإجابة: ساعة",
+   "card": "board"
+  },
+  {
+   "n": 50,
+   "speaker": "quiz",
+   "text": "سؤال رقم 5: كلمة Vater معناها إيه؟",
+   "onscreen": "Vater = ؟",
+   "card": "quiz",
+   "options": [
+    "أب",
+    "أحمر",
+    "شمس"
+   ]
+  },
+  {
+   "n": 51,
+   "speaker": "narration",
+   "text": "الإجابة الصح: أب. وكلمة Vater بتتنطق Vater.",
+   "onscreen": "الإجابة: أب",
+   "card": "board"
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "خلينا نلخص. النهاردة خدنا R وS وT وU وV وW. القاعدة اللي لازم تفتكرها: الـ R الألمانية من الزور، قريبة من الغين الخفيفة في أول الكلمة. ولو نسيت حاجة، ارجع للدقيقة اللي شرحناها فيها، مش للدرس كله.",
+   "onscreen": "التلخيص",
+   "card": "board"
+  },
+  {
+   "n": 53,
+   "speaker": "narration",
+   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرا كل واحدة عشر مرات بصوت عالي، وسجل نفسك بالموبايل واسمع التسجيل. التسجيل هو أسرع مدرس مجاني عندك.",
+   "onscreen": "واجبك",
+   "card": "board"
+  },
+  {
+   "n": 54,
+   "speaker": "narration",
+   "text": "في الدرس الجاي هنكمل من غير ما نرجع لورا. لو الدرس ده فادك، كمّل، لأن كل صوت هتظبطه هيفتح لك عشرين كلمة جديدة تقراها لوحدك.",
+   "onscreen": "الدرس الجاي",
+   "card": "title",
+   "sub": "إلى اللقاء"
+  }
+ ]
+}

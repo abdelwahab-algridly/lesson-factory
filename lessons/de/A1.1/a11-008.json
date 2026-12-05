@@ -1,0 +1,518 @@
+{
+ "id": "a11-008",
+ "title": "الأصوات المركبة التانية: ST · SP واللي زيها",
+ "lang": "de",
+ "level": "A1.1",
+ "teacher": "teacher_f1",
+ "voice": {
+  "narration": "ar-EG-SalmaNeural",
+  "target": "de-DE-KatjaNeural"
+ },
+ "duration_target_sec": 600,
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "أهلاً بيك في الدرس رقم 8. النهاردة هنكمل طريق النطق الألماني، وهناخد 6 حاجات جديدة، وكل واحدة هنجربها بالصوت ونكررها، وهنغنيها كمان حرف حرف. قبل ما نبدأ، مراجعة سريعة على اللي فات.",
+   "onscreen": "الدرس 8: الأصوات المركبة التانية: ST · SP واللي زيها",
+   "card": "title",
+   "sub": "A1.1 · النطق"
+  },
+  {
+   "n": 2,
+   "speaker": "letter",
+   "text": "تعالى على ST. اسمه إس تيه، وصوته شت في أول الكلمة. وكلمة Stadt معناها مدينة.",
+   "onscreen": "Stadt = مدينة",
+   "card": "letter",
+   "big": "ST",
+   "heading": "صوت الحرف: شت في أول الكلمة"
+  },
+  {
+   "n": 3,
+   "speaker": "target",
+   "text": "Stadt.",
+   "onscreen": "Stadt — مدينة",
+   "card": "letter",
+   "big": "ST",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 4,
+   "speaker": "target",
+   "text": "Stadt … Straße · Sport.",
+   "onscreen": "Stadt · Straße · Sport",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 5,
+   "speaker": "narration",
+   "text": "خد بالك هنا: في أول الكلمة شت، وفي الوسط ست زي Fenster.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 6,
+   "speaker": "target",
+   "text": "إس · تيه · آه · ديه · تيه … Stadt.",
+   "onscreen": "S · T · A · D · T → Stadt",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 7,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Stadt بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 8,
+   "speaker": "letter",
+   "text": "الحرف اللي بعده SP. بيتقال إس بيه، وصوته شب في أول الكلمة. مثال: Sport، يعني رياضة.",
+   "onscreen": "Sport = رياضة",
+   "card": "letter",
+   "big": "SP",
+   "heading": "صوت الحرف: شب في أول الكلمة"
+  },
+  {
+   "n": 9,
+   "speaker": "target",
+   "text": "Sport.",
+   "onscreen": "Sport — رياضة",
+   "card": "letter",
+   "big": "SP",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 10,
+   "speaker": "target",
+   "text": "Sport … Spiel · spät.",
+   "onscreen": "Sport · Spiel · spät",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 11,
+   "speaker": "narration",
+   "text": "خد بالك هنا: في أول الكلمة شب، وفي الوسط سب زي Wespe.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 12,
+   "speaker": "target",
+   "text": "إس · بيه · أو · إر · تيه … Sport.",
+   "onscreen": "S · P · O · R · T → Sport",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 13,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Sport بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 14,
+   "speaker": "letter",
+   "text": "نبدأ بـ SCH. اسمه في الألماني إس تسيه ها، وصوته ش. أول كلمة: Schule، يعني مدرسة.",
+   "onscreen": "Schule = مدرسة",
+   "card": "letter",
+   "big": "SCH",
+   "heading": "صوت الحرف: ش"
+  },
+  {
+   "n": 15,
+   "speaker": "target",
+   "text": "Schule.",
+   "onscreen": "Schule — مدرسة",
+   "card": "letter",
+   "big": "SCH",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 16,
+   "speaker": "target",
+   "text": "Schule … schön · Fisch.",
+   "onscreen": "Schule · schön · Fisch",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 17,
+   "speaker": "narration",
+   "text": "خد بالك هنا: تلات حروف وصوت واحد: ش.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 18,
+   "speaker": "target",
+   "text": "إس · تسيه · ها · أو · إل · إيه … Schule.",
+   "onscreen": "S · C · H · U · L · E → Schule",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 19,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Schule بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 20,
+   "speaker": "letter",
+   "text": "الحرف اللي بعده CH. بيتقال تسيه ها، وصوته خ أو ش خفيفة. مثال: Buch، يعني كتاب.",
+   "onscreen": "Buch = كتاب",
+   "card": "letter",
+   "big": "CH",
+   "heading": "صوت الحرف: خ أو ش خفيفة"
+  },
+  {
+   "n": 21,
+   "speaker": "target",
+   "text": "Buch.",
+   "onscreen": "Buch — كتاب",
+   "card": "letter",
+   "big": "CH",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "Buch … ich · Nacht.",
+   "onscreen": "Buch · ich · Nacht",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "خد بالك هنا: بعد A وO وU بتتنطق خ، وبعد I وE بتتنطق ش خفيفة.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "بيه · أو · تسيه · ها … Buch.",
+   "onscreen": "B · U · C · H → Buch",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Buch بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 26,
+   "speaker": "letter",
+   "text": "الحرف اللي بعده EI. بيتقال إيه إي، وصوته آي. مثال: ein، يعني واحد.",
+   "onscreen": "ein = واحد",
+   "card": "letter",
+   "big": "EI",
+   "heading": "صوت الحرف: آي"
+  },
+  {
+   "n": 27,
+   "speaker": "target",
+   "text": "ein.",
+   "onscreen": "ein — واحد",
+   "card": "letter",
+   "big": "EI",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 28,
+   "speaker": "target",
+   "text": "ein … Wein · mein.",
+   "onscreen": "ein · Wein · mein",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 29,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ EI آي، عكس الـ IE اللي إي طويلة.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 30,
+   "speaker": "target",
+   "text": "إيه · إي · إن … ein.",
+   "onscreen": "E · I · N → ein",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 31,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على ein بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 32,
+   "speaker": "letter",
+   "text": "الحرف اللي بعده IE. بيتقال إي إي، وصوته إي طويلة. مثال: Liebe، يعني حب.",
+   "onscreen": "Liebe = حب",
+   "card": "letter",
+   "big": "IE",
+   "heading": "صوت الحرف: إي طويلة"
+  },
+  {
+   "n": 33,
+   "speaker": "target",
+   "text": "Liebe.",
+   "onscreen": "Liebe — حب",
+   "card": "letter",
+   "big": "IE",
+   "heading": "قول معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 34,
+   "speaker": "target",
+   "text": "Liebe … vier · Bier.",
+   "onscreen": "Liebe · vier · Bier",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 35,
+   "speaker": "narration",
+   "text": "خد بالك هنا: الـ IE إي طويلة، ودي أشهر لخبطة للمبتدئ.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 36,
+   "speaker": "target",
+   "text": "إل · إي · إيه · بيه · إيه … Liebe.",
+   "onscreen": "L · I · E · B · E → Liebe",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "التدريب ده اسمه التهجية، وده اللي بتعمله لما حد يسألك عن اسمك في التليفون. قول اسم كل حرف لوحده، وبعدين الكلمة كاملة. جربها على Liebe بصوت عالي.",
+   "onscreen": "تدريب التهجية",
+   "card": "board"
+  },
+  {
+   "n": 38,
+   "speaker": "wordlist",
+   "text": "تعالى نلم الكلمات اللي خدناها في قايمة واحدة. هقرا كل كلمة، وأسيبك تكرر ورايا.",
+   "onscreen": "كلمات الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Stadt",
+     "tr": "مدينة"
+    },
+    {
+     "word": "Sport",
+     "tr": "رياضة"
+    },
+    {
+     "word": "Schule",
+     "tr": "مدرسة"
+    },
+    {
+     "word": "Buch",
+     "tr": "كتاب"
+    },
+    {
+     "word": "ein",
+     "tr": "واحد"
+    },
+    {
+     "word": "Liebe",
+     "tr": "حب"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "speaker": "target",
+   "text": "Stadt · Sport · Schule.",
+   "onscreen": "Stadt · Sport · Schule",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Stadt",
+     "tr": "مدينة"
+    },
+    {
+     "word": "Sport",
+     "tr": "رياضة"
+    },
+    {
+     "word": "Schule",
+     "tr": "مدرسة"
+    }
+   ],
+   "extra_pause": 2.5
+  },
+  {
+   "n": 40,
+   "speaker": "target",
+   "text": "Buch · ein · Liebe.",
+   "onscreen": "Buch · ein · Liebe",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Buch",
+     "tr": "كتاب"
+    },
+    {
+     "word": "ein",
+     "tr": "واحد"
+    },
+    {
+     "word": "Liebe",
+     "tr": "حب"
+    }
+   ],
+   "extra_pause": 2.5
+  },
+  {
+   "n": 41,
+   "speaker": "target",
+   "text": "إس · تيه · آه · ديه · تيه · إس · بيه · أو · إر · تيه · إس · تسيه · ها · أو · إل · إيه",
+   "onscreen": "تهجّي: Stadt / Sport / Schule",
+   "card": "board",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 42,
+   "speaker": "quiz",
+   "text": "سؤال رقم 1: كلمة Stadt معناها إيه؟",
+   "onscreen": "Stadt = ؟",
+   "card": "quiz",
+   "options": [
+    "مدينة",
+    "رياضة",
+    "مدرسة"
+   ]
+  },
+  {
+   "n": 43,
+   "speaker": "narration",
+   "text": "الإجابة الصح: مدينة. وكلمة Stadt بتتنطق Stadt.",
+   "onscreen": "الإجابة: مدينة",
+   "card": "board"
+  },
+  {
+   "n": 44,
+   "speaker": "quiz",
+   "text": "سؤال رقم 2: كلمة Sport معناها إيه؟",
+   "onscreen": "Sport = ؟",
+   "card": "quiz",
+   "options": [
+    "رياضة",
+    "مدينة",
+    "مدرسة"
+   ]
+  },
+  {
+   "n": 45,
+   "speaker": "narration",
+   "text": "الإجابة الصح: رياضة. وكلمة Sport بتتنطق Sport.",
+   "onscreen": "الإجابة: رياضة",
+   "card": "board"
+  },
+  {
+   "n": 46,
+   "speaker": "quiz",
+   "text": "سؤال رقم 3: كلمة Schule معناها إيه؟",
+   "onscreen": "Schule = ؟",
+   "card": "quiz",
+   "options": [
+    "مدرسة",
+    "مدينة",
+    "رياضة"
+   ]
+  },
+  {
+   "n": 47,
+   "speaker": "narration",
+   "text": "الإجابة الصح: مدرسة. وكلمة Schule بتتنطق Schule.",
+   "onscreen": "الإجابة: مدرسة",
+   "card": "board"
+  },
+  {
+   "n": 48,
+   "speaker": "quiz",
+   "text": "سؤال رقم 4: كلمة Buch معناها إيه؟",
+   "onscreen": "Buch = ؟",
+   "card": "quiz",
+   "options": [
+    "كتاب",
+    "مدينة",
+    "رياضة"
+   ]
+  },
+  {
+   "n": 49,
+   "speaker": "narration",
+   "text": "الإجابة الصح: كتاب. وكلمة Buch بتتنطق Buch.",
+   "onscreen": "الإجابة: كتاب",
+   "card": "board"
+  },
+  {
+   "n": 50,
+   "speaker": "quiz",
+   "text": "سؤال رقم 5: كلمة ein معناها إيه؟",
+   "onscreen": "ein = ؟",
+   "card": "quiz",
+   "options": [
+    "واحد",
+    "مدينة",
+    "رياضة"
+   ]
+  },
+  {
+   "n": 51,
+   "speaker": "narration",
+   "text": "الإجابة الصح: واحد. وكلمة ein بتتنطق ein.",
+   "onscreen": "الإجابة: واحد",
+   "card": "board"
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "خلينا نلخص. النهاردة خدنا ST وSP وSCH وCH وEI وIE. القاعدة اللي لازم تفتكرها: في أول الكلمة شت، وفي الوسط ست زي Fenster. ولو نسيت حاجة، ارجع للدقيقة اللي شرحناها فيها، مش للدرس كله.",
+   "onscreen": "التلخيص",
+   "card": "board"
+  },
+  {
+   "n": 53,
+   "speaker": "narration",
+   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرا كل واحدة عشر مرات بصوت عالي، وسجل نفسك بالموبايل واسمع التسجيل. التسجيل هو أسرع مدرس مجاني عندك.",
+   "onscreen": "واجبك",
+   "card": "board"
+  },
+  {
+   "n": 54,
+   "speaker": "narration",
+   "text": "في الدرس الجاي هنكمل من غير ما نرجع لورا. لو الدرس ده فادك، كمّل، لأن كل صوت هتظبطه هيفتح لك عشرين كلمة جديدة تقراها لوحدك.",
+   "onscreen": "الدرس الجاي",
+   "card": "title",
+   "sub": "إلى اللقاء"
+  }
+ ]
+}

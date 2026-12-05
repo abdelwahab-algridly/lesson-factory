@@ -1,0 +1,420 @@
+{
+ "id": "a11-009",
+ "title": "نقرا كلمات كاملة مقطع مقطع",
+ "lang": "de",
+ "level": "A1.1",
+ "teacher": "teacher_f1",
+ "voice": {
+  "narration": "ar-EG-SalmaNeural",
+  "target": "de-DE-KatjaNeural"
+ },
+ "duration_target_sec": 600,
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "أهلاً بيك في الدرس رقم 9. لحد دلوقتي خدنا الحروف والأصوات. النهاردة بنعمل حاجة مختلفة: هناخد كلمات ألمانية حقيقية ونقراها مقطع مقطع، زي ما الطفل بيتعلم يقرا. هتقسم الكلمة الطويلة لأجزاء صغيرة، وتقرا كل جزء، وبعدين تجمعهم.",
+   "onscreen": "الدرس 9: نقرا كلمات كاملة مقطع مقطع",
+   "card": "title",
+   "sub": "A1.1 · القراءة"
+  },
+  {
+   "n": 2,
+   "speaker": "narration",
+   "text": "الكلمة رقم 1: Schule، معناها مدرسة. الكلمة دي مقاطعها شو، له. هقراها مقطع مقطع، وأنت تكرر بعدي.",
+   "onscreen": "Schule = مدرسة",
+   "card": "board"
+  },
+  {
+   "n": 3,
+   "speaker": "target",
+   "text": "شو … له.",
+   "onscreen": "شو · له",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 4,
+   "speaker": "target",
+   "text": "Schule.",
+   "onscreen": "Schule",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 5,
+   "speaker": "narration",
+   "text": "خد بالك: الـ SCH في أول الكلمة بتتنطق ش، والـ LE في الآخر خفيفة زي له.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 6,
+   "speaker": "narration",
+   "text": "الكلمة رقم 2: Wasser، معناها مية. الكلمة دي مقاطعها ڤا، سر. هقراها مقطع مقطع، وأنت تكرر بعدي.",
+   "onscreen": "Wasser = مية",
+   "card": "board"
+  },
+  {
+   "n": 7,
+   "speaker": "target",
+   "text": "ڤا … سر.",
+   "onscreen": "ڤا · سر",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 8,
+   "speaker": "target",
+   "text": "Wasser.",
+   "onscreen": "Wasser",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 9,
+   "speaker": "narration",
+   "text": "خد بالك: الـ W بتتنطق ڤ، والـ SS في الوسط بتخلي الحرف اللي قبلها قصير.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 10,
+   "speaker": "narration",
+   "text": "الكلمة رقم 3: Brötchen، معناها عيش صغير. الكلمة دي مقاطعها بروت، خن. هقراها مقطع مقطع، وأنت تكرر بعدي.",
+   "onscreen": "Brötchen = عيش صغير",
+   "card": "board"
+  },
+  {
+   "n": 11,
+   "speaker": "target",
+   "text": "بروت … خن.",
+   "onscreen": "بروت · خن",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 12,
+   "speaker": "target",
+   "text": "Brötchen.",
+   "onscreen": "Brötchen",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 13,
+   "speaker": "narration",
+   "text": "خد بالك: الـ Ö شفايفك مستديرة زي الأو، والـ CHEN في الآخر بتتنطق خن خفيفة.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 14,
+   "speaker": "narration",
+   "text": "الكلمة رقم 4: Krankenhaus، معناها مستشفى. الكلمة دي مقاطعها كران، كن، هاوس. هقراها مقطع مقطع، وأنت تكرر بعدي.",
+   "onscreen": "Krankenhaus = مستشفى",
+   "card": "board"
+  },
+  {
+   "n": 15,
+   "speaker": "target",
+   "text": "كران … كن … هاوس.",
+   "onscreen": "كران · كن · هاوس",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 16,
+   "speaker": "target",
+   "text": "Krankenhaus.",
+   "onscreen": "Krankenhaus",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 17,
+   "speaker": "narration",
+   "text": "خد بالك: كلمة مركبة: Kranken يعني مرضى، وHaus يعني بيت، فمعناها بيت المرضى.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 18,
+   "speaker": "narration",
+   "text": "الكلمة رقم 5: Flughafen، معناها مطار. الكلمة دي مقاطعها فلوغ، ها، فن. هقراها مقطع مقطع، وأنت تكرر بعدي.",
+   "onscreen": "Flughafen = مطار",
+   "card": "board"
+  },
+  {
+   "n": 19,
+   "speaker": "target",
+   "text": "فلوغ … ها … فن.",
+   "onscreen": "فلوغ · ها · فن",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 20,
+   "speaker": "target",
+   "text": "Flughafen.",
+   "onscreen": "Flughafen",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 21,
+   "speaker": "narration",
+   "text": "خد بالك: الـ H في النص بتفصل بين المقطعين، متوصلهمش.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 22,
+   "speaker": "narration",
+   "text": "الكلمة رقم 6: Straßenbahn، معناها ترام. الكلمة دي مقاطعها شترا، سن، بان. هقراها مقطع مقطع، وأنت تكرر بعدي.",
+   "onscreen": "Straßenbahn = ترام",
+   "card": "board"
+  },
+  {
+   "n": 23,
+   "speaker": "target",
+   "text": "شترا … سن … بان.",
+   "onscreen": "شترا · سن · بان",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "Straßenbahn.",
+   "onscreen": "Straßenbahn",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "خد بالك: الـ ß بتتنطق س قوية، والكلمة مركبة: Straße شارع وBahn خط.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 26,
+   "speaker": "narration",
+   "text": "الكلمة رقم 7: Entschuldigung، معناها آسف / لو سمحت. الكلمة دي مقاطعها إنت، شول، دي، غونغ. هقراها مقطع مقطع، وأنت تكرر بعدي.",
+   "onscreen": "Entschuldigung = آسف / لو سمحت",
+   "card": "board"
+  },
+  {
+   "n": 27,
+   "speaker": "target",
+   "text": "إنت … شول … دي … غونغ.",
+   "onscreen": "إنت · شول · دي · غونغ",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 28,
+   "speaker": "target",
+   "text": "Entschuldigung.",
+   "onscreen": "Entschuldigung",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 29,
+   "speaker": "narration",
+   "text": "خد بالك: أطول كلمة في الدرس. الـ SCH في النص ش، والـ G في الآخر خفيفة زي ng.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 30,
+   "speaker": "narration",
+   "text": "الكلمة رقم 8: Freund، معناها صاحب. الكلمة دي مقاطعها فرويند. هقراها مقطع مقطع، وأنت تكرر بعدي.",
+   "onscreen": "Freund = صاحب",
+   "card": "board"
+  },
+  {
+   "n": 31,
+   "speaker": "target",
+   "text": "فرويند.",
+   "onscreen": "فرويند",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 32,
+   "speaker": "target",
+   "text": "Freund.",
+   "onscreen": "Freund",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 33,
+   "speaker": "narration",
+   "text": "خد بالك: الـ EU بتتنطق أوي، والـ D في الآخر بتتحول لت: فروينت.",
+   "onscreen": "خد بالك",
+   "card": "board"
+  },
+  {
+   "n": 34,
+   "speaker": "wordlist",
+   "text": "قايمة كلمات الدرس. هقراها كلها مرة واحدة بسرعة طبيعية، وبعدين نرجع للصعب.",
+   "onscreen": "كلمات الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Schule",
+     "tr": "مدرسة"
+    },
+    {
+     "word": "Wasser",
+     "tr": "مية"
+    },
+    {
+     "word": "Brötchen",
+     "tr": "عيش صغير"
+    },
+    {
+     "word": "Krankenhaus",
+     "tr": "مستشفى"
+    },
+    {
+     "word": "Flughafen",
+     "tr": "مطار"
+    },
+    {
+     "word": "Straßenbahn",
+     "tr": "ترام"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "speaker": "target",
+   "text": "Schule · Wasser · Brötchen · Krankenhaus · Flughafen · Straßenbahn.",
+   "onscreen": "Schule · Wasser · Brötchen · Krankenhaus · Flughafen · Straßenbahn",
+   "card": "wordlist",
+   "extra_pause": 3.0
+  },
+  {
+   "n": 36,
+   "speaker": "quiz",
+   "text": "سؤال رقم 1: كلمة Schule معناها إيه؟",
+   "onscreen": "Schule = ؟",
+   "card": "quiz",
+   "options": [
+    "مدرسة",
+    "مية",
+    "عيش صغير"
+   ]
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "الإجابة الصح: مدرسة. وكلمة Schule بتتنطق Schule.",
+   "onscreen": "الإجابة: مدرسة",
+   "card": "board"
+  },
+  {
+   "n": 38,
+   "speaker": "quiz",
+   "text": "سؤال رقم 2: كلمة Wasser معناها إيه؟",
+   "onscreen": "Wasser = ؟",
+   "card": "quiz",
+   "options": [
+    "مية",
+    "مدرسة",
+    "عيش صغير"
+   ]
+  },
+  {
+   "n": 39,
+   "speaker": "narration",
+   "text": "الإجابة الصح: مية. وكلمة Wasser بتتنطق Wasser.",
+   "onscreen": "الإجابة: مية",
+   "card": "board"
+  },
+  {
+   "n": 40,
+   "speaker": "quiz",
+   "text": "سؤال رقم 3: كلمة Brötchen معناها إيه؟",
+   "onscreen": "Brötchen = ؟",
+   "card": "quiz",
+   "options": [
+    "عيش صغير",
+    "مدرسة",
+    "مية"
+   ]
+  },
+  {
+   "n": 41,
+   "speaker": "narration",
+   "text": "الإجابة الصح: عيش صغير. وكلمة Brötchen بتتنطق Brötchen.",
+   "onscreen": "الإجابة: عيش صغير",
+   "card": "board"
+  },
+  {
+   "n": 42,
+   "speaker": "quiz",
+   "text": "سؤال رقم 4: كلمة Krankenhaus معناها إيه؟",
+   "onscreen": "Krankenhaus = ؟",
+   "card": "quiz",
+   "options": [
+    "مستشفى",
+    "مدرسة",
+    "مية"
+   ]
+  },
+  {
+   "n": 43,
+   "speaker": "narration",
+   "text": "الإجابة الصح: مستشفى. وكلمة Krankenhaus بتتنطق Krankenhaus.",
+   "onscreen": "الإجابة: مستشفى",
+   "card": "board"
+  },
+  {
+   "n": 44,
+   "speaker": "quiz",
+   "text": "سؤال رقم 5: كلمة Flughafen معناها إيه؟",
+   "onscreen": "Flughafen = ؟",
+   "card": "quiz",
+   "options": [
+    "مطار",
+    "مدرسة",
+    "مية"
+   ]
+  },
+  {
+   "n": 45,
+   "speaker": "narration",
+   "text": "الإجابة الصح: مطار. وكلمة Flughafen بتتنطق Flughafen.",
+   "onscreen": "الإجابة: مطار",
+   "card": "board"
+  },
+  {
+   "n": 46,
+   "speaker": "narration",
+   "text": "خلينا نلخص. النهاردة خدنا تلات كلمات طويلة وقاعدة التقطيع. القاعدة اللي لازم تفتكرها: الـ SCH في أول الكلمة بتتنطق ش، والـ LE في الآخر خفيفة زي له. ولو نسيت حاجة، ارجع للدقيقة اللي شرحناها فيها، مش للدرس كله.",
+   "onscreen": "التلخيص",
+   "card": "board"
+  },
+  {
+   "n": 47,
+   "speaker": "narration",
+   "text": "واجبك: اكتب كلمات الدرس في ورقة، واقرا كل واحدة عشر مرات بصوت عالي، وسجل نفسك بالموبايل واسمع التسجيل. التسجيل هو أسرع مدرس مجاني عندك.",
+   "onscreen": "واجبك",
+   "card": "board"
+  },
+  {
+   "n": 48,
+   "speaker": "narration",
+   "text": "في الدرس الجاي هنكمل من غير ما نرجع لورا. لو الدرس ده فادك، كمّل، لأن كل صوت هتظبطه هيفتح لك عشرين كلمة جديدة تقراها لوحدك.",
+   "onscreen": "الدرس الجاي",
+   "card": "title",
+   "sub": "إلى اللقاء"
+  }
+ ]
+}

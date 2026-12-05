@@ -1,0 +1,315 @@
+{
+ "id": "a11-010",
+ "title": "أول جمل ألماني: التحية والتعريف بالنفس",
+ "lang": "de",
+ "level": "A1.1",
+ "teacher": "teacher_f1",
+ "voice": {
+  "narration": "ar-EG-SalmaNeural",
+  "target": "de-DE-KatjaNeural"
+ },
+ "duration_target_sec": 600,
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "أهلاً بيك في الدرس رقم 10. ده الدرس العاشر، وهنقفل بيه الحروف ونبدأ نتكلم. النهاردة هتتعلم تسلم على حد بالألماني وتعرفه بنفسك، سبع جمل بس، بس هتطلع بيها من الدرس وأنت قادر تبدأ محادثة حقيقية.",
+   "onscreen": "الدرس 10: أول جمل ألماني: التحية والتعريف بالنفس",
+   "card": "title",
+   "sub": "A1.1 · أول كلام"
+  },
+  {
+   "n": 2,
+   "speaker": "narration",
+   "text": "الجملة رقم 1: Guten Tag، معناها نهارك سعيد. تحية رسمية تنفع في أي وقت بالنهار، في الشغل أو في المحل.",
+   "onscreen": "Guten Tag = نهارك سعيد",
+   "card": "board"
+  },
+  {
+   "n": 3,
+   "speaker": "target",
+   "text": "Guten Tag.",
+   "onscreen": "Guten Tag",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 4,
+   "speaker": "target",
+   "text": "Guten Tag. Guten Tag.",
+   "onscreen": "Guten Tag",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 5,
+   "speaker": "narration",
+   "text": "الجملة رقم 2: Guten Morgen، معناها صباح الخير. بتتقال من الصبح لحد حوالي الساعة عشر.",
+   "onscreen": "Guten Morgen = صباح الخير",
+   "card": "board"
+  },
+  {
+   "n": 6,
+   "speaker": "target",
+   "text": "Guten Morgen.",
+   "onscreen": "Guten Morgen",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 7,
+   "speaker": "target",
+   "text": "Guten Morgen. Guten Morgen.",
+   "onscreen": "Guten Morgen",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 8,
+   "speaker": "narration",
+   "text": "الجملة رقم 3: Wie heißt du?، معناها اسمك إيه؟. سؤال مباشر لشخص في سنك أو أصغر. لو رسمي بتقول Wie heißen Sie?.",
+   "onscreen": "Wie heißt du? = اسمك إيه؟",
+   "card": "board"
+  },
+  {
+   "n": 9,
+   "speaker": "target",
+   "text": "Wie heißt du?.",
+   "onscreen": "Wie heißt du?",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 10,
+   "speaker": "target",
+   "text": "Wie heißt du?. Wie heißt du?.",
+   "onscreen": "Wie heißt du?",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 11,
+   "speaker": "narration",
+   "text": "الجملة رقم 4: Ich heiße …، معناها اسمي …. بتحط اسمك مكان النقط: Ich heiße Ahmed.",
+   "onscreen": "Ich heiße … = اسمي …",
+   "card": "board"
+  },
+  {
+   "n": 12,
+   "speaker": "target",
+   "text": "Ich heiße ….",
+   "onscreen": "Ich heiße …",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 13,
+   "speaker": "target",
+   "text": "Ich heiße …. Ich heiße ….",
+   "onscreen": "Ich heiße …",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 14,
+   "speaker": "narration",
+   "text": "الجملة رقم 5: Ich komme aus Ägypten، معناها أنا من مصر. aus معناها من. Ägypten هي مصر.",
+   "onscreen": "Ich komme aus Ägypten = أنا من مصر",
+   "card": "board"
+  },
+  {
+   "n": 15,
+   "speaker": "target",
+   "text": "Ich komme aus Ägypten.",
+   "onscreen": "Ich komme aus Ägypten",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 16,
+   "speaker": "target",
+   "text": "Ich komme aus Ägypten. Ich komme aus Ägypten.",
+   "onscreen": "Ich komme aus Ägypten",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 17,
+   "speaker": "narration",
+   "text": "الجملة رقم 6: Wie geht's?، معناها إزيك؟. اختصار Wie geht es dir. الرد الشائع: Danke, gut.",
+   "onscreen": "Wie geht's? = إزيك؟",
+   "card": "board"
+  },
+  {
+   "n": 18,
+   "speaker": "target",
+   "text": "Wie geht's?.",
+   "onscreen": "Wie geht's?",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 19,
+   "speaker": "target",
+   "text": "Wie geht's?. Wie geht's?.",
+   "onscreen": "Wie geht's?",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 20,
+   "speaker": "narration",
+   "text": "الجملة رقم 7: Auf Wiedersehen، معناها مع السلامة. الوداع الرسمي. بين الأصحاب بيقولوا Tschüss.",
+   "onscreen": "Auf Wiedersehen = مع السلامة",
+   "card": "board"
+  },
+  {
+   "n": 21,
+   "speaker": "target",
+   "text": "Auf Wiedersehen.",
+   "onscreen": "Auf Wiedersehen",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "Auf Wiedersehen. Auf Wiedersehen.",
+   "onscreen": "Auf Wiedersehen",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "تعالى نركبهم في محادثة صغيرة. أنا هسأل، وأنت تجاوب بصوت عالي. أنا: Guten Tag. أنت: Guten Tag. أنا: Wie heißt du? أنت: Ich heiße … أنا: Woher kommst du? أنت: Ich komme aus Ägypten. أنا: Auf Wiedersehen.",
+   "onscreen": "محادثة كاملة",
+   "card": "board"
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "Guten Tag. Wie heißt du? Ich heiße Ahmed. Ich komme aus Ägypten. Auf Wiedersehen.",
+   "onscreen": "Guten Tag · Wie heißt du? · Ich heiße … · Ich komme aus … · Auf Wiedersehen",
+   "card": "board",
+   "extra_pause": 3.0
+  },
+  {
+   "n": 25,
+   "speaker": "quiz",
+   "text": "سؤال رقم 1: كلمة Guten Tag معناها إيه؟",
+   "onscreen": "Guten Tag = ؟",
+   "card": "quiz",
+   "options": [
+    "نهارك سعيد",
+    "صباح الخير",
+    "اسمك إيه؟"
+   ]
+  },
+  {
+   "n": 26,
+   "speaker": "narration",
+   "text": "الإجابة الصح: نهارك سعيد. وكلمة Guten Tag بتتنطق Guten Tag.",
+   "onscreen": "الإجابة: نهارك سعيد",
+   "card": "board"
+  },
+  {
+   "n": 27,
+   "speaker": "quiz",
+   "text": "سؤال رقم 2: كلمة Guten Morgen معناها إيه؟",
+   "onscreen": "Guten Morgen = ؟",
+   "card": "quiz",
+   "options": [
+    "صباح الخير",
+    "نهارك سعيد",
+    "اسمك إيه؟"
+   ]
+  },
+  {
+   "n": 28,
+   "speaker": "narration",
+   "text": "الإجابة الصح: صباح الخير. وكلمة Guten Morgen بتتنطق Guten Morgen.",
+   "onscreen": "الإجابة: صباح الخير",
+   "card": "board"
+  },
+  {
+   "n": 29,
+   "speaker": "quiz",
+   "text": "سؤال رقم 3: كلمة Wie heißt du? معناها إيه؟",
+   "onscreen": "Wie heißt du? = ؟",
+   "card": "quiz",
+   "options": [
+    "اسمك إيه؟",
+    "نهارك سعيد",
+    "صباح الخير"
+   ]
+  },
+  {
+   "n": 30,
+   "speaker": "narration",
+   "text": "الإجابة الصح: اسمك إيه؟. وكلمة Wie heißt du? بتتنطق Wie heißt du?.",
+   "onscreen": "الإجابة: اسمك إيه؟",
+   "card": "board"
+  },
+  {
+   "n": 31,
+   "speaker": "quiz",
+   "text": "سؤال رقم 4: كلمة Ich heiße … معناها إيه؟",
+   "onscreen": "Ich heiße … = ؟",
+   "card": "quiz",
+   "options": [
+    "اسمي …",
+    "نهارك سعيد",
+    "صباح الخير"
+   ]
+  },
+  {
+   "n": 32,
+   "speaker": "narration",
+   "text": "الإجابة الصح: اسمي …. وكلمة Ich heiße … بتتنطق Ich heiße ….",
+   "onscreen": "الإجابة: اسمي …",
+   "card": "board"
+  },
+  {
+   "n": 33,
+   "speaker": "quiz",
+   "text": "سؤال رقم 5: كلمة Ich komme aus Ägypten معناها إيه؟",
+   "onscreen": "Ich komme aus Ägypten = ؟",
+   "card": "quiz",
+   "options": [
+    "أنا من مصر",
+    "نهارك سعيد",
+    "صباح الخير"
+   ]
+  },
+  {
+   "n": 34,
+   "speaker": "narration",
+   "text": "الإجابة الصح: أنا من مصر. وكلمة Ich komme aus Ägypten بتتنطق Ich komme aus Ägypten.",
+   "onscreen": "الإجابة: أنا من مصر",
+   "card": "board"
+  },
+  {
+   "n": 35,
+   "speaker": "narration",
+   "text": "خلينا نلخص. النهاردة خدنا سبع جمل للتحية والتعريف بالنفس. القاعدة اللي لازم تفتكرها: التحية الرسمية Guten Tag تنفع في أي وقت بالنهار، وبين الأصحاب Tschüss. ولو نسيت حاجة، ارجع للدقيقة اللي شرحناها فيها، مش للدرس كله.",
+   "onscreen": "التلخيص",
+   "card": "board"
+  },
+  {
+   "n": 36,
+   "speaker": "narration",
+   "text": "واجبك: اكتب الجمل السبع في ورقة، واقرا كل واحدة عشر مرات بصوت عالي، وسجل نفسك بالموبايل واسمع التسجيل. التسجيل هو أسرع مدرس مجاني عندك.",
+   "onscreen": "واجبك",
+   "card": "board"
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "في الدرس الجاي هنكمل من غير ما نرجع لورا. لو الدرس ده فادك، كمّل، لأن كل صوت هتظبطه هيفتح لك عشرين كلمة جديدة تقراها لوحدك.",
+   "onscreen": "الدرس الجاي",
+   "card": "title",
+   "sub": "إلى اللقاء"
+  }
+ ]
+}
