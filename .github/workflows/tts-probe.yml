@@ -1,0 +1,24 @@
+name: tts-probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install edge-tts==7.4.2
+      - name: Try edge-tts
+        run: |
+          python - <<'PY'
+          import asyncio, traceback, edge_tts, os
+          async def main():
+              try:
+                  c = edge_tts.Communicate("اختبار الصوت", "ar-EG-SalmaNeural")
+                  await c.save("/tmp/t.mp3")
+                  print("OK size", os.path.getsize("/tmp/t.mp3"))
+              except Exception:
+                  traceback.print_exc()
+          asyncio.run(main())
+          PY
