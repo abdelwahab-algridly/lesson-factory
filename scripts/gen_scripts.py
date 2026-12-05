@@ -359,7 +359,8 @@ def to_lesson(num, title, blocks):
     out.update(LANG)
     out["blocks"] = []
     for i, b in enumerate(blocks, 1):
-        blk = {"n": i, "speaker": b[0], "text": b[1], "onscreen": b[2],
+        txt = str(b[1]).replace("?.", "?").replace("….", "…").replace("..", ".")
+        blk = {"n": i, "speaker": b[0], "text": txt, "onscreen": b[2],
                "card": b[3] if len(b) > 3 else "board"}
         if len(b) > 4 and isinstance(b[4], dict):
             blk.update(b[4])

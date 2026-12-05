@@ -67,7 +67,7 @@
   {
    "n": 8,
    "speaker": "narration",
-   "text": "الجملة رقم 3: Wie heißt du?. معناها اسمك إيه؟ سؤال مباشر لشخص في سنك أو أصغر. لو رسمي بتقول Wie heißen Sie?",
+   "text": "الجملة رقم 3: Wie heißt du? معناها اسمك إيه؟ سؤال مباشر لشخص في سنك أو أصغر. لو رسمي بتقول Wie heißen Sie?",
    "onscreen": "Wie heißt du? = اسمك إيه؟",
    "card": "board"
   },
@@ -90,7 +90,7 @@
   {
    "n": 11,
    "speaker": "narration",
-   "text": "الجملة رقم 4: Ich heiße …. معناها اسمي …. بتحط اسمك مكان النقط: Ich heiße Ahmed",
+   "text": "الجملة رقم 4: Ich heiße … معناها اسمي … بتحط اسمك مكان النقط: Ich heiße Ahmed",
    "onscreen": "Ich heiße … = اسمي …",
    "card": "board"
   },
@@ -136,7 +136,7 @@
   {
    "n": 17,
    "speaker": "narration",
-   "text": "الجملة رقم 6: Wie geht's?. معناها إزيك؟ اختصار Wie geht es dir. الرد الشائع: Danke, gut",
+   "text": "الجملة رقم 6: Wie geht's? معناها إزيك؟ اختصار Wie geht es dir. الرد الشائع: Danke, gut",
    "onscreen": "Wie geht's? = إزيك؟",
    "card": "board"
   },
@@ -247,7 +247,7 @@
   {
    "n": 30,
    "speaker": "narration",
-   "text": "الإجابة: Wie heißt du?. قولها كاملة بصوت عالي.",
+   "text": "الإجابة: Wie heißt du? قولها كاملة بصوت عالي.",
    "onscreen": "الإجابة: Wie heißt du?",
    "card": "board"
   },
@@ -266,7 +266,7 @@
   {
    "n": 32,
    "speaker": "narration",
-   "text": "الإجابة: Ich heiße …. قولها كاملة بصوت عالي.",
+   "text": "الإجابة: Ich heiße … قولها كاملة بصوت عالي.",
    "onscreen": "الإجابة: Ich heiße …",
    "card": "board"
   },
