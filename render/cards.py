@@ -344,7 +344,7 @@ def render_card(block, lesson, lang, index, total):
             y += opt_h
 
     else:  # board
-        f_b, bl, blh = _fit([onscreen], maxw, maxh, 60, ratio=1.42)
+        f_b, bl, blh = _fit([onscreen], maxw, maxh, 112, ratio=1.42)
         head_h = 0
         if heading:
             f_h = font(44, True)

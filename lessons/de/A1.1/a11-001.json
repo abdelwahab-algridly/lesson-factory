@@ -158,7 +158,7 @@
    "n": 19,
    "speaker": "target",
    "text": "halb. halp.",
-   "onscreen": "halb → halp",
+   "onscreen": "halb — halp",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -264,7 +264,7 @@
    "n": 32,
    "speaker": "target",
    "text": "Kind. Kint. Rad. Rat.",
-   "onscreen": "Kind → Kint · Rad → Rat",
+   "onscreen": "Kind — Kint · Rad — Rat",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -398,7 +398,7 @@
    "n": 42,
    "speaker": "narration",
    "text": "تعالى نعمل تدريب سمع. هقول كلمتين قريبين من بعض، والفرق بينهم في طول الحرف بس. اسمعهما، وحاول تحس بالفرق قبل ما أقولك المعنى.",
-   "onscreen": "تدريب سمع: Staat و Stadt",
+   "onscreen": "تدريب سمع: Staat · Stadt",
    "card": "board"
   },
   {
@@ -498,7 +498,7 @@
    "n": 54,
    "speaker": "narration",
    "text": "في الدرس الجاي هنكمل الحروف من F لـ K، وهنكتشف حروف بتتنطق عكس اللي مكتوب، زي J و V. لو الدرس ده فادك، كمّل، لأن كل حرف هتتعلمه هيفتح لك كلمات جديدة. أشوفك في الدرس الجاي.",
-   "onscreen": "الدرس الجاي: F → K",
+   "onscreen": "الدرس الجاي: F — K",
    "card": "title",
    "sub": "إلى اللقاء"
   }

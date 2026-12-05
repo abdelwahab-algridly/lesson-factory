@@ -56,7 +56,7 @@
    "n": 6,
    "speaker": "target",
    "text": "إل · آه · إم · بيه · إيه … Lampe.",
-   "onscreen": "L · A · M · P · E → Lampe",
+   "onscreen": "L · A · M · P · E — Lampe",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -105,7 +105,7 @@
    "n": 12,
    "speaker": "target",
    "text": "إم · آه · إن · إن … Mann.",
-   "onscreen": "M · A · N · N → Mann",
+   "onscreen": "M · A · N · N — Mann",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -154,7 +154,7 @@
    "n": 18,
    "speaker": "target",
    "text": "إن · آه · إم · إيه … Name.",
-   "onscreen": "N · A · M · E → Name",
+   "onscreen": "N · A · M · E — Name",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -203,7 +203,7 @@
    "n": 24,
    "speaker": "target",
    "text": "أو · بيه · إس · تيه … Obst.",
-   "onscreen": "O · B · S · T → Obst",
+   "onscreen": "O · B · S · T — Obst",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -252,7 +252,7 @@
    "n": 30,
    "speaker": "target",
    "text": "بيه · آه · بيه · إي · إيه · إر … Papier.",
-   "onscreen": "P · A · P · I · E · R → Papier",
+   "onscreen": "P · A · P · I · E · R — Papier",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -301,7 +301,7 @@
    "n": 36,
    "speaker": "target",
    "text": "كو · أو · إيه · إل · إل · إيه … Quelle.",
-   "onscreen": "Q · U · E · L · L · E → Quelle",
+   "onscreen": "Q · U · E · L · L · E — Quelle",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -393,7 +393,7 @@
    "n": 41,
    "speaker": "target",
    "text": "Lampe: إل · آه · إم · بيه · إيه. Lampe.",
-   "onscreen": "Lampe → إل · آه · إم · بيه · إيه",
+   "onscreen": "Lampe — إل · آه · إم · بيه · إيه",
    "card": "board",
    "extra_pause": 2.5
   },
@@ -401,7 +401,7 @@
    "n": 42,
    "speaker": "target",
    "text": "Mann: إم · آه · إن · إن. Mann.",
-   "onscreen": "Mann → إم · آه · إن · إن",
+   "onscreen": "Mann — إم · آه · إن · إن",
    "card": "board",
    "extra_pause": 2.5
   },
@@ -409,7 +409,7 @@
    "n": 43,
    "speaker": "target",
    "text": "Name: إن · آه · إم · إيه. Name.",
-   "onscreen": "Name → إن · آه · إم · إيه",
+   "onscreen": "Name — إن · آه · إم · إيه",
    "card": "board",
    "extra_pause": 2.5
   },

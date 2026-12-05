@@ -199,7 +199,7 @@ def seg_letter(key, item, first, last):
          " · ".join([item["word"]] + item["more"]), "board", {"extra_pause": 2.0}),
         ("narration", "خد بالك هنا: %s." % item["note"], "خد بالك", "board"),
         ("target", spell(item["word"]) + " … " + item["word"] + ".",
-         "%s → %s" % (" · ".join(c.upper() for c in item["word"] if c.isalpha()), item["word"]),
+         "%s — %s" % (" · ".join(c.upper() for c in item["word"] if c.isalpha()), item["word"]),
          "board", {"extra_pause": 2.0}),
         ("narration",
          "%s فيها %s حروف. أول حرف %s، وبعده %s. اسمع التهجية، وبعدين هجّيها لوحدك بصوت عالي." % (
@@ -290,7 +290,7 @@ def build_letters(num, title, items):
                        {"rows": part, "extra_pause": 2.5}))
     for w in words[:3]:
         blocks.append(("target", "%s: %s. %s." % (w["word"], spell(w["word"]), w["word"]),
-                       "%s → %s" % (w["word"], spell(w["word"])), "board", {"extra_pause": 2.5}))
+                       "%s — %s" % (w["word"], spell(w["word"])), "board", {"extra_pause": 2.5}))
     for k in items:
         if k in VOWELS:
             long_w, long_tr, short_w, short_tr, label = VOWELS[k]

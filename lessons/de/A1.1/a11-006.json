@@ -56,7 +56,7 @@
    "n": 6,
    "speaker": "target",
    "text": "تيه · آه · إكس · إي … Taxi.",
-   "onscreen": "T · A · X · I → Taxi",
+   "onscreen": "T · A · X · I — Taxi",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -105,7 +105,7 @@
    "n": 12,
    "speaker": "target",
    "text": "إبسيلون · أو · جيه · آه … Yoga.",
-   "onscreen": "Y · O · G · A → Yoga",
+   "onscreen": "Y · O · G · A — Yoga",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -154,7 +154,7 @@
    "n": 18,
    "speaker": "target",
    "text": "تسيت · آه · ها · إل … Zahl.",
-   "onscreen": "Z · A · H · L → Zahl",
+   "onscreen": "Z · A · H · L — Zahl",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -203,7 +203,7 @@
    "n": 24,
    "speaker": "target",
    "text": "آه أوملاوت · بيه · إف · إيه · إل … Äpfel.",
-   "onscreen": "Ä · P · F · E · L → Äpfel",
+   "onscreen": "Ä · P · F · E · L — Äpfel",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -252,7 +252,7 @@
    "n": 30,
    "speaker": "target",
    "text": "أو أوملاوت · إل … Öl.",
-   "onscreen": "Ö · L → Öl",
+   "onscreen": "Ö · L — Öl",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -301,7 +301,7 @@
    "n": 36,
    "speaker": "target",
    "text": "أو أوملاوت · بيه · أو · إن · جيه … Übung.",
-   "onscreen": "Ü · B · U · N · G → Übung",
+   "onscreen": "Ü · B · U · N · G — Übung",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -350,7 +350,7 @@
    "n": 42,
    "speaker": "target",
    "text": "إس · تيه · إر · آه · SS · إيه … Straße.",
-   "onscreen": "S · T · R · A · SS · E → Straße",
+   "onscreen": "S · T · R · A · SS · E — Straße",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -442,7 +442,7 @@
    "n": 47,
    "speaker": "target",
    "text": "Taxi: تيه · آه · إكس · إي. Taxi.",
-   "onscreen": "Taxi → تيه · آه · إكس · إي",
+   "onscreen": "Taxi — تيه · آه · إكس · إي",
    "card": "board",
    "extra_pause": 2.5
   },
@@ -450,7 +450,7 @@
    "n": 48,
    "speaker": "target",
    "text": "Yoga: إبسيلون · أو · جيه · آه. Yoga.",
-   "onscreen": "Yoga → إبسيلون · أو · جيه · آه",
+   "onscreen": "Yoga — إبسيلون · أو · جيه · آه",
    "card": "board",
    "extra_pause": 2.5
   },
@@ -458,7 +458,7 @@
    "n": 49,
    "speaker": "target",
    "text": "Zahl: تسيت · آه · ها · إل. Zahl.",
-   "onscreen": "Zahl → تسيت · آه · ها · إل",
+   "onscreen": "Zahl — تسيت · آه · ها · إل",
    "card": "board",
    "extra_pause": 2.5
   },

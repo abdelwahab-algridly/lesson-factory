@@ -56,7 +56,7 @@
    "n": 6,
    "speaker": "target",
    "text": "إر · أو · تيه … Rot.",
-   "onscreen": "R · O · T → Rot",
+   "onscreen": "R · O · T — Rot",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -105,7 +105,7 @@
    "n": 12,
    "speaker": "target",
    "text": "إس · أو · إن · إن · إيه … Sonne.",
-   "onscreen": "S · O · N · N · E → Sonne",
+   "onscreen": "S · O · N · N · E — Sonne",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -154,7 +154,7 @@
    "n": 18,
    "speaker": "target",
    "text": "تيه · آه · جيه … Tag.",
-   "onscreen": "T · A · G → Tag",
+   "onscreen": "T · A · G — Tag",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -203,7 +203,7 @@
    "n": 24,
    "speaker": "target",
    "text": "أو · ها · إر … Uhr.",
-   "onscreen": "U · H · R → Uhr",
+   "onscreen": "U · H · R — Uhr",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -252,7 +252,7 @@
    "n": 30,
    "speaker": "target",
    "text": "فاو · آه · تيه · إيه · إر … Vater.",
-   "onscreen": "V · A · T · E · R → Vater",
+   "onscreen": "V · A · T · E · R — Vater",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -301,7 +301,7 @@
    "n": 36,
    "speaker": "target",
    "text": "فيه · آه · إس · إس · إيه · إر … Wasser.",
-   "onscreen": "W · A · S · S · E · R → Wasser",
+   "onscreen": "W · A · S · S · E · R — Wasser",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -393,7 +393,7 @@
    "n": 41,
    "speaker": "target",
    "text": "Rot: إر · أو · تيه. Rot.",
-   "onscreen": "Rot → إر · أو · تيه",
+   "onscreen": "Rot — إر · أو · تيه",
    "card": "board",
    "extra_pause": 2.5
   },
@@ -401,7 +401,7 @@
    "n": 42,
    "speaker": "target",
    "text": "Sonne: إس · أو · إن · إن · إيه. Sonne.",
-   "onscreen": "Sonne → إس · أو · إن · إن · إيه",
+   "onscreen": "Sonne — إس · أو · إن · إن · إيه",
    "card": "board",
    "extra_pause": 2.5
   },
@@ -409,7 +409,7 @@
    "n": 43,
    "speaker": "target",
    "text": "Tag: تيه · آه · جيه. Tag.",
-   "onscreen": "Tag → تيه · آه · جيه",
+   "onscreen": "Tag — تيه · آه · جيه",
    "card": "board",
    "extra_pause": 2.5
   },

@@ -56,7 +56,7 @@
    "n": 6,
    "speaker": "target",
    "text": "إس · تيه · آه · ديه · تيه … Stadt.",
-   "onscreen": "S · T · A · D · T → Stadt",
+   "onscreen": "S · T · A · D · T — Stadt",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -105,7 +105,7 @@
    "n": 12,
    "speaker": "target",
    "text": "إس · بيه · أو · إر · تيه … Sport.",
-   "onscreen": "S · P · O · R · T → Sport",
+   "onscreen": "S · P · O · R · T — Sport",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -154,7 +154,7 @@
    "n": 18,
    "speaker": "target",
    "text": "إس · تسيه · ها · أو · إل · إيه … Schule.",
-   "onscreen": "S · C · H · U · L · E → Schule",
+   "onscreen": "S · C · H · U · L · E — Schule",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -203,7 +203,7 @@
    "n": 24,
    "speaker": "target",
    "text": "بيه · أو · تسيه · ها … Buch.",
-   "onscreen": "B · U · C · H → Buch",
+   "onscreen": "B · U · C · H — Buch",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -252,7 +252,7 @@
    "n": 30,
    "speaker": "target",
    "text": "إيه · إي · إن … ein.",
-   "onscreen": "E · I · N → ein",
+   "onscreen": "E · I · N — ein",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -301,7 +301,7 @@
    "n": 36,
    "speaker": "target",
    "text": "إل · إي · إيه · بيه · إيه … Liebe.",
-   "onscreen": "L · I · E · B · E → Liebe",
+   "onscreen": "L · I · E · B · E — Liebe",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -393,7 +393,7 @@
    "n": 41,
    "speaker": "target",
    "text": "Stadt: إس · تيه · آه · ديه · تيه. Stadt.",
-   "onscreen": "Stadt → إس · تيه · آه · ديه · تيه",
+   "onscreen": "Stadt — إس · تيه · آه · ديه · تيه",
    "card": "board",
    "extra_pause": 2.5
   },
@@ -401,7 +401,7 @@
    "n": 42,
    "speaker": "target",
    "text": "Sport: إس · بيه · أو · إر · تيه. Sport.",
-   "onscreen": "Sport → إس · بيه · أو · إر · تيه",
+   "onscreen": "Sport — إس · بيه · أو · إر · تيه",
    "card": "board",
    "extra_pause": 2.5
   },
@@ -409,7 +409,7 @@
    "n": 43,
    "speaker": "target",
    "text": "Schule: إس · تسيه · ها · أو · إل · إيه. Schule.",
-   "onscreen": "Schule → إس · تسيه · ها · أو · إل · إيه",
+   "onscreen": "Schule — إس · تسيه · ها · أو · إل · إيه",
    "card": "board",
    "extra_pause": 2.5
   },
