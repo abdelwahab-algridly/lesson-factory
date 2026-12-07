@@ -12,12 +12,12 @@
    [
     "طويل",
     "[aː]",
-    "صوت طويل، نسمعه في كلمة مثل الاسم"
+    "صوت طويل، نسمعه في كلمة مثل الاسم."
    ],
    [
     "قصير",
     "[a]",
-    "صوت قصير، نسمعه في كلمة مثل الرجل، ويكوّن مع الحرف التالي حركتين مركبتين"
+    "صوت قصير، نسمعه في كلمة مثل الرجل، ويكوّن مع الحرف التالي حركة مركبة واحدة."
    ]
   ]
  },
@@ -52,7 +52,7 @@
     "ar": "الفاكهة",
     "ipa": "[oːpst]",
     "ipa_source": "DWDS (dwds.de/wb/Obst)",
-    "vowel_length": "short"
+    "vowel_length": "long"
    }
   },
   {
@@ -60,21 +60,13 @@
    "group": "short",
    "rule_ar": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß.",
    "source": "grammis § 25 ß nach langem Vokal",
-   "source_url": null,
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6180",
    "example": {
     "word": "das Wasser",
     "plural": "—",
     "ar": "الماء",
     "ipa": "[ˈvasɐ]",
     "ipa_source": "DWDS (dwds.de/wb/Wasser)",
-    "vowel_length": "short"
-   },
-   "counterexample": {
-    "word": "die Straße",
-    "plural": "die Straßen",
-    "ar": "الشارع",
-    "ipa": null,
-    "ipa_source": "DWDS (dwds.de/wb/Straße)",
     "vowel_length": "short"
    }
   },
@@ -90,15 +82,7 @@
     "ar": "الزهرة",
     "ipa": "[ˈbluːmə]",
     "ipa_source": "DWDS (dwds.de/wb/Blume)",
-    "vowel_length": "varies"
-   },
-   "counterexample": {
-    "word": "die Katze",
-    "plural": "die Katzen",
-    "ar": "القطة",
-    "ipa": "[ˈkaʦə]",
-    "ipa_source": "DWDS (dwds.de/wb/Katze)",
-    "vowel_length": "varies"
+    "vowel_length": "long"
    }
   },
   {
@@ -113,15 +97,7 @@
     "ar": "الشعر",
     "ipa": "[haːɐ̯]",
     "ipa_source": "DWDS (dwds.de/wb/Haar)",
-    "vowel_length": "varies"
-   },
-   "counterexample": {
-    "word": "der See",
-    "plural": "die Seen",
-    "ar": "البحيرة",
-    "ipa": "[zeː]",
-    "ipa_source": "DWDS (dwds.de/wb/See)",
-    "vowel_length": "varies"
+    "vowel_length": "long"
    }
   },
   {
@@ -136,37 +112,21 @@
     "ar": "الرقم",
     "ipa": "[ʦaːl]",
     "ipa_source": "DWDS (dwds.de/wb/Zahl)",
-    "vowel_length": "varies"
-   },
-   "counterexample": {
-    "word": "die Uhr",
-    "plural": "die Uhren",
-    "ar": "الساعة",
-    "ipa": "[uːɐ̯]",
-    "ipa_source": "DWDS (dwds.de/wb/Uhr)",
-    "vowel_length": "varies"
+    "vowel_length": "long"
    }
   },
   {
    "id": "A-R06",
    "group": "long",
    "rule_ar": "الحرفان ie معاً يُنطقان ياءً طويلة.",
-   "source": "grammis § 11 ie",
-   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
    "example": {
     "word": "die Liebe",
     "plural": "—",
     "ar": "الحب",
-    "ipa": null,
-    "ipa_source": "DWDS (dwds.de/wb/Liebe)",
-    "vowel_length": "long"
-   },
-   "counterexample": {
-    "word": "das Spiel",
-    "plural": "die Spiele",
-    "ar": "اللعبة",
-    "ipa": "[ʃpiːl]",
-    "ipa_source": "DWDS (dwds.de/wb/Spiel)",
+    "ipa": "[ˈliːbə]",
+    "ipa_source": "de.wiktionary.org",
     "vowel_length": "long"
    }
   },
@@ -190,29 +150,21 @@
     "ar": "الكاميرا",
     "ipa": "[ˈkaməʀa]",
     "ipa_source": "DWDS (dwds.de/wb/Kamera)",
-    "vowel_length": "long"
+    "vowel_length": "short"
    }
   },
   {
    "id": "A-R08",
    "group": "long",
-   "rule_ar": "الحركة في آخر الكلمة المشددة تُنطق طويلة.",
-   "source": "grammis § 6 Dehnungs-h",
-   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+   "rule_ar": "الحركة في آخر الكلمة المشددة تُنطق طويلة. والاستثناء: الـ e الأخيرة غير المشددة تُنطق [ə].",
+   "source": "Phonetik: unbetontes finales -e ist [ə] (Duden Aussprachewörterbuch)",
+   "source_url": null,
    "example": {
     "word": "die Oma",
     "plural": "die Omas",
     "ar": "الجدة",
     "ipa": "[ˈoːma]",
     "ipa_source": "DWDS (dwds.de/wb/Oma)",
-    "vowel_length": "long"
-   },
-   "counterexample": {
-    "word": "das Kino",
-    "plural": "die Kinos",
-    "ar": "السينما",
-    "ipa": null,
-    "ipa_source": "DWDS (dwds.de/wb/Kino)",
     "vowel_length": "long"
    }
   },
@@ -221,28 +173,20 @@
    "group": "long",
    "rule_ar": "ß بعد حركة طويلة أو مركبة.",
    "source": "grammis § 25 ß nach langem Vokal",
-   "source_url": null,
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6180",
    "example": {
     "word": "die Straße",
     "plural": "die Straßen",
     "ar": "الشارع",
-    "ipa": null,
-    "ipa_source": "DWDS (dwds.de/wb/Straße)",
-    "vowel_length": "long"
-   },
-   "counterexample": {
-    "word": "das Maß",
-    "plural": "die Maße",
-    "ar": "المقياس",
-    "ipa": "[maːs]",
-    "ipa_source": "DWDS (dwds.de/wb/Maß)",
+    "ipa": "[ˈʃtʁaːsə]",
+    "ipa_source": "Duden",
     "vowel_length": "long"
    }
   },
   {
    "id": "A-R10",
    "group": "special",
-   "rule_ar": "الراء بعد الحركة لا تمنع الطول، خلافاً لما يظنه كثيرون.",
+   "rule_ar": "الراء بعد الحركة لا تمنع الطول.",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
    "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
    "example": {
@@ -251,21 +195,21 @@
     "ar": "اللحية",
     "ipa": "[baːɐ̯t]",
     "ipa_source": "DWDS (dwds.de/wb/Bart)",
-    "vowel_length": "varies"
+    "vowel_length": "long"
    },
    "counterexample": {
-    "word": "die Uhr",
-    "plural": "die Uhren",
-    "ar": "الساعة",
-    "ipa": "[uːɐ̯]",
-    "ipa_source": "DWDS (dwds.de/wb/Uhr)",
-    "vowel_length": "varies"
+    "word": "hart",
+    "plural": null,
+    "ar": "قاسٍ",
+    "ipa": "[haʁt]",
+    "ipa_source": "DWDS (dwds.de/wb/hart)",
+    "vowel_length": "short"
    }
   },
   {
    "id": "A-R11",
    "group": "special",
-   "rule_ar": "النهاية في آخر الكلمة تُنطق صوتاً خفيفاً.",
+   "rule_ar": "الحرفان er في آخر الكلمة يُنطقان [ɐ].",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
    "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
    "example": {
@@ -274,38 +218,22 @@
     "ar": "الأب",
     "ipa": "[ˈfaːtɐ]",
     "ipa_source": "DWDS (dwds.de/wb/Vater)",
-    "vowel_length": "varies"
-   },
-   "counterexample": {
-    "word": "die Mutter",
-    "plural": "die Mütter",
-    "ar": "الأم",
-    "ipa": "[ˈmʊtɐ]",
-    "ipa_source": "DWDS (dwds.de/wb/Mutter)",
-    "vowel_length": "varies"
+    "vowel_length": "long"
    }
   },
   {
    "id": "A-R12",
    "group": "special",
-   "rule_ar": "النهاية في آخر الكلمة تخفّ فيها الحركة.",
+   "rule_ar": "الحرفان en في آخر الكلمة يُنطقان [n̩] في الكلام العادي.",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
    "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
    "example": {
     "word": "sagen",
     "plural": null,
     "ar": "يقول",
-    "ipa": null,
-    "ipa_source": "DWDS (dwds.de/wb/sagen)",
-    "vowel_length": "varies"
-   },
-   "counterexample": {
-    "word": "haben",
-    "plural": null,
-    "ar": "يملك",
-    "ipa": "[ˈhaːbn̩]",
-    "ipa_source": "DWDS (dwds.de/wb/haben)",
-    "vowel_length": "varies"
+    "ipa": "[ˈzaːɡn̩]",
+    "ipa_source": "de.wiktionary.org",
+    "vowel_length": "long"
    }
   },
   {
@@ -320,7 +248,7 @@
     "ar": "البيت",
     "ipa": "[haʊ̯s]",
     "ipa_source": "DWDS (dwds.de/wb/Haus)",
-    "vowel_length": "varies"
+    "vowel_length": "diphthong"
    }
   },
   {
@@ -335,7 +263,7 @@
     "ar": "شهر مايو",
     "ipa": "[maɪ̯]",
     "ipa_source": "DWDS (dwds.de/wb/Mai)",
-    "vowel_length": "varies"
+    "vowel_length": "diphthong"
    }
   },
   {
@@ -348,9 +276,9 @@
     "word": "die Häuser",
     "plural": "—",
     "ar": "البيوت",
-    "ipa": null,
-    "ipa_source": "DWDS (dwds.de/wb/Häuser)",
-    "vowel_length": "varies"
+    "ipa": "[ˈhɔɪ̯zɐ]",
+    "ipa_source": "de.wiktionary.org",
+    "vowel_length": "diphthong"
    }
   }
  ],
@@ -371,7 +299,7 @@
    "ar": "الفاكهة",
    "ipa": "[oːpst]",
    "ipa_source": "DWDS (dwds.de/wb/Obst)",
-   "vowel_length": "short",
+   "vowel_length": "long",
    "rule_id": "A-R01",
    "role": "counterexample"
   },
@@ -386,34 +314,14 @@
    "role": "rule example"
   },
   {
-   "word": "die Straße",
-   "plural": "die Straßen",
-   "ar": "الشارع",
-   "ipa": null,
-   "ipa_source": "DWDS (dwds.de/wb/Straße)",
-   "vowel_length": "short",
-   "rule_id": "A-R02",
-   "role": "counterexample"
-  },
-  {
    "word": "die Blume",
    "plural": "die Blumen",
    "ar": "الزهرة",
    "ipa": "[ˈbluːmə]",
    "ipa_source": "DWDS (dwds.de/wb/Blume)",
-   "vowel_length": "varies",
+   "vowel_length": "long",
    "rule_id": "A-R03",
    "role": "rule example"
-  },
-  {
-   "word": "die Katze",
-   "plural": "die Katzen",
-   "ar": "القطة",
-   "ipa": "[ˈkaʦə]",
-   "ipa_source": "DWDS (dwds.de/wb/Katze)",
-   "vowel_length": "varies",
-   "rule_id": "A-R03",
-   "role": "counterexample"
   },
   {
    "word": "das Haar",
@@ -421,19 +329,9 @@
    "ar": "الشعر",
    "ipa": "[haːɐ̯]",
    "ipa_source": "DWDS (dwds.de/wb/Haar)",
-   "vowel_length": "varies",
+   "vowel_length": "long",
    "rule_id": "A-R04",
    "role": "rule example"
-  },
-  {
-   "word": "der See",
-   "plural": "die Seen",
-   "ar": "البحيرة",
-   "ipa": "[zeː]",
-   "ipa_source": "DWDS (dwds.de/wb/See)",
-   "vowel_length": "varies",
-   "rule_id": "A-R04",
-   "role": "counterexample"
   },
   {
    "word": "die Zahl",
@@ -441,39 +339,19 @@
    "ar": "الرقم",
    "ipa": "[ʦaːl]",
    "ipa_source": "DWDS (dwds.de/wb/Zahl)",
-   "vowel_length": "varies",
+   "vowel_length": "long",
    "rule_id": "A-R05",
    "role": "rule example"
-  },
-  {
-   "word": "die Uhr",
-   "plural": "die Uhren",
-   "ar": "الساعة",
-   "ipa": "[uːɐ̯]",
-   "ipa_source": "DWDS (dwds.de/wb/Uhr)",
-   "vowel_length": "varies",
-   "rule_id": "A-R05",
-   "role": "counterexample"
   },
   {
    "word": "die Liebe",
    "plural": "—",
    "ar": "الحب",
-   "ipa": null,
-   "ipa_source": "DWDS (dwds.de/wb/Liebe)",
+   "ipa": "[ˈliːbə]",
+   "ipa_source": "de.wiktionary.org",
    "vowel_length": "long",
    "rule_id": "A-R06",
    "role": "rule example"
-  },
-  {
-   "word": "das Spiel",
-   "plural": "die Spiele",
-   "ar": "اللعبة",
-   "ipa": "[ʃpiːl]",
-   "ipa_source": "DWDS (dwds.de/wb/Spiel)",
-   "vowel_length": "long",
-   "rule_id": "A-R06",
-   "role": "counterexample"
   },
   {
    "word": "der Name",
@@ -491,7 +369,7 @@
    "ar": "الكاميرا",
    "ipa": "[ˈkaməʀa]",
    "ipa_source": "DWDS (dwds.de/wb/Kamera)",
-   "vowel_length": "long",
+   "vowel_length": "short",
    "rule_id": "A-R07",
    "role": "counterexample"
   },
@@ -506,34 +384,14 @@
    "role": "rule example"
   },
   {
-   "word": "das Kino",
-   "plural": "die Kinos",
-   "ar": "السينما",
-   "ipa": null,
-   "ipa_source": "DWDS (dwds.de/wb/Kino)",
-   "vowel_length": "long",
-   "rule_id": "A-R08",
-   "role": "counterexample"
-  },
-  {
    "word": "die Straße",
    "plural": "die Straßen",
    "ar": "الشارع",
-   "ipa": null,
-   "ipa_source": "DWDS (dwds.de/wb/Straße)",
+   "ipa": "[ˈʃtʁaːsə]",
+   "ipa_source": "Duden",
    "vowel_length": "long",
    "rule_id": "A-R09",
    "role": "rule example"
-  },
-  {
-   "word": "das Maß",
-   "plural": "die Maße",
-   "ar": "المقياس",
-   "ipa": "[maːs]",
-   "ipa_source": "DWDS (dwds.de/wb/Maß)",
-   "vowel_length": "long",
-   "rule_id": "A-R09",
-   "role": "counterexample"
   },
   {
    "word": "der Bart",
@@ -541,17 +399,17 @@
    "ar": "اللحية",
    "ipa": "[baːɐ̯t]",
    "ipa_source": "DWDS (dwds.de/wb/Bart)",
-   "vowel_length": "varies",
+   "vowel_length": "long",
    "rule_id": "A-R10",
    "role": "rule example"
   },
   {
-   "word": "die Uhr",
-   "plural": "die Uhren",
-   "ar": "الساعة",
-   "ipa": "[uːɐ̯]",
-   "ipa_source": "DWDS (dwds.de/wb/Uhr)",
-   "vowel_length": "varies",
+   "word": "hart",
+   "plural": null,
+   "ar": "قاسٍ",
+   "ipa": "[haʁt]",
+   "ipa_source": "DWDS (dwds.de/wb/hart)",
+   "vowel_length": "short",
    "rule_id": "A-R10",
    "role": "counterexample"
   },
@@ -561,39 +419,19 @@
    "ar": "الأب",
    "ipa": "[ˈfaːtɐ]",
    "ipa_source": "DWDS (dwds.de/wb/Vater)",
-   "vowel_length": "varies",
+   "vowel_length": "long",
    "rule_id": "A-R11",
    "role": "rule example"
-  },
-  {
-   "word": "die Mutter",
-   "plural": "die Mütter",
-   "ar": "الأم",
-   "ipa": "[ˈmʊtɐ]",
-   "ipa_source": "DWDS (dwds.de/wb/Mutter)",
-   "vowel_length": "varies",
-   "rule_id": "A-R11",
-   "role": "counterexample"
   },
   {
    "word": "sagen",
    "plural": null,
    "ar": "يقول",
-   "ipa": null,
-   "ipa_source": "DWDS (dwds.de/wb/sagen)",
-   "vowel_length": "varies",
+   "ipa": "[ˈzaːɡn̩]",
+   "ipa_source": "de.wiktionary.org",
+   "vowel_length": "long",
    "rule_id": "A-R12",
    "role": "rule example"
-  },
-  {
-   "word": "haben",
-   "plural": null,
-   "ar": "يملك",
-   "ipa": "[ˈhaːbn̩]",
-   "ipa_source": "DWDS (dwds.de/wb/haben)",
-   "vowel_length": "varies",
-   "rule_id": "A-R12",
-   "role": "counterexample"
   },
   {
    "word": "das Haus",
@@ -601,7 +439,7 @@
    "ar": "البيت",
    "ipa": "[haʊ̯s]",
    "ipa_source": "DWDS (dwds.de/wb/Haus)",
-   "vowel_length": "varies",
+   "vowel_length": "diphthong",
    "rule_id": "A-R13",
    "role": "rule example"
   },
@@ -611,7 +449,7 @@
    "ar": "شهر مايو",
    "ipa": "[maɪ̯]",
    "ipa_source": "DWDS (dwds.de/wb/Mai)",
-   "vowel_length": "varies",
+   "vowel_length": "diphthong",
    "rule_id": "A-R14",
    "role": "rule example"
   },
@@ -619,9 +457,9 @@
    "word": "die Häuser",
    "plural": "—",
    "ar": "البيوت",
-   "ipa": null,
-   "ipa_source": "DWDS (dwds.de/wb/Häuser)",
-   "vowel_length": "varies",
+   "ipa": "[ˈhɔɪ̯zɐ]",
+   "ipa_source": "de.wiktionary.org",
+   "vowel_length": "diphthong",
    "rule_id": "A-R15",
    "role": "rule example"
   }
@@ -640,7 +478,7 @@
    "word": "das Obst",
    "ipa": "[oːpst]",
    "ipa_source": "DWDS (dwds.de/wb/Obst)",
-   "expected_vowel_length": "short",
+   "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R01",
    "role": "counterexample"
@@ -655,85 +493,40 @@
    "role": "rule example"
   },
   {
-   "word": "die Straße",
-   "ipa": null,
-   "ipa_source": "DWDS (dwds.de/wb/Straße)",
-   "expected_vowel_length": "short",
-   "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R02",
-   "role": "counterexample"
-  },
-  {
    "word": "die Blume",
    "ipa": "[ˈbluːmə]",
    "ipa_source": "DWDS (dwds.de/wb/Blume)",
-   "expected_vowel_length": "varies",
+   "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R03",
    "role": "rule example"
-  },
-  {
-   "word": "die Katze",
-   "ipa": "[ˈkaʦə]",
-   "ipa_source": "DWDS (dwds.de/wb/Katze)",
-   "expected_vowel_length": "varies",
-   "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R03",
-   "role": "counterexample"
   },
   {
    "word": "das Haar",
    "ipa": "[haːɐ̯]",
    "ipa_source": "DWDS (dwds.de/wb/Haar)",
-   "expected_vowel_length": "varies",
+   "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R04",
    "role": "rule example"
-  },
-  {
-   "word": "der See",
-   "ipa": "[zeː]",
-   "ipa_source": "DWDS (dwds.de/wb/See)",
-   "expected_vowel_length": "varies",
-   "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R04",
-   "role": "counterexample"
   },
   {
    "word": "die Zahl",
    "ipa": "[ʦaːl]",
    "ipa_source": "DWDS (dwds.de/wb/Zahl)",
-   "expected_vowel_length": "varies",
+   "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R05",
    "role": "rule example"
-  },
-  {
-   "word": "die Uhr",
-   "ipa": "[uːɐ̯]",
-   "ipa_source": "DWDS (dwds.de/wb/Uhr)",
-   "expected_vowel_length": "varies",
-   "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R05",
-   "role": "counterexample"
   },
   {
    "word": "die Liebe",
-   "ipa": null,
-   "ipa_source": "DWDS (dwds.de/wb/Liebe)",
+   "ipa": "[ˈliːbə]",
+   "ipa_source": "de.wiktionary.org",
    "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R06",
    "role": "rule example"
-  },
-  {
-   "word": "das Spiel",
-   "ipa": "[ʃpiːl]",
-   "ipa_source": "DWDS (dwds.de/wb/Spiel)",
-   "expected_vowel_length": "long",
-   "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R06",
-   "role": "counterexample"
   },
   {
    "word": "der Name",
@@ -748,7 +541,7 @@
    "word": "die Kamera",
    "ipa": "[ˈkaməʀa]",
    "ipa_source": "DWDS (dwds.de/wb/Kamera)",
-   "expected_vowel_length": "long",
+   "expected_vowel_length": "short",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R07",
    "role": "counterexample"
@@ -763,46 +556,28 @@
    "role": "rule example"
   },
   {
-   "word": "das Kino",
-   "ipa": null,
-   "ipa_source": "DWDS (dwds.de/wb/Kino)",
-   "expected_vowel_length": "long",
-   "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R08",
-   "role": "counterexample"
-  },
-  {
    "word": "die Straße",
-   "ipa": null,
-   "ipa_source": "DWDS (dwds.de/wb/Straße)",
+   "ipa": "[ˈʃtʁaːsə]",
+   "ipa_source": "Duden",
    "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R09",
    "role": "rule example"
-  },
-  {
-   "word": "das Maß",
-   "ipa": "[maːs]",
-   "ipa_source": "DWDS (dwds.de/wb/Maß)",
-   "expected_vowel_length": "long",
-   "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R09",
-   "role": "counterexample"
   },
   {
    "word": "der Bart",
    "ipa": "[baːɐ̯t]",
    "ipa_source": "DWDS (dwds.de/wb/Bart)",
-   "expected_vowel_length": "varies",
+   "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R10",
    "role": "rule example"
   },
   {
-   "word": "die Uhr",
-   "ipa": "[uːɐ̯]",
-   "ipa_source": "DWDS (dwds.de/wb/Uhr)",
-   "expected_vowel_length": "varies",
+   "word": "hart",
+   "ipa": "[haʁt]",
+   "ipa_source": "DWDS (dwds.de/wb/hart)",
+   "expected_vowel_length": "short",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R10",
    "role": "counterexample"
@@ -811,43 +586,25 @@
    "word": "der Vater",
    "ipa": "[ˈfaːtɐ]",
    "ipa_source": "DWDS (dwds.de/wb/Vater)",
-   "expected_vowel_length": "varies",
+   "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R11",
    "role": "rule example"
-  },
-  {
-   "word": "die Mutter",
-   "ipa": "[ˈmʊtɐ]",
-   "ipa_source": "DWDS (dwds.de/wb/Mutter)",
-   "expected_vowel_length": "varies",
-   "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R11",
-   "role": "counterexample"
   },
   {
    "word": "sagen",
-   "ipa": null,
-   "ipa_source": "DWDS (dwds.de/wb/sagen)",
-   "expected_vowel_length": "varies",
+   "ipa": "[ˈzaːɡn̩]",
+   "ipa_source": "de.wiktionary.org",
+   "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R12",
    "role": "rule example"
-  },
-  {
-   "word": "haben",
-   "ipa": "[ˈhaːbn̩]",
-   "ipa_source": "DWDS (dwds.de/wb/haben)",
-   "expected_vowel_length": "varies",
-   "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R12",
-   "role": "counterexample"
   },
   {
    "word": "das Haus",
    "ipa": "[haʊ̯s]",
    "ipa_source": "DWDS (dwds.de/wb/Haus)",
-   "expected_vowel_length": "varies",
+   "expected_vowel_length": "diphthong",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R13",
    "role": "rule example"
@@ -856,28 +613,22 @@
    "word": "der Mai",
    "ipa": "[maɪ̯]",
    "ipa_source": "DWDS (dwds.de/wb/Mai)",
-   "expected_vowel_length": "varies",
+   "expected_vowel_length": "diphthong",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R14",
    "role": "rule example"
   },
   {
    "word": "die Häuser",
-   "ipa": null,
-   "ipa_source": "DWDS (dwds.de/wb/Häuser)",
-   "expected_vowel_length": "varies",
+   "ipa": "[ˈhɔɪ̯zɐ]",
+   "ipa_source": "de.wiktionary.org",
+   "expected_vowel_length": "diphthong",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R15",
    "role": "rule example"
   }
  ],
- "ipa_missing": [
-  "das Kino",
-  "die Häuser",
-  "die Liebe",
-  "die Straße",
-  "sagen"
- ],
+ "ipa_missing": [],
  "plural_rule": "A noun with no used plural shows a dash. Adjectives and verbs have no plural field.",
  "duration_sec": null,
  "duration_window_sec": [

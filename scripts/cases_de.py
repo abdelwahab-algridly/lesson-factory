@@ -460,3 +460,83 @@ SOURCES = {
     "grammis": "https://grammis.ids-mannheim.de/rechtschreibung/",
     "duden": "https://www.duden.de/sprachwissen/sprachratgeber/Das-Dehnungs-%E2%80%9Ch%E2%80%9C",
 }
+
+
+# ß: the contrast pairs, the two rules that decide ß or ss, and the Swiss ss.
+CASES["ß"]["long_rules"] += [
+    ("der Fuß", "بعد حركة طويلة، ويصير ss في الجمع: die Füße", "القدم"),
+    ("heiß", "صفة بعد حركة مركبة، فتبقى ß", "حار"),
+    ("groß", "بعد حركة طويلة في آخر الكلمة", "كبير"),
+    ("schließen", "فعل فيه ß بعد حركة طويلة", "يُغلق"),
+]
+CASES["ß"]["short_rules"] += [
+    ("der Fluss", "بعد حركة قصيرة يُكتب ss لا ß", "النهر"),
+    ("muss", "فعل بعد حركة قصيرة، فيُكتب ss", "يجب"),
+]
+CASES["ß"]["neighbours"] += [
+    ("ß · ss", "/s/", "die Füße", "في سويسرا يُكتب ss دائماً بدل ß", "القدمان"),
+]
+CASES["ß"]["examples"] += [
+    ("طويل", "der Fuß", "القدم"),
+    ("طويل", "heiß", "حار"),
+    ("قصير", "der Fluss", "النهر"),
+    ("قصير", "muss", "يجب"),
+]
+
+
+# --- corrections from the reviewer's second pass on A -----------------------
+# A counterexample has to contradict the rule. Where the word we had confirmed
+# it instead, the field is cleared rather than left teaching a false contrast.
+COUNTER_FIX = {
+    "حرفان ساكنان بعد الحركة": ("das Obst", "الفاكهة"),
+    "ß بعد حركة قصيرة": None,
+    "e في المقطع الأخير": None,
+    "حرفان متطابقان من الحركة": None,
+    "هاء صامتة بعد الحركة": None,
+    "ie": None,
+    "مقطع مفتوح": ("die Kamera", "الكاميرا"),
+    "حركة آخر الكلمة المشددة": None,
+    "ß بعد حركة طويلة": None,
+    "حركة ثم راء": ("hart", "قاسٍ"),
+    "النهاية er": None,
+    "النهاية en": None,
+}
+for _r in SHORT_RULES + LONG_RULES + SPECIAL_RULES:
+    if _r["label"] in COUNTER_FIX:
+        _fix = COUNTER_FIX[_r["label"]]
+        _r["counter"], _r["counter_tr"] = (_fix if _fix else (None, None))
+
+TEXT_FIX = {
+    "الراء بعد الحركة لا تمنع الطول، خلافاً لما يظنه كثيرون.":
+        "الراء بعد الحركة لا تمنع الطول.",
+    "الحرفان معاً يُنطقان صوتاً خفيفاً في آخر الكلمة.":
+        "الحرفان er في آخر الكلمة يُنطقان [ɐ].",
+}
+SRC_FIX = {
+    "ie": ("grammis § 1.1 Laut-Buchstaben-Zuordnung", "G_G1"),
+    "حركة آخر الكلمة المشددة": ("Phonetik: unbetontes finales -e ist [ə] (Duden Aussprachewörterbuch)", None),
+}
+for _r in SHORT_RULES + LONG_RULES + SPECIAL_RULES:
+    if _r["spoken"] in TEXT_FIX:
+        _r["spoken"] = TEXT_FIX[_r["spoken"]]
+    if _r["label"] in SRC_FIX:
+        _r["src"] = SRC_FIX[_r["label"]][0]
+
+SOURCE_URLS["grammis § 1.1"] = "https://grammis.ids-mannheim.de/rechtschreibung/6145"
+SOURCE_URLS["grammis § 25"] = "https://grammis.ids-mannheim.de/rechtschreibung/6180"
+
+TEXT_FIX2 = {
+    "النهاية في آخر الكلمة تُنطق صوتاً خفيفاً.": "الحرفان er في آخر الكلمة يُنطقان [ɐ].",
+    "النهاية في آخر الكلمة تخفّ فيها الحركة.": "الحرفان en في آخر الكلمة يُنطقان [n̩] في الكلام العادي.",
+    "الحركة في آخر الكلمة المشددة تُنطق طويلة.":
+        "الحركة في آخر الكلمة المشددة تُنطق طويلة. والاستثناء: الـ e الأخيرة غير المشددة تُنطق [ə].",
+}
+for _r in SHORT_RULES + LONG_RULES + SPECIAL_RULES:
+    if _r["spoken"] in TEXT_FIX2:
+        _r["spoken"] = TEXT_FIX2[_r["spoken"]]
+
+# A short vowel is one compound sound, not two.
+CASES["A"]["sounds"] = [
+    ("طويل", "[aː]", "صوت طويل، نسمعه في كلمة مثل الاسم."),
+    ("قصير", "[a]", "صوت قصير، نسمعه في كلمة مثل الرجل، ويكوّن مع الحرف التالي حركة مركبة واحدة."),
+]

@@ -16,6 +16,22 @@ from words_de import plural as de_plural, shown as de_shown  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IPA_PATH = os.path.join(ROOT, "review", "ipa_de.json")
+IPA_SRC_PATH = os.path.join(ROOT, "review", "ipa_sources.json")
+
+# The vowel length each word actually has, read off its IPA. This is the value
+# the data prints; the rule text is not trusted for it.
+WORD_LENGTH = {
+    "Obst": "long", "Straße": "long", "Kamera": "short", "Blume": "long",
+    "Katze": "short", "Haar": "long", "See": "long", "Zahl": "long",
+    "Uhr": "long", "Liebe": "long", "Spiel": "long", "Name": "long",
+    "Oma": "long", "Kino": "long", "Maß": "long", "Bart": "long",
+    "Vater": "long", "Mutter": "short", "sagen": "long", "haben": "long",
+    "Haus": "diphthong", "Mai": "diphthong", "Häuser": "diphthong",
+    "Mann": "short", "Wasser": "short", "hart": "short", "Feder": "long",
+    "Fuß": "long", "heiß": "diphthong", "groß": "long", "schließen": "long",
+    "Fluss": "short", "muss": "short", "Füße": "long", "Tasche": "short",
+    "Spiel": "long", "Kino": "long",
+}
 LETTERS = {
     "A": ("A", "Ah", "آه", "Vokal", "صوت متحرك"),
     "E": ("E", "Eh", "إيه", "Vokal", "صوت متحرك"),
@@ -47,11 +63,13 @@ def rule_set(key):
     return [("special", C.SPECIAL_RULES[:3])]
 
 
-def word_entry(word, ipa, extra=None):
+def word_entry(word, ipa, extra=None, src=None):
     w = de_shown(word)
     lem = w.split()[-1]
     entry = {"word": w, "plural": de_plural(word), "ar": None,
-             "ipa": ipa.get(lem), "ipa_source": "DWDS (dwds.de/wb/%s)" % lem}
+             "ipa": ipa.get(lem),
+             "ipa_source": (src or {}).get(lem, "DWDS (dwds.de/wb/%s)" % lem),
+             "vowel_length": WORD_LENGTH.get(lem)}
     if extra:
         entry.update(extra)
     return entry
@@ -60,6 +78,7 @@ def word_entry(word, ipa, extra=None):
 def build(key, lesson_path):
     lesson = json.load(open(lesson_path, encoding="utf-8"))
     ipa = json.load(open(IPA_PATH, encoding="utf-8")) if os.path.exists(IPA_PATH) else {}
+    isrc = json.load(open(IPA_SRC_PATH, encoding="utf-8")) if os.path.exists(IPA_SRC_PATH) else {}
     latin, name_de, name_ar, kind_de, kind_ar = LETTERS[key]
     case = C.CASES[key]
     rules, recap, n = [], [], 0
@@ -67,26 +86,24 @@ def build(key, lesson_path):
         for r in items:
             n += 1
             rid = "%s-R%02d" % (latin, n)
-            ex = word_entry(r["word"], ipa, {"ar": r["tr"],
-                                             "vowel_length": vowel_length(r["spoken"])})
+            ex = word_entry(r["word"], ipa, {"ar": r["tr"]}, isrc)
             rule = {"id": rid, "group": group, "rule_ar": r["spoken"],
                     "source": r["src"], "source_url": C.source_url(r["src"]),
                     "example": ex}
             if r.get("counter"):
                 rule["counterexample"] = word_entry(
-                    r["counter"], ipa, {"ar": r.get("counter_tr"),
-                                        "vowel_length": vowel_length(r["spoken"])})
+                    r["counter"], ipa, {"ar": r.get("counter_tr")}, isrc)
             rules.append(rule)
             recap.append(dict(ex, rule_id=rid, role="rule example"))
             if rule.get("counterexample"):
                 recap.append(dict(rule["counterexample"], rule_id=rid,
                                   role="counterexample"))
     for cl, w, tr in case["examples"]:
-        ex = word_entry(w, ipa, {"ar": tr, "vowel_length": vowel_length(cl)})
+        ex = word_entry(w, ipa, {"ar": tr}, isrc)
         if not any(x["word"] == ex["word"] for x in recap):
             recap.append(dict(ex, rule_id=None, case=cl))
     audio = [{"word": x["word"], "ipa": x["ipa"], "ipa_source": x["ipa_source"],
-              "expected_vowel_length": x["vowel_length"],
+              "expected_vowel_length": x.get("vowel_length") or vowel_length(""),
               "expected_stress": "first syllable of the stem",
               "rule_id": x.get("rule_id"), "role": x.get("role")} for x in recap]
     return {
