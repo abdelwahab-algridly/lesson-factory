@@ -119,6 +119,7 @@ def build(key, lesson_path):
         "examples": recap,
         "audio_check": audio,
         "ipa_missing": sorted({a["word"] for a in audio if not a["ipa"]}),
+        "audio_check_kind": "gross-error alarm only: compares clip length per syllable with the same vowel-length class. It does not hear stress, a schwa or a final -er, and a flag is not a verdict.",
         "plural_rule": "A noun with no used plural shows a dash. Adjectives and verbs have no plural field.",
         "duration_sec": None, "duration_window_sec": lesson.get("duration_window_sec"),
         "blocks": len(lesson["blocks"]), "video_url": None,

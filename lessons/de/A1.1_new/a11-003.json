@@ -14,7 +14,7 @@
    "n": 1,
    "speaker": "title",
    "text": "نأخذ اليوم حرفاً واحداً بكل حالاته: أصواته، وما يجعله طويلاً أو قصيراً، وجاره، ومواضعه في الكلمة، ومثال لكل حالة.",
-   "onscreen": "الحرف إي I",
+   "onscreen": "الحرف إي",
    "card": "title",
    "sub": "الدرس 3 · A1.1",
    "bar": ""
@@ -37,7 +37,7 @@
    "card": "letter",
    "big": "I i",
    "heading": "Ih · [i] · Vokal",
-   "bar": "Ih",
+   "bar": "إي",
    "rate": "-12%"
   },
   {
@@ -58,8 +58,7 @@
    "card": "letter",
    "big": "I i",
    "heading": "Ih · [i] · Vokal",
-   "ar_line": "صوت متحرك",
-   "bar": "Vokal",
+   "bar": "صوت متحرك",
    "rate": "-12%"
   },
   {
@@ -81,7 +80,7 @@
    "big": "I i",
    "heading": "Ih · /i:/ · Vokal",
    "ar_line": "طويل",
-   "bar": ""
+   "bar": "صوت متحرك"
   },
   {
    "n": 8,
@@ -92,7 +91,7 @@
    "big": "I i",
    "heading": "Ih · /i/ · Vokal",
    "ar_line": "قصير",
-   "bar": ""
+   "bar": "صوت متحرك"
   },
   {
    "n": 9,
@@ -116,11 +115,11 @@
   {
    "n": 11,
    "speaker": "narration",
-   "text": "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة، وسنسمع كلمة تخالفها..",
+   "text": "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة..",
    "onscreen": "",
    "card": "board",
    "heading": "حرفان ساكنان بعد الحركة",
-   "ar_line": "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة، وسنسمع كلمة تخالفها.",
+   "ar_line": "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة.",
    "src": "grammis § 2 Konsonanten · Duden Konsonantenverdopplung",
    "bar": ""
   },
@@ -130,7 +129,6 @@
    "text": "der Mann. der Mann.",
    "onscreen": "der Mann · die Männer",
    "card": "board",
-   "ar_line": "الرجل",
    "bar": "الرجل",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -139,7 +137,7 @@
    "n": 13,
    "speaker": "target",
    "text": "das Obst. das Obst.",
-   "onscreen": "das Obst · das Obst",
+   "onscreen": "das Obst · —",
    "card": "board",
    "heading": "حرفان ساكنان بعد الحركة · استثناء",
    "ar_line": "الفاكهة",
@@ -151,11 +149,11 @@
   {
    "n": 14,
    "speaker": "narration",
-   "text": "حرف السين المشددة بعد حركة قصيرة يُكتب حرفين. وبعد حركة طويلة يبقى واحداً..",
+   "text": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß..",
    "onscreen": "",
    "card": "board",
    "heading": "ß بعد حركة قصيرة",
-   "ar_line": "حرف السين المشددة بعد حركة قصيرة يُكتب حرفين. وبعد حركة طويلة يبقى واحداً.",
+   "ar_line": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß.",
    "src": "grammis § 25 ß nach langem Vokal",
    "bar": ""
   },
@@ -163,63 +161,35 @@
    "n": 15,
    "speaker": "target",
    "text": "das Wasser. das Wasser.",
-   "onscreen": "das Wasser · die Wasser",
+   "onscreen": "das Wasser · —",
    "card": "board",
-   "ar_line": "الماء",
    "bar": "الماء",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
    "n": 16,
-   "speaker": "target",
-   "text": "die Straße. die Straße.",
-   "onscreen": "die Straße · die Straßen",
-   "card": "board",
-   "heading": "ß بعد حركة قصيرة · استثناء",
-   "ar_line": "الشارع",
-   "bar": "الشارع",
-   "src": "grammis § 25 ß nach langem Vokal",
-   "rate": "-12%",
-   "extra_pause": 0.9
-  },
-  {
-   "n": 17,
    "speaker": "narration",
-   "text": "الياء في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً لا حركة كاملة..",
+   "text": "الـ e في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً (ə)، لا حركة كاملة..",
    "onscreen": "",
    "card": "board",
    "heading": "e في المقطع الأخير",
-   "ar_line": "الياء في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً لا حركة كاملة.",
+   "ar_line": "الـ e في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً (ə)، لا حركة كاملة.",
    "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
    "bar": ""
   },
   {
-   "n": 18,
+   "n": 17,
    "speaker": "target",
    "text": "die Blume. die Blume.",
    "onscreen": "die Blume · die Blumen",
    "card": "board",
-   "ar_line": "الزهرة",
    "bar": "الزهرة",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 19,
-   "speaker": "target",
-   "text": "die Katze. die Katze.",
-   "onscreen": "die Katze · die Katzen",
-   "card": "board",
-   "heading": "e في المقطع الأخير · استثناء",
-   "ar_line": "القطة",
-   "bar": "القطة",
-   "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "rate": "-12%",
-   "extra_pause": 0.9
-  },
-  {
-   "n": 20,
+   "n": 18,
    "speaker": "narration",
    "text": "ما يطوّل الحركة:",
    "onscreen": "",
@@ -228,42 +198,28 @@
    "bar": ""
   },
   {
-   "n": 21,
+   "n": 19,
    "speaker": "narration",
-   "text": "الحركة تُكتب مرتين فتطول..",
+   "text": "الحركة تُكتب مرتين (aa, ee, oo) فتطول..",
    "onscreen": "",
    "card": "board",
    "heading": "حرفان متطابقان من الحركة",
-   "ar_line": "الحركة تُكتب مرتين فتطول.",
+   "ar_line": "الحركة تُكتب مرتين (aa, ee, oo) فتطول.",
    "src": "grammis § 9 aa ee oo",
    "bar": ""
   },
   {
-   "n": 22,
+   "n": 20,
    "speaker": "target",
    "text": "das Haar. das Haar.",
    "onscreen": "das Haar · die Haare",
    "card": "board",
-   "ar_line": "الشعر",
    "bar": "الشعر",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 23,
-   "speaker": "target",
-   "text": "der See. der See.",
-   "onscreen": "der See · die Seen",
-   "card": "board",
-   "heading": "حرفان متطابقان من الحركة · استثناء",
-   "ar_line": "البحيرة",
-   "bar": "البحيرة",
-   "src": "grammis § 9 aa ee oo",
-   "rate": "-12%",
-   "extra_pause": 0.9
-  },
-  {
-   "n": 24,
+   "n": 21,
    "speaker": "narration",
    "text": "الهاء بعد الحركة لا تُنطق وتطول الحركة..",
    "onscreen": "",
@@ -274,88 +230,59 @@
    "bar": ""
   },
   {
-   "n": 25,
+   "n": 22,
    "speaker": "target",
    "text": "die Zahl. die Zahl.",
    "onscreen": "die Zahl · die Zahlen",
    "card": "board",
-   "ar_line": "الرقم",
    "bar": "الرقم",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 26,
-   "speaker": "target",
-   "text": "die Uhr. die Uhr.",
-   "onscreen": "die Uhr · die Uhren",
-   "card": "board",
-   "heading": "هاء صامتة بعد الحركة · استثناء",
-   "ar_line": "الساعة",
-   "bar": "الساعة",
-   "src": "grammis § 8 h vor l m n r",
-   "rate": "-12%",
-   "extra_pause": 0.9
-  },
-  {
-   "n": 27,
+   "n": 23,
    "speaker": "narration",
-   "text": "الحرفان معاً يُنطقان ياءً طويلة..",
+   "text": "الحرفان ie معاً يُنطقان ياءً طويلة..",
    "onscreen": "",
    "card": "board",
    "heading": "ie",
-   "ar_line": "الحرفان معاً يُنطقان ياءً طويلة.",
-   "src": "grammis § 11 ie",
+   "ar_line": "الحرفان ie معاً يُنطقان ياءً طويلة.",
+   "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
    "bar": ""
   },
   {
-   "n": 28,
+   "n": 24,
    "speaker": "target",
    "text": "die Liebe. die Liebe.",
-   "onscreen": "die Liebe",
+   "onscreen": "die Liebe · —",
    "card": "board",
-   "ar_line": "الحب",
    "bar": "الحب",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 29,
-   "speaker": "target",
-   "text": "das Spiel. das Spiel.",
-   "onscreen": "das Spiel · die Spiele",
-   "card": "board",
-   "heading": "ie · استثناء",
-   "ar_line": "اللعبة",
-   "bar": "اللعبة",
-   "src": "grammis § 11 ie",
-   "rate": "-12%",
-   "extra_pause": 0.9
-  },
-  {
-   "n": 30,
+   "n": 25,
    "speaker": "narration",
-   "text": "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة، وسنسمع كلمة تخالفها..",
+   "text": "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة..",
    "onscreen": "",
    "card": "board",
    "heading": "مقطع مفتوح",
-   "ar_line": "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة، وسنسمع كلمة تخالفها.",
+   "ar_line": "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة.",
    "src": "grammis § 1.3 lange Vokale",
    "bar": ""
   },
   {
-   "n": 31,
+   "n": 26,
    "speaker": "target",
    "text": "der Name. der Name.",
    "onscreen": "der Name · die Namen",
    "card": "board",
-   "ar_line": "الاسم",
    "bar": "الاسم",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 32,
+   "n": 27,
    "speaker": "target",
    "text": "die Kamera. die Kamera.",
    "onscreen": "die Kamera · die Kameras",
@@ -368,77 +295,49 @@
    "extra_pause": 0.9
   },
   {
-   "n": 33,
+   "n": 28,
    "speaker": "narration",
-   "text": "الحركة في آخر الكلمة المشددة تُنطق طويلة..",
+   "text": "الحركة في آخر الكلمة المشددة تُنطق طويلة. والاستثناء: الـ e الأخيرة غير المشددة تُنطق [ə]..",
    "onscreen": "",
    "card": "board",
    "heading": "حركة آخر الكلمة المشددة",
-   "ar_line": "الحركة في آخر الكلمة المشددة تُنطق طويلة.",
-   "src": "grammis § 6 Dehnungs-h",
+   "ar_line": "الحركة في آخر الكلمة المشددة تُنطق طويلة. والاستثناء: الـ e الأخيرة غير المشددة تُنطق [ə].",
+   "src": "Phonetik: unbetontes finales -e ist [ə] (Duden Aussprachewörterbuch)",
    "bar": ""
   },
   {
-   "n": 34,
+   "n": 29,
    "speaker": "target",
    "text": "die Oma. die Oma.",
    "onscreen": "die Oma · die Omas",
    "card": "board",
-   "ar_line": "الجدة",
    "bar": "الجدة",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 35,
-   "speaker": "target",
-   "text": "das Kino. das Kino.",
-   "onscreen": "das Kino · die Kinos",
-   "card": "board",
-   "heading": "حركة آخر الكلمة المشددة · استثناء",
-   "ar_line": "السينما",
-   "bar": "السينما",
-   "src": "grammis § 6 Dehnungs-h",
-   "rate": "-12%",
-   "extra_pause": 0.9
-  },
-  {
-   "n": 36,
+   "n": 30,
    "speaker": "narration",
-   "text": "حرف السين المشددة بعد حركة طويلة أو مركبة..",
+   "text": "ß بعد حركة طويلة أو مركبة..",
    "onscreen": "",
    "card": "board",
    "heading": "ß بعد حركة طويلة",
-   "ar_line": "حرف السين المشددة بعد حركة طويلة أو مركبة.",
+   "ar_line": "ß بعد حركة طويلة أو مركبة.",
    "src": "grammis § 25 ß nach langem Vokal",
    "bar": ""
   },
   {
-   "n": 37,
+   "n": 31,
    "speaker": "target",
    "text": "die Straße. die Straße.",
    "onscreen": "die Straße · die Straßen",
    "card": "board",
-   "ar_line": "الشارع",
    "bar": "الشارع",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 38,
-   "speaker": "target",
-   "text": "das Maß. das Maß.",
-   "onscreen": "das Maß · die Maße",
-   "card": "board",
-   "heading": "ß بعد حركة طويلة · استثناء",
-   "ar_line": "المقياس",
-   "bar": "المقياس",
-   "src": "grammis § 25 ß nach langem Vokal",
-   "rate": "-12%",
-   "extra_pause": 0.9
-  },
-  {
-   "n": 39,
+   "n": 32,
    "speaker": "narration",
    "text": "حالات خاصة تغيّر الصوت لا الطول وحده:",
    "onscreen": "",
@@ -447,178 +346,146 @@
    "bar": ""
   },
   {
-   "n": 40,
+   "n": 33,
    "speaker": "narration",
-   "text": "الراء بعد الحركة لا تمنع الطول، خلافاً لما يظنه كثيرون..",
+   "text": "الراء بعد الحركة لا تمنع الطول..",
    "onscreen": "",
    "card": "board",
    "heading": "حركة ثم راء",
-   "ar_line": "الراء بعد الحركة لا تمنع الطول، خلافاً لما يظنه كثيرون.",
+   "ar_line": "الراء بعد الحركة لا تمنع الطول.",
+   "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "bar": ""
+  },
+  {
+   "n": 34,
+   "speaker": "target",
+   "text": "der Bart. der Bart.",
+   "onscreen": "der Bart · die Bärte",
+   "card": "board",
+   "bar": "اللحية",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 35,
+   "speaker": "target",
+   "text": "hart. hart.",
+   "onscreen": "hart",
+   "card": "board",
+   "heading": "حركة ثم راء · استثناء",
+   "ar_line": "قاسٍ",
+   "bar": "قاسٍ",
+   "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "rate": "-12%",
+   "extra_pause": 0.9
+  },
+  {
+   "n": 36,
+   "speaker": "narration",
+   "text": "الحرفان er في آخر الكلمة يُنطقان [ɐ]..",
+   "onscreen": "",
+   "card": "board",
+   "heading": "النهاية er",
+   "ar_line": "الحرفان er في آخر الكلمة يُنطقان [ɐ].",
+   "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "bar": ""
+  },
+  {
+   "n": 37,
+   "speaker": "target",
+   "text": "der Vater. der Vater.",
+   "onscreen": "der Vater · die Väter",
+   "card": "board",
+   "bar": "الأب",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 38,
+   "speaker": "narration",
+   "text": "الحرفان en في آخر الكلمة يُنطقان [n̩] في الكلام العادي..",
+   "onscreen": "",
+   "card": "board",
+   "heading": "النهاية en",
+   "ar_line": "الحرفان en في آخر الكلمة يُنطقان [n̩] في الكلام العادي.",
+   "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "bar": ""
+  },
+  {
+   "n": 39,
+   "speaker": "target",
+   "text": "sagen. sagen.",
+   "onscreen": "sagen",
+   "card": "board",
+   "bar": "يقول",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 40,
+   "speaker": "narration",
+   "text": "الحرفان au معاً يُنطقان حركة مركبة واحدة [aʊ̯]..",
+   "onscreen": "",
+   "card": "board",
+   "heading": "au",
+   "ar_line": "الحرفان au معاً يُنطقان حركة مركبة واحدة [aʊ̯].",
    "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
    "bar": ""
   },
   {
    "n": 41,
    "speaker": "target",
-   "text": "der Bart. der Bart.",
-   "onscreen": "der Bart · die Bärte",
-   "card": "board",
-   "ar_line": "اللحية",
-   "bar": "اللحية",
-   "rate": "-12%",
-   "extra_pause": 0.8
-  },
-  {
-   "n": 42,
-   "speaker": "target",
-   "text": "die Uhr. die Uhr.",
-   "onscreen": "die Uhr · die Uhren",
-   "card": "board",
-   "heading": "حركة ثم راء · استثناء",
-   "ar_line": "الساعة",
-   "bar": "الساعة",
-   "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "rate": "-12%",
-   "extra_pause": 0.9
-  },
-  {
-   "n": 43,
-   "speaker": "narration",
-   "text": "النهاية في آخر الكلمة تُنطق صوتاً خفيفاً..",
-   "onscreen": "",
-   "card": "board",
-   "heading": "النهاية er",
-   "ar_line": "النهاية في آخر الكلمة تُنطق صوتاً خفيفاً.",
-   "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "bar": ""
-  },
-  {
-   "n": 44,
-   "speaker": "target",
-   "text": "der Vater. der Vater.",
-   "onscreen": "der Vater · die Väter",
-   "card": "board",
-   "ar_line": "الأب",
-   "bar": "الأب",
-   "rate": "-12%",
-   "extra_pause": 0.8
-  },
-  {
-   "n": 45,
-   "speaker": "target",
-   "text": "die Mutter. die Mutter.",
-   "onscreen": "die Mutter · die Mütter",
-   "card": "board",
-   "heading": "النهاية er · استثناء",
-   "ar_line": "الأم",
-   "bar": "الأم",
-   "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "rate": "-12%",
-   "extra_pause": 0.9
-  },
-  {
-   "n": 46,
-   "speaker": "narration",
-   "text": "النهاية في آخر الكلمة تخفّ فيها الحركة..",
-   "onscreen": "",
-   "card": "board",
-   "heading": "النهاية en",
-   "ar_line": "النهاية في آخر الكلمة تخفّ فيها الحركة.",
-   "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "bar": ""
-  },
-  {
-   "n": 47,
-   "speaker": "target",
-   "text": "sagen. sagen.",
-   "onscreen": "sagen",
-   "card": "board",
-   "ar_line": "يقول",
-   "bar": "يقول",
-   "rate": "-12%",
-   "extra_pause": 0.8
-  },
-  {
-   "n": 48,
-   "speaker": "target",
-   "text": "haben. haben.",
-   "onscreen": "haben",
-   "card": "board",
-   "heading": "النهاية en · استثناء",
-   "ar_line": "يملك",
-   "bar": "يملك",
-   "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "rate": "-12%",
-   "extra_pause": 0.9
-  },
-  {
-   "n": 49,
-   "speaker": "narration",
-   "text": "الحرفان معاً يُنطقان حركة مركبة واحدة..",
-   "onscreen": "",
-   "card": "board",
-   "heading": "au",
-   "ar_line": "الحرفان معاً يُنطقان حركة مركبة واحدة.",
-   "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "bar": ""
-  },
-  {
-   "n": 50,
-   "speaker": "target",
    "text": "das Haus. das Haus.",
    "onscreen": "das Haus · die Häuser",
    "card": "board",
-   "ar_line": "البيت",
    "bar": "البيت",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 51,
+   "n": 42,
    "speaker": "narration",
-   "text": "الحرفان معاً يُنطقان حركة مركبة واحدة..",
+   "text": "الحرفان ei (و ai) معاً يُنطقان حركة مركبة واحدة [aɪ̯]..",
    "onscreen": "",
    "card": "board",
    "heading": "ei · ai",
-   "ar_line": "الحرفان معاً يُنطقان حركة مركبة واحدة.",
+   "ar_line": "الحرفان ei (و ai) معاً يُنطقان حركة مركبة واحدة [aɪ̯].",
    "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
    "bar": ""
   },
   {
-   "n": 52,
+   "n": 43,
    "speaker": "target",
    "text": "der Mai. der Mai.",
-   "onscreen": "der Mai · die Mais",
+   "onscreen": "der Mai · —",
    "card": "board",
-   "ar_line": "شهر مايو",
    "bar": "شهر مايو",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 53,
+   "n": 44,
    "speaker": "narration",
-   "text": "الحرفان معاً يُنطقان حركة مركبة واحدة..",
+   "text": "الحرفان eu (و äu) معاً يُنطقان حركة مركبة واحدة [ɔʏ̯]..",
    "onscreen": "",
    "card": "board",
    "heading": "eu · äu",
-   "ar_line": "الحرفان معاً يُنطقان حركة مركبة واحدة.",
+   "ar_line": "الحرفان eu (و äu) معاً يُنطقان حركة مركبة واحدة [ɔʏ̯].",
    "src": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
    "bar": ""
   },
   {
-   "n": 54,
+   "n": 45,
    "speaker": "target",
    "text": "die Häuser. die Häuser.",
-   "onscreen": "die Häuser · die Häuser",
+   "onscreen": "die Häuser · —",
    "card": "board",
-   "ar_line": "البيوت",
    "bar": "البيوت",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 55,
+   "n": 46,
    "speaker": "narration",
    "text": "وماذا يفعل الحرف الذي قبله أو بعده؟",
    "onscreen": "",
@@ -628,29 +495,29 @@
    "bar": ""
   },
   {
-   "n": 56,
+   "n": 47,
    "speaker": "narration",
-   "text": "الحرفان معاً يُنطقان ياءً طويلة.",
+   "text": "الحرفان ie معاً يُنطقان ياءً طويلة.",
    "onscreen": "das Spiel",
    "card": "board",
    "heading": "ie [iː]",
-   "ar_line": "الحرفان معاً يُنطقان ياءً طويلة",
+   "ar_line": "الحرفان ie معاً يُنطقان ياءً طويلة",
    "bar": "اللعبة"
   },
   {
-   "n": 57,
+   "n": 48,
    "speaker": "target",
    "text": "das Spiel. das Spiel.",
    "onscreen": "das Spiel",
    "card": "board",
    "heading": "ie [iː]",
-   "ar_line": "الحرفان معاً يُنطقان ياءً طويلة",
+   "ar_line": "الحرفان ie معاً يُنطقان ياءً طويلة",
    "bar": "اللعبة",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 58,
+   "n": 49,
    "speaker": "narration",
    "text": "آخر الكلمة يصير صوتاً رقيقاً كالهمس.",
    "onscreen": "der König",
@@ -660,7 +527,7 @@
    "bar": "الملك"
   },
   {
-   "n": 59,
+   "n": 50,
    "speaker": "target",
    "text": "der König. der König.",
    "onscreen": "der König",
@@ -672,7 +539,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 60,
+   "n": 51,
    "speaker": "narration",
    "text": "الحروف الثلاثة معاً تُنطق شيناً مهموساً.",
    "onscreen": "der Fisch",
@@ -682,7 +549,7 @@
    "bar": "السمكة"
   },
   {
-   "n": 61,
+   "n": 52,
    "speaker": "target",
    "text": "der Fisch. der Fisch.",
    "onscreen": "der Fisch",
@@ -694,7 +561,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 62,
+   "n": 53,
    "speaker": "narration",
    "text": "والموضع في الكلمة يغيّر النطق أيضاً. البداية، ثم الوسط، ثم النهاية.",
    "onscreen": "",
@@ -704,7 +571,7 @@
    "bar": ""
   },
   {
-   "n": 63,
+   "n": 54,
    "speaker": "narration",
    "text": "في البداية:",
    "onscreen": "",
@@ -713,7 +580,7 @@
    "bar": ""
   },
   {
-   "n": 64,
+   "n": 55,
    "speaker": "target",
    "text": "der Igel. der Igel.",
    "onscreen": "der Igel",
@@ -724,7 +591,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 65,
+   "n": 56,
    "speaker": "narration",
    "text": "في الوسط:",
    "onscreen": "",
@@ -733,7 +600,7 @@
    "bar": ""
   },
   {
-   "n": 66,
+   "n": 57,
    "speaker": "target",
    "text": "der Tiger. der Tiger.",
    "onscreen": "der Tiger",
@@ -744,7 +611,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 67,
+   "n": 58,
    "speaker": "narration",
    "text": "في النهاية:",
    "onscreen": "",
@@ -753,7 +620,7 @@
    "bar": ""
   },
   {
-   "n": 68,
+   "n": 59,
    "speaker": "target",
    "text": "das Taxi. das Taxi.",
    "onscreen": "das Taxi",
@@ -764,7 +631,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 69,
+   "n": 60,
    "speaker": "narration",
    "text": "نكرر الآن كل الأمثلة مرة أخيرة. بعد كل كلمة لك وقت تكرر فيه بصوت عالٍ.",
    "onscreen": "",
@@ -774,7 +641,7 @@
    "bar": ""
   },
   {
-   "n": 70,
+   "n": 61,
    "speaker": "target",
    "text": "die Liebe.",
    "onscreen": "die Liebe",
@@ -785,7 +652,7 @@
    "extra_pause": 2.5
   },
   {
-   "n": 71,
+   "n": 62,
    "speaker": "target",
    "text": "der Tiger.",
    "onscreen": "der Tiger",
@@ -796,7 +663,7 @@
    "extra_pause": 2.5
   },
   {
-   "n": 72,
+   "n": 63,
    "speaker": "target",
    "text": "der Tisch.",
    "onscreen": "der Tisch",
@@ -807,7 +674,7 @@
    "extra_pause": 2.5
   },
   {
-   "n": 73,
+   "n": 64,
    "speaker": "target",
    "text": "die Mitte.",
    "onscreen": "die Mitte",
@@ -818,7 +685,7 @@
    "extra_pause": 2.5
   },
   {
-   "n": 74,
+   "n": 65,
    "speaker": "target",
    "text": "das Taxi.",
    "onscreen": "das Taxi",
@@ -829,18 +696,18 @@
    "extra_pause": 2.5
   },
   {
-   "n": 75,
+   "n": 66,
    "speaker": "narration",
    "text": "هذه كلمات الدرس في قائمة واحدة. اقرأها بعدي.",
    "onscreen": "كلمات الدرس",
    "card": "wordlist",
    "rows": [
     {
-     "word": "die Liebe",
+     "word": "die Liebe · —",
      "tr": "الحب"
     },
     {
-     "word": "der Tiger · die Tiger",
+     "word": "der Tiger · —",
      "tr": "النمر"
     },
     {
@@ -859,7 +726,7 @@
    "bar": "كلمات الدرس"
   },
   {
-   "n": 76,
+   "n": 67,
    "speaker": "narration",
    "text": "انتهى هذا الحرف. في الدرس القادم نأخذ حرفاً آخر بكل حالاته.",
    "onscreen": "الدرس القادم",

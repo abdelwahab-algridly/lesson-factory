@@ -629,13 +629,14 @@
   }
  ],
  "ipa_missing": [],
+ "audio_check_kind": "gross-error alarm only: compares clip length per syllable with the same vowel-length class. It does not hear stress, a schwa or a final -er, and a flag is not a verdict.",
  "plural_rule": "A noun with no used plural shows a dash. Adjectives and verbs have no plural field.",
  "duration_sec": null,
  "duration_window_sec": [
   300,
   420
  ],
- "blocks": 76,
+ "blocks": 67,
  "video_url": null,
  "status": "data for review; video not published"
 }
