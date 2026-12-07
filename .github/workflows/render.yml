@@ -58,23 +58,8 @@ jobs:
           ffmpeg -version | head -1
           ffprobe -version | head -1
 
-      - name: Piper voices (offline fallback)
-        run: |
-          set -e
-          mkdir -p .cache/voices && cd .cache/voices
-          base=https://huggingface.co/rhasspy/piper-voices/resolve/main
-          for f in ar/ar_JO/kareem/low/ar_JO-kareem-low.onnx ar/ar_JO/kareem/low/ar_JO-kareem-low.onnx.json; do
-            [ -f "$(basename $f)" ] || curl -sSL -o "$(basename $f)" "$base/$f"
-          done
-          for f in de/de_DE/thorsten/low/de_DE-thorsten-low.onnx de/de_DE/thorsten/low/de_DE-thorsten-low.onnx.json; do
-            [ -f "$(basename $f)" ] || curl -sSL -o "$(basename $f)" "$base/$f"
-          done
-          ls -la
 
       - name: Render
-        env:
-          PIPER_AR: ${{ github.workspace }}/.cache/voices/ar_JO-kareem-low.onnx
-          PIPER_DE: ${{ github.workspace }}/.cache/voices/de_DE-thorsten-low.onnx
         run: |
           set -o pipefail
           time python render/build.py \

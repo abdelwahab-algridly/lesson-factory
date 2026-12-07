@@ -1,28 +1,28 @@
 {
  "id": "a11-010",
- "title": "أول جمل ألماني: التحية والتعريف بالنفس",
+ "title": "أول جمل ألمانية: التحية والتعريف بالنفس",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
  "voice": {
-  "narration": "ar-EG-SalmaNeural",
-  "target": "de-DE-KatjaNeural"
+  "narration": "ar-SY-AmanyNeural",
+  "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
  "blocks": [
   {
    "n": 1,
    "speaker": "title",
-   "text": "أهلاً بيك في الدرس رقم 10. ده الدرس العاشر، وهنقفل بيه الحروف ونبدأ نتكلم. النهاردة هتتعلم تسلم على حد بالألماني وتعرفه بنفسك، سبع جمل بس، بس هتطلع بيها من الدرس وأنت قادر تبدأ محادثة حقيقية.",
-   "onscreen": "الدرس 10: أول جمل ألماني: التحية والتعريف بالنفس",
+   "text": "أهلاً بك في الدرس رقم 10. هذا هو الدرس العاشر، ونختم به الحروف ونبدأ الكلام. ستتعلم اليوم أن تحيّي أحداً بالألمانية وتعرّفه بنفسك، عشرة جمل فقط، لكنك تخرج بها من الدرس قادراً على بدء محادثة حقيقية.",
+   "onscreen": "الدرس 10: أول جمل ألمانية: التحية والتعريف بالنفس",
    "card": "title",
    "sub": "A1.1 · أول كلام"
   },
   {
    "n": 2,
    "speaker": "narration",
-   "text": "الجملة رقم 1: Guten Tag. معناها نهارك سعيد. تحية رسمية تنفع في أي وقت بالنهار، في الشغل أو في المحل",
-   "onscreen": "Guten Tag = نهارك سعيد",
+   "text": "الجملة رقم 1: Guten Tag. معناها طاب نهارك. تحية رسمية تصلح في أي وقت من النهار، في العمل أو في المتجر",
+   "onscreen": "Guten Tag = طاب نهارك",
    "card": "board"
   },
   {
@@ -44,7 +44,7 @@
   {
    "n": 5,
    "speaker": "narration",
-   "text": "الجملة رقم 2: Guten Morgen. معناها صباح الخير. بتتقال من الصبح لحد حوالي الساعة عشر",
+   "text": "الجملة رقم 2: Guten Morgen. معناها صباح الخير. تُقال من الصباح إلى نحو الساعة العاشرة",
    "onscreen": "Guten Morgen = صباح الخير",
    "card": "board"
   },
@@ -67,8 +67,8 @@
   {
    "n": 8,
    "speaker": "narration",
-   "text": "الجملة رقم 3: Wie heißt du? معناها اسمك إيه؟ سؤال مباشر لشخص في سنك أو أصغر. لو رسمي بتقول Wie heißen Sie?",
-   "onscreen": "Wie heißt du? = اسمك إيه؟",
+   "text": "الجملة رقم 3: Wie heißt du? معناها ما اسمك؟ سؤال مباشر لمن في سنك أو أصغر. وللرسمي: Wie heißen Sie?",
+   "onscreen": "Wie heißt du? = ما اسمك؟",
    "card": "board"
   },
   {
@@ -90,7 +90,7 @@
   {
    "n": 11,
    "speaker": "narration",
-   "text": "الجملة رقم 4: Ich heiße … معناها اسمي … بتحط اسمك مكان النقط: Ich heiße Ahmed",
+   "text": "الجملة رقم 4: Ich heiße … معناها اسمي … تضع اسمك مكان النقاط: Ich heiße Ahmed",
    "onscreen": "Ich heiße … = اسمي …",
    "card": "board"
   },
@@ -113,81 +113,12 @@
   {
    "n": 14,
    "speaker": "narration",
-   "text": "الجملة رقم 5: Ich komme aus Ägypten. معناها أنا من مصر. aus معناها من. Ägypten هي مصر",
-   "onscreen": "Ich komme aus Ägypten = أنا من مصر",
+   "text": "الجملة رقم 5: Woher kommst du? معناها من أين أنت؟ تجيبه بـ Ich komme aus … ثم تذكر البلد",
+   "onscreen": "Woher kommst du? = من أين أنت؟",
    "card": "board"
   },
   {
    "n": 15,
-   "speaker": "target",
-   "text": "Ich komme aus Ägypten.",
-   "onscreen": "Ich komme aus Ägypten",
-   "card": "board",
-   "extra_pause": 1.5
-  },
-  {
-   "n": 16,
-   "speaker": "target",
-   "text": "Ich komme aus Ägypten. Ich komme aus Ägypten.",
-   "onscreen": "Ich komme aus Ägypten",
-   "card": "board",
-   "extra_pause": 2.0
-  },
-  {
-   "n": 17,
-   "speaker": "narration",
-   "text": "الجملة رقم 6: Wie geht's? معناها إزيك؟ اختصار Wie geht es dir. الرد الشائع: Danke, gut",
-   "onscreen": "Wie geht's? = إزيك؟",
-   "card": "board"
-  },
-  {
-   "n": 18,
-   "speaker": "target",
-   "text": "Wie geht's?",
-   "onscreen": "Wie geht's?",
-   "card": "board",
-   "extra_pause": 1.5
-  },
-  {
-   "n": 19,
-   "speaker": "target",
-   "text": "Wie geht's? Wie geht's?",
-   "onscreen": "Wie geht's?",
-   "card": "board",
-   "extra_pause": 2.0
-  },
-  {
-   "n": 20,
-   "speaker": "narration",
-   "text": "الجملة رقم 7: Auf Wiedersehen. معناها مع السلامة. الوداع الرسمي. بين الأصحاب بيقولوا Tschüss",
-   "onscreen": "Auf Wiedersehen = مع السلامة",
-   "card": "board"
-  },
-  {
-   "n": 21,
-   "speaker": "target",
-   "text": "Auf Wiedersehen.",
-   "onscreen": "Auf Wiedersehen",
-   "card": "board",
-   "extra_pause": 1.5
-  },
-  {
-   "n": 22,
-   "speaker": "target",
-   "text": "Auf Wiedersehen. Auf Wiedersehen.",
-   "onscreen": "Auf Wiedersehen",
-   "card": "board",
-   "extra_pause": 2.0
-  },
-  {
-   "n": 23,
-   "speaker": "narration",
-   "text": "الجملة رقم 8: Woher kommst du? معناها أنت منين؟ بترد عليها بـ Ich komme aus … وتحط البلد",
-   "onscreen": "Woher kommst du? = أنت منين؟",
-   "card": "board"
-  },
-  {
-   "n": 24,
    "speaker": "target",
    "text": "Woher kommst du?",
    "onscreen": "Woher kommst du?",
@@ -195,7 +126,7 @@
    "extra_pause": 1.5
   },
   {
-   "n": 25,
+   "n": 16,
    "speaker": "target",
    "text": "Woher kommst du? Woher kommst du?",
    "onscreen": "Woher kommst du?",
@@ -203,14 +134,60 @@
    "extra_pause": 2.0
   },
   {
-   "n": 26,
+   "n": 17,
    "speaker": "narration",
-   "text": "الجملة رقم 9: Danke, gut. معناها شكراً، كويس. الرد المعتاد على Wie geht's. لو مش كويس بتقول Nicht so gut",
-   "onscreen": "Danke, gut = شكراً، كويس",
+   "text": "الجملة رقم 6: Ich komme aus Ägypten. معناها أنا من مصر. aus بمعنى من، وÄgypten هي مصر",
+   "onscreen": "Ich komme aus Ägypten = أنا من مصر",
    "card": "board"
   },
   {
-   "n": 27,
+   "n": 18,
+   "speaker": "target",
+   "text": "Ich komme aus Ägypten.",
+   "onscreen": "Ich komme aus Ägypten",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 19,
+   "speaker": "target",
+   "text": "Ich komme aus Ägypten. Ich komme aus Ägypten.",
+   "onscreen": "Ich komme aus Ägypten",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 20,
+   "speaker": "narration",
+   "text": "الجملة رقم 7: Wie geht's? معناها كيف حالك؟ اختصار Wie geht es dir. والرد الشائع: Danke, gut",
+   "onscreen": "Wie geht's? = كيف حالك؟",
+   "card": "board"
+  },
+  {
+   "n": 21,
+   "speaker": "target",
+   "text": "Wie geht's?",
+   "onscreen": "Wie geht's?",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "Wie geht's? Wie geht's?",
+   "onscreen": "Wie geht's?",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "الجملة رقم 8: Danke, gut. معناها شكراً، بخير. الرد المعتاد على Wie geht's، وإن لم تكن بخير: Nicht so gut",
+   "onscreen": "Danke, gut = شكراً، بخير",
+   "card": "board"
+  },
+  {
+   "n": 24,
    "speaker": "target",
    "text": "Danke, gut.",
    "onscreen": "Danke, gut",
@@ -218,7 +195,7 @@
    "extra_pause": 1.5
   },
   {
-   "n": 28,
+   "n": 25,
    "speaker": "target",
    "text": "Danke, gut. Danke, gut.",
    "onscreen": "Danke, gut",
@@ -226,9 +203,32 @@
    "extra_pause": 2.0
   },
   {
+   "n": 26,
+   "speaker": "narration",
+   "text": "الجملة رقم 9: Auf Wiedersehen. معناها إلى اللقاء. الوداع الرسمي. وبين الأصدقاء يقولون Tschüss",
+   "onscreen": "Auf Wiedersehen = إلى اللقاء",
+   "card": "board"
+  },
+  {
+   "n": 27,
+   "speaker": "target",
+   "text": "Auf Wiedersehen.",
+   "onscreen": "Auf Wiedersehen",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 28,
+   "speaker": "target",
+   "text": "Auf Wiedersehen. Auf Wiedersehen.",
+   "onscreen": "Auf Wiedersehen",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
    "n": 29,
    "speaker": "narration",
-   "text": "الجملة رقم 10: Tschüss. معناها سلام. وداع خفيف بين الأصحاب، مش في الشغل الرسمي",
+   "text": "الجملة رقم 10: Tschüss. معناها سلام. وداع خفيف بين الأصدقاء، لا يُستعمل في العمل الرسمي",
    "onscreen": "Tschüss = سلام",
    "card": "board"
   },
@@ -251,21 +251,21 @@
   {
    "n": 32,
    "speaker": "narration",
-   "text": "قبل المحادثة، قاعدة مهمة: du للشخص القريب أو في سنك أو أصغر، وSie للرسمي والكبير والغريب. لو مش متأكد، استخدم Sie، لأن الغلط في الناحية دي بيتحس. عشان كده Wie heißt du بين الأصحاب، وWie heißen Sie في الشغل والبنك والمطار.",
-   "onscreen": "du ولا Sie؟",
+   "text": "قبل المحادثة، قاعدة مهمة: du لمن هو قريب منك أو في سنك أو أصغر، وSie للرسمي والكبير والغريب. وإن لم تكن متأكداً فاستعمل Sie، فالخطأ في هذا الباب يُحسّ. لذلك نقول Wie heißt du بين الأصدقاء، وWie heißen Sie في العمل والمصرف والمطار.",
+   "onscreen": "du أم Sie؟",
    "card": "board"
   },
   {
    "n": 33,
    "speaker": "narration",
-   "text": "ونفس الحكاية في الوداع: Auf Wiedersehen في أي مكان رسمي، وTschüss بين الأصحاب. ولو حد قالك Wie geht's، الرد الجاهز Danke, gut، يعني شكراً كويس، ولو تعبان بتقول Nicht so gut، يعني مش أوي.",
-   "onscreen": "الرد على إزيك",
+   "text": "والأمر نفسه في الوداع: Auf Wiedersehen في كل مكان رسمي، وTschüss بين الأصدقاء. وإن قال لك أحد Wie geht's فالرد الجاهز Danke, gut، وإن لم تكن بخير فقل Nicht so gut.",
+   "onscreen": "الرد على كيف حالك",
    "card": "board"
   },
   {
    "n": 34,
    "speaker": "narration",
-   "text": "تعالى نركبهم في محادثة صغيرة. أنا هسأل، وأنت تجاوب بصوت عالي. أنا: Guten Tag. أنت: Guten Tag. أنا: Wie heißt du? أنت: Ich heiße … أنا: Woher kommst du? أنت: Ich komme aus Ägypten. أنا: Auf Wiedersehen.",
+   "text": "لنركبها في محادثة صغيرة. سأسأل وأنت تجيب بصوت عالٍ. أنا: Guten Tag. أنت: Guten Tag. أنا: Wie heißt du? أنت: Ich heiße … أنا: Woher kommst du? أنت: Ich komme aus Ägypten. أنا: Auf Wiedersehen.",
    "onscreen": "محادثة كاملة",
    "card": "board"
   },
@@ -280,8 +280,8 @@
   {
    "n": 36,
    "speaker": "quiz",
-   "text": "سؤال رقم 1: إزاي تقول «نهارك سعيد» بالألماني؟",
-   "onscreen": "نهارك سعيد = ؟",
+   "text": "السؤال رقم 1: كيف تقول «طاب نهارك» بالألمانية؟",
+   "onscreen": "طاب نهارك = ؟",
    "card": "quiz",
    "options": [
     "Guten Tag",
@@ -292,14 +292,14 @@
   {
    "n": 37,
    "speaker": "narration",
-   "text": "الإجابة: Guten Tag. قولها كاملة بصوت عالي.",
+   "text": "الإجابة: Guten Tag. قل الجملة كاملة بصوت عالٍ.",
    "onscreen": "الإجابة: Guten Tag",
    "card": "board"
   },
   {
    "n": 38,
    "speaker": "quiz",
-   "text": "سؤال رقم 2: إزاي تقول «صباح الخير» بالألماني؟",
+   "text": "السؤال رقم 2: كيف تقول «صباح الخير» بالألمانية؟",
    "onscreen": "صباح الخير = ؟",
    "card": "quiz",
    "options": [
@@ -311,15 +311,15 @@
   {
    "n": 39,
    "speaker": "narration",
-   "text": "الإجابة: Guten Morgen. قولها كاملة بصوت عالي.",
+   "text": "الإجابة: Guten Morgen. قل الجملة كاملة بصوت عالٍ.",
    "onscreen": "الإجابة: Guten Morgen",
    "card": "board"
   },
   {
    "n": 40,
    "speaker": "quiz",
-   "text": "سؤال رقم 3: إزاي تقول «اسمك إيه» بالألماني؟",
-   "onscreen": "اسمك إيه؟ = ؟",
+   "text": "السؤال رقم 3: كيف تقول «ما اسمك» بالألمانية؟",
+   "onscreen": "ما اسمك؟ = ؟",
    "card": "quiz",
    "options": [
     "Wie heißt du?",
@@ -330,14 +330,14 @@
   {
    "n": 41,
    "speaker": "narration",
-   "text": "الإجابة: Wie heißt du? قولها كاملة بصوت عالي.",
+   "text": "الإجابة: Wie heißt du? قل الجملة كاملة بصوت عالٍ.",
    "onscreen": "الإجابة: Wie heißt du?",
    "card": "board"
   },
   {
    "n": 42,
    "speaker": "quiz",
-   "text": "سؤال رقم 4: إزاي تقول «اسمي …» بالألماني؟",
+   "text": "السؤال رقم 4: كيف تقول «اسمي …» بالألمانية؟",
    "onscreen": "اسمي … = ؟",
    "card": "quiz",
    "options": [
@@ -349,18 +349,18 @@
   {
    "n": 43,
    "speaker": "narration",
-   "text": "الإجابة: Ich heiße … قولها كاملة بصوت عالي.",
+   "text": "الإجابة: Ich heiße … قل الجملة كاملة بصوت عالٍ.",
    "onscreen": "الإجابة: Ich heiße …",
    "card": "board"
   },
   {
    "n": 44,
    "speaker": "quiz",
-   "text": "سؤال رقم 5: إزاي تقول «أنا من مصر» بالألماني؟",
-   "onscreen": "أنا من مصر = ؟",
+   "text": "السؤال رقم 5: كيف تقول «من أين أنت» بالألمانية؟",
+   "onscreen": "من أين أنت؟ = ؟",
    "card": "quiz",
    "options": [
-    "Ich komme aus Ägypten",
+    "Woher kommst du?",
     "Guten Tag",
     "Guten Morgen"
    ]
@@ -368,29 +368,29 @@
   {
    "n": 45,
    "speaker": "narration",
-   "text": "الإجابة: Ich komme aus Ägypten. قولها كاملة بصوت عالي.",
-   "onscreen": "الإجابة: Ich komme aus Ägypten",
+   "text": "الإجابة: Woher kommst du? قل الجملة كاملة بصوت عالٍ.",
+   "onscreen": "الإجابة: Woher kommst du?",
    "card": "board"
   },
   {
    "n": 46,
    "speaker": "narration",
-   "text": "خلينا نلخص. النهاردة خدنا سبع جمل للتحية والتعريف بالنفس. القاعدة اللي لازم تفتكرها: التحية الرسمية Guten Tag تنفع في أي وقت بالنهار، وبين الأصحاب Tschüss. ولو نسيت حاجة، ارجع للدقيقة اللي شرحناها فيها، مش للدرس كله.",
-   "onscreen": "التلخيص",
+   "text": "لنلخص. أخذنا اليوم عشرة جمل للتحية والتعريف بالنفس. القاعدة التي يجب أن تتذكرها: التحية الرسمية Guten Tag تصلح في أي وقت من النهار، وبين الأصدقاء Tschüss. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
+   "onscreen": "الخلاصة",
    "card": "board"
   },
   {
    "n": 47,
    "speaker": "narration",
-   "text": "واجبك: اكتب الجمل السبع في ورقة، واقرا كل واحدة عشر مرات بصوت عالي، وسجل نفسك بالموبايل واسمع التسجيل. التسجيل هو أسرع مدرس مجاني عندك.",
+   "text": "واجبك: اكتب الجمل العشر في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board"
   },
   {
    "n": 48,
    "speaker": "narration",
-   "text": "في الدرس الجاي هنكمل من غير ما نرجع لورا. لو الدرس ده فادك، كمّل، لأن كل صوت هتظبطه هيفتح لك عشرين كلمة جديدة تقراها لوحدك.",
-   "onscreen": "الدرس الجاي",
+   "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
+   "onscreen": "الدرس القادم",
    "card": "title",
    "sub": "إلى اللقاء"
   }

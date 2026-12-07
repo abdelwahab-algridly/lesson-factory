@@ -4,11 +4,16 @@
     "level": "A1.1",
     "name_ar": "الألمانية",
     "name_native": "Deutsch",
-    "narration_voice": "ar-EG-SalmaNeural",
-    "target_voice": "de-DE-KatjaNeural",
+    "narration_voice": "ar-SY-AmanyNeural",
+    "target_voice": "de-DE-TanjaNeural",
     "teacher": "teacher_f1",
     "video_prefix": "a11",
     "lesson_count": 220,
-    "footer": "مصنع الدروس · A1.1"
+    "footer": "مصنع الدروس · A1.1",
+    "explanation": {
+      "A1.1": "ar-fusha",
+      "A1.2+": "none"
+    },
+    "voice_policy": "female voices only: ar-SY-AmanyNeural for the Fusha Arabic narration, de-DE-TanjaNeural for the German"
   }
 }

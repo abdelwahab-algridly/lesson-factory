@@ -53,9 +53,14 @@ async def _run(items, concurrency):
 
 
 def _piper_model(voice):
-    if "de" in voice.lower():
-        return PIPER_DE
-    return PIPER_AR
+    """Offline fallback model for an Edge voice, or "" when none is allowed.
+
+    The owner's rule is female voices only, and both bundled piper models are
+    male (ar_JO-kareem, de_DE-thorsten), so no offline fallback is permitted. A
+    clip Edge cannot produce is retried on Edge and then fails the render loudly
+    rather than shipping a voice the owner ruled out.
+    """
+    return ""
 
 
 def piper_say(text, voice, out_mp3):

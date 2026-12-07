@@ -1,0 +1,506 @@
+{
+ "id": "a11-001",
+ "title": "نطق الحروف الألمانية: A · B · C · D · E",
+ "lang": "de",
+ "level": "A1.1",
+ "teacher": "teacher_f1",
+ "voice": {
+  "narration": "ar-EG-SalmaNeural",
+  "target": "de-DE-KatjaNeural"
+ },
+ "duration_target_sec": 600,
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "أهلاً بيك في أول درس في اللغة الألمانية. الدرس ده هو الأساس اللي كل حاجة بعده هتتبني عليه، ومش محتاج منك أي حاجة غير إنك تسمع وتكرر بصوت عالي. خد راحتك، واربط الدرس بوقت ثابت كل يوم.",
+   "onscreen": "الدرس 1: نطق الحروف الألمانية",
+   "card": "title",
+   "sub": "من A لـ E"
+  },
+  {
+   "n": 2,
+   "speaker": "narration",
+   "text": "قبل ما نبدأ، خليني أقولك إزاي الدرس ده شغال. هتسمع شرح بالعامية، وبعد كل حرف هتلاقي تدريب صغير بالصوت الألماني، بتسمع وتكرر. لو مكررتش بصوت عالي، الدرس مش هيفيدك، لأن النطق مهارة عضلية.",
+   "onscreen": "إزاي تاخد الدرس؟",
+   "card": "board"
+  },
+  {
+   "n": 3,
+   "speaker": "narration",
+   "text": "ناس كتير بتبدأ بحفظ كلمات، وبعدين بتتصدم إن الألمان مش فاهمينها. المشكلة مش في الكلمة، المشكلة إن الحرف اللي بيتنطق غلط بيغير الكلمة خالص. عشان كده إحنا هنبدأ من الحروف.",
+   "onscreen": "ليه النطق قبل الكلمات؟",
+   "card": "board"
+  },
+  {
+   "n": 4,
+   "speaker": "narration",
+   "text": "الألماني من أحسن اللغات في الحكاية دي، لأن الحرف تقريباً دايمًا له صوت واحد ثابت. يعني لو عرفت صوت كل حرف، هتقدر تقرا أي كلمة جديدة أول مرة، من غير ما تكون شفتها قبل كده.",
+   "onscreen": "في الألماني: الحرف = صوت ثابت",
+   "card": "board"
+  },
+  {
+   "n": 5,
+   "speaker": "narration",
+   "text": "الدرس النهاردة خمس حروف بس: A و B و C و D و E. خمس حروف، وهنطلع منهم كلمات كاملة، وهنعرف غلطة شائعة في كل حرف. يلا نبدأ.",
+   "onscreen": "النهاردة: A · B · C · D · E",
+   "card": "board"
+  },
+  {
+   "n": 6,
+   "speaker": "letter",
+   "text": "نبدأ بحرف A. اسمه في الألماني إيه، زي ما بنقول في العربي ألف. وصوته آه مفتوحة، زي أول كلمة آه. أول كلمة معانا: Apfel، يعني تفاحة.",
+   "onscreen": "Apfel = تفاحة",
+   "card": "letter",
+   "big": "A a",
+   "heading": "صوت الحرف: آه"
+  },
+  {
+   "n": 7,
+   "speaker": "target",
+   "text": "A. Apfel.",
+   "onscreen": "A — Apfel",
+   "card": "letter",
+   "big": "A a",
+   "heading": "قول معايا",
+   "extra_pause": 1.0
+  },
+  {
+   "n": 8,
+   "speaker": "target",
+   "text": "A, A, Apfel.",
+   "onscreen": "A — A — Apfel",
+   "card": "letter",
+   "big": "A a",
+   "heading": "تاني معايا",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 9,
+   "speaker": "narration",
+   "text": "بس خد بالك، الحرف A ليه شكلين: طويل وقصير. الطويل بيتقال مطول شوية: Name، يعني اسم. والقصير بيتقال سريع: Mann، يعني راجل. نفس الحرف، ومدة مختلفة، والكلمة بتتغير خالص.",
+   "onscreen": "A طويلة · A قصيرة",
+   "card": "board"
+  },
+  {
+   "n": 10,
+   "speaker": "target",
+   "text": "Name. Mann.",
+   "onscreen": "Name — Mann",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 11,
+   "speaker": "target",
+   "text": "Name … Mann … Name.",
+   "onscreen": "Name · Mann · Name",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 12,
+   "speaker": "narration",
+   "text": "عشان تنطق الـ A الطويلة صح، افتح بقك زي ما الدكتور بيقول آه، وسيب الصوت يطلع من الصدر، ومطوله. والقصيرة زي ما بتقول آه بسرعة لما حد بيفاجئك.",
+   "onscreen": "طريقة النطق",
+   "card": "board"
+  },
+  {
+   "n": 13,
+   "speaker": "narration",
+   "text": "أشهر غلطة: الناس بتمط الـ A في كل الكلمات. الألماني بيسمع الكلمة مطولة، ويفهمها كلمة تانية، أو ميفهمش حاجة. فالطول والقصر مش تفصيلة، ده فرق في المعنى.",
+   "onscreen": "غلطة شائعة في A",
+   "card": "board"
+  },
+  {
+   "n": 14,
+   "speaker": "target",
+   "text": "Name … Mann … Tag … Vater.",
+   "onscreen": "Name · Mann · Tag · Vater",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 15,
+   "speaker": "letter",
+   "text": "الحرف التاني B. اسمه بيه. وصوته ب زي العربي، بس أنعم شوية، والشفتين بيتقفلوا أقل. Buch، يعني كتاب.",
+   "onscreen": "Buch = كتاب",
+   "card": "letter",
+   "big": "B b",
+   "heading": "صوت الحرف: ب"
+  },
+  {
+   "n": 16,
+   "speaker": "target",
+   "text": "B. Buch.",
+   "onscreen": "B — Buch",
+   "card": "letter",
+   "big": "B b",
+   "heading": "قول معايا",
+   "extra_pause": 1.0
+  },
+  {
+   "n": 17,
+   "speaker": "target",
+   "text": "Buch … bitte … Ball.",
+   "onscreen": "Buch · bitte · Ball",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 18,
+   "speaker": "narration",
+   "text": "وهنا قاعدة مهمة جداً: لو الحرف B جه في آخر الكلمة، بيتحول لصوت P. الكلمة halb معناها نص، وبتتنطق halp. مش halb. halp.",
+   "onscreen": "B في آخر الكلمة = پ",
+   "card": "board"
+  },
+  {
+   "n": 19,
+   "speaker": "target",
+   "text": "halb. halp.",
+   "onscreen": "halb — halp",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 20,
+   "speaker": "narration",
+   "text": "وعشان تسمع الفرق، عندك كلمتين متشابهين: Bein، يعني رجل، بالب. وPein، يعني ألم، بالپ. الفرق حرف واحد، والنطق هو اللي بيحفظ المعنى.",
+   "onscreen": "Bein و Pein",
+   "card": "board"
+  },
+  {
+   "n": 21,
+   "speaker": "target",
+   "text": "Bein … Pein … Bein.",
+   "onscreen": "Bein · Pein · Bein",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 22,
+   "speaker": "letter",
+   "text": "الحرف التالت C. اسمه تسيه. ولاحظ حاجة: C لوحدها في الألماني نادرة جداً، أغلب الوقت بتكون داخلة في تركيبة. لو جه بعدها A أو O أو U، بتتنطق كاف. Computer، كومبيوتر.",
+   "onscreen": "Computer",
+   "card": "letter",
+   "big": "C c",
+   "heading": "غالباً في تركيبة"
+  },
+  {
+   "n": 23,
+   "speaker": "target",
+   "text": "Computer.",
+   "onscreen": "Computer",
+   "card": "letter",
+   "big": "C c",
+   "heading": "قول معايا",
+   "extra_pause": 1.0
+  },
+  {
+   "n": 24,
+   "speaker": "narration",
+   "text": "ولو جه بعد الـ C حرف E أو I، بتتنطق تس. زي Celsius، سيلسيوس. وcirca، يعني حوالي. فالـ C مش صوت واحد، صوتها بيتحدد بالحرف اللي بعدها.",
+   "onscreen": "C + E أو I = تس",
+   "card": "board"
+  },
+  {
+   "n": 25,
+   "speaker": "target",
+   "text": "Celsius … circa.",
+   "onscreen": "Celsius · circa",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 26,
+   "speaker": "narration",
+   "text": "وفيه تركيبة كمان: CK بتتنطق كاف عادية. زي Zucker، يعني سكر. متقلقش من التركيبات، إحنا هناخدها واحدة واحدة في درس مخصوص.",
+   "onscreen": "CK = كاف",
+   "card": "board"
+  },
+  {
+   "n": 27,
+   "speaker": "target",
+   "text": "Zucker.",
+   "onscreen": "Zucker",
+   "card": "board",
+   "extra_pause": 1.0
+  },
+  {
+   "n": 28,
+   "speaker": "letter",
+   "text": "الحرف الرابع D. اسمه ديه، وصوته د. Danke، يعني شكراً، ودي من أشهر كلمة هتستخدمها في ألمانيا.",
+   "onscreen": "Danke = شكراً",
+   "card": "letter",
+   "big": "D d",
+   "heading": "صوت الحرف: د"
+  },
+  {
+   "n": 29,
+   "speaker": "target",
+   "text": "D. Danke.",
+   "onscreen": "D — Danke",
+   "card": "letter",
+   "big": "D d",
+   "heading": "قول معايا",
+   "extra_pause": 1.0
+  },
+  {
+   "n": 30,
+   "speaker": "target",
+   "text": "Danke schön.",
+   "onscreen": "Danke schön",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 31,
+   "speaker": "narration",
+   "text": "ونفس حكاية الـ B بتحصل مع الـ D: لو جه في آخر الكلمة، بيتحول لصوت T. Kind، يعني طفل، بتتنطق Kint. وRad، يعني عجلة، بتتنطق Rat.",
+   "onscreen": "D في آخر الكلمة = ت",
+   "card": "board"
+  },
+  {
+   "n": 32,
+   "speaker": "target",
+   "text": "Kind. Kint. Rad. Rat.",
+   "onscreen": "Kind — Kint · Rad — Rat",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 33,
+   "speaker": "letter",
+   "text": "الحرف الخامس والأخير في الدرس: E. اسمه إيه، وصوته إيه مفتوحة، زي أول كلمة إيه. Elefant، يعني فيل.",
+   "onscreen": "Elefant = فيل",
+   "card": "letter",
+   "big": "E e",
+   "heading": "صوت الحرف: إيه"
+  },
+  {
+   "n": 34,
+   "speaker": "target",
+   "text": "E. Elefant.",
+   "onscreen": "E — Elefant",
+   "card": "letter",
+   "big": "E e",
+   "heading": "قول معايا",
+   "extra_pause": 1.0
+  },
+  {
+   "n": 35,
+   "speaker": "narration",
+   "text": "والـ E زي الـ A، ليه تلات حالات. طويلة: Beet، يعني حوض زرع. قصيرة: Bett، يعني سرير. وسريعة خفيفة في آخر الكلمة: bitte، يعني لو سمحت.",
+   "onscreen": "E طويلة · قصيرة · خفيفة",
+   "card": "board"
+  },
+  {
+   "n": 36,
+   "speaker": "target",
+   "text": "Beet. Bett. bitte.",
+   "onscreen": "Beet · Bett · bitte",
+   "card": "board",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "الحالة التالتة دي اسمها schwa، وهي أهم واحدة في الكلام اليومي، لأن نص كلمات الألماني بتنتهي بيها: bitte و danke و Katze. لو مطّلتها، الكلام هيبقى غريب. خليها خفيفة وسريعة.",
+   "onscreen": "الـ schwa: أهم صوت",
+   "card": "board"
+  },
+  {
+   "n": 38,
+   "speaker": "target",
+   "text": "bitte … danke … Katze.",
+   "onscreen": "bitte · danke · Katze",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 39,
+   "speaker": "wordlist",
+   "text": "دلوقتي هنقرا ست كلمات، كلها من الحروف الخمسة اللي خدناها. هقرا الكلمة، وأسيبك تكرر ورايا.",
+   "onscreen": "ست كلمات من الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Apfel",
+     "tr": "تفاحة"
+    },
+    {
+     "word": "Buch",
+     "tr": "كتاب"
+    },
+    {
+     "word": "Computer",
+     "tr": "كمبيوتر"
+    },
+    {
+     "word": "Danke",
+     "tr": "شكراً"
+    },
+    {
+     "word": "Elefant",
+     "tr": "فيل"
+    },
+    {
+     "word": "bitte",
+     "tr": "لو سمحت"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "speaker": "target",
+   "text": "Apfel. Buch. Computer.",
+   "onscreen": "Apfel · Buch · Computer",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Apfel",
+     "tr": "تفاحة"
+    },
+    {
+     "word": "Buch",
+     "tr": "كتاب"
+    },
+    {
+     "word": "Computer",
+     "tr": "كمبيوتر"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 41,
+   "speaker": "target",
+   "text": "Danke. Elefant. bitte.",
+   "onscreen": "Danke · Elefant · bitte",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Danke",
+     "tr": "شكراً"
+    },
+    {
+     "word": "Elefant",
+     "tr": "فيل"
+    },
+    {
+     "word": "bitte",
+     "tr": "لو سمحت"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 42,
+   "speaker": "narration",
+   "text": "تعالى نعمل تدريب سمع. هقول كلمتين قريبين من بعض، والفرق بينهم في طول الحرف بس. اسمعهما، وحاول تحس بالفرق قبل ما أقولك المعنى.",
+   "onscreen": "تدريب سمع: Staat · Stadt",
+   "card": "board"
+  },
+  {
+   "n": 43,
+   "speaker": "target",
+   "text": "Staat … Stadt.",
+   "onscreen": "Staat · Stadt",
+   "card": "board",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 44,
+   "speaker": "narration",
+   "text": "Staat بالـ A الطويلة معناها دولة. وStadt بالـ A القصيرة معناها مدينة. نفس الحروف تقريباً، والفرق في المدة. لو سمعت الفرق ده، ودنك بدأت تتعود على الألماني.",
+   "onscreen": "دولة · مدينة",
+   "card": "board"
+  },
+  {
+   "n": 45,
+   "speaker": "narration",
+   "text": "خلينا نجمع الأخطاء الشائعة في الدرس ده: مط الـ A في كل الكلمات، نطق الـ B في آخر الكلمة ب، ونطق الـ E الطويلة في آخر الكلمة. تلات أخطاء، لو عرفتهم، سبقت نص المبتدئين.",
+   "onscreen": "الأخطاء الشائعة",
+   "card": "board"
+  },
+  {
+   "n": 46,
+   "speaker": "quiz",
+   "text": "سؤال المراجعة الأول: كلمة Bett، بالـ E القصيرة، معناها إيه؟",
+   "onscreen": "Bett = ؟",
+   "card": "quiz",
+   "options": [
+    "سرير",
+    "حوض زرع",
+    "كتاب"
+   ]
+  },
+  {
+   "n": 47,
+   "speaker": "narration",
+   "text": "الإجابة الصح: سرير. ولو طولنا الـ E، بقت Beet، يعني حوض زرع. حرف واحد، وكلمة مختلفة تماماً.",
+   "onscreen": "الإجابة: سرير",
+   "card": "board"
+  },
+  {
+   "n": 48,
+   "speaker": "quiz",
+   "text": "سؤال تاني: كلمة halb بتتنطق إزاي؟",
+   "onscreen": "halb = ؟",
+   "card": "quiz",
+   "options": [
+    "halb بالب",
+    "halp بالپ",
+    "hab"
+   ]
+  },
+  {
+   "n": 49,
+   "speaker": "narration",
+   "text": "الإجابة الصح: halp بالپ، لأن الـ B في آخر الكلمة بتتحول لـ P. نفس القاعدة مع الـ D.",
+   "onscreen": "الإجابة: halp",
+   "card": "board"
+  },
+  {
+   "n": 50,
+   "speaker": "quiz",
+   "text": "آخر سؤال: كلمة Celsius، الـ C بتتنطق إيه؟",
+   "onscreen": "Celsius",
+   "card": "quiz",
+   "options": [
+    "كاف",
+    "تس",
+    "ش"
+   ]
+  },
+  {
+   "n": 51,
+   "speaker": "narration",
+   "text": "الإجابة الصح: تس، لأن بعد الـ C جه حرف E. ولو كان بعدها A، كانت هتبقى كاف.",
+   "onscreen": "الإجابة: تس",
+   "card": "board"
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "نلخص في تلات نقط. أولاً: الألماني بيتكتب زي ما بيتنطق تقريباً، والحرف له صوت ثابت. ثانياً: الحروف المتحركة A و E ليها مدة، طويلة أو قصيرة، والمدة بتغير المعنى. ثالثاً: B في آخر الكلمة بتبقى پ، وD في آخر الكلمة بتبقى ت.",
+   "onscreen": "التلخيص في 3 نقط",
+   "card": "board"
+  },
+  {
+   "n": 53,
+   "speaker": "narration",
+   "text": "واجبك قبل الدرس الجاي: اكتب الخمس كلمات دول في ورقة: Apfel و Buch و Danke و Elefant و bitte، وقراهم بصوت عالي عشر مرات كل يوم. ومتستعجلش، النطق عضلة، وبتتقوى بالتكرار مش بالحفظ.",
+   "onscreen": "واجبك",
+   "card": "board"
+  },
+  {
+   "n": 54,
+   "speaker": "narration",
+   "text": "في الدرس الجاي هنكمل الحروف من F لـ K، وهنكتشف حروف بتتنطق عكس اللي مكتوب، زي J و V. لو الدرس ده فادك، كمّل، لأن كل حرف هتتعلمه هيفتح لك كلمات جديدة. أشوفك في الدرس الجاي.",
+   "onscreen": "الدرس الجاي: F — K",
+   "card": "title",
+   "sub": "إلى اللقاء"
+  }
+ ]
+}

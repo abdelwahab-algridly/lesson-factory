@@ -1,0 +1,414 @@
+{
+ "id": "a11-003",
+ "title": "الأصوات المركبة: sch · ch · ei · ie · au · eu",
+ "lang": "de",
+ "level": "A1.1",
+ "teacher": "teacher_f1",
+ "voice": {
+  "narration": "ar-EG-SalmaNeural",
+  "target": "de-DE-KatjaNeural"
+ },
+ "duration_target_sec": 600,
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "أهلاً بيك في الدرس التالت، وهو أهم درس في المستوى كله. النهاردة مش حروف، النهاردة أصوات مركبة: حرفين أو تلاتة بيتجمعوا ويعملوا صوت واحد جديد. دي الحاجة اللي بتخلي نطقك يبان ألماني.",
+   "onscreen": "الدرس 3: الأصوات المركبة",
+   "card": "title",
+   "sub": "sch · ch · ei · ie · au · eu"
+  },
+  {
+   "n": 2,
+   "speaker": "narration",
+   "text": "ليه الدرس ده مهم للدرجة دي؟ لأن نص كلمات الألماني فيها صوت مركب واحد على الأقل. ولو نطقت الحروف منفصلة، الكلمة بتتكسر والألماني مش بيفهمها. خد مثال: Schule.",
+   "onscreen": "ليه مهم؟",
+   "card": "board"
+  },
+  {
+   "n": 3,
+   "speaker": "narration",
+   "text": "كلمة Schule يعني مدرسة. مكتوبة S-C-H-U-L-E. لو نطقتها حرف حرف هتبقى سكوله، والألماني مش هيعرفها. الصح: شوله. لأن S-C-H مع بعض = ش.",
+   "onscreen": "Schule = شوله",
+   "card": "board"
+  },
+  {
+   "n": 4,
+   "speaker": "letter",
+   "text": "نبدأ بـ SCH. تلات حروف، صوت واحد: ش. زي الشين العربي بالظبط. Schule، شوله، يعني مدرسة.",
+   "onscreen": "Schule = مدرسة",
+   "card": "letter",
+   "big": "SCH",
+   "heading": "صوت واحد: ش"
+  },
+  {
+   "n": 5,
+   "speaker": "target",
+   "text": "Schule.",
+   "onscreen": "Schule",
+   "card": "letter",
+   "big": "SCH",
+   "heading": "قول معايا",
+   "extra_pause": 1.0
+  },
+  {
+   "n": 6,
+   "speaker": "target",
+   "text": "Schule … schön … Fisch.",
+   "onscreen": "Schule · schön · Fisch",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 7,
+   "speaker": "narration",
+   "text": "خد بالك من حاجة مهمة: SCH = ش، لكن S لوحدها في أول الكلمة قبل حرف متحرك = ز. زي Sonne، زونه، يعني شمس. فالـ S مش ش، والـ SCH هي اللي ش.",
+   "onscreen": "S = ز · SCH = ش",
+   "card": "board"
+  },
+  {
+   "n": 8,
+   "speaker": "target",
+   "text": "Sonne … Schule.",
+   "onscreen": "Sonne · Schule",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 9,
+   "speaker": "letter",
+   "text": "بعدها CH. وده أصعب صوت شوية، لأن ليه شكلين. الشكل الأول: خ، زي البخار. Buch، بوخ، يعني كتاب. وNacht، ناخت، يعني ليل.",
+   "onscreen": "Buch = كتاب",
+   "card": "letter",
+   "big": "CH",
+   "heading": "خ من الزور"
+  },
+  {
+   "n": 10,
+   "speaker": "target",
+   "text": "Buch … Nacht.",
+   "onscreen": "Buch · Nacht",
+   "card": "letter",
+   "big": "CH",
+   "heading": "قول معايا",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 11,
+   "speaker": "narration",
+   "text": "والشكل التاني أرق: بيتقال قدام الحروف اللي بتطلع من قدام البق، زي I وE. زي ich، إش، يعني أنا. وmilch، ميلش، يعني لبن. الصوت هنا ش خفيفة من قدام.",
+   "onscreen": "CH بعد I و E = ش خفيفة",
+   "card": "board"
+  },
+  {
+   "n": 12,
+   "speaker": "target",
+   "text": "ich … milch.",
+   "onscreen": "ich · milch",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 13,
+   "speaker": "narration",
+   "text": "القاعدة بسيطة: لو الـ CH بعد A أو O أو U، قولها خ من الزور. لو بعد I أو E، قولها ش خفيفة. ومتقلقش لو مش مظبوطة من أول مرة، ده صوت بياخد وقت.",
+   "onscreen": "قاعدة الـ CH",
+   "card": "board"
+  },
+  {
+   "n": 14,
+   "speaker": "letter",
+   "text": "بعدها EI. حرفين، وصوت واحد: آي. زي كلمة ein، آين، يعني واحد أو أداة نكرة. وWein، ڤاين، يعني نبيت.",
+   "onscreen": "ein = واحد",
+   "card": "letter",
+   "big": "EI",
+   "heading": "صوت واحد: آي"
+  },
+  {
+   "n": 15,
+   "speaker": "target",
+   "text": "ein … Wein … mein.",
+   "onscreen": "ein · Wein · mein",
+   "card": "letter",
+   "big": "EI",
+   "heading": "قول معايا",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 16,
+   "speaker": "narration",
+   "text": "وهنا غلطة كبيرة بيعملها كل مبتدئ: IE مش آي. الـ IE صوتها إي طويلة. Liebe، ليبه، يعني حب. وvier، فير، يعني أربعة. عكس الإنجليزي بالظبط.",
+   "onscreen": "IE = إي طويلة",
+   "card": "board"
+  },
+  {
+   "n": 17,
+   "speaker": "target",
+   "text": "Liebe … vier … Bier.",
+   "onscreen": "Liebe · vier · Bier",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 18,
+   "speaker": "narration",
+   "text": "يعني EI = آي، وIE = إي. الاتنين نفس الحرفين بمكان مختلف، وصوت مختلف تماماً. ده أشهر لخبطة في الألماني، ولو ظبطتها، نطقك هيبقى أوضح من نص المتعلمين.",
+   "onscreen": "EI و IE: فرق كبير",
+   "card": "board"
+  },
+  {
+   "n": 19,
+   "speaker": "target",
+   "text": "Wein … Wien.",
+   "onscreen": "Wein · Wien",
+   "card": "board",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 20,
+   "speaker": "narration",
+   "text": "شوف المثال ده: Wein يعني نبيت، وWien هي عاصمة النمسا. نفس الحرفين، والفرق في الترتيب، والنتيجة بلد ومشروب.",
+   "onscreen": "نبيت · ڤيينا",
+   "card": "board"
+  },
+  {
+   "n": 21,
+   "speaker": "letter",
+   "text": "بعدها AU. صوت واحد: آو. زي Haus، هاوس، يعني بيت. وBaum، باوم، يعني شجرة.",
+   "onscreen": "Haus = بيت",
+   "card": "letter",
+   "big": "AU",
+   "heading": "صوت واحد: آو"
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "Haus … Baum … Frau.",
+   "onscreen": "Haus · Baum · Frau",
+   "card": "letter",
+   "big": "AU",
+   "heading": "قول معايا",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 23,
+   "speaker": "letter",
+   "text": "وآخر صوت معانا النهاردة: EU، وأخته ÄU. صوتهم أوي. زي neu، نوي، يعني جديد. وHäuser، هويزر، يعني بيوت.",
+   "onscreen": "neu = جديد",
+   "card": "letter",
+   "big": "EU",
+   "heading": "صوت واحد: أوي"
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "neu … neun … Häuser.",
+   "onscreen": "neu · neun · Häuser",
+   "card": "letter",
+   "big": "EU",
+   "heading": "قول معايا",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "وفيه تركيبتين بيغفلوا عنهم كتير: ST وSP في أول الكلمة بيتنطقوا شت وشب. Stadt، شتات، يعني مدينة. وSport، شبورت، يعني رياضة.",
+   "onscreen": "ST = شت · SP = شب",
+   "card": "board"
+  },
+  {
+   "n": 26,
+   "speaker": "target",
+   "text": "Stadt … Sport … Straße.",
+   "onscreen": "Stadt · Sport · Straße",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 27,
+   "speaker": "narration",
+   "text": "بس خد بالك: القاعدة دي في أول الكلمة بس. لو ST في وسط الكلمة أو آخرها، بترجع ست عادية. زي Fenster، فينستر، يعني شباك. وist، إست، يعني هو.",
+   "onscreen": "ST في الوسط = ست",
+   "card": "board"
+  },
+  {
+   "n": 28,
+   "speaker": "target",
+   "text": "Fenster … ist.",
+   "onscreen": "Fenster · ist",
+   "card": "board",
+   "extra_pause": 1.5
+  },
+  {
+   "n": 29,
+   "speaker": "wordlist",
+   "text": "تعالى نقرا كلمات النهاردة كلها. كل كلمة فيها صوت مركب من اللي خدناه.",
+   "onscreen": "كلمات الأصوات المركبة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Schule",
+     "tr": "مدرسة"
+    },
+    {
+     "word": "Buch",
+     "tr": "كتاب"
+    },
+    {
+     "word": "Wein",
+     "tr": "نبيت"
+    },
+    {
+     "word": "Liebe",
+     "tr": "حب"
+    },
+    {
+     "word": "Haus",
+     "tr": "بيت"
+    },
+    {
+     "word": "neu",
+     "tr": "جديد"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "speaker": "target",
+   "text": "Schule. Buch. Wein.",
+   "onscreen": "Schule · Buch · Wein",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Schule",
+     "tr": "مدرسة"
+    },
+    {
+     "word": "Buch",
+     "tr": "كتاب"
+    },
+    {
+     "word": "Wein",
+     "tr": "نبيت"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 31,
+   "speaker": "target",
+   "text": "Liebe. Haus. neu.",
+   "onscreen": "Liebe · Haus · neu",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Liebe",
+     "tr": "حب"
+    },
+    {
+     "word": "Haus",
+     "tr": "بيت"
+    },
+    {
+     "word": "neu",
+     "tr": "جديد"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 32,
+   "speaker": "narration",
+   "text": "دلوقتي جملة كاملة. Ich liebe meine Schule. يعني أنا بحب مدرستي. لاحظ كام صوت مركب في الجملة الصغيرة دي: خ في ich، إي في liebe، آي في meine، ش في Schule.",
+   "onscreen": "جملة كاملة",
+   "card": "board"
+  },
+  {
+   "n": 33,
+   "speaker": "target",
+   "text": "Ich liebe meine Schule.",
+   "onscreen": "Ich liebe meine Schule",
+   "card": "board",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 34,
+   "speaker": "quiz",
+   "text": "سؤال المراجعة الأول: كلمة Schule، الـ SCH بتتنطق إيه؟",
+   "onscreen": "Schule = ؟",
+   "card": "quiz",
+   "options": [
+    "سك",
+    "ش",
+    "ز"
+   ]
+  },
+  {
+   "n": 35,
+   "speaker": "narration",
+   "text": "الإجابة الصح: ش. Schule يعني مدرسة، وبتتنطق شوله.",
+   "onscreen": "الإجابة: ش",
+   "card": "board"
+  },
+  {
+   "n": 36,
+   "speaker": "quiz",
+   "text": "سؤال تاني: كلمة Wein فيها EI، وصوتها إيه؟",
+   "onscreen": "Wein = ؟",
+   "card": "quiz",
+   "options": [
+    "إي",
+    "آي",
+    "آو"
+   ]
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "الإجابة الصح: آي. Wein يعني نبيت. ولو كانت Wien، كانت ڤيينا، العاصمة.",
+   "onscreen": "الإجابة: آي",
+   "card": "board"
+  },
+  {
+   "n": 38,
+   "speaker": "quiz",
+   "text": "آخر سؤال: كلمة Stadt في أولها ST، بتتنطق إزاي؟",
+   "onscreen": "Stadt = ؟",
+   "card": "quiz",
+   "options": [
+    "ستات",
+    "شتات",
+    "شبورت"
+   ]
+  },
+  {
+   "n": 39,
+   "speaker": "narration",
+   "text": "الإجابة الصح: شتات، لأن ST في أول الكلمة بتتنطق شت.",
+   "onscreen": "الإجابة: شتات",
+   "card": "board"
+  },
+  {
+   "n": 40,
+   "speaker": "narration",
+   "text": "تلات نقط للتلخيص. أولاً: SCH ش، وCH خ أو ش خفيفة حسب الحرف اللي قبلها. ثانياً: EI آي وIE إي طويلة، وده أهم فرق في الدرس. ثالثاً: ST وSP في أول الكلمة شت وشب.",
+   "onscreen": "التلخيص",
+   "card": "board"
+  },
+  {
+   "n": 41,
+   "speaker": "narration",
+   "text": "واجبك: خد ورقة واكتب عشر كلمات فيها صوت مركب من اللي خدناه، واقراهم بصوت عالي. ولو غلطت في كلمة، متكملش، ارجع للكلمة لوحدها لحد ما تظبط.",
+   "onscreen": "واجبك",
+   "card": "board"
+  },
+  {
+   "n": 42,
+   "speaker": "narration",
+   "text": "كده خلصنا الحروف والأصوات الأساسية في الألماني. من الدرس الجاي هبدأ نستخدم الحروف دي في كلمات وجمل كاملة، وهنبدأ نتكلم ألماني من أول يوم. مبروك عليك، انت خلصت أهم جزء.",
+   "onscreen": "الدرس الجاي: أول جملة ألماني",
+   "card": "title",
+   "sub": "مبروك"
+  }
+ ]
+}

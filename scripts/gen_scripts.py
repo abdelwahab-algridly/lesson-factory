@@ -1,14 +1,12 @@
 """Templated script generator for the German A1.1 pronunciation curriculum.
 
-Writes lessons/de/A1.1/a11-0NN.json. Lessons 1-3 are the hand-written pilots and
-are left alone unless --force is passed.
+Writes lessons/de/A1.1/a11-0NN.json. The whole A1.1 level explains in Modern
+Standard Arabic (Fusha); from A1.2 upward the narration is target-language only,
+so this generator is A1.1-only by design.
 
-The curriculum is a fixed list: letters one by one, then umlauts, then compound
-sounds, then vowel length, then consonant clusters, then reading whole words, then
-the first sentences. Every lesson keeps the same shape: welcome, what we do today,
-one segment per item (sound, example, drill, common mistake), a word list, reading
-practice, three quiz questions with answers, a recap, homework and a bridge to the
-next lesson.
+Every lesson keeps the same shape: welcome, one segment per item (sound, example,
+repeat, common mistake, spelling drill), a word list, five quiz questions, recap,
+homework and a bridge to the next lesson.
 """
 import argparse
 import json
@@ -16,90 +14,97 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANG = {"lang": "de", "level": "A1.1", "teacher": "teacher_f1",
-        "voice": {"narration": "ar-EG-SalmaNeural", "target": "de-DE-KatjaNeural"},
+        "voice": {"narration": "ar-SY-AmanyNeural", "target": "de-DE-TanjaNeural"},
         "duration_target_sec": 600}
 
-# name = how the letter is said in German, sound = the Arabic hint, word/tr = first example
 LETTERS = {
     "A": dict(name="آه", sound="آه مفتوحة", word="Apfel", tr="تفاحة", more=["Name", "Mann"],
-              note="الـ A ليها مدة: طويلة زي Name، وقصيرة زي Mann، والمدة بتغير المعنى"),
+              note="للحرف A مدتان، طويلة كما في Name وقصيرة كما في Mann، والمدة تغيّر المعنى"),
     "B": dict(name="بيه", sound="ب", word="Buch", tr="كتاب", more=["bitte", "Ball"],
-              note="الـ B في آخر الكلمة بتتحول لـ پ، فـ halb بتتنطق halp"),
-    "C": dict(name="تسيه", sound="تس أو كاف", word="Computer", tr="كمبيوتر", more=["Celsius", "circa"],
-              note="الـ C لوحدها نادرة: قبل A وO وU بتنطق كاف، وقبل E وI بتنطق تس"),
+              note="الحرف B في آخر الكلمة يتحول إلى پ، فكلمة halb تُنطق halp"),
+    "C": dict(name="تسيه", sound="تس أو كاف", word="Computer", tr="حاسوب", more=["Celsius", "circa"],
+              note="الحرف C منفرداً نادر، فقبل A وO وU يُنطق كاف، وقبل E وI يُنطق تس"),
     "D": dict(name="ديه", sound="د", word="Danke", tr="شكراً", more=["du", "dir"],
-              note="الـ D في آخر الكلمة بتتحول لـ ت، فـ Kind بتتنطق Kint"),
+              note="الحرف D في آخر الكلمة يتحول إلى ت، فكلمة Kind تُنطق Kint"),
     "E": dict(name="إيه", sound="إ مفتوحة", word="Elefant", tr="فيل", more=["Bett", "Beet"],
-              note="الـ E تلات حالات: طويلة زي Beet، قصيرة زي Bett، وخفيفة في الآخر زي bitte"),
+              note="للحرف E ثلاث حالات: طويلة كما في Beet، وقصيرة كما في Bett، وخفيفة في الآخر كما في bitte"),
     "F": dict(name="إف", sound="ف", word="Fisch", tr="سمكة", more=["Frau", "frei"],
-              note="الـ V كمان بتتنطق ف، فـ Vater بتتنطق Fater مش ڤاتر"),
-    "G": dict(name="جيه", sound="ج", word="Garten", tr="جنينة", more=["gut", "gehen"],
-              note="الـ G في آخر الكلمة بتخف لصوت قريب من الخاء، فـ Tag بتتنطق Tach"),
+              note="الحرف V أيضاً يُنطق ف، فكلمة Vater تُنطق Fater لا ڤاتر"),
+    "G": dict(name="جيه", sound="ج", word="Garten", tr="حديقة", more=["gut", "gehen"],
+              note="الحرف G في آخر الكلمة يخف إلى صوت قريب من الخاء، فكلمة Tag تُنطق Tach"),
     "H": dict(name="ها", sound="ه", word="Haus", tr="بيت", more=["Hund", "haben"],
-              note="الـ H بعد حرف متحرك مبتتنطقش وبتطوّل الحرف، زي Zahl"),
+              note="الحرف H بعد حرف متحرك لا يُنطق، ويطيل الحركة، كما في Zahl"),
     "I": dict(name="إي", sound="إ", word="ist", tr="هو", more=["Kino", "Fisch"],
-              note="الـ I مش آي زي الإنجليزي، دي إ قصيرة أو طويلة"),
-    "J": dict(name="يوت", sound="ي", word="Ja", tr="أيوه", more=["Jahr", "jung"],
-              note="الـ J بتتنطق ي مش ج، فـ Jahr بتتنطق يار"),
+              note="الحرف I ليس آي كما في الإنجليزية، بل إ قصيرة أو طويلة"),
+    "J": dict(name="يوت", sound="ي", word="Ja", tr="نعم", more=["Jahr", "jung"],
+              note="الحرف J يُنطق ي لا ج، فكلمة Jahr تُنطق يار"),
     "K": dict(name="كا", sound="ك", word="Katze", tr="قطة", more=["Kind", "Kaffee"],
-              note="خلي الكاف من سقف الحلق، الألماني بيفرق بينها وبين الكاف العادية"),
-    "L": dict(name="إل", sound="ل", word="Lampe", tr="لمبة", more=["Liebe", "lila"],
-              note="الـ L الألمانية أغمق من العربي، طرف اللسان على سقف الحلق ورا السنان"),
-    "M": dict(name="إم", sound="م", word="Mann", tr="راجل", more=["Milch", "Mutter"],
-              note="الـ M زي العربي بالظبط، بس خلي الشفتين يقفلوا كامل"),
+              note="أخرج الكاف من سقف الحلق، فالألمانية تفرّق بينها وبين الكاف العادية"),
+    "L": dict(name="إل", sound="ل", word="Lampe", tr="مصباح", more=["Liebe", "lila"],
+              note="اللام الألمانية أغمق من العربية؛ طرف اللسان على سقف الحلق خلف الأسنان"),
+    "M": dict(name="إم", sound="م", word="Mann", tr="رجل", more=["Milch", "Mutter"],
+              note="الحرف M كالعربية تماماً، لكن أطبق الشفتين كاملاً"),
     "N": dict(name="إن", sound="ن", word="Name", tr="اسم", more=["neun", "nicht"],
-              note="الـ N خفيفة، ومتخليش الهوا يطلع من المناخير"),
+              note="الحرف N خفيف، ومخرجه من طرف اللسان مع خروج الهواء من الأنف"),
     "O": dict(name="أو", sound="أو", word="Obst", tr="فاكهة", more=["Sohn", "Sonne"],
-              note="الـ O طويلة زي Sohn وقصيرة زي Sonne، والبُق مستدير"),
+              note="الحرف O طويل كما في Sohn وقصير كما في Sonne، والفم مستدير"),
     "P": dict(name="بيه", sound="پ", word="Papier", tr="ورق", more=["Pilz", "Plan"],
-              note="الـ P مختلفة عن الـ B: الـ P فيها نفس هوا، والـ B لأ"),
+              note="الحرف P يختلف عن B، ففي P يخرج نفس هواء وفي B لا"),
     "Q": dict(name="كو", sound="كڤ", word="Quelle", tr="مصدر", more=["Quark", "Qualität"],
-              note="الـ Q بتيجي دايمًا مع U، وبتتنطق كڤ: Quelle = كڤيله"),
+              note="الحرف Q يأتي دائماً مع U، ويُنطق كڤ، مثل Quelle = كڤيله"),
     "R": dict(name="إر", sound="ر", word="Rot", tr="أحمر", more=["Rad", "Reise"],
-              note="الـ R الألمانية من الزور، قريبة من الغين الخفيفة في أول الكلمة"),
+              note="الراء الألمانية من الحلق، قريبة من الغين الخفيفة في أول الكلمة"),
     "S": dict(name="إس", sound="ز في الأول، س في الآخر", word="Sonne", tr="شمس", more=["Haus", "sagen"],
-              note="الـ S في أول الكلمة قبل متحرك بتتنطق ز، وفي آخر الكلمة س"),
+              note="الحرف S في أول الكلمة قبل متحرك يُنطق ز، وفي آخر الكلمة س"),
     "T": dict(name="تيه", sound="ت", word="Tag", tr="يوم", more=["Tisch", "Tante"],
-              note="الـ T زي العربي، ومتخلطها بالـ D"),
+              note="الحرف T كالعربية، ولا تخلطه بالحرف D"),
     "U": dict(name="أو", sound="أو مضمومة", word="Uhr", tr="ساعة", more=["Mutter", "gut"],
-              note="الـ U طويلة زي Uhr وقصيرة زي Mutter، والشفتين مستديرين"),
+              note="الحرف U طويل كما في Uhr وقصير كما في Mutter، والشفتان مستديرتان"),
     "V": dict(name="فاو", sound="ف", word="Vater", tr="أب", more=["vier", "Vogel"],
-              note="الـ V غالباً ف، وفي كلمات أجنبية بس بتتنطق ڤ"),
-    "W": dict(name="فيه", sound="ڤ", word="Wasser", tr="مياه", more=["Wein", "warm"],
-              note="الـ W بتتنطق ڤ، مش و. Wasser = ڤاسر"),
-    "X": dict(name="إكس", sound="كس", word="Taxi", tr="تاكسي", more=["Text", "Box"],
-              note="الـ X بتتنطق كس، وبتيجي في وسط الكلمة أو آخرها"),
-    "Y": dict(name="إبسيلون", sound="إبسيلون", word="Yoga", tr="يوجا", more=["Typ", "System"],
-              note="الـ Y في الكلمات الأجنبية بتتنطق ي، وفي كلمات يونانية بتتنق إ"),
+              note="الحرف V يُنطق ف غالباً، وفي كلمات أجنبية فقط يُنطق ڤ"),
+    "W": dict(name="فيه", sound="ڤ", word="Wasser", tr="ماء", more=["Wein", "warm"],
+              note="الحرف W يُنطق ڤ لا و. Wasser = ڤاسر"),
+    "X": dict(name="إكس", sound="كس", word="Taxi", tr="سيارة أجرة", more=["Text", "Box"],
+              note="الحرف X يُنطق كس، ويأتي في وسط الكلمة أو آخرها"),
+    "Y": dict(name="إبسيلون", sound="إبسيلون", word="Yoga", tr="يوغا", more=["Typ", "System"],
+              note="الحرف Y في الكلمات الأجنبية يُنطق ي، وفي كلمات يونانية يُنطق إ"),
     "Z": dict(name="تسيت", sound="تس", word="Zahl", tr="رقم", more=["Zeit", "Zug"],
-              note="الـ Z بتتنطق تس مش ز: Zahl = تسال"),
+              note="الحرف Z يُنطق تس لا ز، مثل Zahl = تسال"),
     "Ä": dict(name="آه أوملاوت", sound="إيه مفتوحة", word="Äpfel", tr="تفاح", more=["Bär", "spät"],
-              note="الـ Ä قريبة من الفتحة المايلة، زي إيه بس البق أوسع"),
-    "Ö": dict(name="أو أوملاوت", sound="أو بشفايف مستديرة", word="Öl", tr="زيت", more=["schön", "König"],
-              note="الـ Ö مش موجود في العربي: قول إيه وانت مدوّر شفتيك"),
-    "Ü": dict(name="أو أوملاوت", sound="إي بشفايف مستديرة", word="Übung", tr="تمرين", more=["für", "müde"],
-              note="الـ Ü قول إي وانت مدوّر شفتيك زي ما بتصفّر"),
+              note="الحرف Ä قريب من الفتحة المائلة؛ كإيه لكن الفم أوسع"),
+    "Ö": dict(name="أو أوملاوت", sound="أو بشفتين مستديرتين", word="Öl", tr="زيت", more=["schön", "König"],
+              note="الحرف Ö غير موجود في العربية، فانطق إيه مع تدوير الشفتين"),
+    "Ü": dict(name="أو أوملاوت", sound="إي بشفتين مستديرتين", word="Übung", tr="تمرين", more=["für", "müde"],
+              note="الحرف Ü يُنطق كإي مع تدوير الشفتين كما في الصفير"),
     "ß": dict(name="إس تسيت", sound="س", word="Straße", tr="شارع", more=["heißen", "groß"],
-              note="الـ ß بتتنطق س عادية، واللي قبلها بيتطول"),
+              note="الحرف ß يُنطق س عادية، ويُطال الحرف الذي قبله"),
 }
 
 SOUNDS = {
     "SCH": dict(name="إس تسيه ها", sound="ش", word="Schule", tr="مدرسة", more=["schön", "Fisch"],
-                note="تلات حروف وصوت واحد: ش"),
+                note="ثلاثة حروف وصوت واحد هو ش"),
     "CH": dict(name="تسيه ها", sound="خ أو ش خفيفة", word="Buch", tr="كتاب", more=["ich", "Nacht"],
-               note="بعد A وO وU بتتنطق خ، وبعد I وE بتتنطق ش خفيفة"),
+               note="بعد A وO وU يُنطق خ، وبعد I وE يُنطق ش خفيفة"),
     "EI": dict(name="إيه إي", sound="آي", word="ein", tr="واحد", more=["Wein", "mein"],
-               note="الـ EI آي، عكس الـ IE اللي إي طويلة"),
+               note="الحرفان EI يُنطقان آي، عكس IE الذي يُنطق إي طويلة"),
     "IE": dict(name="إي إي", sound="إي طويلة", word="Liebe", tr="حب", more=["vier", "Bier"],
-               note="الـ IE إي طويلة، ودي أشهر لخبطة للمبتدئ"),
+               note="الحرفان IE يُنطقان إي طويلة، وهذا أشهر خطأ للمبتدئ"),
     "AU": dict(name="آه أو", sound="آو", word="Haus", tr="بيت", more=["Baum", "Frau"],
-               note="الـ AU آو، صوت واحد مش حرفين"),
+               note="الحرفان AU يُنطقان آو، صوت واحد لا حرفان"),
     "EU": dict(name="إيه أو", sound="أوي", word="neu", tr="جديد", more=["neun", "Häuser"],
-               note="الـ EU والـ ÄU الاتنين أوي"),
+               note="EU وÄU كلاهما يُنطق أوي"),
     "ST": dict(name="إس تيه", sound="شت في أول الكلمة", word="Stadt", tr="مدينة", more=["Straße", "Sport"],
-               note="في أول الكلمة شت، وفي الوسط ست زي Fenster"),
+               note="في أول الكلمة يُنطق شت، وفي الوسط ست كما في Fenster"),
     "SP": dict(name="إس بيه", sound="شب في أول الكلمة", word="Sport", tr="رياضة", more=["Spiel", "spät"],
-               note="في أول الكلمة شب، وفي الوسط سب زي Wespe"),
+               note="في أول الكلمة يُنطق شب، وفي الوسط سب كما في Wespe"),
+    "CK": dict(name="تسيه كا", sound="ك", word="Zucker", tr="سكر", more=["packen", "Brücke"],
+               note="الحرفان CK يُنطقان ك، ويقصران الحركة قبلهما"),
+    "PF": dict(name="بيه إف", sound="پف", word="Pferd", tr="حصان", more=["Kopf", "Pflanze"],
+               note="PF صوت واحد، پ ثم ف من دون فاصل"),
+    "TSCH": dict(name="تيه إس تسيه ها", sound="تش", word="Tschüss", tr="سلام", more=["Deutsch", "Matsch"],
+                 note="TSCH يُنطق تش كما في العربية"),
+    "NG": dict(name="إن جيه", sound="نغ خفيفة", word="Junge", tr="ولد", more=["singen", "lange"],
+               note="NG صوت واحد يخرج من الأنف، ولا تنطق الجيم بعده"),
 }
 
 VOWELS = {
@@ -110,16 +115,44 @@ VOWELS = {
     "U": ("Uhr", "ساعة", "Mutter", "أم", "أو طويلة مقابل أو قصيرة"),
 }
 
-LESSONS = [
-    (4, "الحروف الألمانية: L · M · N · O · P · Q", ["L", "M", "N", "O", "P", "Q"]),
-    (5, "الحروف الألمانية: R · S · T · U · V · W", ["R", "S", "T", "U", "V", "W"]),
-    (6, "آخر الحروف + الأوملاوت: X · Y · Z · Ä · Ö · Ü · ß", ["X", "Y", "Z", "Ä", "Ö", "Ü", "ß"]),
-    (7, "الحرف القصير والحرف الطويل: a · e · i · o · u", ["A", "E", "I", "O", "U"]),
-    (8, "الأصوات المركبة التانية: ST · SP واللي زيها", ["ST", "SP", "SCH", "CH", "EI", "IE"]),
-    (9, "نقرا كلمات كاملة مقطع مقطع", []),
-    (10, "أول جمل ألماني: التحية والتعريف بالنفس", []),
+COUNT = {3: "ثلاثة", 4: "أربعة", 5: "خمسة", 6: "ستة", 7: "سبعة", 8: "ثمانية",
+         9: "تسعة", 10: "عشرة", 11: "أحد عشر", 12: "اثنا عشر"}
+
+WORDS9 = [
+    ("Schule", "مدرسة", "شو · له",
+     "الحرفان SCH في أول الكلمة يُنطقان ش، والمقطع LE في الآخر خفيف"),
+    ("Wasser", "ماء", "ڤا · سر",
+     "الحرف W يُنطق ڤ، والحرفان SS في الوسط يقصران الحركة قبلهما"),
+    ("Brötchen", "خبز صغير", "بروت · خن",
+     "الحرف Ö بشفتين مستديرتين، والحروف CHEN في الآخر تُنطق خن خفيفة"),
+    ("Krankenhaus", "مستشفى", "كران · كن · هاوس",
+     "كلمة مركبة من Kranken بمعنى مرضى وHaus بمعنى بيت، فمعناها بيت المرضى"),
+    ("Flughafen", "مطار", "فلوغ · ها · فن",
+     "الحرف H في الوسط يفصل المقطعين، فلا تصلهما"),
+    ("Straßenbahn", "ترام", "شترا · سن · بان",
+     "الحرف ß يُنطق س قوية، والكلمة مركبة من Straße أي شارع وBahn أي خط"),
+    ("Bahnhof", "محطة القطار", "بان · هوف",
+     "كلمة مركبة من Bahn قطار وHof ساحة، والحرف H في الوسط يفصل المقطعين"),
+    ("Apotheke", "صيدلية", "آ · بو · تيه · كه",
+     "الحرفان PH في الوسط يُنطقان ف، والحرف E في الآخر خفيف"),
+    ("Entschuldigung", "عذراً / من فضلك", "إنت · شول · دي · غونغ",
+     "أطول كلمة في الدرس. الحروف SCH في الوسط تُنطق ش، والحرف G في الآخر خفيف"),
+    ("Freund", "صديق", "فرويند",
+     "الحرفان EU يُنطقان أوي، والحرف D في الآخر يتحول إلى ت: فروينت"),
 ]
 
+SENT10 = [
+    ("Guten Tag", "طاب نهارك", "تحية رسمية تصلح في أي وقت من النهار، في العمل أو في المتجر"),
+    ("Guten Morgen", "صباح الخير", "تُقال من الصباح إلى نحو الساعة العاشرة"),
+    ("Wie heißt du?", "ما اسمك؟", "سؤال مباشر لمن في سنك أو أصغر. وللرسمي: Wie heißen Sie?"),
+    ("Ich heiße …", "اسمي …", "تضع اسمك مكان النقاط: Ich heiße Ahmed"),
+    ("Woher kommst du?", "من أين أنت؟", "تجيبه بـ Ich komme aus … ثم تذكر البلد"),
+    ("Ich komme aus Ägypten", "أنا من مصر", "aus بمعنى من، وÄgypten هي مصر"),
+    ("Wie geht's?", "كيف حالك؟", "اختصار Wie geht es dir. والرد الشائع: Danke, gut"),
+    ("Danke, gut", "شكراً، بخير", "الرد المعتاد على Wie geht's، وإن لم تكن بخير: Nicht so gut"),
+    ("Auf Wiedersehen", "إلى اللقاء", "الوداع الرسمي. وبين الأصدقاء يقولون Tschüss"),
+    ("Tschüss", "سلام", "وداع خفيف بين الأصدقاء، لا يُستعمل في العمل الرسمي"),
+]
 
 NAMES = {
     "A": "آه", "B": "بيه", "C": "تسيه", "D": "ديه", "E": "إيه", "F": "إف",
@@ -130,43 +163,17 @@ NAMES = {
     "Ü": "أو أوملاوت", "ß": "إس تسيت",
 }
 
-COUNT = {3: "تلات", 4: "أربع", 5: "خمس", 6: "ست", 7: "سبع", 8: "تمن",
-         9: "تسع", 10: "عشر", 11: "إحداشر", 12: "اتناشر"}
-
-WORDS9 = [
-    ("Schule", "مدرسة", "شو · له",
-     "الـ SCH في أول الكلمة بتتنطق ش، والـ LE في الآخر خفيفة زي له"),
-    ("Wasser", "مية", "ڤا · سر",
-     "الـ W بتتنطق ڤ، والـ SS في الوسط بتخلي الحرف اللي قبلها قصير"),
-    ("Brötchen", "عيش صغير", "بروت · خن",
-     "الـ Ö شفايفك مستديرة زي الأو، والـ CHEN في الآخر بتتنطق خن خفيفة"),
-    ("Krankenhaus", "مستشفى", "كران · كن · هاوس",
-     "كلمة مركبة: Kranken يعني مرضى، وHaus يعني بيت، فمعناها بيت المرضى"),
-    ("Flughafen", "مطار", "فلوغ · ها · فن",
-     "الـ H في النص بتفصل بين المقطعين، متوصلهمش"),
-    ("Straßenbahn", "ترام", "شترا · سن · بان",
-     "الـ ß بتتنطق س قوية، والكلمة مركبة: Straße شارع وBahn خط"),
-    ("Entschuldigung", "آسف / لو سمحت", "إنت · شول · دي · غونغ",
-     "أطول كلمة في الدرس. الـ SCH في النص ش، والـ G في الآخر خفيفة زي ng"),
-    ("Bahnhof", "محطة القطر", "بان · هوف",
-     "كلمة مركبة: Bahn قطر وHof ساحة. الـ H في النص بتتفصل، والـ F في الآخر خفيفة"),
-    ("Apotheke", "صيدلية", "آ · بو · تيه · كه",
-     "الـ PH في النص بتتنطق ف، والـ E في الآخر خفيفة زي كه"),
-    ("Freund", "صاحب", "فرويند",
-     "الـ EU بتتنطق أوي، والـ D في الآخر بتتحول لت: فروينت"),
-]
-
-SENT10 = [
-    ("Guten Tag", "نهارك سعيد", "تحية رسمية تنفع في أي وقت بالنهار، في الشغل أو في المحل"),
-    ("Guten Morgen", "صباح الخير", "بتتقال من الصبح لحد حوالي الساعة عشر"),
-    ("Wie heißt du?", "اسمك إيه؟", "سؤال مباشر لشخص في سنك أو أصغر. لو رسمي بتقول Wie heißen Sie?"),
-    ("Ich heiße …", "اسمي …", "بتحط اسمك مكان النقط: Ich heiße Ahmed"),
-    ("Ich komme aus Ägypten", "أنا من مصر", "aus معناها من. Ägypten هي مصر"),
-    ("Wie geht's?", "إزيك؟", "اختصار Wie geht es dir. الرد الشائع: Danke, gut"),
-    ("Auf Wiedersehen", "مع السلامة", "الوداع الرسمي. بين الأصحاب بيقولوا Tschüss"),
-    ("Woher kommst du?", "أنت منين؟", "بترد عليها بـ Ich komme aus … وتحط البلد"),
-    ("Danke, gut", "شكراً، كويس", "الرد المعتاد على Wie geht's. لو مش كويس بتقول Nicht so gut"),
-    ("Tschüss", "سلام", "وداع خفيف بين الأصحاب، مش في الشغل الرسمي"),
+LESSONS = [
+    (1, "نطق الحروف الألمانية: A · B · C · D · E", ["A", "B", "C", "D", "E"]),
+    (2, "الحروف الألمانية: F · G · H · I · J · K", ["F", "G", "H", "I", "J", "K"]),
+    (3, "الأصوات المركبة: SCH · CH · EI · IE · AU · EU", ["SCH", "CH", "EI", "IE", "AU", "EU"]),
+    (4, "الحروف الألمانية: L · M · N · O · P · Q", ["L", "M", "N", "O", "P", "Q"]),
+    (5, "الحروف الألمانية: R · S · T · U · V · W", ["R", "S", "T", "U", "V", "W"]),
+    (6, "آخر الحروف والأوملاوت: X · Y · Z · Ä · Ö · Ü · ß", ["X", "Y", "Z", "Ä", "Ö", "Ü", "ß"]),
+    (7, "الحركة القصيرة والطويلة: a · e · i · o · u", ["A", "E", "I", "O", "U"]),
+    (8, "أصوات مركبة أخرى: ST · SP · CK · PF · TSCH · NG", ["ST", "SP", "CK", "PF", "TSCH", "NG"]),
+    (9, "نقرأ كلمات كاملة مقطعاً مقطعاً", []),
+    (10, "أول جمل ألمانية: التحية والتعريف بالنفس", []),
 ]
 
 
@@ -184,48 +191,48 @@ def spell(word):
 def seg_letter(key, item, first, last):
     """Six blocks of real teaching for one letter or compound sound."""
     kind = "letter" if key in LETTERS else "sound"
+    noun = "الحرف" if kind == "letter" else "الصوت المركب"
     lead = [
-        "نبدأ بـ %s. اسمه في الألماني %s، وصوته %s. أول كلمة: %s، يعني %s." % (key, item["name"], item["sound"], item["word"], item["tr"]),
-        "الحرف اللي بعده %s. بيتقال %s، وصوته %s. مثال: %s، يعني %s." % (key, item["name"], item["sound"], item["word"], item["tr"]),
-        "تعالى على %s. اسمه %s، وصوته %s. وكلمة %s معناها %s." % (key, item["name"], item["sound"], item["word"], item["tr"]),
+        "نبدأ ب%s %s. يُسمى في الألمانية %s، وصوته %s. أول كلمة: %s، ومعناها %s." % (noun, key, item["name"], item["sound"], item["word"], item["tr"]),
+        "%s التالي %s. يُسمى %s، وصوته %s. ومثال عليه: %s، ومعناها %s." % (noun, key, item["name"], item["sound"], item["word"], item["tr"]),
+        "ننتقل إلى %s %s. يُسمى %s، وصوته %s. وكلمة %s معناها %s." % (noun, key, item["name"], item["sound"], item["word"], item["tr"]),
     ][0 if first else (1 if last else 2)]
     big = "%s %s" % (key, key.lower()) if len(key) == 1 else key
-    blocks = [
+    return [
         ("letter", lead, "%s — %s" % (key, item["sound"]), "letter",
          {"big": big, "heading": "صوت الحرف: " + item["sound"], "onscreen": "%s = %s" % (item["word"], item["tr"])}),
         ("target", de_sentence(item["word"]), item["word"], "letter",
-         {"big": big, "heading": "قول معايا", "onscreen": "%s — %s" % (item["word"], item["tr"]), "extra_pause": 1.5}),
+         {"big": big, "heading": "أعد بعدي", "onscreen": "%s — %s" % (item["word"], item["tr"]), "extra_pause": 1.5}),
         ("target", "%s … %s." % (item["word"], " · ".join(item["more"])),
          " · ".join([item["word"]] + item["more"]), "board", {"extra_pause": 2.0}),
-        ("narration", "خد بالك هنا: %s." % item["note"], "خد بالك", "board"),
+        ("narration", "انتبه هنا: %s." % item["note"], "انتبه", "board"),
         ("target", spell(item["word"]) + " … " + item["word"] + ".",
          "%s — %s" % (" · ".join(c.upper() for c in item["word"] if c.isalpha()), item["word"]),
          "board", {"extra_pause": 2.0}),
         ("narration",
-         "%s فيها %s حروف. أول حرف %s، وبعده %s. اسمع التهجية، وبعدين هجّيها لوحدك بصوت عالي." % (
+         "%s فيها %s أحرف. أول حرف %s، وبعده %s. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ." % (
              item["word"], COUNT.get(len(item["word"]), str(len(item["word"]))),
              NAMES.get(item["word"][0].upper(), item["word"][0]),
              " و".join(NAMES.get(c.upper(), c.upper()) for c in item["word"][1:] if c.isalpha())),
-         "تهجّي بنفسك", "board"),
+         "هجِّ بنفسك", "board"),
     ]
-    return blocks
 
 
-def tail_blocks(items_txt, rule, words6):
+def tail_blocks(items_txt, rule, words_txt):
     """Recap, homework and the bridge to the next lesson."""
     return [
         ("narration",
-         "خلينا نلخص. النهاردة خدنا %s. القاعدة اللي لازم تفتكرها: %s. "
-         "ولو نسيت حاجة، ارجع للدقيقة اللي شرحناها فيها، مش للدرس كله." % (items_txt, rule),
-         "التلخيص", "board"),
+         "لنلخص. أخذنا اليوم %s. القاعدة التي يجب أن تتذكرها: %s. "
+         "وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله." % (items_txt, rule),
+         "الخلاصة", "board"),
         ("narration",
-         "واجبك: اكتب %s في ورقة، واقرا كل واحدة عشر مرات بصوت عالي، "
-         "وسجل نفسك بالموبايل واسمع التسجيل. التسجيل هو أسرع مدرس مجاني عندك." % words6,
+         "واجبك: اكتب %s في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، "
+         "وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك." % words_txt,
          "واجبك", "board"),
         ("narration",
-         "في الدرس الجاي هنكمل من غير ما نرجع لورا. لو الدرس ده فادك، كمّل، "
-         "لأن كل صوت هتظبطه هيفتح لك عشرين كلمة جديدة تقراها لوحدك.",
-         "الدرس الجاي", "title", {"sub": "إلى اللقاء"}),
+         "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، "
+         "فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
+         "الدرس القادم", "title", {"sub": "إلى اللقاء"}),
     ]
 
 
@@ -238,10 +245,10 @@ def quiz_blocks(pairs):
         why = p[2] if len(p) > 2 else ""
         wrong = [t for t in trs if t != tr][:2]
         while len(wrong) < 2:
-            wrong.append("كلمة تانية")
-        out.append(("quiz", "سؤال رقم %d: كلمة %s معناها إيه؟" % (q + 1, word),
+            wrong.append("كلمة أخرى")
+        out.append(("quiz", "السؤال رقم %d: ما معنى كلمة %s؟" % (q + 1, word),
                     "%s = ؟" % word, "quiz", {"options": [tr] + wrong}))
-        out.append(("narration", ("الإجابة الصح: %s. %s" % (tr, why)).strip(),
+        out.append(("narration", ("الإجابة الصحيحة: %s. %s" % (tr, why)).strip(),
                     "الإجابة: " + tr, "board"))
     return out
 
@@ -253,33 +260,38 @@ def quiz_reverse(pairs):
     for q, (de, ar, _note) in enumerate(pairs[:5]):
         wrong = [d for d in des if d != de][:2]
         q_ar = ar.rstrip("؟? ").strip()
-        out.append(("quiz", "سؤال رقم %d: إزاي تقول «%s» بالألماني؟" % (q + 1, q_ar),
+        out.append(("quiz", "السؤال رقم %d: كيف تقول «%s» بالألمانية؟" % (q + 1, q_ar),
                     "%s = ؟" % ar, "quiz", {"options": [de] + wrong}))
-        out.append(("narration", "الإجابة: %s. قولها كاملة بصوت عالي." % de,
+        out.append(("narration", "الإجابة: %s. قل الجملة كاملة بصوت عالٍ." % de,
                     "الإجابة: " + de, "board"))
     return out
 
 
 def build_letters(num, title, items):
-    blocks = [("title",
-               "أهلاً بيك في الدرس رقم %d. النهاردة هنكمل طريق النطق الألماني، وهناخد %d حاجات جديدة، "
-               "وكل واحدة هنجربها بالصوت، ونكررها، وهنتهجّاها حرف حرف زي ما بتعمل في التليفون."
-               % (num, len(items)),
-               "الدرس %d: %s" % (num, title), "title", {"sub": "A1.1 · النطق"})]
+    n_txt = COUNT.get(len(items), str(len(items)))
+    if num == 1:
+        intro = ("أهلاً بك في أول درس في سلسلة النطق الألماني. هذا الدرس أساس كل ما بعده، "
+                 "ولا يحتاج منك إلا أن تسمع وتكرر بصوت عالٍ. سنأخذ %s عناصر، نستمع إلى كل واحد منها "
+                 "ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف." % n_txt)
+    else:
+        intro = ("أهلاً بك في الدرس رقم %d. نواصل اليوم طريق النطق الألماني، وسنأخذ %s عناصر جديدة، "
+                 "نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف." % (num, n_txt))
+    blocks = [("title", intro, "الدرس %d: %s" % (num, title), "title", {"sub": "A1.1 · النطق"})]
     pairs = []
     for i, key in enumerate(items):
         item = LETTERS.get(key) or SOUNDS.get(key)
         if not item:
             continue
         blocks.extend(seg_letter(key, item, i == 0, i == len(items) - 1))
-        pairs.append((item["word"], item["tr"], "وفيها صوت الـ %s اللي خدناه فوق." % key))
+        what = "الحرف" if key in LETTERS else "الصوت"
+        pairs.append((item["word"], item["tr"], "وفيها %s %s الذي أخذناه." % (what, key)))
 
     words = [{"word": (LETTERS.get(k) or SOUNDS.get(k))["word"],
               "tr": (LETTERS.get(k) or SOUNDS.get(k))["tr"]} for k in items
              if (LETTERS.get(k) or SOUNDS.get(k))]
     words = words[:6]
     blocks.append(("wordlist",
-                   "تعالى نلم الكلمات اللي خدناها في قايمة واحدة. هقرا كل كلمة، وأسيبك تكرر ورايا.",
+                   "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
                    "كلمات الدرس", "wordlist", {"rows": words}))
     half = max(1, len(words) // 2)
     for part in (words[:half], words[half:]):
@@ -297,8 +309,8 @@ def build_letters(num, title, items):
             blocks.append(("target", "%s … %s … %s." % (long_w, short_w, long_w),
                            "%s · %s · %s" % (long_w, short_w, long_w), "board", {"extra_pause": 3.0}))
             blocks.append(("narration",
-                           "اسمع الفرق: %s، %s طويلة، معناها %s. و%s، %s قصيرة، معناها %s. "
-                           "المدة لوحدها بتغير الكلمة، فخد بالك من طول الحرف." % (
+                           "استمع إلى الفرق: %s، %s طويلة، ومعناها %s. و%s، %s قصيرة، ومعناها %s. "
+                           "المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة." % (
                                long_w, label.split(" مقابل ")[0], long_tr, short_w,
                                label.split(" مقابل ")[-1], short_tr),
                            "فرق المدة", "board"))
@@ -310,55 +322,55 @@ def build_letters(num, title, items):
 
 def build_words(num, title, _items):
     blocks = [("title",
-               "أهلاً بيك في الدرس رقم %d. لحد دلوقتي خدنا الحروف والأصوات. النهاردة بنعمل حاجة مختلفة: "
-               "هناخد كلمات ألمانية حقيقية ونقراها مقطع مقطع، زي ما الطفل بيتعلم يقرا. "
-               "هتقسم الكلمة الطويلة لأجزاء صغيرة، وتقرا كل جزء، وبعدين تجمعهم." % num,
+               "أهلاً بك في الدرس رقم %d. أخذنا حتى الآن الحروف والأصوات. "
+               "اليوم نعمل شيئاً مختلفاً: نأخذ كلمات ألمانية حقيقية ونقرأها مقطعاً مقطعاً، "
+               "كما يتعلم الطفل القراءة. تقسم الكلمة الطويلة إلى أجزاء صغيرة، وتقرأ كل جزء، ثم تجمعها." % num,
                "الدرس %d: %s" % (num, title), "title", {"sub": "A1.1 · القراءة"})]
     for i, (word, tr, syl, note) in enumerate(WORDS9):
         blocks.append(("narration",
-                       "الكلمة رقم %d: %s، معناها %s. الكلمة دي مقاطعها %s. "
-                       "هقراها مقطع مقطع، وأنت تكرر بعدي." % (i + 1, word, tr, syl.replace(" · ", "، ")),
+                       "الكلمة رقم %d: %s، ومعناها %s. مقاطعها %s. "
+                       "سأقرأها مقطعاً مقطعاً، وكرر بعدي." % (i + 1, word, tr, syl.replace(" · ", "، ")),
                        "%s = %s" % (word, tr), "board"))
-        blocks.append(("target", "%s." % syl.replace(" · ", " … "),
+        blocks.append(("target", de_sentence(syl.replace(" · ", " … ")),
                        syl, "board", {"extra_pause": 2.0}))
-        blocks.append(("target", "%s." % word, word, "board", {"extra_pause": 1.5}))
-        blocks.append(("narration", "خد بالك: %s." % note, "خد بالك", "board"))
+        blocks.append(("target", de_sentence(word), word, "board", {"extra_pause": 1.5}))
+        blocks.append(("narration", "انتبه: %s." % note, "انتبه", "board"))
     words = [{"word": w, "tr": t} for w, t, _, _ in WORDS9[:6]]
     blocks.append(("wordlist",
-                   "قايمة كلمات الدرس. هقراها كلها مرة واحدة بسرعة طبيعية، وبعدين نرجع للصعب.",
+                   "قائمة كلمات الدرس. سأقرؤها كلها مرة واحدة بسرعة طبيعية، ثم نعود إلى الصعب.",
                    "كلمات الدرس", "wordlist", {"rows": words}))
     blocks.append(("target", " · ".join(w["word"] for w in words) + ".",
                    " · ".join(w["word"] for w in words), "wordlist", {"extra_pause": 3.0}))
     blocks.extend(quiz_blocks([(w, t, "مقاطعها %s." % sy.replace(" · ", " و"))
                                for w, t, sy, _ in WORDS9]))
-    blocks.extend(tail_blocks("تلات كلمات طويلة وقاعدة التقطيع", WORDS9[0][3], "كلمات الدرس"))
+    blocks.extend(tail_blocks("كلمات كاملة وقاعدة التقطيع", WORDS9[0][3], "كلمات الدرس"))
     return blocks, title
 
 
 def build_sentences(num, title, _items):
     blocks = [("title",
-               "أهلاً بيك في الدرس رقم %d. ده الدرس العاشر، وهنقفل بيه الحروف ونبدأ نتكلم. "
-               "النهاردة هتتعلم تسلم على حد بالألماني وتعرفه بنفسك، سبع جمل بس، "
-               "بس هتطلع بيها من الدرس وأنت قادر تبدأ محادثة حقيقية." % num,
+               "أهلاً بك في الدرس رقم %d. هذا هو الدرس العاشر، ونختم به الحروف ونبدأ الكلام. "
+               "ستتعلم اليوم أن تحيّي أحداً بالألمانية وتعرّفه بنفسك، %s جمل فقط، "
+               "لكنك تخرج بها من الدرس قادراً على بدء محادثة حقيقية." % (num, COUNT.get(len(SENT10), str(len(SENT10)))),
                "الدرس %d: %s" % (num, title), "title", {"sub": "A1.1 · أول كلام"})]
     for i, (de, ar, note) in enumerate(SENT10):
         blocks.append(("narration",
-                       "الجملة رقم %d: %s. معناها %s %s" % (i + 1, de, ar.rstrip("؟. ") + ("؟" if ar.rstrip().endswith("؟") else "."), note),
+                       "الجملة رقم %d: %s. معناها %s %s" % (
+                           i + 1, de, ar.rstrip("؟. ") + ("؟" if ar.rstrip().endswith("؟") else "."), note),
                        "%s = %s" % (de, ar), "board"))
         blocks.append(("target", de_sentence(de), de, "board", {"extra_pause": 1.5}))
         blocks.append(("target", de_sentence(de) + " " + de_sentence(de), de, "board", {"extra_pause": 2.0}))
     blocks.append(("narration",
-                   "قبل المحادثة، قاعدة مهمة: du للشخص القريب أو في سنك أو أصغر، وSie للرسمي والكبير والغريب. "
-                   "لو مش متأكد، استخدم Sie، لأن الغلط في الناحية دي بيتحس. "
-                   "عشان كده Wie heißt du بين الأصحاب، وWie heißen Sie في الشغل والبنك والمطار.",
-                   "du ولا Sie؟", "board"))
+                   "قبل المحادثة، قاعدة مهمة: du لمن هو قريب منك أو في سنك أو أصغر، وSie للرسمي والكبير والغريب. "
+                   "وإن لم تكن متأكداً فاستعمل Sie، فالخطأ في هذا الباب يُحسّ. "
+                   "لذلك نقول Wie heißt du بين الأصدقاء، وWie heißen Sie في العمل والمصرف والمطار.",
+                   "du أم Sie؟", "board"))
     blocks.append(("narration",
-                   "ونفس الحكاية في الوداع: Auf Wiedersehen في أي مكان رسمي، وTschüss بين الأصحاب. "
-                   "ولو حد قالك Wie geht's، الرد الجاهز Danke, gut، يعني شكراً كويس، "
-                   "ولو تعبان بتقول Nicht so gut، يعني مش أوي.",
-                   "الرد على إزيك", "board"))
+                   "والأمر نفسه في الوداع: Auf Wiedersehen في كل مكان رسمي، وTschüss بين الأصدقاء. "
+                   "وإن قال لك أحد Wie geht's فالرد الجاهز Danke, gut، وإن لم تكن بخير فقل Nicht so gut.",
+                   "الرد على كيف حالك", "board"))
     blocks.append(("narration",
-                   "تعالى نركبهم في محادثة صغيرة. أنا هسأل، وأنت تجاوب بصوت عالي. "
+                   "لنركبها في محادثة صغيرة. سأسأل وأنت تجيب بصوت عالٍ. "
                    "أنا: Guten Tag. أنت: Guten Tag. أنا: Wie heißt du? أنت: Ich heiße … "
                    "أنا: Woher kommst du? أنت: Ich komme aus Ägypten. أنا: Auf Wiedersehen.",
                    "محادثة كاملة", "board"))
@@ -367,9 +379,9 @@ def build_sentences(num, title, _items):
                    "Guten Tag · Wie heißt du? · Ich heiße … · Ich komme aus … · Auf Wiedersehen",
                    "board", {"extra_pause": 3.0}))
     blocks.extend(quiz_reverse([(de, ar, note) for de, ar, note in SENT10]))
-    blocks.extend(tail_blocks("سبع جمل للتحية والتعريف بالنفس",
-                              "التحية الرسمية Guten Tag تنفع في أي وقت بالنهار، وبين الأصحاب Tschüss",
-                              "الجمل السبع"))
+    blocks.extend(tail_blocks("%s جمل للتحية والتعريف بالنفس" % COUNT.get(len(SENT10), str(len(SENT10))),
+                              "التحية الرسمية Guten Tag تصلح في أي وقت من النهار، وبين الأصدقاء Tschüss",
+                              "الجمل العشر"))
     return blocks, title
 
 
@@ -399,7 +411,7 @@ def to_lesson(num, title, blocks):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true")
-    ap.add_argument("--from", dest="start", type=int, default=4)
+    ap.add_argument("--from", dest="start", type=int, default=1)
     ap.add_argument("--to", dest="end", type=int, default=10)
     args = ap.parse_args()
     outdir = os.path.join(ROOT, "lessons", "de", "A1.1")

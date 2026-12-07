@@ -1,27 +1,27 @@
 {
  "id": "a11-008",
- "title": "الأصوات المركبة التانية: ST · SP واللي زيها",
+ "title": "أصوات مركبة أخرى: ST · SP · CK · PF · TSCH · NG",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
  "voice": {
-  "narration": "ar-EG-SalmaNeural",
-  "target": "de-DE-KatjaNeural"
+  "narration": "ar-SY-AmanyNeural",
+  "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
  "blocks": [
   {
    "n": 1,
    "speaker": "title",
-   "text": "أهلاً بيك في الدرس رقم 8. النهاردة هنكمل طريق النطق الألماني، وهناخد 6 حاجات جديدة، وكل واحدة هنجربها بالصوت، ونكررها، وهنتهجّاها حرف حرف زي ما بتعمل في التليفون.",
-   "onscreen": "الدرس 8: الأصوات المركبة التانية: ST · SP واللي زيها",
+   "text": "أهلاً بك في الدرس رقم 8. نواصل اليوم طريق النطق الألماني، وسنأخذ ستة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
+   "onscreen": "الدرس 8: أصوات مركبة أخرى: ST · SP · CK · PF · TSCH · NG",
    "card": "title",
    "sub": "A1.1 · النطق"
   },
   {
    "n": 2,
    "speaker": "letter",
-   "text": "نبدأ بـ ST. اسمه في الألماني إس تيه، وصوته شت في أول الكلمة. أول كلمة: Stadt، يعني مدينة.",
+   "text": "نبدأ بالصوت المركب ST. يُسمى في الألمانية إس تيه، وصوته شت في أول الكلمة. أول كلمة: Stadt، ومعناها مدينة.",
    "onscreen": "Stadt = مدينة",
    "card": "letter",
    "big": "ST",
@@ -34,7 +34,7 @@
    "onscreen": "Stadt — مدينة",
    "card": "letter",
    "big": "ST",
-   "heading": "قول معايا",
+   "heading": "أعد بعدي",
    "extra_pause": 1.5
   },
   {
@@ -48,8 +48,8 @@
   {
    "n": 5,
    "speaker": "narration",
-   "text": "خد بالك هنا: في أول الكلمة شت، وفي الوسط ست زي Fenster.",
-   "onscreen": "خد بالك",
+   "text": "انتبه هنا: في أول الكلمة يُنطق شت، وفي الوسط ست كما في Fenster.",
+   "onscreen": "انتبه",
    "card": "board"
   },
   {
@@ -63,14 +63,14 @@
   {
    "n": 7,
    "speaker": "narration",
-   "text": "Stadt فيها خمس حروف. أول حرف إس، وبعده تيه وآه وديه وتيه. اسمع التهجية، وبعدين هجّيها لوحدك بصوت عالي.",
-   "onscreen": "تهجّي بنفسك",
+   "text": "Stadt فيها خمسة أحرف. أول حرف إس، وبعده تيه وآه وديه وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "هجِّ بنفسك",
    "card": "board"
   },
   {
    "n": 8,
    "speaker": "letter",
-   "text": "تعالى على SP. اسمه إس بيه، وصوته شب في أول الكلمة. وكلمة Sport معناها رياضة.",
+   "text": "ننتقل إلى الصوت المركب SP. يُسمى إس بيه، وصوته شب في أول الكلمة. وكلمة Sport معناها رياضة.",
    "onscreen": "Sport = رياضة",
    "card": "letter",
    "big": "SP",
@@ -83,7 +83,7 @@
    "onscreen": "Sport — رياضة",
    "card": "letter",
    "big": "SP",
-   "heading": "قول معايا",
+   "heading": "أعد بعدي",
    "extra_pause": 1.5
   },
   {
@@ -97,8 +97,8 @@
   {
    "n": 11,
    "speaker": "narration",
-   "text": "خد بالك هنا: في أول الكلمة شب، وفي الوسط سب زي Wespe.",
-   "onscreen": "خد بالك",
+   "text": "انتبه هنا: في أول الكلمة يُنطق شب، وفي الوسط سب كما في Wespe.",
+   "onscreen": "انتبه",
    "card": "board"
   },
   {
@@ -112,210 +112,210 @@
   {
    "n": 13,
    "speaker": "narration",
-   "text": "Sport فيها خمس حروف. أول حرف إس، وبعده بيه وأو وإر وتيه. اسمع التهجية، وبعدين هجّيها لوحدك بصوت عالي.",
-   "onscreen": "تهجّي بنفسك",
+   "text": "Sport فيها خمسة أحرف. أول حرف إس، وبعده بيه وأو وإر وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "هجِّ بنفسك",
    "card": "board"
   },
   {
    "n": 14,
    "speaker": "letter",
-   "text": "تعالى على SCH. اسمه إس تسيه ها، وصوته ش. وكلمة Schule معناها مدرسة.",
-   "onscreen": "Schule = مدرسة",
+   "text": "ننتقل إلى الصوت المركب CK. يُسمى تسيه كا، وصوته ك. وكلمة Zucker معناها سكر.",
+   "onscreen": "Zucker = سكر",
    "card": "letter",
-   "big": "SCH",
-   "heading": "صوت الحرف: ش"
+   "big": "CK",
+   "heading": "صوت الحرف: ك"
   },
   {
    "n": 15,
    "speaker": "target",
-   "text": "Schule.",
-   "onscreen": "Schule — مدرسة",
+   "text": "Zucker.",
+   "onscreen": "Zucker — سكر",
    "card": "letter",
-   "big": "SCH",
-   "heading": "قول معايا",
+   "big": "CK",
+   "heading": "أعد بعدي",
    "extra_pause": 1.5
   },
   {
    "n": 16,
    "speaker": "target",
-   "text": "Schule … schön · Fisch.",
-   "onscreen": "Schule · schön · Fisch",
+   "text": "Zucker … packen · Brücke.",
+   "onscreen": "Zucker · packen · Brücke",
    "card": "board",
    "extra_pause": 2.0
   },
   {
    "n": 17,
    "speaker": "narration",
-   "text": "خد بالك هنا: تلات حروف وصوت واحد: ش.",
-   "onscreen": "خد بالك",
+   "text": "انتبه هنا: الحرفان CK يُنطقان ك، ويقصران الحركة قبلهما.",
+   "onscreen": "انتبه",
    "card": "board"
   },
   {
    "n": 18,
    "speaker": "target",
-   "text": "إس · تسيه · ها · أو · إل · إيه … Schule.",
-   "onscreen": "S · C · H · U · L · E — Schule",
+   "text": "تسيت · أو · تسيه · كا · إيه · إر … Zucker.",
+   "onscreen": "Z · U · C · K · E · R — Zucker",
    "card": "board",
    "extra_pause": 2.0
   },
   {
    "n": 19,
    "speaker": "narration",
-   "text": "Schule فيها ست حروف. أول حرف إس، وبعده تسيه وها وأو وإل وإيه. اسمع التهجية، وبعدين هجّيها لوحدك بصوت عالي.",
-   "onscreen": "تهجّي بنفسك",
+   "text": "Zucker فيها ستة أحرف. أول حرف تسيت، وبعده أو وتسيه وكا وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "هجِّ بنفسك",
    "card": "board"
   },
   {
    "n": 20,
    "speaker": "letter",
-   "text": "تعالى على CH. اسمه تسيه ها، وصوته خ أو ش خفيفة. وكلمة Buch معناها كتاب.",
-   "onscreen": "Buch = كتاب",
+   "text": "ننتقل إلى الصوت المركب PF. يُسمى بيه إف، وصوته پف. وكلمة Pferd معناها حصان.",
+   "onscreen": "Pferd = حصان",
    "card": "letter",
-   "big": "CH",
-   "heading": "صوت الحرف: خ أو ش خفيفة"
+   "big": "PF",
+   "heading": "صوت الحرف: پف"
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "Buch.",
-   "onscreen": "Buch — كتاب",
+   "text": "Pferd.",
+   "onscreen": "Pferd — حصان",
    "card": "letter",
-   "big": "CH",
-   "heading": "قول معايا",
+   "big": "PF",
+   "heading": "أعد بعدي",
    "extra_pause": 1.5
   },
   {
    "n": 22,
    "speaker": "target",
-   "text": "Buch … ich · Nacht.",
-   "onscreen": "Buch · ich · Nacht",
+   "text": "Pferd … Kopf · Pflanze.",
+   "onscreen": "Pferd · Kopf · Pflanze",
    "card": "board",
    "extra_pause": 2.0
   },
   {
    "n": 23,
    "speaker": "narration",
-   "text": "خد بالك هنا: بعد A وO وU بتتنطق خ، وبعد I وE بتتنطق ش خفيفة.",
-   "onscreen": "خد بالك",
+   "text": "انتبه هنا: PF صوت واحد، پ ثم ف من دون فاصل.",
+   "onscreen": "انتبه",
    "card": "board"
   },
   {
    "n": 24,
    "speaker": "target",
-   "text": "بيه · أو · تسيه · ها … Buch.",
-   "onscreen": "B · U · C · H — Buch",
+   "text": "بيه · إف · إيه · إر · ديه … Pferd.",
+   "onscreen": "P · F · E · R · D — Pferd",
    "card": "board",
    "extra_pause": 2.0
   },
   {
    "n": 25,
    "speaker": "narration",
-   "text": "Buch فيها أربع حروف. أول حرف بيه، وبعده أو وتسيه وها. اسمع التهجية، وبعدين هجّيها لوحدك بصوت عالي.",
-   "onscreen": "تهجّي بنفسك",
+   "text": "Pferd فيها خمسة أحرف. أول حرف بيه، وبعده إف وإيه وإر وديه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "هجِّ بنفسك",
    "card": "board"
   },
   {
    "n": 26,
    "speaker": "letter",
-   "text": "تعالى على EI. اسمه إيه إي، وصوته آي. وكلمة ein معناها واحد.",
-   "onscreen": "ein = واحد",
+   "text": "ننتقل إلى الصوت المركب TSCH. يُسمى تيه إس تسيه ها، وصوته تش. وكلمة Tschüss معناها سلام.",
+   "onscreen": "Tschüss = سلام",
    "card": "letter",
-   "big": "EI",
-   "heading": "صوت الحرف: آي"
+   "big": "TSCH",
+   "heading": "صوت الحرف: تش"
   },
   {
    "n": 27,
    "speaker": "target",
-   "text": "ein.",
-   "onscreen": "ein — واحد",
+   "text": "Tschüss.",
+   "onscreen": "Tschüss — سلام",
    "card": "letter",
-   "big": "EI",
-   "heading": "قول معايا",
+   "big": "TSCH",
+   "heading": "أعد بعدي",
    "extra_pause": 1.5
   },
   {
    "n": 28,
    "speaker": "target",
-   "text": "ein … Wein · mein.",
-   "onscreen": "ein · Wein · mein",
+   "text": "Tschüss … Deutsch · Matsch.",
+   "onscreen": "Tschüss · Deutsch · Matsch",
    "card": "board",
    "extra_pause": 2.0
   },
   {
    "n": 29,
    "speaker": "narration",
-   "text": "خد بالك هنا: الـ EI آي، عكس الـ IE اللي إي طويلة.",
-   "onscreen": "خد بالك",
+   "text": "انتبه هنا: TSCH يُنطق تش كما في العربية.",
+   "onscreen": "انتبه",
    "card": "board"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "إيه · إي · إن … ein.",
-   "onscreen": "E · I · N — ein",
+   "text": "تيه · إس · تسيه · ها · أو أوملاوت · إس · إس … Tschüss.",
+   "onscreen": "T · S · C · H · Ü · S · S — Tschüss",
    "card": "board",
    "extra_pause": 2.0
   },
   {
    "n": 31,
    "speaker": "narration",
-   "text": "ein فيها تلات حروف. أول حرف إيه، وبعده إي وإن. اسمع التهجية، وبعدين هجّيها لوحدك بصوت عالي.",
-   "onscreen": "تهجّي بنفسك",
+   "text": "Tschüss فيها سبعة أحرف. أول حرف تيه، وبعده إس وتسيه وها وأو أوملاوت وإس وإس. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "هجِّ بنفسك",
    "card": "board"
   },
   {
    "n": 32,
    "speaker": "letter",
-   "text": "الحرف اللي بعده IE. بيتقال إي إي، وصوته إي طويلة. مثال: Liebe، يعني حب.",
-   "onscreen": "Liebe = حب",
+   "text": "الصوت المركب التالي NG. يُسمى إن جيه، وصوته نغ خفيفة. ومثال عليه: Junge، ومعناها ولد.",
+   "onscreen": "Junge = ولد",
    "card": "letter",
-   "big": "IE",
-   "heading": "صوت الحرف: إي طويلة"
+   "big": "NG",
+   "heading": "صوت الحرف: نغ خفيفة"
   },
   {
    "n": 33,
    "speaker": "target",
-   "text": "Liebe.",
-   "onscreen": "Liebe — حب",
+   "text": "Junge.",
+   "onscreen": "Junge — ولد",
    "card": "letter",
-   "big": "IE",
-   "heading": "قول معايا",
+   "big": "NG",
+   "heading": "أعد بعدي",
    "extra_pause": 1.5
   },
   {
    "n": 34,
    "speaker": "target",
-   "text": "Liebe … vier · Bier.",
-   "onscreen": "Liebe · vier · Bier",
+   "text": "Junge … singen · lange.",
+   "onscreen": "Junge · singen · lange",
    "card": "board",
    "extra_pause": 2.0
   },
   {
    "n": 35,
    "speaker": "narration",
-   "text": "خد بالك هنا: الـ IE إي طويلة، ودي أشهر لخبطة للمبتدئ.",
-   "onscreen": "خد بالك",
+   "text": "انتبه هنا: NG صوت واحد يخرج من الأنف، ولا تنطق الجيم بعده.",
+   "onscreen": "انتبه",
    "card": "board"
   },
   {
    "n": 36,
    "speaker": "target",
-   "text": "إل · إي · إيه · بيه · إيه … Liebe.",
-   "onscreen": "L · I · E · B · E — Liebe",
+   "text": "يوت · أو · إن · جيه · إيه … Junge.",
+   "onscreen": "J · U · N · G · E — Junge",
    "card": "board",
    "extra_pause": 2.0
   },
   {
    "n": 37,
    "speaker": "narration",
-   "text": "Liebe فيها خمس حروف. أول حرف إل، وبعده إي وإيه وبيه وإيه. اسمع التهجية، وبعدين هجّيها لوحدك بصوت عالي.",
-   "onscreen": "تهجّي بنفسك",
+   "text": "Junge فيها خمسة أحرف. أول حرف يوت، وبعده أو وإن وجيه وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "هجِّ بنفسك",
    "card": "board"
   },
   {
    "n": 38,
    "speaker": "wordlist",
-   "text": "تعالى نلم الكلمات اللي خدناها في قايمة واحدة. هقرا كل كلمة، وأسيبك تكرر ورايا.",
+   "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
    "onscreen": "كلمات الدرس",
    "card": "wordlist",
    "rows": [
@@ -328,28 +328,28 @@
      "tr": "رياضة"
     },
     {
-     "word": "Schule",
-     "tr": "مدرسة"
+     "word": "Zucker",
+     "tr": "سكر"
     },
     {
-     "word": "Buch",
-     "tr": "كتاب"
+     "word": "Pferd",
+     "tr": "حصان"
     },
     {
-     "word": "ein",
-     "tr": "واحد"
+     "word": "Tschüss",
+     "tr": "سلام"
     },
     {
-     "word": "Liebe",
-     "tr": "حب"
+     "word": "Junge",
+     "tr": "ولد"
     }
    ]
   },
   {
    "n": 39,
    "speaker": "target",
-   "text": "Stadt · Sport · Schule.",
-   "onscreen": "Stadt · Sport · Schule",
+   "text": "Stadt · Sport · Zucker.",
+   "onscreen": "Stadt · Sport · Zucker",
    "card": "wordlist",
    "rows": [
     {
@@ -361,8 +361,8 @@
      "tr": "رياضة"
     },
     {
-     "word": "Schule",
-     "tr": "مدرسة"
+     "word": "Zucker",
+     "tr": "سكر"
     }
    ],
    "extra_pause": 2.5
@@ -370,21 +370,21 @@
   {
    "n": 40,
    "speaker": "target",
-   "text": "Buch · ein · Liebe.",
-   "onscreen": "Buch · ein · Liebe",
+   "text": "Pferd · Tschüss · Junge.",
+   "onscreen": "Pferd · Tschüss · Junge",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Buch",
-     "tr": "كتاب"
+     "word": "Pferd",
+     "tr": "حصان"
     },
     {
-     "word": "ein",
-     "tr": "واحد"
+     "word": "Tschüss",
+     "tr": "سلام"
     },
     {
-     "word": "Liebe",
-     "tr": "حب"
+     "word": "Junge",
+     "tr": "ولد"
     }
    ],
    "extra_pause": 2.5
@@ -408,57 +408,57 @@
   {
    "n": 43,
    "speaker": "target",
-   "text": "Schule: إس · تسيه · ها · أو · إل · إيه. Schule.",
-   "onscreen": "Schule — إس · تسيه · ها · أو · إل · إيه",
+   "text": "Zucker: تسيت · أو · تسيه · كا · إيه · إر. Zucker.",
+   "onscreen": "Zucker — تسيت · أو · تسيه · كا · إيه · إر",
    "card": "board",
    "extra_pause": 2.5
   },
   {
    "n": 44,
    "speaker": "quiz",
-   "text": "سؤال رقم 1: كلمة Stadt معناها إيه؟",
+   "text": "السؤال رقم 1: ما معنى كلمة Stadt؟",
    "onscreen": "Stadt = ؟",
    "card": "quiz",
    "options": [
     "مدينة",
     "رياضة",
-    "مدرسة"
+    "سكر"
    ]
   },
   {
    "n": 45,
    "speaker": "narration",
-   "text": "الإجابة الصح: مدينة. وفيها صوت الـ ST اللي خدناه فوق.",
+   "text": "الإجابة الصحيحة: مدينة. وفيها الصوت ST الذي أخذناه.",
    "onscreen": "الإجابة: مدينة",
    "card": "board"
   },
   {
    "n": 46,
    "speaker": "quiz",
-   "text": "سؤال رقم 2: كلمة Sport معناها إيه؟",
+   "text": "السؤال رقم 2: ما معنى كلمة Sport؟",
    "onscreen": "Sport = ؟",
    "card": "quiz",
    "options": [
     "رياضة",
     "مدينة",
-    "مدرسة"
+    "سكر"
    ]
   },
   {
    "n": 47,
    "speaker": "narration",
-   "text": "الإجابة الصح: رياضة. وفيها صوت الـ SP اللي خدناه فوق.",
+   "text": "الإجابة الصحيحة: رياضة. وفيها الصوت SP الذي أخذناه.",
    "onscreen": "الإجابة: رياضة",
    "card": "board"
   },
   {
    "n": 48,
    "speaker": "quiz",
-   "text": "سؤال رقم 3: كلمة Schule معناها إيه؟",
-   "onscreen": "Schule = ؟",
+   "text": "السؤال رقم 3: ما معنى كلمة Zucker؟",
+   "onscreen": "Zucker = ؟",
    "card": "quiz",
    "options": [
-    "مدرسة",
+    "سكر",
     "مدينة",
     "رياضة"
    ]
@@ -466,18 +466,18 @@
   {
    "n": 49,
    "speaker": "narration",
-   "text": "الإجابة الصح: مدرسة. وفيها صوت الـ SCH اللي خدناه فوق.",
-   "onscreen": "الإجابة: مدرسة",
+   "text": "الإجابة الصحيحة: سكر. وفيها الصوت CK الذي أخذناه.",
+   "onscreen": "الإجابة: سكر",
    "card": "board"
   },
   {
    "n": 50,
    "speaker": "quiz",
-   "text": "سؤال رقم 4: كلمة Buch معناها إيه؟",
-   "onscreen": "Buch = ؟",
+   "text": "السؤال رقم 4: ما معنى كلمة Pferd؟",
+   "onscreen": "Pferd = ؟",
    "card": "quiz",
    "options": [
-    "كتاب",
+    "حصان",
     "مدينة",
     "رياضة"
    ]
@@ -485,18 +485,18 @@
   {
    "n": 51,
    "speaker": "narration",
-   "text": "الإجابة الصح: كتاب. وفيها صوت الـ CH اللي خدناه فوق.",
-   "onscreen": "الإجابة: كتاب",
+   "text": "الإجابة الصحيحة: حصان. وفيها الصوت PF الذي أخذناه.",
+   "onscreen": "الإجابة: حصان",
    "card": "board"
   },
   {
    "n": 52,
    "speaker": "quiz",
-   "text": "سؤال رقم 5: كلمة ein معناها إيه؟",
-   "onscreen": "ein = ؟",
+   "text": "السؤال رقم 5: ما معنى كلمة Tschüss؟",
+   "onscreen": "Tschüss = ؟",
    "card": "quiz",
    "options": [
-    "واحد",
+    "سلام",
     "مدينة",
     "رياضة"
    ]
@@ -504,29 +504,29 @@
   {
    "n": 53,
    "speaker": "narration",
-   "text": "الإجابة الصح: واحد. وفيها صوت الـ EI اللي خدناه فوق.",
-   "onscreen": "الإجابة: واحد",
+   "text": "الإجابة الصحيحة: سلام. وفيها الصوت TSCH الذي أخذناه.",
+   "onscreen": "الإجابة: سلام",
    "card": "board"
   },
   {
    "n": 54,
    "speaker": "narration",
-   "text": "خلينا نلخص. النهاردة خدنا ST وSP وSCH وCH وEI وIE. القاعدة اللي لازم تفتكرها: في أول الكلمة شت، وفي الوسط ست زي Fenster. ولو نسيت حاجة، ارجع للدقيقة اللي شرحناها فيها، مش للدرس كله.",
-   "onscreen": "التلخيص",
+   "text": "لنلخص. أخذنا اليوم ST وSP وCK وPF وTSCH وNG. القاعدة التي يجب أن تتذكرها: في أول الكلمة يُنطق شت، وفي الوسط ست كما في Fenster. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
+   "onscreen": "الخلاصة",
    "card": "board"
   },
   {
    "n": 55,
    "speaker": "narration",
-   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرا كل واحدة عشر مرات بصوت عالي، وسجل نفسك بالموبايل واسمع التسجيل. التسجيل هو أسرع مدرس مجاني عندك.",
+   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board"
   },
   {
    "n": 56,
    "speaker": "narration",
-   "text": "في الدرس الجاي هنكمل من غير ما نرجع لورا. لو الدرس ده فادك، كمّل، لأن كل صوت هتظبطه هيفتح لك عشرين كلمة جديدة تقراها لوحدك.",
-   "onscreen": "الدرس الجاي",
+   "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
+   "onscreen": "الدرس القادم",
    "card": "title",
    "sub": "إلى اللقاء"
   }
