@@ -14,7 +14,7 @@
    "n": 1,
    "speaker": "title",
    "text": "نأخذ اليوم حرفاً واحداً بكل حالاته: أصواته، وما يجعله طويلاً أو قصيراً، وجاره، ومواضعه في الكلمة، ومثال لكل حالة.",
-   "onscreen": "الحرف آه A",
+   "onscreen": "الحرف آه",
    "card": "title",
    "sub": "الدرس 1 · A1.1",
    "bar": ""
@@ -37,7 +37,7 @@
    "card": "letter",
    "big": "A a",
    "heading": "Ah · [a] · Vokal",
-   "bar": "Ah",
+   "bar": "آه",
    "rate": "-12%"
   },
   {
@@ -58,8 +58,7 @@
    "card": "letter",
    "big": "A a",
    "heading": "Ah · [a] · Vokal",
-   "ar_line": "صوت متحرك",
-   "bar": "Vokal",
+   "bar": "صوت متحرك",
    "rate": "-12%"
   },
   {
@@ -81,7 +80,7 @@
    "big": "A a",
    "heading": "Ah · [aː] · Vokal",
    "ar_line": "طويل",
-   "bar": ""
+   "bar": "صوت متحرك"
   },
   {
    "n": 8,
@@ -92,7 +91,7 @@
    "big": "A a",
    "heading": "Ah · [a] · Vokal",
    "ar_line": "قصير",
-   "bar": ""
+   "bar": "صوت متحرك"
   },
   {
    "n": 9,
@@ -116,11 +115,11 @@
   {
    "n": 11,
    "speaker": "narration",
-   "text": "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة، وسنسمع كلمة تخالفها..",
+   "text": "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة..",
    "onscreen": "",
    "card": "board",
    "heading": "حرفان ساكنان بعد الحركة",
-   "ar_line": "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة، وسنسمع كلمة تخالفها.",
+   "ar_line": "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة.",
    "src": "grammis § 2 Konsonanten · Duden Konsonantenverdopplung",
    "bar": ""
   },
@@ -130,7 +129,6 @@
    "text": "der Mann. der Mann.",
    "onscreen": "der Mann · die Männer",
    "card": "board",
-   "ar_line": "الرجل",
    "bar": "الرجل",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -165,7 +163,6 @@
    "text": "das Wasser. das Wasser.",
    "onscreen": "das Wasser · die Wasser",
    "card": "board",
-   "ar_line": "الماء",
    "bar": "الماء",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -200,7 +197,6 @@
    "text": "die Blume. die Blume.",
    "onscreen": "die Blume · die Blumen",
    "card": "board",
-   "ar_line": "الزهرة",
    "bar": "الزهرة",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -244,7 +240,6 @@
    "text": "das Haar. das Haar.",
    "onscreen": "das Haar · die Haare",
    "card": "board",
-   "ar_line": "الشعر",
    "bar": "الشعر",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -279,7 +274,6 @@
    "text": "die Zahl. die Zahl.",
    "onscreen": "die Zahl · die Zahlen",
    "card": "board",
-   "ar_line": "الرقم",
    "bar": "الرقم",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -314,7 +308,6 @@
    "text": "die Liebe. die Liebe.",
    "onscreen": "die Liebe",
    "card": "board",
-   "ar_line": "الحب",
    "bar": "الحب",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -335,11 +328,11 @@
   {
    "n": 30,
    "speaker": "narration",
-   "text": "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة، وسنسمع كلمة تخالفها..",
+   "text": "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة..",
    "onscreen": "",
    "card": "board",
    "heading": "مقطع مفتوح",
-   "ar_line": "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة، وسنسمع كلمة تخالفها.",
+   "ar_line": "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة.",
    "src": "grammis § 1.3 lange Vokale",
    "bar": ""
   },
@@ -349,7 +342,6 @@
    "text": "der Name. der Name.",
    "onscreen": "der Name · die Namen",
    "card": "board",
-   "ar_line": "الاسم",
    "bar": "الاسم",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -384,7 +376,6 @@
    "text": "die Oma. die Oma.",
    "onscreen": "die Oma · die Omas",
    "card": "board",
-   "ar_line": "الجدة",
    "bar": "الجدة",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -419,7 +410,6 @@
    "text": "die Straße. die Straße.",
    "onscreen": "die Straße · die Straßen",
    "card": "board",
-   "ar_line": "الشارع",
    "bar": "الشارع",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -463,7 +453,6 @@
    "text": "der Bart. der Bart.",
    "onscreen": "der Bart · die Bärte",
    "card": "board",
-   "ar_line": "اللحية",
    "bar": "اللحية",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -498,7 +487,6 @@
    "text": "der Vater. der Vater.",
    "onscreen": "der Vater · die Väter",
    "card": "board",
-   "ar_line": "الأب",
    "bar": "الأب",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -533,7 +521,6 @@
    "text": "sagen. sagen.",
    "onscreen": "sagen",
    "card": "board",
-   "ar_line": "يقول",
    "bar": "يقول",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -568,7 +555,6 @@
    "text": "das Haus. das Haus.",
    "onscreen": "das Haus · die Häuser",
    "card": "board",
-   "ar_line": "البيت",
    "bar": "البيت",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -590,7 +576,6 @@
    "text": "der Mai. der Mai.",
    "onscreen": "der Mai · die Mais",
    "card": "board",
-   "ar_line": "شهر مايو",
    "bar": "شهر مايو",
    "rate": "-12%",
    "extra_pause": 0.8
@@ -612,7 +597,6 @@
    "text": "die Häuser. die Häuser.",
    "onscreen": "die Häuser · die Häuser",
    "card": "board",
-   "ar_line": "البيوت",
    "bar": "البيوت",
    "rate": "-12%",
    "extra_pause": 0.8

@@ -45,18 +45,18 @@ def letter_lesson(key, num):
     # 0. title
     add("title",
         "نأخذ اليوم حرفاً واحداً بكل حالاته: أصواته، وما يجعله طويلاً أو قصيراً، وجاره، ومواضعه في الكلمة، ومثال لكل حالة." ,
-        "الحرف %s %s" % (NAMES.get(key, key), key), "title",
+        "الحرف %s" % NAMES.get(key, key), "title",
         {"sub": "الدرس %d · A1.1" % num, "bar": ""}, use_head=False)
 
     # 1. the letter, its name, its type
     add("narration", "هذا الحرف. اسمه بالألماني:")
     add("target", "%s. %s." % (latin, latin), "", "letter",
-        {"bar": latin, "rate": "-12%"})
+        {"bar": NAMES.get(key, latin), "rate": "-12%"})
     add("narration", "هذا الحرف %s، ويعطي %s." % (
         "صوت متحرك" if is_v else "صوت ساكن",
         "أكثر من صوت، وسنأخذ كل حالة" if len(c["sounds"]) > 1 else "صوتاً واحداً"))
     add("target", "%s. %s." % (term, term), "", "letter",
-        {"ar_line": "صوت متحرك" if is_v else "صوت ساكن", "bar": term, "rate": "-12%"})
+        {"bar": "صوت متحرك" if is_v else "صوت ساكن", "rate": "-12%"})
 
     # 2. how many sounds, one by one
     add("narration", "كم صوتاً يعطيه؟ يعطي %s. نأخذها واحدة واحدة." % (
@@ -65,7 +65,8 @@ def letter_lesson(key, num):
         # the IPA goes in the Latin heading, the Arabic line stays Arabic only:
         # a mixed line gets reordered and reads as nonsense
         add("narration", "%s: %s." % (label, note), "", "letter",
-            {"heading": "%s · %s · %s" % (latin, ipa, term), "ar_line": label, "bar": ""})
+            {"heading": "%s · %s · %s" % (latin, ipa, term), "ar_line": label,
+             "bar": "صوت متحرك" if is_v else "صوت ساكن"})
 
     # 3. the rules, each with the reference it comes from. A rule card carries
     # the rule and its source only: the example words come in one block at the end.
@@ -78,8 +79,7 @@ def letter_lesson(key, num):
             pl = de_plural(r["word"])
             disp = "%s · %s" % (full, pl) if pl else full
             add("target", "%s. %s." % (full, full), disp, "board",
-                {"ar_line": r["tr"], "bar": r["tr"], "rate": "-12%", "extra_pause": 0.8},
-                use_head=False)
+                {"bar": r["tr"], "rate": "-12%", "extra_pause": 0.8}, use_head=False)
             if r.get("counter"):
                 cf = de_shown(r["counter"])
                 cpl = de_plural(r["counter"])
