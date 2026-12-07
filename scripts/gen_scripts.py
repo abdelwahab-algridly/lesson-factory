@@ -17,7 +17,7 @@ LANG = {"lang": "de", "level": "A1.1", "teacher": "teacher_f1",
         "voice": {"narration": "ar-SY-AmanyNeural", "target": "de-DE-TanjaNeural"},
         "duration_target_sec": 600}
 
-PHONEMES = {'A': '/a/', 'B': '/b/', 'C': '/ts/ · /k/', 'D': '/d/', 'E': '/e/', 'F': '/f/', 'G': '/g/', 'H': '/h/', 'I': '/ɪ/', 'J': '/j/', 'K': '/k/', 'L': '/l/', 'M': '/m/', 'N': '/n/', 'O': '/o/', 'P': '/p/', 'Q': '/k/', 'R': '/ʁ/', 'S': '/s/', 'T': '/t/', 'U': '/u/', 'V': '/f/', 'W': '/v/', 'X': '/ks/', 'Y': '/y/', 'Z': '/ts/', 'Ä': '/ɛ/', 'Ö': '/ø/', 'Ü': '/y/', 'ß': '/s/'}
+PHONEMES = {'A': '/a/', 'B': '/b/', 'C': '/ts/ · /k/', 'D': '/d/', 'E': '/e/', 'F': '/f/', 'G': '/g/', 'H': '/h/', 'I': '/i/', 'J': '/j/', 'K': '/k/', 'L': '/l/', 'M': '/m/', 'N': '/n/', 'O': '/o/', 'P': '/p/', 'Q': '/k/', 'R': '/r/', 'S': '/s/', 'T': '/t/', 'U': '/u/', 'V': '/f/', 'W': '/v/', 'X': '/ks/', 'Y': '/y/', 'Z': '/ts/', 'Ä': '/e/', 'Ö': '/ø/', 'Ü': '/y/', 'ß': '/s/'}
 
 LATIN_NAMES = {'A': 'Ah', 'B': 'Beh', 'C': 'Tseh', 'D': 'Deh', 'E': 'Eh', 'F': 'Ef', 'G': 'Geh', 'H': 'Ha', 'I': 'Ih', 'J': 'Jott', 'K': 'Kah', 'L': 'El', 'M': 'Em', 'N': 'En', 'O': 'Oh', 'P': 'Peh', 'Q': 'Kuh', 'R': 'Err', 'S': 'Es', 'T': 'Teh', 'U': 'Uh', 'V': 'Vau', 'W': 'Weh', 'X': 'Iks', 'Y': 'Ypsilon', 'Z': 'Zett', 'Ä': 'Äh', 'Ö': 'Öh', 'Ü': 'Üh', 'ß': 'Es-zett'}
 
@@ -177,18 +177,21 @@ _ALPHA = [list(LETTERS.keys())[i:i + 5] for i in range(0, len(LETTERS), 5)]
 LESSONS = []
 for _i, _g in enumerate(_ALPHA, start=1):
     LESSONS.append((_i, "أصوات الحروف وأسماؤها: " + " · ".join(_g), _g))
+# the sound lessons follow the letter videos, so their numbers shift with the
+# letter grouping instead of being hardcoded
+_S0 = len(_ALPHA) + 1
 LESSONS += [
-    (9, "الأصوات المتحركة القصيرة: a e i o u ä ö ü", ["A", "E", "I", "O", "U", "Ä", "Ö", "Ü"]),
-    (10, "الأصوات المتحركة الطويلة: aa ee ie oo uh", ["A", "E", "I", "O", "U"]),
-    (11, "الأصوات المتحركة المركبة: ei ai eu äu au", ["EI", "IE", "AU", "EU"]),
-    (12, "الأصوات الساكنة: sch s z ß", ["SCH", "S", "Z"]),
-    (13, "الصوتان ch و h", ["CH", "H"]),
-    (14, "الأصوات الساكنة المركبة: sp st pf ts qu ng nk", ["ST", "SP", "CK", "PF", "TSCH", "NG"]),
-    (15, "الأصوات الساكنة: p v w j", ["P", "V", "W", "J"]),
-    (16, "الصوتان r و l", ["R", "L"]),
-    (17, "السكون في آخر الكلمة", ["B", "D", "G"]),
-    (18, "النبر وطول الصوت والنهايات الضعيفة", []),
-    (19, "مراجعة وامتحان", []),
+    (_S0, "الأصوات المتحركة القصيرة: a e i o u ä ö ü", ["A", "E", "I", "O", "U", "Ä", "Ö", "Ü"]),
+    (_S0 + 1, "الأصوات المتحركة الطويلة: aa ee ie oo uh", ["A", "E", "I", "O", "U"]),
+    (_S0 + 2, "الأصوات المتحركة المركبة: ei ai eu äu au", ["EI", "IE", "AU", "EU"]),
+    (_S0 + 3, "الأصوات الساكنة: sch s z ß", ["SCH", "S", "Z"]),
+    (_S0 + 4, "الصوتان ch و h", ["CH", "H"]),
+    (_S0 + 5, "الأصوات الساكنة المركبة: sp st pf ts qu ng nk", ["ST", "SP", "CK", "PF", "TSCH", "NG"]),
+    (_S0 + 6, "الأصوات الساكنة: p v w j", ["P", "V", "W", "J"]),
+    (_S0 + 7, "الصوتان r و l", ["R", "L"]),
+    (_S0 + 8, "السكون في آخر الكلمة", ["B", "D", "G"]),
+    (_S0 + 9, "النبر وطول الصوت والنهايات الضعيفة", []),
+    (_S0 + 10, "مراجعة وامتحان", []),
 ]
 
 

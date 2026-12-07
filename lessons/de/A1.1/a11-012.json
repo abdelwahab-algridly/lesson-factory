@@ -1,6 +1,6 @@
 {
  "id": "a11-012",
- "title": "قراءة مراجعة: كلمات تعلمناها فقط",
+ "title": "الأصوات الساكنة المركبة: sp st pf ts qu ng nk",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
@@ -8,1031 +8,920 @@
   "narration": "ar-SY-AmanyNeural",
   "target": "de-DE-TanjaNeural"
  },
- "duration_target_sec": 600,
+ "duration_target_sec": 360,
  "footer": "الدرس 12 · A1.1",
+ "duration_window_sec": [
+  300,
+  420
+ ],
  "blocks": [
   {
    "n": 1,
    "speaker": "title",
-   "text": "في هذا الدرس نقرأ كلمات تعلمناها في الدروس السابقة فقط. لا صوت جديد ولا كلمة جديدة.",
-   "onscreen": "قراءة مراجعة: كلمات تعلمناها فقط",
+   "text": "أهلاً بك في الدرس رقم 12. نواصل اليوم طريق النطق الألماني، وسنأخذ ستة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
+   "onscreen": "الدرس 12: الأصوات الساكنة المركبة: sp st pf ts qu ng nk",
    "card": "title",
-   "sub": "الدرس 12 · A1.1",
+   "sub": "A1.1 · النطق",
    "bar": ""
   },
   {
    "n": 2,
-   "speaker": "narration",
-   "text": "كلمة تفاحة. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
-   "card": "board",
-   "bar": "تفاحة"
+   "speaker": "letter",
+   "text": "نبدأ بالصوت المركب ST. يُسمى في الألمانية إس تيه، وصوته شت في أول الكلمة. أول كلمة: Stadt، ومعناها مدينة.",
+   "onscreen": "Stadt = مدينة",
+   "card": "letter",
+   "big": "ST",
+   "heading": "اسم الحرف: إس تيه · ST",
+   "bar": ""
   },
   {
    "n": 3,
    "speaker": "target",
-   "text": "Apfel … Apfel.",
-   "onscreen": "Apfel = تفاحة",
-   "card": "board",
+   "text": "Stadt.",
+   "onscreen": "Stadt — مدينة",
+   "card": "letter",
+   "big": "ST",
+   "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "تفاحة",
-   "rate": "-12%"
+   "bar": "مدينة"
   },
   {
    "n": 4,
    "speaker": "target",
-   "text": "Apfel: Ah, Peh, Ef, Eh, El. Apfel. Apfel.",
-   "onscreen": "Apfel — Ah, Peh, Ef, Eh, El",
+   "text": "Stadt … Stadt.",
+   "onscreen": "Stadt",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "تفاحة",
+   "bar": "",
    "rate": "-12%"
   },
   {
    "n": 5,
-   "speaker": "narration",
-   "text": "كلمة كتاب. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "speaker": "target",
+   "text": "Straße … Straße.",
+   "onscreen": "Straße = شارع",
    "card": "board",
-   "bar": "كتاب"
+   "extra_pause": 1.5,
+   "bar": "شارع",
+   "rate": "-12%"
   },
   {
    "n": 6,
    "speaker": "target",
-   "text": "Buch … Buch.",
-   "onscreen": "Buch = كتاب",
+   "text": "Sport … Sport.",
+   "onscreen": "Sport = رياضة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "كتاب",
+   "bar": "رياضة",
    "rate": "-12%"
   },
   {
    "n": 7,
-   "speaker": "target",
-   "text": "Buch: Beh, Uh, Zeh, Ha. Buch. Buch.",
-   "onscreen": "Buch — Beh, Uh, Zeh, Ha",
+   "speaker": "narration",
+   "text": "انتبه هنا: في أول الكلمة يُنطق شت، وفي الوسط ست كما في Fenster.",
+   "onscreen": "انتبه",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "كتاب",
-   "rate": "-12%"
+   "bar": ""
   },
   {
    "n": 8,
-   "speaker": "narration",
-   "text": "كلمة حاسوب. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "speaker": "target",
+   "text": "Es, Teh, Ah, Deh, Teh. Stadt. Stadt.",
+   "onscreen": "Es · Teh · Ah · Deh · Teh — Stadt",
    "card": "board",
-   "bar": "حاسوب"
+   "extra_pause": 2.0,
+   "bar": "مدينة",
+   "rate": "-12%"
   },
   {
    "n": 9,
-   "speaker": "target",
-   "text": "Computer … Computer.",
-   "onscreen": "Computer = حاسوب",
+   "speaker": "narration",
+   "text": "Stadt فيها خمسة أحرف. أول حرف إس، وبعده تيه وآه وديه وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "حاسوب",
-   "rate": "-12%"
+   "bar": ""
   },
   {
    "n": 10,
-   "speaker": "target",
-   "text": "Computer: Zeh, Oh, Em, Peh, Uh, Teh, Eh, Er. Computer. Computer.",
-   "onscreen": "Computer — Zeh, Oh, Em, Peh, Uh, Teh, Eh, Er",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "حاسوب",
-   "rate": "-12%"
+   "speaker": "letter",
+   "text": "ننتقل إلى الصوت المركب SP. يُسمى إس بيه، وصوته شب في أول الكلمة. وكلمة Sport معناها رياضة.",
+   "onscreen": "Sport = رياضة",
+   "card": "letter",
+   "big": "SP",
+   "heading": "اسم الحرف: إس بيه · SP",
+   "bar": ""
   },
   {
    "n": 11,
-   "speaker": "narration",
-   "text": "كلمة شكراً. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
-   "card": "board",
-   "bar": "شكراً"
+   "speaker": "target",
+   "text": "Sport.",
+   "onscreen": "Sport — رياضة",
+   "card": "letter",
+   "big": "SP",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "رياضة"
   },
   {
    "n": 12,
    "speaker": "target",
-   "text": "Danke … Danke.",
-   "onscreen": "Danke = شكراً",
+   "text": "Sport … Sport.",
+   "onscreen": "Sport = رياضة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "شكراً",
+   "bar": "رياضة",
    "rate": "-12%"
   },
   {
    "n": 13,
    "speaker": "target",
-   "text": "Danke: Deh, Ah, En, Kah, Eh. Danke. Danke.",
-   "onscreen": "Danke — Deh, Ah, En, Kah, Eh",
+   "text": "Spiel … Spiel.",
+   "onscreen": "Spiel = لعبة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "شكراً",
+   "bar": "لعبة",
    "rate": "-12%"
   },
   {
    "n": 14,
-   "speaker": "narration",
-   "text": "كلمة فيل. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "speaker": "target",
+   "text": "spät … spät.",
+   "onscreen": "spät = متأخر",
    "card": "board",
-   "bar": "فيل"
+   "extra_pause": 1.5,
+   "bar": "متأخر",
+   "rate": "-12%"
   },
   {
    "n": 15,
-   "speaker": "target",
-   "text": "Elefant … Elefant.",
-   "onscreen": "Elefant = فيل",
+   "speaker": "narration",
+   "text": "انتبه هنا: في أول الكلمة يُنطق شب، وفي الوسط سب كما في Wespe.",
+   "onscreen": "انتبه",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "فيل",
-   "rate": "-12%"
+   "bar": ""
   },
   {
    "n": 16,
    "speaker": "target",
-   "text": "Elefant: Eh, El, Eh, Ef, Ah, En, Teh. Elefant. Elefant.",
-   "onscreen": "Elefant — Eh, El, Eh, Ef, Ah, En, Teh",
+   "text": "Es, Peh, Oh, Err, Teh. Sport. Sport.",
+   "onscreen": "Es · Peh · Oh · Err · Teh — Sport",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "فيل",
+   "extra_pause": 2.0,
+   "bar": "رياضة",
    "rate": "-12%"
   },
   {
    "n": 17,
    "speaker": "narration",
-   "text": "كلمة سمكة. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "text": "Sport فيها خمسة أحرف. أول حرف إس، وبعده بيه وأو وإر وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "bar": "سمكة"
+   "bar": ""
   },
   {
    "n": 18,
-   "speaker": "target",
-   "text": "Fisch … Fisch.",
-   "onscreen": "Fisch = سمكة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سمكة",
-   "rate": "-12%"
+   "speaker": "letter",
+   "text": "ننتقل إلى الصوت المركب CK. يُسمى تسيه كا، وصوته ك. وكلمة Zucker معناها سكر.",
+   "onscreen": "Zucker = سكر",
+   "card": "letter",
+   "big": "CK",
+   "heading": "اسم الحرف: تسيه كا · CK",
+   "bar": ""
   },
   {
    "n": 19,
    "speaker": "target",
-   "text": "Fisch: Ef, Ih, Es, Zeh, Ha. Fisch. Fisch.",
-   "onscreen": "Fisch — Ef, Ih, Es, Zeh, Ha",
-   "card": "board",
+   "text": "Zucker.",
+   "onscreen": "Zucker — سكر",
+   "card": "letter",
+   "big": "CK",
+   "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "سمكة",
-   "rate": "-12%"
+   "bar": "سكر"
   },
   {
    "n": 20,
-   "speaker": "narration",
-   "text": "كلمة حديقة. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "speaker": "target",
+   "text": "Zucker … Zucker.",
+   "onscreen": "Zucker",
    "card": "board",
-   "bar": "حديقة"
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "Garten … Garten.",
-   "onscreen": "Garten = حديقة",
+   "text": "packen … packen.",
+   "onscreen": "packen = يحزم",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "حديقة",
+   "bar": "يحزم",
    "rate": "-12%"
   },
   {
    "n": 22,
    "speaker": "target",
-   "text": "Garten: Geh, Ah, Er, Teh, Eh, En. Garten. Garten.",
-   "onscreen": "Garten — Geh, Ah, Er, Teh, Eh, En",
+   "text": "Brücke … Brücke.",
+   "onscreen": "Brücke = جسر",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "حديقة",
+   "bar": "جسر",
    "rate": "-12%"
   },
   {
    "n": 23,
    "speaker": "narration",
-   "text": "كلمة بيت. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "text": "انتبه هنا: الحرفان CK يُنطقان ك، ويقصران الحركة قبلهما.",
+   "onscreen": "انتبه",
    "card": "board",
-   "bar": "بيت"
+   "bar": ""
   },
   {
    "n": 24,
    "speaker": "target",
-   "text": "Haus … Haus.",
-   "onscreen": "Haus = بيت",
+   "text": "Zett, Uh, Tseh, Kah, Eh, Err. Zucker. Zucker.",
+   "onscreen": "Zett · Uh · Tseh · Kah · Eh · Err — Zucker",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "بيت",
+   "extra_pause": 2.0,
+   "bar": "سكر",
    "rate": "-12%"
   },
   {
    "n": 25,
-   "speaker": "target",
-   "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
-   "onscreen": "Haus — Ha, Ah, Uh, Es",
+   "speaker": "narration",
+   "text": "Zucker فيها ستة أحرف. أول حرف تسيت، وبعده أو وتسيه وكا وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "بيت",
-   "rate": "-12%"
+   "bar": ""
   },
   {
    "n": 26,
-   "speaker": "narration",
-   "text": "كلمة هو. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
-   "card": "board",
-   "bar": "هو"
+   "speaker": "letter",
+   "text": "ننتقل إلى الصوت المركب PF. يُسمى بيه إف، وصوته پف. وكلمة Pferd معناها حصان.",
+   "onscreen": "Pferd = حصان",
+   "card": "letter",
+   "big": "PF",
+   "heading": "اسم الحرف: بيه إف · PF",
+   "bar": ""
   },
   {
    "n": 27,
    "speaker": "target",
-   "text": "ist … ist.",
-   "onscreen": "ist = هو",
-   "card": "board",
+   "text": "Pferd.",
+   "onscreen": "Pferd — حصان",
+   "card": "letter",
+   "big": "PF",
+   "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "هو",
-   "rate": "-12%"
+   "bar": "حصان"
   },
   {
    "n": 28,
    "speaker": "target",
-   "text": "ist: Ih, Es, Teh. ist. ist.",
-   "onscreen": "ist — Ih, Es, Teh",
+   "text": "Pferd … Pferd.",
+   "onscreen": "Pferd",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "هو",
+   "bar": "",
    "rate": "-12%"
   },
   {
    "n": 29,
-   "speaker": "narration",
-   "text": "كلمة نعم. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "speaker": "target",
+   "text": "Kopf … Kopf.",
+   "onscreen": "Kopf = رأس",
    "card": "board",
-   "bar": "نعم"
+   "extra_pause": 1.5,
+   "bar": "رأس",
+   "rate": "-12%"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "Ja … Ja.",
-   "onscreen": "Ja = نعم",
+   "text": "Pflanze … Pflanze.",
+   "onscreen": "Pflanze = نبات",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "نعم",
+   "bar": "نبات",
    "rate": "-12%"
   },
   {
    "n": 31,
-   "speaker": "target",
-   "text": "Ja: Jott, Ah. Ja. Ja.",
-   "onscreen": "Ja — Jott, Ah",
+   "speaker": "narration",
+   "text": "انتبه هنا: PF صوت واحد، پ ثم ف من دون فاصل.",
+   "onscreen": "انتبه",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "نعم",
-   "rate": "-12%"
+   "bar": ""
   },
   {
    "n": 32,
-   "speaker": "narration",
-   "text": "كلمة قطة. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "speaker": "target",
+   "text": "Peh, Ef, Eh, Err, Deh. Pferd. Pferd.",
+   "onscreen": "Peh · Ef · Eh · Err · Deh — Pferd",
    "card": "board",
-   "bar": "قطة"
+   "extra_pause": 2.0,
+   "bar": "حصان",
+   "rate": "-12%"
   },
   {
    "n": 33,
-   "speaker": "target",
-   "text": "Katze … Katze.",
-   "onscreen": "Katze = قطة",
+   "speaker": "narration",
+   "text": "Pferd فيها خمسة أحرف. أول حرف بيه، وبعده إف وإيه وإر وديه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "قطة",
-   "rate": "-12%"
+   "bar": ""
   },
   {
    "n": 34,
-   "speaker": "target",
-   "text": "Katze: Kah, Ah, Teh, Zett, Eh. Katze. Katze.",
-   "onscreen": "Katze — Kah, Ah, Teh, Zett, Eh",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "قطة",
-   "rate": "-12%"
+   "speaker": "letter",
+   "text": "ننتقل إلى الصوت المركب TSCH. يُسمى تيه إس تسيه ها، وصوته تش. وكلمة Tschüss معناها سلام.",
+   "onscreen": "Tschüss = سلام",
+   "card": "letter",
+   "big": "TSCH",
+   "heading": "اسم الحرف: تيه إس تسيه ها · TSCH",
+   "bar": ""
   },
   {
    "n": 35,
-   "speaker": "narration",
-   "text": "كلمة مصباح. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
-   "card": "board",
-   "bar": "مصباح"
+   "speaker": "target",
+   "text": "Tschüss.",
+   "onscreen": "Tschüss — سلام",
+   "card": "letter",
+   "big": "TSCH",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "سلام"
   },
   {
    "n": 36,
    "speaker": "target",
-   "text": "Lampe … Lampe.",
-   "onscreen": "Lampe = مصباح",
+   "text": "Tschüss … Tschüss.",
+   "onscreen": "Tschüss",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "مصباح",
+   "bar": "",
    "rate": "-12%"
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "Lampe: El, Ah, Em, Peh, Eh. Lampe. Lampe.",
-   "onscreen": "Lampe — El, Ah, Em, Peh, Eh",
+   "text": "Deutsch … Deutsch.",
+   "onscreen": "Deutsch = الألمانية",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "مصباح",
+   "bar": "الألمانية",
    "rate": "-12%"
   },
   {
    "n": 38,
-   "speaker": "narration",
-   "text": "كلمة رجل. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "speaker": "target",
+   "text": "Matsch … Matsch.",
+   "onscreen": "Matsch = طين",
    "card": "board",
-   "bar": "رجل"
+   "extra_pause": 1.5,
+   "bar": "طين",
+   "rate": "-12%"
   },
   {
    "n": 39,
-   "speaker": "target",
-   "text": "Mann … Mann.",
-   "onscreen": "Mann = رجل",
+   "speaker": "narration",
+   "text": "انتبه هنا: TSCH يُنطق تش كما في العربية.",
+   "onscreen": "انتبه",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "رجل",
-   "rate": "-12%"
+   "bar": ""
   },
   {
    "n": 40,
    "speaker": "target",
-   "text": "Mann: Em, Ah, En, En. Mann. Mann.",
-   "onscreen": "Mann — Em, Ah, En, En",
+   "text": "Teh, Es, Tseh, Ha, Üh, Es, Es. Tschüss. Tschüss.",
+   "onscreen": "Teh · Es · Tseh · Ha · Üh · Es · Es — Tschüss",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "رجل",
+   "extra_pause": 2.0,
+   "bar": "سلام",
    "rate": "-12%"
   },
   {
    "n": 41,
    "speaker": "narration",
-   "text": "كلمة اسم. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "text": "Tschüss فيها سبعة أحرف. أول حرف تيه، وبعده إس وتسيه وها وأو أوملاوت وإس وإس. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "bar": "اسم"
+   "bar": ""
   },
   {
    "n": 42,
-   "speaker": "target",
-   "text": "Name … Name.",
-   "onscreen": "Name = اسم",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "اسم",
-   "rate": "-12%"
+   "speaker": "letter",
+   "text": "الصوت المركب التالي NG. يُسمى إن جيه، وصوته نغ خفيفة. ومثال عليه: Junge، ومعناها ولد.",
+   "onscreen": "Junge = ولد",
+   "card": "letter",
+   "big": "NG",
+   "heading": "اسم الحرف: إن جيه · NG",
+   "bar": ""
   },
   {
    "n": 43,
    "speaker": "target",
-   "text": "Name: En, Ah, Em, Eh. Name. Name.",
-   "onscreen": "Name — En, Ah, Em, Eh",
-   "card": "board",
+   "text": "Junge.",
+   "onscreen": "Junge — ولد",
+   "card": "letter",
+   "big": "NG",
+   "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "اسم",
-   "rate": "-12%"
+   "bar": "ولد"
   },
   {
    "n": 44,
-   "speaker": "narration",
-   "text": "كلمة فاكهة. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "speaker": "target",
+   "text": "Junge … Junge.",
+   "onscreen": "Junge",
    "card": "board",
-   "bar": "فاكهة"
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 45,
    "speaker": "target",
-   "text": "Obst … Obst.",
-   "onscreen": "Obst = فاكهة",
+   "text": "singen … singen.",
+   "onscreen": "singen = يغني",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "فاكهة",
+   "bar": "يغني",
    "rate": "-12%"
   },
   {
    "n": 46,
    "speaker": "target",
-   "text": "Obst: Oh, Beh, Es, Teh. Obst. Obst.",
-   "onscreen": "Obst — Oh, Beh, Es, Teh",
+   "text": "lange … lange.",
+   "onscreen": "lange = طويلاً",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "فاكهة",
+   "bar": "طويلاً",
    "rate": "-12%"
   },
   {
    "n": 47,
    "speaker": "narration",
-   "text": "كلمة ورق. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "text": "انتبه هنا: NG صوت واحد يخرج من الأنف، ولا تنطق الجيم بعده.",
+   "onscreen": "انتبه",
    "card": "board",
-   "bar": "ورق"
+   "bar": ""
   },
   {
    "n": 48,
    "speaker": "target",
-   "text": "Papier … Papier.",
-   "onscreen": "Papier = ورق",
+   "text": "Jott, Uh, En, Geh, Eh. Junge. Junge.",
+   "onscreen": "Jott · Uh · En · Geh · Eh — Junge",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ورق",
+   "extra_pause": 2.0,
+   "bar": "ولد",
    "rate": "-12%"
   },
   {
    "n": 49,
-   "speaker": "target",
-   "text": "Papier: Peh, Ah, Peh, Ih, Eh, Er. Papier. Papier.",
-   "onscreen": "Papier — Peh, Ah, Peh, Ih, Eh, Er",
+   "speaker": "narration",
+   "text": "Junge فيها خمسة أحرف. أول حرف يوت، وبعده أو وإن وجيه وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ورق",
-   "rate": "-12%"
+   "bar": ""
   },
   {
    "n": 50,
-   "speaker": "narration",
-   "text": "كلمة مصدر. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
-   "card": "board",
-   "bar": "مصدر"
+   "speaker": "wordlist",
+   "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
+   "onscreen": "كلمات الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Stadt",
+     "tr": "مدينة"
+    },
+    {
+     "word": "Sport",
+     "tr": "رياضة"
+    },
+    {
+     "word": "Zucker",
+     "tr": "سكر"
+    },
+    {
+     "word": "Pferd",
+     "tr": "حصان"
+    },
+    {
+     "word": "Tschüss",
+     "tr": "سلام"
+    },
+    {
+     "word": "Junge",
+     "tr": "ولد"
+    }
+   ],
+   "bar": "كلمات الدرس"
   },
   {
    "n": 51,
    "speaker": "target",
-   "text": "Quelle … Quelle.",
-   "onscreen": "Quelle = مصدر",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "مصدر",
-   "rate": "-12%"
+   "text": "Stadt · Sport · Zucker.",
+   "onscreen": "Stadt · Sport · Zucker",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Stadt",
+     "tr": "مدينة"
+    },
+    {
+     "word": "Sport",
+     "tr": "رياضة"
+    },
+    {
+     "word": "Zucker",
+     "tr": "سكر"
+    }
+   ],
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
   },
   {
    "n": 52,
    "speaker": "target",
-   "text": "Quelle: Kuh, Uh, Eh, El, El, Eh. Quelle. Quelle.",
-   "onscreen": "Quelle — Kuh, Uh, Eh, El, El, Eh",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "مصدر",
-   "rate": "-12%"
+   "text": "Pferd · Tschüss · Junge.",
+   "onscreen": "Pferd · Tschüss · Junge",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Pferd",
+     "tr": "حصان"
+    },
+    {
+     "word": "Tschüss",
+     "tr": "سلام"
+    },
+    {
+     "word": "Junge",
+     "tr": "ولد"
+    }
+   ],
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
   },
   {
    "n": 53,
-   "speaker": "narration",
-   "text": "كلمة أحمر. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "speaker": "target",
+   "text": "Stadt: Es, Teh, Ah, Deh, Teh. Stadt. Stadt.",
+   "onscreen": "Stadt — Es, Teh, Ah, Deh, Teh",
    "card": "board",
-   "bar": "أحمر"
+   "extra_pause": 2.5,
+   "bar": "مدينة"
   },
   {
    "n": 54,
    "speaker": "target",
-   "text": "Rot … Rot.",
-   "onscreen": "Rot = أحمر",
+   "text": "Sport: Es, Peh, Oh, Err, Teh. Sport. Sport.",
+   "onscreen": "Sport — Es, Peh, Oh, Err, Teh",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "أحمر",
-   "rate": "-12%"
+   "extra_pause": 2.5,
+   "bar": "رياضة"
   },
   {
    "n": 55,
    "speaker": "target",
-   "text": "Rot: Er, Oh, Teh. Rot. Rot.",
-   "onscreen": "Rot — Er, Oh, Teh",
+   "text": "Zucker: Zett, Uh, Tseh, Kah, Eh, Err. Zucker. Zucker.",
+   "onscreen": "Zucker — Zett, Uh, Tseh, Kah, Eh, Err",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "أحمر",
-   "rate": "-12%"
+   "extra_pause": 2.5,
+   "bar": "سكر"
   },
   {
    "n": 56,
    "speaker": "narration",
-   "text": "كلمة شمس. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "text": "جملة تدريب: Stadt beginnt mit ST. ومعناها أن كلمة Stadt تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Stadt beginnt mit ST.",
    "card": "board",
-   "bar": "شمس"
+   "bar": "كلمة Stadt تبدأ بحرف ST"
   },
   {
    "n": 57,
    "speaker": "target",
-   "text": "Sonne … Sonne.",
-   "onscreen": "Sonne = شمس",
+   "text": "Stadt beginnt mit ST.",
+   "onscreen": "Stadt beginnt mit ST.",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "شمس",
-   "rate": "-12%"
+   "extra_pause": 2.0,
+   "bar": "كلمة Stadt تبدأ بحرف ST"
   },
   {
    "n": 58,
-   "speaker": "target",
-   "text": "Sonne: Es, Oh, En, En, Eh. Sonne. Sonne.",
-   "onscreen": "Sonne — Es, Oh, En, En, Eh",
+   "speaker": "narration",
+   "text": "جملة تدريب: Sport beginnt mit SP. ومعناها أن كلمة Sport تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Sport beginnt mit SP.",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "شمس",
-   "rate": "-12%"
+   "bar": "كلمة Sport تبدأ بحرف SP"
   },
   {
    "n": 59,
-   "speaker": "narration",
-   "text": "كلمة يوم. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "speaker": "target",
+   "text": "Sport beginnt mit SP.",
+   "onscreen": "Sport beginnt mit SP.",
    "card": "board",
-   "bar": "يوم"
+   "extra_pause": 2.0,
+   "bar": "كلمة Sport تبدأ بحرف SP"
   },
   {
    "n": 60,
-   "speaker": "target",
-   "text": "Tag … Tag.",
-   "onscreen": "Tag = يوم",
+   "speaker": "narration",
+   "text": "جملة تدريب: Zucker beginnt mit CK. ومعناها أن كلمة Zucker تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Zucker beginnt mit CK.",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يوم",
-   "rate": "-12%"
+   "bar": "كلمة Zucker تبدأ بحرف CK"
   },
   {
    "n": 61,
    "speaker": "target",
-   "text": "Tag: Teh, Ah, Geh. Tag. Tag.",
-   "onscreen": "Tag — Teh, Ah, Geh",
+   "text": "Zucker beginnt mit CK.",
+   "onscreen": "Zucker beginnt mit CK.",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يوم",
-   "rate": "-12%"
+   "extra_pause": 2.0,
+   "bar": "كلمة Zucker تبدأ بحرف CK"
   },
   {
    "n": 62,
    "speaker": "narration",
-   "text": "كلمة ساعة. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "text": "جملة ثانية: Das Wort Pferd hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Pferd هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Pferd hat fünf Buchstaben.",
    "card": "board",
-   "bar": "ساعة"
+   "bar": "كلمة Pferd تبدأ بحرف PF"
   },
   {
    "n": 63,
    "speaker": "target",
-   "text": "Uhr … Uhr.",
-   "onscreen": "Uhr = ساعة",
+   "text": "Das Wort Pferd hat fünf Buchstaben.",
+   "onscreen": "Das Wort Pferd hat fünf Buchstaben.",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ساعة",
-   "rate": "-12%"
+   "extra_pause": 2.0,
+   "bar": "كلمة Pferd تبدأ بحرف PF"
   },
   {
    "n": 64,
-   "speaker": "target",
-   "text": "Uhr: Uh, Ha, Er. Uhr. Uhr.",
-   "onscreen": "Uhr — Uh, Ha, Er",
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Tschüss hat sieben Buchstaben. ومعناها أن عدد أحرف كلمة Tschüss هو سبعة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Tschüss hat sieben Buchstaben.",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ساعة",
-   "rate": "-12%"
+   "bar": "كلمة Tschüss تبدأ بحرف TSCH"
   },
   {
    "n": 65,
-   "speaker": "narration",
-   "text": "كلمة أب. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "speaker": "target",
+   "text": "Das Wort Tschüss hat sieben Buchstaben.",
+   "onscreen": "Das Wort Tschüss hat sieben Buchstaben.",
    "card": "board",
-   "bar": "أب"
+   "extra_pause": 2.0,
+   "bar": "كلمة Tschüss تبدأ بحرف TSCH"
   },
   {
    "n": 66,
-   "speaker": "target",
-   "text": "Vater … Vater.",
-   "onscreen": "Vater = أب",
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Junge hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Junge هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Junge hat fünf Buchstaben.",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "أب",
-   "rate": "-12%"
+   "bar": "كلمة Junge تبدأ بحرف NG"
   },
   {
    "n": 67,
    "speaker": "target",
-   "text": "Vater: Vau, Ah, Teh, Eh, Er. Vater. Vater.",
-   "onscreen": "Vater — Vau, Ah, Teh, Eh, Er",
+   "text": "Das Wort Junge hat fünf Buchstaben.",
+   "onscreen": "Das Wort Junge hat fünf Buchstaben.",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "أب",
-   "rate": "-12%"
+   "extra_pause": 2.0,
+   "bar": "كلمة Junge تبدأ بحرف NG"
   },
   {
    "n": 68,
    "speaker": "narration",
-   "text": "كلمة ماء. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
    "card": "board",
-   "bar": "ماء"
+   "bar": "الكلمات الست"
   },
   {
    "n": 69,
    "speaker": "target",
-   "text": "Wasser … Wasser.",
-   "onscreen": "Wasser = ماء",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ماء",
-   "rate": "-12%"
+   "text": "Stadt.",
+   "onscreen": "Stadt — مدينة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Stadt",
+     "tr": "مدينة"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "مدينة"
   },
   {
    "n": 70,
    "speaker": "target",
-   "text": "Wasser: Weh, Ah, Es, Es, Eh, Er. Wasser. Wasser.",
-   "onscreen": "Wasser — Weh, Ah, Es, Es, Eh, Er",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ماء",
-   "rate": "-12%"
+   "text": "Sport.",
+   "onscreen": "Sport — رياضة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Sport",
+     "tr": "رياضة"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "رياضة"
   },
   {
    "n": 71,
-   "speaker": "narration",
-   "text": "كلمة سيارة أجرة. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
-   "card": "board",
-   "bar": "سيارة أجرة"
+   "speaker": "target",
+   "text": "Zucker.",
+   "onscreen": "Zucker — سكر",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Zucker",
+     "tr": "سكر"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "سكر"
   },
   {
    "n": 72,
    "speaker": "target",
-   "text": "Taxi … Taxi.",
-   "onscreen": "Taxi = سيارة أجرة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سيارة أجرة",
-   "rate": "-12%"
+   "text": "Pferd.",
+   "onscreen": "Pferd — حصان",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Pferd",
+     "tr": "حصان"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "حصان"
   },
   {
    "n": 73,
    "speaker": "target",
-   "text": "Taxi: Teh, Ah, Iks, Ih. Taxi. Taxi.",
-   "onscreen": "Taxi — Teh, Ah, Iks, Ih",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سيارة أجرة",
-   "rate": "-12%"
+   "text": "Tschüss.",
+   "onscreen": "Tschüss — سلام",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Tschüss",
+     "tr": "سلام"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "سلام"
   },
   {
    "n": 74,
-   "speaker": "narration",
-   "text": "كلمة يوغا. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
-   "card": "board",
-   "bar": "يوغا"
+   "speaker": "target",
+   "text": "Junge.",
+   "onscreen": "Junge — ولد",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Junge",
+     "tr": "ولد"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "ولد"
   },
   {
    "n": 75,
-   "speaker": "target",
-   "text": "Yoga … Yoga.",
-   "onscreen": "Yoga = يوغا",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يوغا",
-   "rate": "-12%"
+   "speaker": "quiz",
+   "text": "السؤال رقم 1: ما معنى كلمة Stadt؟",
+   "onscreen": "Stadt = ؟",
+   "card": "quiz",
+   "options": [
+    "مدينة",
+    "رياضة",
+    "سكر"
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 76,
-   "speaker": "target",
-   "text": "Yoga: Ypsilon, Oh, Geh, Ah. Yoga. Yoga.",
-   "onscreen": "Yoga — Ypsilon, Oh, Geh, Ah",
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: مدينة. وفيها الصوت ST الذي أخذناه.",
+   "onscreen": "الإجابة: مدينة",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يوغا",
-   "rate": "-12%"
+   "bar": "Stadt = مدينة"
   },
   {
    "n": 77,
-   "speaker": "narration",
-   "text": "كلمة رقم. استمع ثم كرر.",
-   "onscreen": "استمع وكرر",
-   "card": "board",
-   "bar": "رقم"
+   "speaker": "quiz",
+   "text": "السؤال رقم 2: ما معنى كلمة Sport؟",
+   "onscreen": "Sport = ؟",
+   "card": "quiz",
+   "options": [
+    "رياضة",
+    "مدينة",
+    "سكر"
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 78,
-   "speaker": "target",
-   "text": "Zahl … Zahl.",
-   "onscreen": "Zahl = رقم",
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: رياضة. وفيها الصوت SP الذي أخذناه.",
+   "onscreen": "الإجابة: رياضة",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "رقم",
-   "rate": "-12%"
+   "bar": "Sport = رياضة"
   },
   {
    "n": 79,
-   "speaker": "target",
-   "text": "Zahl: Zett, Ah, Ha, El. Zahl. Zahl.",
-   "onscreen": "Zahl — Zett, Ah, Ha, El",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "رقم",
-   "rate": "-12%"
+   "speaker": "quiz",
+   "text": "السؤال رقم 3: ما معنى كلمة Zucker؟",
+   "onscreen": "Zucker = ؟",
+   "card": "quiz",
+   "options": [
+    "سكر",
+    "مدينة",
+    "رياضة"
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 80,
    "speaker": "narration",
-   "text": "الآن نقرأ الكلمات مرة أخرى، واحدة واحدة، ببطء. استمع وكرر بعد كل كلمة.",
-   "onscreen": "مراجعة",
+   "text": "الإجابة الصحيحة: سكر. وفيها الصوت CK الذي أخذناه.",
+   "onscreen": "الإجابة: سكر",
    "card": "board",
-   "bar": ""
+   "bar": "Zucker = سكر"
   },
   {
    "n": 81,
-   "speaker": "target",
-   "text": "Apfel … Apfel.",
-   "onscreen": "Apfel = تفاحة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "تفاحة",
-   "rate": "-12%"
+   "speaker": "quiz",
+   "text": "السؤال رقم 4: ما معنى كلمة Pferd؟",
+   "onscreen": "Pferd = ؟",
+   "card": "quiz",
+   "options": [
+    "حصان",
+    "مدينة",
+    "رياضة"
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 82,
-   "speaker": "target",
-   "text": "Buch … Buch.",
-   "onscreen": "Buch = كتاب",
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: حصان. وفيها الصوت PF الذي أخذناه.",
+   "onscreen": "الإجابة: حصان",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "كتاب",
-   "rate": "-12%"
+   "bar": "Pferd = حصان"
   },
   {
    "n": 83,
-   "speaker": "target",
-   "text": "Computer … Computer.",
-   "onscreen": "Computer = حاسوب",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "حاسوب",
-   "rate": "-12%"
+   "speaker": "quiz",
+   "text": "السؤال رقم 5: ما معنى كلمة Tschüss؟",
+   "onscreen": "Tschüss = ؟",
+   "card": "quiz",
+   "options": [
+    "سلام",
+    "مدينة",
+    "رياضة"
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 84,
-   "speaker": "target",
-   "text": "Danke … Danke.",
-   "onscreen": "Danke = شكراً",
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: سلام. وفيها الصوت TSCH الذي أخذناه.",
+   "onscreen": "الإجابة: سلام",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "شكراً",
-   "rate": "-12%"
+   "bar": "Tschüss = سلام"
   },
   {
    "n": 85,
-   "speaker": "target",
-   "text": "Elefant … Elefant.",
-   "onscreen": "Elefant = فيل",
+   "speaker": "narration",
+   "text": "لنلخص. أخذنا اليوم ST وSP وCK وPF وTSCH وNG. القاعدة التي يجب أن تتذكرها: في أول الكلمة يُنطق شت، وفي الوسط ست كما في Fenster. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
+   "onscreen": "الخلاصة",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "فيل",
-   "rate": "-12%"
+   "bar": "خلاصة الدرس"
   },
   {
    "n": 86,
-   "speaker": "target",
-   "text": "Fisch … Fisch.",
-   "onscreen": "Fisch = سمكة",
+   "speaker": "narration",
+   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
+   "onscreen": "واجبك",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سمكة",
-   "rate": "-12%"
+   "bar": "الواجب"
   },
   {
    "n": 87,
-   "speaker": "target",
-   "text": "Garten … Garten.",
-   "onscreen": "Garten = حديقة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "حديقة",
-   "rate": "-12%"
-  },
-  {
-   "n": 88,
-   "speaker": "target",
-   "text": "Haus … Haus.",
-   "onscreen": "Haus = بيت",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "بيت",
-   "rate": "-12%"
-  },
-  {
-   "n": 89,
-   "speaker": "target",
-   "text": "ist … ist.",
-   "onscreen": "ist = هو",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "هو",
-   "rate": "-12%"
-  },
-  {
-   "n": 90,
-   "speaker": "target",
-   "text": "Ja … Ja.",
-   "onscreen": "Ja = نعم",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "نعم",
-   "rate": "-12%"
-  },
-  {
-   "n": 91,
-   "speaker": "target",
-   "text": "Katze … Katze.",
-   "onscreen": "Katze = قطة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "قطة",
-   "rate": "-12%"
-  },
-  {
-   "n": 92,
-   "speaker": "target",
-   "text": "Lampe … Lampe.",
-   "onscreen": "Lampe = مصباح",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "مصباح",
-   "rate": "-12%"
-  },
-  {
-   "n": 93,
-   "speaker": "target",
-   "text": "Mann … Mann.",
-   "onscreen": "Mann = رجل",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "رجل",
-   "rate": "-12%"
-  },
-  {
-   "n": 94,
-   "speaker": "target",
-   "text": "Name … Name.",
-   "onscreen": "Name = اسم",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "اسم",
-   "rate": "-12%"
-  },
-  {
-   "n": 95,
-   "speaker": "target",
-   "text": "Obst … Obst.",
-   "onscreen": "Obst = فاكهة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "فاكهة",
-   "rate": "-12%"
-  },
-  {
-   "n": 96,
-   "speaker": "target",
-   "text": "Papier … Papier.",
-   "onscreen": "Papier = ورق",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ورق",
-   "rate": "-12%"
-  },
-  {
-   "n": 97,
-   "speaker": "target",
-   "text": "Quelle … Quelle.",
-   "onscreen": "Quelle = مصدر",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "مصدر",
-   "rate": "-12%"
-  },
-  {
-   "n": 98,
-   "speaker": "target",
-   "text": "Rot … Rot.",
-   "onscreen": "Rot = أحمر",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "أحمر",
-   "rate": "-12%"
-  },
-  {
-   "n": 99,
-   "speaker": "target",
-   "text": "Sonne … Sonne.",
-   "onscreen": "Sonne = شمس",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "شمس",
-   "rate": "-12%"
-  },
-  {
-   "n": 100,
-   "speaker": "target",
-   "text": "Tag … Tag.",
-   "onscreen": "Tag = يوم",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يوم",
-   "rate": "-12%"
-  },
-  {
-   "n": 101,
-   "speaker": "target",
-   "text": "Uhr … Uhr.",
-   "onscreen": "Uhr = ساعة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ساعة",
-   "rate": "-12%"
-  },
-  {
-   "n": 102,
-   "speaker": "target",
-   "text": "Vater … Vater.",
-   "onscreen": "Vater = أب",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "أب",
-   "rate": "-12%"
-  },
-  {
-   "n": 103,
-   "speaker": "target",
-   "text": "Wasser … Wasser.",
-   "onscreen": "Wasser = ماء",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ماء",
-   "rate": "-12%"
-  },
-  {
-   "n": 104,
-   "speaker": "target",
-   "text": "Taxi … Taxi.",
-   "onscreen": "Taxi = سيارة أجرة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سيارة أجرة",
-   "rate": "-12%"
-  },
-  {
-   "n": 105,
-   "speaker": "target",
-   "text": "Yoga … Yoga.",
-   "onscreen": "Yoga = يوغا",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يوغا",
-   "rate": "-12%"
-  },
-  {
-   "n": 106,
-   "speaker": "target",
-   "text": "Zahl … Zahl.",
-   "onscreen": "Zahl = رقم",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "رقم",
-   "rate": "-12%"
-  },
-  {
-   "n": 107,
-   "speaker": "target",
-   "text": "Apfel · Buch · Computer · Danke · Elefant · Fisch · Garten · Haus · ist · Ja · Katze · Lampe · Mann · Name · Obst · Papier · Quelle · Rot · Sonne · Tag · Uhr · Vater · Wasser · Taxi · Yoga · Zahl.",
-   "onscreen": "Apfel · Buch · Computer · Danke · Elefant · Fisch · Garten · Haus · ist · Ja · Katze · Lampe · Mann · Name · Obst · Papier · Quelle · Rot · Sonne · Tag · Uhr · Vater · Wasser · Taxi · Yoga · Zahl",
-   "card": "wordlist",
-   "extra_pause": 3.0,
-   "bar": "كلمات الدرس"
-  },
-  {
-   "n": 108,
    "speaker": "narration",
-   "text": "هذه نهاية المرحلة الأولى: الحروف والأصوات. في الدرس القادم نبدأ بالكلمات الأولى: التحية والتعريف بالنفس.",
+   "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",
    "card": "title",
    "sub": "إلى اللقاء",
-   "bar": ""
+   "bar": "إلى اللقاء"
   }
  ]
 }

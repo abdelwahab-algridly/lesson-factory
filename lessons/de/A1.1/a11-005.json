@@ -1,6 +1,6 @@
 {
  "id": "a11-005",
- "title": "آخر الحروف: X · Y · Z",
+ "title": "أصوات الحروف وأسماؤها: U · V · W · X · Y",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
@@ -8,659 +8,904 @@
   "narration": "ar-SY-AmanyNeural",
   "target": "de-DE-TanjaNeural"
  },
- "duration_target_sec": 600,
+ "duration_target_sec": 360,
  "footer": "الدرس 5 · A1.1",
+ "duration_window_sec": [
+  300,
+  420
+ ],
  "blocks": [
   {
    "n": 1,
    "speaker": "title",
-   "text": "أهلاً بك في الدرس رقم 5. نواصل اليوم طريق النطق الألماني، وسنأخذ ثلاثة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
-   "onscreen": "الدرس 5: آخر الحروف: X · Y · Z",
+   "text": "في هذا الدرس نأخذ خمسة أصوات: اسم كل حرف بالألماني، ثم نوعه: صوت متحرك أم ساكن، ثم صوته في ثلاث كلمات، ثم الاسم والصوت معاً. استمع وكرر بصوت عالٍ.",
+   "onscreen": "أصوات الحروف وأسماؤها: U · V · W · X · Y",
    "card": "title",
-   "sub": "A1.1 · النطق",
+   "sub": "الدرس 5 · A1.1",
    "bar": ""
   },
   {
    "n": 2,
-   "speaker": "letter",
-   "text": "نبدأ بالحرف X. يُسمى في الألمانية إكس، وصوته كس. أول كلمة: Taxi، ومعناها سيارة أجرة.",
-   "onscreen": "Taxi = سيارة أجرة",
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
    "card": "letter",
-   "big": "X x",
-   "heading": "اسم الحرف: إكس · Iks",
-   "bar": "سيارة أجرة"
+   "big": "U u",
+   "heading": "Uh · /u/ · Vokal",
+   "bar": ""
   },
   {
    "n": 3,
    "speaker": "target",
-   "text": "Taxi.",
-   "onscreen": "Taxi — سيارة أجرة",
+   "text": "Uh. Uh.",
+   "onscreen": "",
    "card": "letter",
-   "big": "X x",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "سيارة أجرة"
+   "big": "U u",
+   "heading": "Uh · /u/ · Vokal",
+   "bar": "Uh",
+   "rate": "-12%"
   },
   {
    "n": 4,
-   "speaker": "target",
-   "text": "Taxi … Taxi.",
-   "onscreen": "Taxi",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت متحرك. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "U u",
+   "heading": "Uh · /u/ · Vokal",
+   "bar": ""
   },
   {
    "n": 5,
    "speaker": "target",
-   "text": "Text … Text.",
-   "onscreen": "Text = نص",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "نص",
+   "text": "Vokal. Vokal.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "U u",
+   "heading": "Uh · /u/ · Vokal",
+   "ar_line": "صوت متحرك",
+   "bar": "Vokal",
    "rate": "-12%"
   },
   {
    "n": 6,
-   "speaker": "target",
-   "text": "Box … Box.",
-   "onscreen": "Box = صندوق",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "صندوق",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "U u",
+   "heading": "Uh · /u/ · Vokal",
+   "bar": ""
   },
   {
    "n": 7,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف X يُنطق كس، ويأتي في وسط الكلمة أو آخرها.",
-   "onscreen": "انتبه",
+   "text": "كلمة:",
+   "onscreen": "Uhr",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "ساعة"
   },
   {
    "n": 8,
    "speaker": "target",
-   "text": "Teh, Ah, Iks, Ih. Taxi. Taxi.",
-   "onscreen": "Teh · Ah · Iks · Ih — Taxi",
+   "text": "Uhr. Uhr.",
+   "onscreen": "Uhr",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "سيارة أجرة",
-   "rate": "-12%"
+   "bar": "ساعة",
+   "ar_line": "ساعة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 9,
    "speaker": "narration",
-   "text": "Taxi فيها أربعة أحرف. أول حرف تيه، وبعده آه وإكس وإي. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "text": "ساعة.",
+   "onscreen": "Uhr",
    "card": "board",
-   "bar": ""
+   "bar": "ساعة",
+   "ar_line": "ساعة"
   },
   {
    "n": 10,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف Y. يُسمى إبسيلون، وصوته إبسيلون. وكلمة Yoga معناها يوغا.",
-   "onscreen": "Yoga = يوغا",
-   "card": "letter",
-   "big": "Y y",
-   "heading": "اسم الحرف: إبسيلون · Ypsilon",
-   "bar": "يوغا"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Mutter",
+   "card": "board",
+   "bar": "",
+   "ar_line": "أم"
   },
   {
    "n": 11,
    "speaker": "target",
-   "text": "Yoga.",
-   "onscreen": "Yoga — يوغا",
-   "card": "letter",
-   "big": "Y y",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "يوغا"
+   "text": "Mutter. Mutter.",
+   "onscreen": "Mutter",
+   "card": "board",
+   "bar": "أم",
+   "ar_line": "أم",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 12,
-   "speaker": "target",
-   "text": "Yoga … Yoga.",
-   "onscreen": "Yoga",
+   "speaker": "narration",
+   "text": "أم.",
+   "onscreen": "Mutter",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "bar": "أم",
+   "ar_line": "أم"
   },
   {
    "n": 13,
-   "speaker": "target",
-   "text": "Typ … Typ.",
-   "onscreen": "Typ = نوع",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "gut",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "نوع",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "جيد"
   },
   {
    "n": 14,
    "speaker": "target",
-   "text": "System … System.",
-   "onscreen": "System = نظام",
+   "text": "gut. gut.",
+   "onscreen": "gut",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "نظام",
-   "rate": "-12%"
+   "bar": "جيد",
+   "ar_line": "جيد",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 15,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف Y في الكلمات الأجنبية يُنطق ي، وفي كلمات يونانية يُنطق إ.",
-   "onscreen": "انتبه",
+   "text": "جيد.",
+   "onscreen": "gut",
    "card": "board",
-   "bar": ""
+   "bar": "جيد",
+   "ar_line": "جيد"
   },
   {
    "n": 16,
-   "speaker": "target",
-   "text": "Ypsilon, Oh, Geh, Ah. Yoga. Yoga.",
-   "onscreen": "Ypsilon · Oh · Geh · Ah — Yoga",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "يوغا",
-   "rate": "-12%"
-  },
-  {
-   "n": 17,
    "speaker": "narration",
-   "text": "Yoga فيها أربعة أحرف. أول حرف إبسيلون، وبعده أو وجيه وآه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "U u",
+   "heading": "Uh · /u/ · Vokal",
    "bar": ""
   },
   {
-   "n": 18,
-   "speaker": "letter",
-   "text": "الحرف التالي Z. يُسمى تسيت، وصوته تس. ومثال عليه: Zahl، ومعناها رقم.",
-   "onscreen": "Zahl = رقم",
+   "n": 17,
+   "speaker": "target",
+   "text": "Uh. Uhr.",
+   "onscreen": "Uh · Uhr",
    "card": "letter",
-   "big": "Z z",
-   "heading": "اسم الحرف: تسيت · Zett",
-   "bar": "رقم"
+   "big": "U u",
+   "heading": "Uh · /u/ · Vokal",
+   "ar_line": "ساعة",
+   "bar": "ساعة",
+   "rate": "-12%"
+  },
+  {
+   "n": 18,
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "V v",
+   "heading": "Vau · /f/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 19,
    "speaker": "target",
-   "text": "Zahl.",
-   "onscreen": "Zahl — رقم",
+   "text": "Vau. Vau.",
+   "onscreen": "",
    "card": "letter",
-   "big": "Z z",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "رقم"
+   "big": "V v",
+   "heading": "Vau · /f/ · Konsonant",
+   "bar": "Vau",
+   "rate": "-12%"
   },
   {
    "n": 20,
-   "speaker": "target",
-   "text": "Zahl … Zahl.",
-   "onscreen": "Zahl",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "V v",
+   "heading": "Vau · /f/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "Zeit … Zeit.",
-   "onscreen": "Zeit = وقت",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "وقت",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "V v",
+   "heading": "Vau · /f/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
    "rate": "-12%"
   },
   {
    "n": 22,
-   "speaker": "target",
-   "text": "Zug … Zug.",
-   "onscreen": "Zug = قطار",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "قطار",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "V v",
+   "heading": "Vau · /f/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 23,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف Z يُنطق تس لا ز، مثل Zahl = تسال.",
-   "onscreen": "انتبه",
+   "text": "كلمة:",
+   "onscreen": "Vater",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 24,
    "speaker": "target",
-   "text": "Zett, Ah, Ha, El. Zahl. Zahl.",
-   "onscreen": "Zett · Ah · Ha · El — Zahl",
+   "text": "Vater. Vater.",
+   "onscreen": "Vater",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "رقم",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 25,
    "speaker": "narration",
-   "text": "Zahl فيها أربعة أحرف. أول حرف تسيت، وبعده آه وها وإل. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "text": "اسمع فقط.",
+   "onscreen": "Vater",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 26,
-   "speaker": "wordlist",
-   "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
-   "onscreen": "كلمات الدرس",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Taxi",
-     "tr": "سيارة أجرة"
-    },
-    {
-     "word": "Yoga",
-     "tr": "يوغا"
-    },
-    {
-     "word": "Zahl",
-     "tr": "رقم"
-    }
-   ],
-   "bar": "كلمات الدرس"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "vier",
+   "card": "board",
+   "bar": "",
+   "ar_line": "أربعة"
   },
   {
    "n": 27,
    "speaker": "target",
-   "text": "Taxi.",
-   "onscreen": "Taxi",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Taxi",
-     "tr": "سيارة أجرة"
-    }
-   ],
-   "extra_pause": 2.5,
-   "bar": "كلمات الدرس"
+   "text": "vier. vier.",
+   "onscreen": "vier",
+   "card": "board",
+   "bar": "أربعة",
+   "ar_line": "أربعة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 28,
-   "speaker": "target",
-   "text": "Yoga · Zahl.",
-   "onscreen": "Yoga · Zahl",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Yoga",
-     "tr": "يوغا"
-    },
-    {
-     "word": "Zahl",
-     "tr": "رقم"
-    }
-   ],
-   "extra_pause": 2.5,
-   "bar": "كلمات الدرس"
+   "speaker": "narration",
+   "text": "أربعة.",
+   "onscreen": "vier",
+   "card": "board",
+   "bar": "أربعة",
+   "ar_line": "أربعة"
   },
   {
    "n": 29,
-   "speaker": "target",
-   "text": "Taxi: Teh, Ah, Iks, Ih. Taxi. Taxi.",
-   "onscreen": "Taxi — Teh, Ah, Iks, Ih",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Vogel",
    "card": "board",
-   "extra_pause": 2.5,
-   "bar": "سيارة أجرة"
+   "bar": "",
+   "ar_line": "طائر"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "Yoga: Ypsilon, Oh, Geh, Ah. Yoga. Yoga.",
-   "onscreen": "Yoga — Ypsilon, Oh, Geh, Ah",
+   "text": "Vogel. Vogel.",
+   "onscreen": "Vogel",
    "card": "board",
-   "extra_pause": 2.5,
-   "bar": "يوغا"
+   "bar": "طائر",
+   "ar_line": "طائر",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 31,
-   "speaker": "target",
-   "text": "Zahl: Zett, Ah, Ha, El. Zahl. Zahl.",
-   "onscreen": "Zahl — Zett, Ah, Ha, El",
+   "speaker": "narration",
+   "text": "طائر.",
+   "onscreen": "Vogel",
    "card": "board",
-   "extra_pause": 2.5,
-   "bar": "رقم"
+   "bar": "طائر",
+   "ar_line": "طائر"
   },
   {
    "n": 32,
    "speaker": "narration",
-   "text": "جملة تدريب: Taxi beginnt mit X. ومعناها أن كلمة Taxi تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Taxi beginnt mit X.",
-   "card": "board",
-   "bar": "كلمة Taxi تبدأ بحرف X"
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "V v",
+   "heading": "Vau · /f/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 33,
    "speaker": "target",
-   "text": "Taxi beginnt mit X.",
-   "onscreen": "Taxi beginnt mit X.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Taxi تبدأ بحرف X"
+   "text": "Vau. Vater.",
+   "onscreen": "Vau · Vater",
+   "card": "letter",
+   "big": "V v",
+   "heading": "Vau · /f/ · Konsonant",
+   "ar_line": "أب",
+   "bar": "أب",
+   "rate": "-12%"
   },
   {
    "n": 34,
    "speaker": "narration",
-   "text": "جملة تدريب: Yoga beginnt mit Y. ومعناها أن كلمة Yoga تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Yoga beginnt mit Y.",
-   "card": "board",
-   "bar": "كلمة Yoga تبدأ بحرف Y"
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "W w",
+   "heading": "Weh · /v/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 35,
    "speaker": "target",
-   "text": "Yoga beginnt mit Y.",
-   "onscreen": "Yoga beginnt mit Y.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Yoga تبدأ بحرف Y"
+   "text": "Weh. Weh.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "W w",
+   "heading": "Weh · /v/ · Konsonant",
+   "bar": "Weh",
+   "rate": "-12%"
   },
   {
    "n": 36,
    "speaker": "narration",
-   "text": "جملة تدريب: Zahl beginnt mit Z. ومعناها أن كلمة Zahl تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Zahl beginnt mit Z.",
-   "card": "board",
-   "bar": "كلمة Zahl تبدأ بحرف Z"
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "W w",
+   "heading": "Weh · /v/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "Zahl beginnt mit Z.",
-   "onscreen": "Zahl beginnt mit Z.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Zahl تبدأ بحرف Z"
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "W w",
+   "heading": "Weh · /v/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
+   "rate": "-12%"
   },
   {
    "n": 38,
    "speaker": "narration",
-   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
-   "onscreen": "مراجعة",
-   "card": "board",
-   "bar": "الكلمات الست"
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "W w",
+   "heading": "Weh · /v/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 39,
-   "speaker": "target",
-   "text": "Taxi.",
-   "onscreen": "Taxi — سيارة أجرة",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Taxi",
-     "tr": "سيارة أجرة"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "سيارة أجرة"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Wasser",
+   "card": "board",
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 40,
    "speaker": "target",
-   "text": "Yoga.",
-   "onscreen": "Yoga — يوغا",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Yoga",
-     "tr": "يوغا"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "يوغا"
+   "text": "Wasser. Wasser.",
+   "onscreen": "Wasser",
+   "card": "board",
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 41,
-   "speaker": "target",
-   "text": "Zahl.",
-   "onscreen": "Zahl — رقم",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Zahl",
-     "tr": "رقم"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "رقم"
+   "speaker": "narration",
+   "text": "اسمع فقط.",
+   "onscreen": "Wasser",
+   "card": "board",
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 42,
-   "speaker": "quiz",
-   "text": "السؤال رقم 1: ما معنى كلمة Taxi؟",
-   "onscreen": "Taxi = ؟",
-   "card": "quiz",
-   "options": [
-    "سيارة أجرة",
-    "يوغا",
-    "رقم"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Wein",
+   "card": "board",
+   "bar": "",
+   "ar_line": "نبيذ"
   },
   {
    "n": 43,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: سيارة أجرة. وفيها الحرف X الذي أخذناه.",
-   "onscreen": "الإجابة: سيارة أجرة",
+   "speaker": "target",
+   "text": "Wein. Wein.",
+   "onscreen": "Wein",
    "card": "board",
-   "bar": "Taxi = سيارة أجرة"
+   "bar": "نبيذ",
+   "ar_line": "نبيذ",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 44,
-   "speaker": "quiz",
-   "text": "السؤال رقم 2: ما معنى كلمة Yoga؟",
-   "onscreen": "Yoga = ؟",
-   "card": "quiz",
-   "options": [
-    "يوغا",
-    "سيارة أجرة",
-    "رقم"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "narration",
+   "text": "نبيذ.",
+   "onscreen": "Wein",
+   "card": "board",
+   "bar": "نبيذ",
+   "ar_line": "نبيذ"
   },
   {
    "n": 45,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: يوغا. وفيها الحرف Y الذي أخذناه.",
-   "onscreen": "الإجابة: يوغا",
+   "text": "كلمة:",
+   "onscreen": "warm",
    "card": "board",
-   "bar": "Yoga = يوغا"
+   "bar": "",
+   "ar_line": "دافئ"
   },
   {
    "n": 46,
-   "speaker": "quiz",
-   "text": "السؤال رقم 3: ما معنى كلمة Zahl؟",
-   "onscreen": "Zahl = ؟",
-   "card": "quiz",
-   "options": [
-    "رقم",
-    "سيارة أجرة",
-    "يوغا"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "target",
+   "text": "warm. warm.",
+   "onscreen": "warm",
+   "card": "board",
+   "bar": "دافئ",
+   "ar_line": "دافئ",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 47,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: رقم. وفيها الحرف Z الذي أخذناه.",
-   "onscreen": "الإجابة: رقم",
+   "text": "دافئ.",
+   "onscreen": "warm",
    "card": "board",
-   "bar": "Zahl = رقم"
+   "bar": "دافئ",
+   "ar_line": "دافئ"
   },
   {
    "n": 48,
    "speaker": "narration",
-   "text": "لنلخص. أخذنا اليوم X وY وZ. القاعدة التي يجب أن تتذكرها: الحرف X يُنطق كس، ويأتي في وسط الكلمة أو آخرها. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
-   "onscreen": "الخلاصة",
-   "card": "board",
-   "bar": "خلاصة الدرس"
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "W w",
+   "heading": "Weh · /v/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 49,
-   "speaker": "narration",
-   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
-   "onscreen": "واجبك",
-   "card": "board",
-   "bar": "الواجب"
+   "speaker": "target",
+   "text": "Weh. Wasser.",
+   "onscreen": "Weh · Wasser",
+   "card": "letter",
+   "big": "W w",
+   "heading": "Weh · /v/ · Konsonant",
+   "ar_line": "ماء",
+   "bar": "ماء",
+   "rate": "-12%"
   },
   {
    "n": 50,
    "speaker": "narration",
-   "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
-   "onscreen": "الدرس القادم",
-   "card": "title",
-   "sub": "إلى اللقاء",
-   "bar": "إلى اللقاء"
-  },
-  {
-   "n": 51,
-   "speaker": "narration",
-   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
-   "onscreen": "مراجعة",
-   "card": "board",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "X x",
+   "heading": "Iks · /ks/ · Konsonant",
    "bar": ""
   },
   {
-   "n": 52,
+   "n": 51,
    "speaker": "target",
-   "text": "Taxi … Taxi.",
-   "onscreen": "Taxi = سيارة أجرة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سيارة أجرة",
+   "text": "Iks. Iks.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "X x",
+   "heading": "Iks · /ks/ · Konsonant",
+   "bar": "Iks",
    "rate": "-12%"
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "X x",
+   "heading": "Iks · /ks/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 53,
    "speaker": "target",
-   "text": "Taxi: Teh, Ah, Iks, Ih. Taxi. Taxi.",
-   "onscreen": "Taxi — Teh, Ah, Iks, Ih",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سيارة أجرة",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "X x",
+   "heading": "Iks · /ks/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
    "rate": "-12%"
   },
   {
    "n": 54,
-   "speaker": "target",
-   "text": "Yoga … Yoga.",
-   "onscreen": "Yoga = يوغا",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يوغا",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "X x",
+   "heading": "Iks · /ks/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 55,
-   "speaker": "target",
-   "text": "Yoga: Ypsilon, Oh, Geh, Ah. Yoga. Yoga.",
-   "onscreen": "Yoga — Ypsilon, Oh, Geh, Ah",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Taxi",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يوغا",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 56,
    "speaker": "target",
-   "text": "Zahl … Zahl.",
-   "onscreen": "Zahl = رقم",
+   "text": "Taxi. Taxi.",
+   "onscreen": "Taxi",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "رقم",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 57,
-   "speaker": "target",
-   "text": "Zahl: Zett, Ah, Ha, El. Zahl. Zahl.",
-   "onscreen": "Zahl — Zett, Ah, Ha, El",
+   "speaker": "narration",
+   "text": "اسمع فقط.",
+   "onscreen": "Taxi",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "رقم",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 58,
    "speaker": "narration",
-   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
-   "onscreen": "مراجعة",
+   "text": "كلمة:",
+   "onscreen": "Text",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "نص"
   },
   {
    "n": 59,
    "speaker": "target",
-   "text": "Taxi … Taxi.",
-   "onscreen": "Taxi = سيارة أجرة",
+   "text": "Text. Text.",
+   "onscreen": "Text",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سيارة أجرة",
-   "rate": "-12%"
+   "bar": "نص",
+   "ar_line": "نص",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 60,
-   "speaker": "target",
-   "text": "Taxi: Teh, Ah, Iks, Ih. Taxi. Taxi.",
-   "onscreen": "Taxi — Teh, Ah, Iks, Ih",
+   "speaker": "narration",
+   "text": "نص.",
+   "onscreen": "Text",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سيارة أجرة",
-   "rate": "-12%"
+   "bar": "نص",
+   "ar_line": "نص"
   },
   {
    "n": 61,
-   "speaker": "target",
-   "text": "Yoga … Yoga.",
-   "onscreen": "Yoga = يوغا",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Box",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يوغا",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "صندوق"
   },
   {
    "n": 62,
    "speaker": "target",
-   "text": "Yoga: Ypsilon, Oh, Geh, Ah. Yoga. Yoga.",
-   "onscreen": "Yoga — Ypsilon, Oh, Geh, Ah",
+   "text": "Box. Box.",
+   "onscreen": "Box",
    "card": "board",
-   "extra_pause": 1.5,
+   "bar": "صندوق",
+   "ar_line": "صندوق",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 63,
+   "speaker": "narration",
+   "text": "صندوق.",
+   "onscreen": "Box",
+   "card": "board",
+   "bar": "صندوق",
+   "ar_line": "صندوق"
+  },
+  {
+   "n": 64,
+   "speaker": "narration",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "X x",
+   "heading": "Iks · /ks/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 65,
+   "speaker": "target",
+   "text": "Iks. Taxi.",
+   "onscreen": "Iks · Taxi",
+   "card": "letter",
+   "big": "X x",
+   "heading": "Iks · /ks/ · Konsonant",
+   "ar_line": "سيارة أجرة",
+   "bar": "سيارة أجرة",
+   "rate": "-12%"
+  },
+  {
+   "n": 66,
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Y y",
+   "heading": "Ypsilon · /y/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 67,
+   "speaker": "target",
+   "text": "Ypsilon. Ypsilon.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Y y",
+   "heading": "Ypsilon · /y/ · Konsonant",
+   "bar": "Ypsilon",
+   "rate": "-12%"
+  },
+  {
+   "n": 68,
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Y y",
+   "heading": "Ypsilon · /y/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 69,
+   "speaker": "target",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Y y",
+   "heading": "Ypsilon · /y/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
+   "rate": "-12%"
+  },
+  {
+   "n": 70,
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Y y",
+   "heading": "Ypsilon · /y/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 71,
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Yoga",
+   "card": "board",
+   "bar": "",
+   "ar_line": ""
+  },
+  {
+   "n": 72,
+   "speaker": "target",
+   "text": "Yoga. Yoga.",
+   "onscreen": "Yoga",
+   "card": "board",
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 73,
+   "speaker": "narration",
+   "text": "اسمع فقط.",
+   "onscreen": "Yoga",
+   "card": "board",
+   "bar": "",
+   "ar_line": ""
+  },
+  {
+   "n": 74,
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Typ",
+   "card": "board",
+   "bar": "",
+   "ar_line": "نوع"
+  },
+  {
+   "n": 75,
+   "speaker": "target",
+   "text": "Typ. Typ.",
+   "onscreen": "Typ",
+   "card": "board",
+   "bar": "نوع",
+   "ar_line": "نوع",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 76,
+   "speaker": "narration",
+   "text": "نوع.",
+   "onscreen": "Typ",
+   "card": "board",
+   "bar": "نوع",
+   "ar_line": "نوع"
+  },
+  {
+   "n": 77,
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "System",
+   "card": "board",
+   "bar": "",
+   "ar_line": "نظام"
+  },
+  {
+   "n": 78,
+   "speaker": "target",
+   "text": "System. System.",
+   "onscreen": "System",
+   "card": "board",
+   "bar": "نظام",
+   "ar_line": "نظام",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 79,
+   "speaker": "narration",
+   "text": "نظام.",
+   "onscreen": "System",
+   "card": "board",
+   "bar": "نظام",
+   "ar_line": "نظام"
+  },
+  {
+   "n": 80,
+   "speaker": "narration",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Y y",
+   "heading": "Ypsilon · /y/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 81,
+   "speaker": "target",
+   "text": "Ypsilon. Yoga.",
+   "onscreen": "Ypsilon · Yoga",
+   "card": "letter",
+   "big": "Y y",
+   "heading": "Ypsilon · /y/ · Konsonant",
+   "ar_line": "يوغا",
    "bar": "يوغا",
    "rate": "-12%"
   },
   {
-   "n": 63,
-   "speaker": "target",
-   "text": "Zahl … Zahl.",
-   "onscreen": "Zahl = رقم",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "رقم",
-   "rate": "-12%"
+   "n": 82,
+   "speaker": "narration",
+   "text": "نراجع الآن الحروف الخمسة: الاسم، ثم كلمة واحدة من كل حرف.",
+   "onscreen": "مراجعة",
+   "card": "title",
+   "sub": "مراجعة",
+   "bar": ""
   },
   {
-   "n": 64,
+   "n": 83,
    "speaker": "target",
-   "text": "Zahl: Zett, Ah, Ha, El. Zahl. Zahl.",
-   "onscreen": "Zahl — Zett, Ah, Ha, El",
+   "text": "Uh. Uhr.",
+   "onscreen": "Uh · Uhr",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "رقم",
-   "rate": "-12%"
+   "bar": "ساعة",
+   "ar_line": "ساعة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 84,
+   "speaker": "target",
+   "text": "Vau. Vater.",
+   "onscreen": "Vau · Vater",
+   "card": "board",
+   "bar": "أب",
+   "ar_line": "أب",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 85,
+   "speaker": "target",
+   "text": "Weh. Wasser.",
+   "onscreen": "Weh · Wasser",
+   "card": "board",
+   "bar": "ماء",
+   "ar_line": "ماء",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 86,
+   "speaker": "target",
+   "text": "Iks. Taxi.",
+   "onscreen": "Iks · Taxi",
+   "card": "board",
+   "bar": "سيارة أجرة",
+   "ar_line": "سيارة أجرة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 87,
+   "speaker": "target",
+   "text": "Ypsilon. Yoga.",
+   "onscreen": "Ypsilon · Yoga",
+   "card": "board",
+   "bar": "يوغا",
+   "ar_line": "يوغا",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 88,
+   "speaker": "narration",
+   "text": "انتهى هذا الجزء. في الجزء القادم نكمل الحروف التالية.",
+   "onscreen": "الدرس القادم",
+   "card": "title",
+   "sub": "إلى اللقاء",
+   "bar": ""
   }
  ]
 }

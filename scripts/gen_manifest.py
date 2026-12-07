@@ -21,19 +21,28 @@ LANGS = ["de", "ar", "en", "fr", "it", "es", "tr", "ru"]
 
 # German titles for the twelve sound lessons of A1.1
 TITLE_DE = {
-    1: "Die Buchstaben A B C D E",
-    2: "Die Buchstaben F G H I J K",
-    3: "Die Buchstaben L M N O P Q",
-    4: "Die Buchstaben R S T U V W",
-    5: "Die letzten Buchstaben: X Y Z",
-    6: "Umlaute und ss: Ä Ö Ü ß",
-    7: "Die Laute SCH und CH",
-    8: "Die Laute EI IE AU EU",
-    9: "Weitere Lautverbindungen: ST SP CK PF TSCH NG",
-    10: "Kurze und lange Vokale",
-    11: "Wörter in Silben lesen",
-    12: "Wiederholung: Wörter aus dem Kurs",
+    7: "Kurze Vokale: a e i o u ä ö ü",
+    8: "Lange Vokale: aa ee ie oo uh",
+    9: "Diphthonge: ei ai eu äu au",
+    10: "Die Laute sch s z ß",
+    11: "Die beiden ch-Laute und h",
+    12: "Konsonantenverbindungen: sp st pf ts qu ng nk",
+    13: "Die Buchstaben p v w j",
+    14: "Die Buchstaben r und l",
+    15: "Auslautverhärtung: b p, d t, g k",
+    16: "Wortbetonung und Vokallänge",
+    17: "Wiederholung und Test",
 }
+
+
+def german_title(lesson, num):
+    """Letter videos take their title from the letters they teach; the sound
+    lessons use the fixed list above."""
+    if num in TITLE_DE:
+        return TITLE_DE[num]
+    latin = (lesson.get("title") or "").split(":")[-1].replace(" · ", " ").strip()
+    return ("Die Buchstaben " + latin) if latin else ""
+
 BLOCKS = {n: "sounds" for n in range(1, 13)}
 
 
@@ -60,7 +69,7 @@ def main():
             "id": lid,
             "slot": num,
             "block": BLOCKS.get(num, "sounds"),
-            "title_de": TITLE_DE.get(num, ""),
+            "title_de": german_title(lesson, num),
             "title_ar": lesson.get("title"),
             "duration_s": dur or lesson.get("duration_target_sec"),
             "status": "published" if os.path.exists(os.path.join(outdir, lid + ".mp4")) else "planned",

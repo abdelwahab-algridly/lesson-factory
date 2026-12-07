@@ -1,0 +1,675 @@
+{
+ "id": "a11-014",
+ "title": "الصوتان r و l",
+ "lang": "de",
+ "level": "A1.1",
+ "teacher": "teacher_f1",
+ "voice": {
+  "narration": "ar-SY-AmanyNeural",
+  "target": "de-DE-TanjaNeural"
+ },
+ "duration_target_sec": 360,
+ "footer": "الدرس 14 · A1.1",
+ "duration_window_sec": [
+  300,
+  420
+ ],
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "أهلاً بك في الدرس رقم 14. نواصل اليوم طريق النطق الألماني، وسنأخذ 2 عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
+   "onscreen": "الدرس 14: الصوتان r و l",
+   "card": "title",
+   "sub": "A1.1 · النطق",
+   "bar": ""
+  },
+  {
+   "n": 2,
+   "speaker": "letter",
+   "text": "نبدأ بالحرف R. يُسمى في الألمانية إر، وصوته ر. أول كلمة: Rot، ومعناها أحمر.",
+   "onscreen": "Rot = أحمر",
+   "card": "letter",
+   "big": "R r",
+   "heading": "اسم الحرف: إر · Err",
+   "bar": ""
+  },
+  {
+   "n": 3,
+   "speaker": "target",
+   "text": "Rot.",
+   "onscreen": "Rot — أحمر",
+   "card": "letter",
+   "big": "R r",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "أحمر"
+  },
+  {
+   "n": 4,
+   "speaker": "target",
+   "text": "Rot … Rot.",
+   "onscreen": "Rot",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
+  },
+  {
+   "n": 5,
+   "speaker": "target",
+   "text": "Rad … Rad.",
+   "onscreen": "Rad = عجلة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "عجلة",
+   "rate": "-12%"
+  },
+  {
+   "n": 6,
+   "speaker": "target",
+   "text": "Reise … Reise.",
+   "onscreen": "Reise = رحلة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "رحلة",
+   "rate": "-12%"
+  },
+  {
+   "n": 7,
+   "speaker": "narration",
+   "text": "انتبه هنا: الراء الألمانية من الحلق، قريبة من الغين الخفيفة في أول الكلمة.",
+   "onscreen": "انتبه",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 8,
+   "speaker": "target",
+   "text": "Err, Oh, Teh. Rot. Rot.",
+   "onscreen": "Err · Oh · Teh — Rot",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 9,
+   "speaker": "narration",
+   "text": "Rot فيها ثلاثة أحرف. أول حرف إر، وبعده أو وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 10,
+   "speaker": "letter",
+   "text": "الحرف التالي L. يُسمى إل، وصوته ل. ومثال عليه: Lampe، ومعناها مصباح.",
+   "onscreen": "Lampe = مصباح",
+   "card": "letter",
+   "big": "L l",
+   "heading": "اسم الحرف: إل · El",
+   "bar": ""
+  },
+  {
+   "n": 11,
+   "speaker": "target",
+   "text": "Lampe.",
+   "onscreen": "Lampe — مصباح",
+   "card": "letter",
+   "big": "L l",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "مصباح"
+  },
+  {
+   "n": 12,
+   "speaker": "target",
+   "text": "Lampe … Lampe.",
+   "onscreen": "Lampe",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
+  },
+  {
+   "n": 13,
+   "speaker": "target",
+   "text": "Liebe … Liebe.",
+   "onscreen": "Liebe = حب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "حب",
+   "rate": "-12%"
+  },
+  {
+   "n": 14,
+   "speaker": "target",
+   "text": "lila … lila.",
+   "onscreen": "lila = بنفسجي",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بنفسجي",
+   "rate": "-12%"
+  },
+  {
+   "n": 15,
+   "speaker": "narration",
+   "text": "انتبه هنا: اللام الألمانية أغمق من العربية؛ طرف اللسان على سقف الحلق خلف الأسنان.",
+   "onscreen": "انتبه",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 16,
+   "speaker": "target",
+   "text": "El, Ah, Em, Peh, Eh. Lampe. Lampe.",
+   "onscreen": "El · Ah · Em · Peh · Eh — Lampe",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 17,
+   "speaker": "narration",
+   "text": "Lampe فيها خمسة أحرف. أول حرف إل، وبعده آه وإم وبيه وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 18,
+   "speaker": "wordlist",
+   "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
+   "onscreen": "كلمات الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Rot",
+     "tr": "أحمر"
+    },
+    {
+     "word": "Lampe",
+     "tr": "مصباح"
+    }
+   ],
+   "bar": "كلمات الدرس"
+  },
+  {
+   "n": 19,
+   "speaker": "target",
+   "text": "Rot.",
+   "onscreen": "Rot",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Rot",
+     "tr": "أحمر"
+    }
+   ],
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
+  },
+  {
+   "n": 20,
+   "speaker": "target",
+   "text": "Lampe.",
+   "onscreen": "Lampe",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Lampe",
+     "tr": "مصباح"
+    }
+   ],
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
+  },
+  {
+   "n": 21,
+   "speaker": "target",
+   "text": "Rot: Err, Oh, Teh. Rot. Rot.",
+   "onscreen": "Rot — Err, Oh, Teh",
+   "card": "board",
+   "extra_pause": 2.5,
+   "bar": "أحمر"
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "Lampe: El, Ah, Em, Peh, Eh. Lampe. Lampe.",
+   "onscreen": "Lampe — El, Ah, Em, Peh, Eh",
+   "card": "board",
+   "extra_pause": 2.5,
+   "bar": "مصباح"
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "جملة تدريب: Rot beginnt mit R. ومعناها أن كلمة Rot تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Rot beginnt mit R.",
+   "card": "board",
+   "bar": "كلمة Rot تبدأ بحرف R"
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "Rot beginnt mit R.",
+   "onscreen": "Rot beginnt mit R.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة Rot تبدأ بحرف R"
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "جملة تدريب: Lampe beginnt mit L. ومعناها أن كلمة Lampe تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Lampe beginnt mit L.",
+   "card": "board",
+   "bar": "كلمة Lampe تبدأ بحرف L"
+  },
+  {
+   "n": 26,
+   "speaker": "target",
+   "text": "Lampe beginnt mit L.",
+   "onscreen": "Lampe beginnt mit L.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة Lampe تبدأ بحرف L"
+  },
+  {
+   "n": 27,
+   "speaker": "narration",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": "الكلمات الست"
+  },
+  {
+   "n": 28,
+   "speaker": "target",
+   "text": "Rot.",
+   "onscreen": "Rot — أحمر",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Rot",
+     "tr": "أحمر"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "أحمر"
+  },
+  {
+   "n": 29,
+   "speaker": "target",
+   "text": "Lampe.",
+   "onscreen": "Lampe — مصباح",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Lampe",
+     "tr": "مصباح"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "مصباح"
+  },
+  {
+   "n": 30,
+   "speaker": "quiz",
+   "text": "السؤال رقم 1: ما معنى كلمة Rot؟",
+   "onscreen": "Rot = ؟",
+   "card": "quiz",
+   "options": [
+    "أحمر",
+    "مصباح",
+    "كلمة أخرى"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 31,
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: أحمر. وفيها الحرف R الذي أخذناه.",
+   "onscreen": "الإجابة: أحمر",
+   "card": "board",
+   "bar": "Rot = أحمر"
+  },
+  {
+   "n": 32,
+   "speaker": "quiz",
+   "text": "السؤال رقم 2: ما معنى كلمة Lampe؟",
+   "onscreen": "Lampe = ؟",
+   "card": "quiz",
+   "options": [
+    "مصباح",
+    "أحمر",
+    "كلمة أخرى"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 33,
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: مصباح. وفيها الحرف L الذي أخذناه.",
+   "onscreen": "الإجابة: مصباح",
+   "card": "board",
+   "bar": "Lampe = مصباح"
+  },
+  {
+   "n": 34,
+   "speaker": "narration",
+   "text": "لنلخص. أخذنا اليوم R وL. القاعدة التي يجب أن تتذكرها: الراء الألمانية من الحلق، قريبة من الغين الخفيفة في أول الكلمة. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
+   "onscreen": "الخلاصة",
+   "card": "board",
+   "bar": "خلاصة الدرس"
+  },
+  {
+   "n": 35,
+   "speaker": "narration",
+   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
+   "onscreen": "واجبك",
+   "card": "board",
+   "bar": "الواجب"
+  },
+  {
+   "n": 36,
+   "speaker": "narration",
+   "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
+   "onscreen": "الدرس القادم",
+   "card": "title",
+   "sub": "إلى اللقاء",
+   "bar": "إلى اللقاء"
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 38,
+   "speaker": "target",
+   "text": "Rot … Rot.",
+   "onscreen": "Rot = أحمر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 39,
+   "speaker": "target",
+   "text": "Rot: Err, Oh, Teh. Rot. Rot.",
+   "onscreen": "Rot — Err, Oh, Teh",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 40,
+   "speaker": "target",
+   "text": "Lampe … Lampe.",
+   "onscreen": "Lampe = مصباح",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 41,
+   "speaker": "target",
+   "text": "Lampe: El, Ah, Em, Peh, Eh. Lampe. Lampe.",
+   "onscreen": "Lampe — El, Ah, Em, Peh, Eh",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 42,
+   "speaker": "narration",
+   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 43,
+   "speaker": "target",
+   "text": "Rot … Rot.",
+   "onscreen": "Rot = أحمر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 44,
+   "speaker": "target",
+   "text": "Rot: Err, Oh, Teh. Rot. Rot.",
+   "onscreen": "Rot — Err, Oh, Teh",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 45,
+   "speaker": "target",
+   "text": "Lampe … Lampe.",
+   "onscreen": "Lampe = مصباح",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 46,
+   "speaker": "target",
+   "text": "Lampe: El, Ah, Em, Peh, Eh. Lampe. Lampe.",
+   "onscreen": "Lampe — El, Ah, Em, Peh, Eh",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 47,
+   "speaker": "narration",
+   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 48,
+   "speaker": "target",
+   "text": "Rot … Rot.",
+   "onscreen": "Rot = أحمر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "Rot: Err, Oh, Teh. Rot. Rot.",
+   "onscreen": "Rot — Err, Oh, Teh",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 50,
+   "speaker": "target",
+   "text": "Lampe … Lampe.",
+   "onscreen": "Lampe = مصباح",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Lampe: El, Ah, Em, Peh, Eh. Lampe. Lampe.",
+   "onscreen": "Lampe — El, Ah, Em, Peh, Eh",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 53,
+   "speaker": "target",
+   "text": "Rot … Rot.",
+   "onscreen": "Rot = أحمر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 54,
+   "speaker": "target",
+   "text": "Rot: Err, Oh, Teh. Rot. Rot.",
+   "onscreen": "Rot — Err, Oh, Teh",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 55,
+   "speaker": "target",
+   "text": "Lampe … Lampe.",
+   "onscreen": "Lampe = مصباح",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 56,
+   "speaker": "target",
+   "text": "Lampe: El, Ah, Em, Peh, Eh. Lampe. Lampe.",
+   "onscreen": "Lampe — El, Ah, Em, Peh, Eh",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 57,
+   "speaker": "narration",
+   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 58,
+   "speaker": "target",
+   "text": "Rot … Rot.",
+   "onscreen": "Rot = أحمر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 59,
+   "speaker": "target",
+   "text": "Rot: Err, Oh, Teh. Rot. Rot.",
+   "onscreen": "Rot — Err, Oh, Teh",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 60,
+   "speaker": "target",
+   "text": "Lampe … Lampe.",
+   "onscreen": "Lampe = مصباح",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 61,
+   "speaker": "target",
+   "text": "Lampe: El, Ah, Em, Peh, Eh. Lampe. Lampe.",
+   "onscreen": "Lampe — El, Ah, Em, Peh, Eh",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 62,
+   "speaker": "narration",
+   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 63,
+   "speaker": "target",
+   "text": "Rot … Rot.",
+   "onscreen": "Rot = أحمر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 64,
+   "speaker": "target",
+   "text": "Rot: Err, Oh, Teh. Rot. Rot.",
+   "onscreen": "Rot — Err, Oh, Teh",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 65,
+   "speaker": "target",
+   "text": "Lampe … Lampe.",
+   "onscreen": "Lampe = مصباح",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 66,
+   "speaker": "target",
+   "text": "Lampe: El, Ah, Em, Peh, Eh. Lampe. Lampe.",
+   "onscreen": "Lampe — El, Ah, Em, Peh, Eh",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  }
+ ]
+}

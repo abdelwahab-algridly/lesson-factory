@@ -1,6 +1,6 @@
 {
  "id": "a11-006",
- "title": "الأوملاوت وß: Ä · Ö · Ü · ß",
+ "title": "أصوات الحروف وأسماؤها: Z · Ä · Ö · Ü · ß",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
@@ -8,661 +8,904 @@
   "narration": "ar-SY-AmanyNeural",
   "target": "de-DE-TanjaNeural"
  },
- "duration_target_sec": 600,
+ "duration_target_sec": 360,
  "footer": "الدرس 6 · A1.1",
+ "duration_window_sec": [
+  300,
+  420
+ ],
  "blocks": [
   {
    "n": 1,
    "speaker": "title",
-   "text": "أهلاً بك في الدرس رقم 6. نواصل اليوم طريق النطق الألماني، وسنأخذ أربعة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
-   "onscreen": "الدرس 6: الأوملاوت وß: Ä · Ö · Ü · ß",
+   "text": "في هذا الدرس نأخذ خمسة أصوات: اسم كل حرف بالألماني، ثم نوعه: صوت متحرك أم ساكن، ثم صوته في ثلاث كلمات، ثم الاسم والصوت معاً. استمع وكرر بصوت عالٍ.",
+   "onscreen": "أصوات الحروف وأسماؤها: Z · Ä · Ö · Ü · ß",
    "card": "title",
-   "sub": "A1.1 · النطق",
+   "sub": "الدرس 6 · A1.1",
    "bar": ""
   },
   {
    "n": 2,
-   "speaker": "letter",
-   "text": "نبدأ بالحرف Ä. يُسمى في الألمانية آه أوملاوت، وصوته إيه مفتوحة. أول كلمة: Äpfel، ومعناها تفاح.",
-   "onscreen": "Äpfel = تفاح",
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
    "card": "letter",
-   "big": "Ä ä",
-   "heading": "اسم الحرف: آه أوملاوت · Äh",
-   "bar": "تفاح"
+   "big": "Z z",
+   "heading": "Zett · /ts/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 3,
    "speaker": "target",
-   "text": "Äpfel.",
-   "onscreen": "Äpfel — تفاح",
+   "text": "Zett. Zett.",
+   "onscreen": "",
    "card": "letter",
-   "big": "Ä ä",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "تفاح"
+   "big": "Z z",
+   "heading": "Zett · /ts/ · Konsonant",
+   "bar": "Zett",
+   "rate": "-12%"
   },
   {
    "n": 4,
-   "speaker": "target",
-   "text": "Äpfel … Äpfel.",
-   "onscreen": "Äpfel",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Z z",
+   "heading": "Zett · /ts/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 5,
    "speaker": "target",
-   "text": "Bär … Bär.",
-   "onscreen": "Bär = دب",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "دب",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Z z",
+   "heading": "Zett · /ts/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
    "rate": "-12%"
   },
   {
    "n": 6,
-   "speaker": "target",
-   "text": "spät … spät.",
-   "onscreen": "spät = متأخر",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "متأخر",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Z z",
+   "heading": "Zett · /ts/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 7,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف Ä قريب من الفتحة المائلة؛ كإيه لكن الفم أوسع.",
-   "onscreen": "انتبه",
+   "text": "كلمة:",
+   "onscreen": "Zahl",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 8,
    "speaker": "target",
-   "text": "Äh, Peh, Ef, Eh, El. Äpfel. Äpfel.",
-   "onscreen": "Äh · Peh · Ef · Eh · El — Äpfel",
+   "text": "Zahl. Zahl.",
+   "onscreen": "Zahl",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "تفاح",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 9,
    "speaker": "narration",
-   "text": "Äpfel فيها خمسة أحرف. أول حرف آه أوملاوت، وبعده بيه وإف وإيه وإل. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "text": "اسمع فقط.",
+   "onscreen": "Zahl",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 10,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف Ö. يُسمى أو أوملاوت، وصوته أو بشفتين مستديرتين. وكلمة Öl معناها زيت.",
-   "onscreen": "Öl = زيت",
-   "card": "letter",
-   "big": "Ö ö",
-   "heading": "اسم الحرف: أو أوملاوت · Öh",
-   "bar": "زيت"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Zeit",
+   "card": "board",
+   "bar": "",
+   "ar_line": "وقت"
   },
   {
    "n": 11,
    "speaker": "target",
-   "text": "Öl.",
-   "onscreen": "Öl — زيت",
-   "card": "letter",
-   "big": "Ö ö",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "زيت"
+   "text": "Zeit. Zeit.",
+   "onscreen": "Zeit",
+   "card": "board",
+   "bar": "وقت",
+   "ar_line": "وقت",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 12,
-   "speaker": "target",
-   "text": "Öl … Öl.",
-   "onscreen": "Öl",
+   "speaker": "narration",
+   "text": "وقت.",
+   "onscreen": "Zeit",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "bar": "وقت",
+   "ar_line": "وقت"
   },
   {
    "n": 13,
-   "speaker": "target",
-   "text": "schön … schön.",
-   "onscreen": "schön = جميل",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Zug",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "جميل",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "قطار"
   },
   {
    "n": 14,
    "speaker": "target",
-   "text": "König … König.",
-   "onscreen": "König = ملك",
+   "text": "Zug. Zug.",
+   "onscreen": "Zug",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ملك",
-   "rate": "-12%"
+   "bar": "قطار",
+   "ar_line": "قطار",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 15,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف Ö غير موجود في العربية، فانطق إيه مع تدوير الشفتين.",
-   "onscreen": "انتبه",
+   "text": "قطار.",
+   "onscreen": "Zug",
    "card": "board",
-   "bar": ""
+   "bar": "قطار",
+   "ar_line": "قطار"
   },
   {
    "n": 16,
-   "speaker": "target",
-   "text": "Öh, El. Öl. Öl.",
-   "onscreen": "Öh · El — Öl",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "زيت",
-   "rate": "-12%"
-  },
-  {
-   "n": 17,
    "speaker": "narration",
-   "text": "Öl فيها 2 أحرف. أول حرف أو أوملاوت، وبعده إل. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Z z",
+   "heading": "Zett · /ts/ · Konsonant",
    "bar": ""
   },
   {
-   "n": 18,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف Ü. يُسمى أو أوملاوت، وصوته إي بشفتين مستديرتين. وكلمة Übung معناها تمرين.",
-   "onscreen": "Übung = تمرين",
+   "n": 17,
+   "speaker": "target",
+   "text": "Zett. Zahl.",
+   "onscreen": "Zett · Zahl",
    "card": "letter",
-   "big": "Ü ü",
-   "heading": "اسم الحرف: أو أوملاوت · Üh",
-   "bar": "تمرين"
+   "big": "Z z",
+   "heading": "Zett · /ts/ · Konsonant",
+   "ar_line": "رقم",
+   "bar": "رقم",
+   "rate": "-12%"
+  },
+  {
+   "n": 18,
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ä ä",
+   "heading": "Äh · /e/ · Vokal",
+   "bar": ""
   },
   {
    "n": 19,
    "speaker": "target",
-   "text": "Übung.",
-   "onscreen": "Übung — تمرين",
+   "text": "Äh. Äh.",
+   "onscreen": "",
    "card": "letter",
-   "big": "Ü ü",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "تمرين"
+   "big": "Ä ä",
+   "heading": "Äh · /e/ · Vokal",
+   "bar": "Äh",
+   "rate": "-12%"
   },
   {
    "n": 20,
-   "speaker": "target",
-   "text": "Übung … Übung.",
-   "onscreen": "Übung",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت متحرك. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ä ä",
+   "heading": "Äh · /e/ · Vokal",
+   "bar": ""
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "für … für.",
-   "onscreen": "für = من أجل",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "من أجل",
+   "text": "Vokal. Vokal.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ä ä",
+   "heading": "Äh · /e/ · Vokal",
+   "ar_line": "صوت متحرك",
+   "bar": "Vokal",
    "rate": "-12%"
   },
   {
    "n": 22,
-   "speaker": "target",
-   "text": "müde … müde.",
-   "onscreen": "müde = متعب",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "متعب",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ä ä",
+   "heading": "Äh · /e/ · Vokal",
+   "bar": ""
   },
   {
    "n": 23,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف Ü يُنطق كإي مع تدوير الشفتين كما في الصفير.",
-   "onscreen": "انتبه",
+   "text": "كلمة:",
+   "onscreen": "Äpfel",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 24,
    "speaker": "target",
-   "text": "Üh, Beh, Uh, En, Geh. Übung. Übung.",
-   "onscreen": "Üh · Beh · Uh · En · Geh — Übung",
+   "text": "Äpfel. Äpfel.",
+   "onscreen": "Äpfel",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "تمرين",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 25,
    "speaker": "narration",
-   "text": "Übung فيها خمسة أحرف. أول حرف أو أوملاوت، وبعده بيه وأو وإن وجيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "text": "اسمع فقط.",
+   "onscreen": "Äpfel",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 26,
-   "speaker": "letter",
-   "text": "الحرف التالي ß. يُسمى إس تسيت، وصوته س. ومثال عليه: Straße، ومعناها شارع.",
-   "onscreen": "Straße = شارع",
-   "card": "letter",
-   "big": "ß ß",
-   "heading": "اسم الحرف: إس تسيت · ß",
-   "bar": "شارع"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Bär",
+   "card": "board",
+   "bar": "",
+   "ar_line": "دب"
   },
   {
    "n": 27,
    "speaker": "target",
-   "text": "Straße.",
-   "onscreen": "Straße — شارع",
-   "card": "letter",
-   "big": "ß ß",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "شارع"
+   "text": "Bär. Bär.",
+   "onscreen": "Bär",
+   "card": "board",
+   "bar": "دب",
+   "ar_line": "دب",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 28,
-   "speaker": "target",
-   "text": "Straße … Straße.",
-   "onscreen": "Straße = شارع",
+   "speaker": "narration",
+   "text": "دب.",
+   "onscreen": "Bär",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "شارع",
-   "rate": "-12%"
+   "bar": "دب",
+   "ar_line": "دب"
   },
   {
    "n": 29,
-   "speaker": "target",
-   "text": "heißen … heißen.",
-   "onscreen": "heißen = يُسمى",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "spät",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يُسمى",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "متأخر"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "groß … groß.",
-   "onscreen": "groß = كبير",
+   "text": "spät. spät.",
+   "onscreen": "spät",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "كبير",
-   "rate": "-12%"
+   "bar": "متأخر",
+   "ar_line": "متأخر",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 31,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف ß يُنطق س عادية، ويُطال الحرف الذي قبله.",
-   "onscreen": "انتبه",
+   "text": "متأخر.",
+   "onscreen": "spät",
    "card": "board",
-   "bar": ""
+   "bar": "متأخر",
+   "ar_line": "متأخر"
   },
   {
    "n": 32,
-   "speaker": "target",
-   "text": "Es, Teh, Er, Ah, SS, Eh. Straße. Straße.",
-   "onscreen": "Es · Teh · Er · Ah · SS · Eh — Straße",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "شارع",
-   "rate": "-12%"
-  },
-  {
-   "n": 33,
    "speaker": "narration",
-   "text": "Straße فيها ستة أحرف. أول حرف إس، وبعده تيه وإر وآه وSS وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ä ä",
+   "heading": "Äh · /e/ · Vokal",
    "bar": ""
   },
   {
+   "n": 33,
+   "speaker": "target",
+   "text": "Äh. Äpfel.",
+   "onscreen": "Äh · Äpfel",
+   "card": "letter",
+   "big": "Ä ä",
+   "heading": "Äh · /e/ · Vokal",
+   "ar_line": "تفاح",
+   "bar": "تفاح",
+   "rate": "-12%"
+  },
+  {
    "n": 34,
-   "speaker": "wordlist",
-   "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
-   "onscreen": "كلمات الدرس",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Äpfel",
-     "tr": "تفاح"
-    },
-    {
-     "word": "Öl",
-     "tr": "زيت"
-    },
-    {
-     "word": "Übung",
-     "tr": "تمرين"
-    },
-    {
-     "word": "Straße",
-     "tr": "شارع"
-    }
-   ],
-   "bar": "كلمات الدرس"
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ö ö",
+   "heading": "Öh · /ø/ · Vokal",
+   "bar": ""
   },
   {
    "n": 35,
    "speaker": "target",
-   "text": "Äpfel · Öl.",
-   "onscreen": "Äpfel · Öl",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Äpfel",
-     "tr": "تفاح"
-    },
-    {
-     "word": "Öl",
-     "tr": "زيت"
-    }
-   ],
-   "extra_pause": 2.5,
-   "bar": "كلمات الدرس"
+   "text": "Öh. Öh.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ö ö",
+   "heading": "Öh · /ø/ · Vokal",
+   "bar": "Öh",
+   "rate": "-12%"
   },
   {
    "n": 36,
-   "speaker": "target",
-   "text": "Übung · Straße.",
-   "onscreen": "Übung · Straße",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Übung",
-     "tr": "تمرين"
-    },
-    {
-     "word": "Straße",
-     "tr": "شارع"
-    }
-   ],
-   "extra_pause": 2.5,
-   "bar": "كلمات الدرس"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت متحرك. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ö ö",
+   "heading": "Öh · /ø/ · Vokal",
+   "bar": ""
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "Äpfel: Äh, Peh, Ef, Eh, El. Äpfel. Äpfel.",
-   "onscreen": "Äpfel — Äh, Peh, Ef, Eh, El",
-   "card": "board",
-   "extra_pause": 2.5,
-   "bar": "تفاح"
+   "text": "Vokal. Vokal.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ö ö",
+   "heading": "Öh · /ø/ · Vokal",
+   "ar_line": "صوت متحرك",
+   "bar": "Vokal",
+   "rate": "-12%"
   },
   {
    "n": 38,
-   "speaker": "target",
-   "text": "Öl: Öh, El. Öl. Öl.",
-   "onscreen": "Öl — Öh, El",
-   "card": "board",
-   "extra_pause": 2.5,
-   "bar": "زيت"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ö ö",
+   "heading": "Öh · /ø/ · Vokal",
+   "bar": ""
   },
   {
    "n": 39,
-   "speaker": "target",
-   "text": "Übung: Üh, Beh, Uh, En, Geh. Übung. Übung.",
-   "onscreen": "Übung — Üh, Beh, Uh, En, Geh",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Öl",
    "card": "board",
-   "extra_pause": 2.5,
-   "bar": "تمرين"
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 40,
-   "speaker": "narration",
-   "text": "جملة تدريب: Äpfel beginnt mit Ä. ومعناها أن كلمة Äpfel تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Äpfel beginnt mit Ä.",
+   "speaker": "target",
+   "text": "Öl. Öl.",
+   "onscreen": "Öl",
    "card": "board",
-   "bar": "كلمة Äpfel تبدأ بحرف Ä"
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 41,
-   "speaker": "target",
-   "text": "Äpfel beginnt mit Ä.",
-   "onscreen": "Äpfel beginnt mit Ä.",
+   "speaker": "narration",
+   "text": "اسمع فقط.",
+   "onscreen": "Öl",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Äpfel تبدأ بحرف Ä"
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 42,
    "speaker": "narration",
-   "text": "جملة تدريب: Öl beginnt mit Ö. ومعناها أن كلمة Öl تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Öl beginnt mit Ö.",
+   "text": "كلمة:",
+   "onscreen": "schön",
    "card": "board",
-   "bar": "كلمة Öl تبدأ بحرف Ö"
+   "bar": "",
+   "ar_line": "جميل"
   },
   {
    "n": 43,
    "speaker": "target",
-   "text": "Öl beginnt mit Ö.",
-   "onscreen": "Öl beginnt mit Ö.",
+   "text": "schön. schön.",
+   "onscreen": "schön",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Öl تبدأ بحرف Ö"
+   "bar": "جميل",
+   "ar_line": "جميل",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 44,
    "speaker": "narration",
-   "text": "جملة تدريب: Übung beginnt mit Ü. ومعناها أن كلمة Übung تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Übung beginnt mit Ü.",
+   "text": "جميل.",
+   "onscreen": "schön",
    "card": "board",
-   "bar": "كلمة Übung تبدأ بحرف Ü"
+   "bar": "جميل",
+   "ar_line": "جميل"
   },
   {
    "n": 45,
-   "speaker": "target",
-   "text": "Übung beginnt mit Ü.",
-   "onscreen": "Übung beginnt mit Ü.",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "König",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Übung تبدأ بحرف Ü"
+   "bar": "",
+   "ar_line": "ملك"
   },
   {
    "n": 46,
-   "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Straße hat sechs Buchstaben. ومعناها أن عدد أحرف كلمة Straße هو ستة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Straße hat sechs Buchstaben.",
+   "speaker": "target",
+   "text": "König. König.",
+   "onscreen": "König",
    "card": "board",
-   "bar": "كلمة Straße تبدأ بحرف ß"
+   "bar": "ملك",
+   "ar_line": "ملك",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 47,
-   "speaker": "target",
-   "text": "Das Wort Straße hat sechs Buchstaben.",
-   "onscreen": "Das Wort Straße hat sechs Buchstaben.",
+   "speaker": "narration",
+   "text": "ملك.",
+   "onscreen": "König",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Straße تبدأ بحرف ß"
+   "bar": "ملك",
+   "ar_line": "ملك"
   },
   {
    "n": 48,
    "speaker": "narration",
-   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
-   "onscreen": "مراجعة",
-   "card": "board",
-   "bar": "الكلمات الست"
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ö ö",
+   "heading": "Öh · /ø/ · Vokal",
+   "bar": ""
   },
   {
    "n": 49,
    "speaker": "target",
-   "text": "Äpfel.",
-   "onscreen": "Äpfel — تفاح",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Äpfel",
-     "tr": "تفاح"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "تفاح"
+   "text": "Öh. Öl.",
+   "onscreen": "Öh · Öl",
+   "card": "letter",
+   "big": "Ö ö",
+   "heading": "Öh · /ø/ · Vokal",
+   "ar_line": "زيت",
+   "bar": "زيت",
+   "rate": "-12%"
   },
   {
    "n": 50,
-   "speaker": "target",
-   "text": "Öl.",
-   "onscreen": "Öl — زيت",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Öl",
-     "tr": "زيت"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "زيت"
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ü ü",
+   "heading": "Üh · /y/ · Vokal",
+   "bar": ""
   },
   {
    "n": 51,
    "speaker": "target",
-   "text": "Übung.",
-   "onscreen": "Übung — تمرين",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Übung",
-     "tr": "تمرين"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "تمرين"
+   "text": "Üh. Üh.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ü ü",
+   "heading": "Üh · /y/ · Vokal",
+   "bar": "Üh",
+   "rate": "-12%"
   },
   {
    "n": 52,
-   "speaker": "target",
-   "text": "Straße.",
-   "onscreen": "Straße — شارع",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Straße",
-     "tr": "شارع"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "شارع"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت متحرك. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ü ü",
+   "heading": "Üh · /y/ · Vokal",
+   "bar": ""
   },
   {
    "n": 53,
-   "speaker": "quiz",
-   "text": "السؤال رقم 1: ما معنى كلمة Äpfel؟",
-   "onscreen": "Äpfel = ؟",
-   "card": "quiz",
-   "options": [
-    "تفاح",
-    "زيت",
-    "تمرين"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "target",
+   "text": "Vokal. Vokal.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ü ü",
+   "heading": "Üh · /y/ · Vokal",
+   "ar_line": "صوت متحرك",
+   "bar": "Vokal",
+   "rate": "-12%"
   },
   {
    "n": 54,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: تفاح. وفيها الحرف Ä الذي أخذناه.",
-   "onscreen": "الإجابة: تفاح",
-   "card": "board",
-   "bar": "Äpfel = تفاح"
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ü ü",
+   "heading": "Üh · /y/ · Vokal",
+   "bar": ""
   },
   {
    "n": 55,
-   "speaker": "quiz",
-   "text": "السؤال رقم 2: ما معنى كلمة Öl؟",
-   "onscreen": "Öl = ؟",
-   "card": "quiz",
-   "options": [
-    "زيت",
-    "تفاح",
-    "تمرين"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Übung",
+   "card": "board",
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 56,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: زيت. وفيها الحرف Ö الذي أخذناه.",
-   "onscreen": "الإجابة: زيت",
+   "speaker": "target",
+   "text": "Übung. Übung.",
+   "onscreen": "Übung",
    "card": "board",
-   "bar": "Öl = زيت"
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 57,
-   "speaker": "quiz",
-   "text": "السؤال رقم 3: ما معنى كلمة Übung؟",
-   "onscreen": "Übung = ؟",
-   "card": "quiz",
-   "options": [
-    "تمرين",
-    "تفاح",
-    "زيت"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "narration",
+   "text": "اسمع فقط.",
+   "onscreen": "Übung",
+   "card": "board",
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 58,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: تمرين. وفيها الحرف Ü الذي أخذناه.",
-   "onscreen": "الإجابة: تمرين",
+   "text": "كلمة:",
+   "onscreen": "für",
    "card": "board",
-   "bar": "Übung = تمرين"
+   "bar": "",
+   "ar_line": "من أجل"
   },
   {
    "n": 59,
-   "speaker": "quiz",
-   "text": "السؤال رقم 4: ما معنى كلمة Straße؟",
-   "onscreen": "Straße = ؟",
-   "card": "quiz",
-   "options": [
-    "شارع",
-    "تفاح",
-    "زيت"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "target",
+   "text": "für. für.",
+   "onscreen": "für",
+   "card": "board",
+   "bar": "من أجل",
+   "ar_line": "من أجل",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 60,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: شارع. وفيها الحرف ß الذي أخذناه.",
-   "onscreen": "الإجابة: شارع",
+   "text": "من أجل.",
+   "onscreen": "für",
    "card": "board",
-   "bar": "Straße = شارع"
+   "bar": "من أجل",
+   "ar_line": "من أجل"
   },
   {
    "n": 61,
    "speaker": "narration",
-   "text": "لنلخص. أخذنا اليوم Ä وÖ وÜ وß. القاعدة التي يجب أن تتذكرها: الحرف Ä قريب من الفتحة المائلة؛ كإيه لكن الفم أوسع. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
-   "onscreen": "الخلاصة",
+   "text": "كلمة:",
+   "onscreen": "müde",
    "card": "board",
-   "bar": "خلاصة الدرس"
+   "bar": "",
+   "ar_line": "متعب"
   },
   {
    "n": 62,
-   "speaker": "narration",
-   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
-   "onscreen": "واجبك",
+   "speaker": "target",
+   "text": "müde. müde.",
+   "onscreen": "müde",
    "card": "board",
-   "bar": "الواجب"
+   "bar": "متعب",
+   "ar_line": "متعب",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 63,
    "speaker": "narration",
-   "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
+   "text": "متعب.",
+   "onscreen": "müde",
+   "card": "board",
+   "bar": "متعب",
+   "ar_line": "متعب"
+  },
+  {
+   "n": 64,
+   "speaker": "narration",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Ü ü",
+   "heading": "Üh · /y/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 65,
+   "speaker": "target",
+   "text": "Üh. Übung.",
+   "onscreen": "Üh · Übung",
+   "card": "letter",
+   "big": "Ü ü",
+   "heading": "Üh · /y/ · Vokal",
+   "ar_line": "تمرين",
+   "bar": "تمرين",
+   "rate": "-12%"
+  },
+  {
+   "n": 66,
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "ß ß",
+   "heading": "Es-zett · /s/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 67,
+   "speaker": "target",
+   "text": "Es-zett. Es-zett.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "ß ß",
+   "heading": "Es-zett · /s/ · Konsonant",
+   "bar": "Es-zett",
+   "rate": "-12%"
+  },
+  {
+   "n": 68,
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "ß ß",
+   "heading": "Es-zett · /s/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 69,
+   "speaker": "target",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "ß ß",
+   "heading": "Es-zett · /s/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
+   "rate": "-12%"
+  },
+  {
+   "n": 70,
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "ß ß",
+   "heading": "Es-zett · /s/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 71,
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Straße",
+   "card": "board",
+   "bar": "",
+   "ar_line": "شارع"
+  },
+  {
+   "n": 72,
+   "speaker": "target",
+   "text": "Straße. Straße.",
+   "onscreen": "Straße",
+   "card": "board",
+   "bar": "شارع",
+   "ar_line": "شارع",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 73,
+   "speaker": "narration",
+   "text": "شارع.",
+   "onscreen": "Straße",
+   "card": "board",
+   "bar": "شارع",
+   "ar_line": "شارع"
+  },
+  {
+   "n": 74,
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "heißen",
+   "card": "board",
+   "bar": "",
+   "ar_line": "يُسمى"
+  },
+  {
+   "n": 75,
+   "speaker": "target",
+   "text": "heißen. heißen.",
+   "onscreen": "heißen",
+   "card": "board",
+   "bar": "يُسمى",
+   "ar_line": "يُسمى",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 76,
+   "speaker": "narration",
+   "text": "يُسمى.",
+   "onscreen": "heißen",
+   "card": "board",
+   "bar": "يُسمى",
+   "ar_line": "يُسمى"
+  },
+  {
+   "n": 77,
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "groß",
+   "card": "board",
+   "bar": "",
+   "ar_line": "كبير"
+  },
+  {
+   "n": 78,
+   "speaker": "target",
+   "text": "groß. groß.",
+   "onscreen": "groß",
+   "card": "board",
+   "bar": "كبير",
+   "ar_line": "كبير",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 79,
+   "speaker": "narration",
+   "text": "كبير.",
+   "onscreen": "groß",
+   "card": "board",
+   "bar": "كبير",
+   "ar_line": "كبير"
+  },
+  {
+   "n": 80,
+   "speaker": "narration",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "ß ß",
+   "heading": "Es-zett · /s/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 81,
+   "speaker": "target",
+   "text": "Es-zett. Straße.",
+   "onscreen": "Es-zett · Straße",
+   "card": "letter",
+   "big": "ß ß",
+   "heading": "Es-zett · /s/ · Konsonant",
+   "ar_line": "شارع",
+   "bar": "شارع",
+   "rate": "-12%"
+  },
+  {
+   "n": 82,
+   "speaker": "narration",
+   "text": "نراجع الآن الحروف الخمسة: الاسم، ثم كلمة واحدة من كل حرف.",
+   "onscreen": "مراجعة",
+   "card": "title",
+   "sub": "مراجعة",
+   "bar": ""
+  },
+  {
+   "n": 83,
+   "speaker": "target",
+   "text": "Zett. Zahl.",
+   "onscreen": "Zett · Zahl",
+   "card": "board",
+   "bar": "رقم",
+   "ar_line": "رقم",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 84,
+   "speaker": "target",
+   "text": "Äh. Äpfel.",
+   "onscreen": "Äh · Äpfel",
+   "card": "board",
+   "bar": "تفاح",
+   "ar_line": "تفاح",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 85,
+   "speaker": "target",
+   "text": "Öh. Öl.",
+   "onscreen": "Öh · Öl",
+   "card": "board",
+   "bar": "زيت",
+   "ar_line": "زيت",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 86,
+   "speaker": "target",
+   "text": "Üh. Übung.",
+   "onscreen": "Üh · Übung",
+   "card": "board",
+   "bar": "تمرين",
+   "ar_line": "تمرين",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 87,
+   "speaker": "target",
+   "text": "Es-zett. Straße.",
+   "onscreen": "Es-zett · Straße",
+   "card": "board",
+   "bar": "شارع",
+   "ar_line": "شارع",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 88,
+   "speaker": "narration",
+   "text": "انتهى هذا الجزء. في الجزء القادم نكمل الحروف التالية.",
    "onscreen": "الدرس القادم",
    "card": "title",
    "sub": "إلى اللقاء",
-   "bar": "إلى اللقاء"
+   "bar": ""
   }
  ]
 }

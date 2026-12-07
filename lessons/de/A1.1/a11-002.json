@@ -1,6 +1,6 @@
 {
  "id": "a11-002",
- "title": "الحروف الألمانية: F · G · H · I · J · K",
+ "title": "أصوات الحروف وأسماؤها: F · G · H · I · J",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
@@ -8,933 +8,904 @@
   "narration": "ar-SY-AmanyNeural",
   "target": "de-DE-TanjaNeural"
  },
- "duration_target_sec": 600,
+ "duration_target_sec": 360,
  "footer": "الدرس 2 · A1.1",
+ "duration_window_sec": [
+  300,
+  420
+ ],
  "blocks": [
   {
    "n": 1,
    "speaker": "title",
-   "text": "أهلاً بك في الدرس رقم 2. نواصل اليوم طريق النطق الألماني، وسنأخذ ستة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
-   "onscreen": "الدرس 2: الحروف الألمانية: F · G · H · I · J · K",
+   "text": "في هذا الدرس نأخذ خمسة أصوات: اسم كل حرف بالألماني، ثم نوعه: صوت متحرك أم ساكن، ثم صوته في ثلاث كلمات، ثم الاسم والصوت معاً. استمع وكرر بصوت عالٍ.",
+   "onscreen": "أصوات الحروف وأسماؤها: F · G · H · I · J",
    "card": "title",
-   "sub": "A1.1 · النطق",
+   "sub": "الدرس 2 · A1.1",
    "bar": ""
   },
   {
    "n": 2,
-   "speaker": "letter",
-   "text": "نبدأ بالحرف F. يُسمى في الألمانية إف، وصوته ف. أول كلمة: Fisch، ومعناها سمكة.",
-   "onscreen": "Fisch = سمكة",
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
    "card": "letter",
    "big": "F f",
-   "heading": "اسم الحرف: إف · Ef",
-   "bar": "سمكة"
+   "heading": "Ef · /f/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 3,
    "speaker": "target",
-   "text": "Fisch.",
-   "onscreen": "Fisch — سمكة",
+   "text": "Ef. Ef.",
+   "onscreen": "",
    "card": "letter",
    "big": "F f",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "سمكة"
+   "heading": "Ef · /f/ · Konsonant",
+   "bar": "Ef",
+   "rate": "-12%"
   },
   {
    "n": 4,
-   "speaker": "target",
-   "text": "Fisch … Fisch.",
-   "onscreen": "Fisch = سمكة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سمكة",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "F f",
+   "heading": "Ef · /f/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 5,
    "speaker": "target",
-   "text": "Frau … Frau.",
-   "onscreen": "Frau = امرأة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "امرأة",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "F f",
+   "heading": "Ef · /f/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
    "rate": "-12%"
   },
   {
    "n": 6,
-   "speaker": "target",
-   "text": "frei … frei.",
-   "onscreen": "frei = حر",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "حر",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "F f",
+   "heading": "Ef · /f/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 7,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف V أيضاً يُنطق ف، فكلمة Vater تُنطق Fater لا ڤاتر.",
-   "onscreen": "انتبه",
+   "text": "كلمة:",
+   "onscreen": "Fisch",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "سمكة"
   },
   {
    "n": 8,
    "speaker": "target",
-   "text": "Ef, Ih, Es, Zeh, Ha. Fisch. Fisch.",
-   "onscreen": "Ef · Ih · Es · Zeh · Ha — Fisch",
+   "text": "Fisch. Fisch.",
+   "onscreen": "Fisch",
    "card": "board",
-   "extra_pause": 2.0,
    "bar": "سمكة",
-   "rate": "-12%"
+   "ar_line": "سمكة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 9,
    "speaker": "narration",
-   "text": "Fisch فيها خمسة أحرف. أول حرف إف، وبعده إي وإس وتسيه وها. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "text": "سمكة.",
+   "onscreen": "Fisch",
    "card": "board",
-   "bar": ""
+   "bar": "سمكة",
+   "ar_line": "سمكة"
   },
   {
    "n": 10,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف G. يُسمى جيه، وصوته ج. وكلمة Garten معناها حديقة.",
-   "onscreen": "Garten = حديقة",
-   "card": "letter",
-   "big": "G g",
-   "heading": "اسم الحرف: جيه · Geh",
-   "bar": "حديقة"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Frau",
+   "card": "board",
+   "bar": "",
+   "ar_line": "امرأة"
   },
   {
    "n": 11,
    "speaker": "target",
-   "text": "Garten.",
-   "onscreen": "Garten — حديقة",
-   "card": "letter",
-   "big": "G g",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "حديقة"
+   "text": "Frau. Frau.",
+   "onscreen": "Frau",
+   "card": "board",
+   "bar": "امرأة",
+   "ar_line": "امرأة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 12,
-   "speaker": "target",
-   "text": "Garten … Garten.",
-   "onscreen": "Garten",
+   "speaker": "narration",
+   "text": "امرأة.",
+   "onscreen": "Frau",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "bar": "امرأة",
+   "ar_line": "امرأة"
   },
   {
    "n": 13,
-   "speaker": "target",
-   "text": "gut … gut.",
-   "onscreen": "gut = جيد",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "frei",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "جيد",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "حر"
   },
   {
    "n": 14,
    "speaker": "target",
-   "text": "gehen … gehen.",
-   "onscreen": "gehen = يمشي",
+   "text": "frei. frei.",
+   "onscreen": "frei",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يمشي",
-   "rate": "-12%"
+   "bar": "حر",
+   "ar_line": "حر",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 15,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف G في آخر الكلمة يخف إلى صوت قريب من الخاء، فكلمة Tag تُنطق Tach.",
-   "onscreen": "انتبه",
+   "text": "حر.",
+   "onscreen": "frei",
    "card": "board",
-   "bar": ""
+   "bar": "حر",
+   "ar_line": "حر"
   },
   {
    "n": 16,
-   "speaker": "target",
-   "text": "Geh, Ah, Er, Teh, Eh, En. Garten. Garten.",
-   "onscreen": "Geh · Ah · Er · Teh · Eh · En — Garten",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "حديقة",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "F f",
+   "heading": "Ef · /f/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 17,
-   "speaker": "narration",
-   "text": "Garten فيها ستة أحرف. أول حرف جيه، وبعده آه وإر وتيه وإيه وإن. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 18,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف H. يُسمى ها، وصوته ه. وكلمة Haus معناها بيت.",
-   "onscreen": "Haus = بيت",
+   "speaker": "target",
+   "text": "Ef. Fisch.",
+   "onscreen": "Ef · Fisch",
    "card": "letter",
-   "big": "H h",
-   "heading": "اسم الحرف: ها · Ha",
-   "bar": "بيت"
-  },
-  {
-   "n": 19,
-   "speaker": "target",
-   "text": "Haus.",
-   "onscreen": "Haus — بيت",
-   "card": "letter",
-   "big": "H h",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "بيت"
-  },
-  {
-   "n": 20,
-   "speaker": "target",
-   "text": "Haus … Haus.",
-   "onscreen": "Haus = بيت",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "بيت",
-   "rate": "-12%"
-  },
-  {
-   "n": 21,
-   "speaker": "target",
-   "text": "Hund … Hund.",
-   "onscreen": "Hund = كلب",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "كلب",
-   "rate": "-12%"
-  },
-  {
-   "n": 22,
-   "speaker": "target",
-   "text": "haben … haben.",
-   "onscreen": "haben = يملك",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يملك",
-   "rate": "-12%"
-  },
-  {
-   "n": 23,
-   "speaker": "narration",
-   "text": "انتبه هنا: الحرف H بعد حرف متحرك لا يُنطق، ويطيل الحركة، كما في Zahl.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 24,
-   "speaker": "target",
-   "text": "Ha, Ah, Uh, Es. Haus. Haus.",
-   "onscreen": "Ha · Ah · Uh · Es — Haus",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "بيت",
-   "rate": "-12%"
-  },
-  {
-   "n": 25,
-   "speaker": "narration",
-   "text": "Haus فيها أربعة أحرف. أول حرف ها، وبعده آه وأو وإس. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 26,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف I. يُسمى إي، وصوته إ. وكلمة ist معناها هو.",
-   "onscreen": "ist = هو",
-   "card": "letter",
-   "big": "I i",
-   "heading": "اسم الحرف: إي · Ih",
-   "bar": "هو"
-  },
-  {
-   "n": 27,
-   "speaker": "target",
-   "text": "ist.",
-   "onscreen": "ist — هو",
-   "card": "letter",
-   "big": "I i",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "هو"
-  },
-  {
-   "n": 28,
-   "speaker": "target",
-   "text": "ist … ist.",
-   "onscreen": "ist",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
-  },
-  {
-   "n": 29,
-   "speaker": "target",
-   "text": "Kino … Kino.",
-   "onscreen": "Kino = سينما",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سينما",
-   "rate": "-12%"
-  },
-  {
-   "n": 30,
-   "speaker": "target",
-   "text": "Fisch … Fisch.",
-   "onscreen": "Fisch = سمكة",
-   "card": "board",
-   "extra_pause": 1.5,
+   "big": "F f",
+   "heading": "Ef · /f/ · Konsonant",
+   "ar_line": "سمكة",
    "bar": "سمكة",
    "rate": "-12%"
   },
   {
-   "n": 31,
+   "n": 18,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف I ليس آي كما في الإنجليزية، بل إ قصيرة أو طويلة.",
-   "onscreen": "انتبه",
-   "card": "board",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "G g",
+   "heading": "Geh · /g/ · Konsonant",
    "bar": ""
   },
   {
-   "n": 32,
+   "n": 19,
    "speaker": "target",
-   "text": "Ih, Es, Teh. ist. ist.",
-   "onscreen": "Ih · Es · Teh — ist",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "هو",
+   "text": "Geh. Geh.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "G g",
+   "heading": "Geh · /g/ · Konsonant",
+   "bar": "Geh",
    "rate": "-12%"
   },
   {
-   "n": 33,
+   "n": 20,
    "speaker": "narration",
-   "text": "ist فيها ثلاثة أحرف. أول حرف إي، وبعده إس وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "G g",
+   "heading": "Geh · /g/ · Konsonant",
    "bar": ""
   },
   {
-   "n": 34,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف J. يُسمى يوت، وصوته ي. وكلمة Ja معناها نعم.",
-   "onscreen": "Ja = نعم",
+   "n": 21,
+   "speaker": "target",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
    "card": "letter",
-   "big": "J j",
-   "heading": "اسم الحرف: يوت · Jott",
-   "bar": "نعم"
+   "big": "G g",
+   "heading": "Geh · /g/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
+   "rate": "-12%"
+  },
+  {
+   "n": 22,
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "G g",
+   "heading": "Geh · /g/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Garten",
+   "card": "board",
+   "bar": "",
+   "ar_line": ""
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "Garten. Garten.",
+   "onscreen": "Garten",
+   "card": "board",
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "اسمع فقط.",
+   "onscreen": "Garten",
+   "card": "board",
+   "bar": "",
+   "ar_line": ""
+  },
+  {
+   "n": 26,
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "gut",
+   "card": "board",
+   "bar": "",
+   "ar_line": "جيد"
+  },
+  {
+   "n": 27,
+   "speaker": "target",
+   "text": "gut. gut.",
+   "onscreen": "gut",
+   "card": "board",
+   "bar": "جيد",
+   "ar_line": "جيد",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 28,
+   "speaker": "narration",
+   "text": "جيد.",
+   "onscreen": "gut",
+   "card": "board",
+   "bar": "جيد",
+   "ar_line": "جيد"
+  },
+  {
+   "n": 29,
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "gehen",
+   "card": "board",
+   "bar": "",
+   "ar_line": "يمشي"
+  },
+  {
+   "n": 30,
+   "speaker": "target",
+   "text": "gehen. gehen.",
+   "onscreen": "gehen",
+   "card": "board",
+   "bar": "يمشي",
+   "ar_line": "يمشي",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 31,
+   "speaker": "narration",
+   "text": "يمشي.",
+   "onscreen": "gehen",
+   "card": "board",
+   "bar": "يمشي",
+   "ar_line": "يمشي"
+  },
+  {
+   "n": 32,
+   "speaker": "narration",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "G g",
+   "heading": "Geh · /g/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 33,
+   "speaker": "target",
+   "text": "Geh. Garten.",
+   "onscreen": "Geh · Garten",
+   "card": "letter",
+   "big": "G g",
+   "heading": "Geh · /g/ · Konsonant",
+   "ar_line": "حديقة",
+   "bar": "حديقة",
+   "rate": "-12%"
+  },
+  {
+   "n": 34,
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "H h",
+   "heading": "Ha · /h/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 35,
    "speaker": "target",
-   "text": "Ja.",
-   "onscreen": "Ja — نعم",
+   "text": "Ha. Ha.",
+   "onscreen": "",
    "card": "letter",
-   "big": "J j",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "نعم"
+   "big": "H h",
+   "heading": "Ha · /h/ · Konsonant",
+   "bar": "Ha",
+   "rate": "-12%"
   },
   {
    "n": 36,
-   "speaker": "target",
-   "text": "Ja … Ja.",
-   "onscreen": "Ja",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "H h",
+   "heading": "Ha · /h/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "Jahr … Jahr.",
-   "onscreen": "Jahr = سنة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سنة",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "H h",
+   "heading": "Ha · /h/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
    "rate": "-12%"
   },
   {
    "n": 38,
-   "speaker": "target",
-   "text": "jung … jung.",
-   "onscreen": "jung = شاب",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "شاب",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "H h",
+   "heading": "Ha · /h/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 39,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف J يُنطق ي لا ج، فكلمة Jahr تُنطق يار.",
-   "onscreen": "انتبه",
+   "text": "كلمة:",
+   "onscreen": "Haus",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "بيت"
   },
   {
    "n": 40,
    "speaker": "target",
-   "text": "Jott, Ah. Ja. Ja.",
-   "onscreen": "Jott · Ah — Ja",
+   "text": "Haus. Haus.",
+   "onscreen": "Haus",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "نعم",
-   "rate": "-12%"
+   "bar": "بيت",
+   "ar_line": "بيت",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 41,
    "speaker": "narration",
-   "text": "Ja فيها 2 أحرف. أول حرف يوت، وبعده آه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "text": "بيت.",
+   "onscreen": "Haus",
    "card": "board",
-   "bar": ""
+   "bar": "بيت",
+   "ar_line": "بيت"
   },
   {
    "n": 42,
-   "speaker": "letter",
-   "text": "الحرف التالي K. يُسمى كا، وصوته ك. ومثال عليه: Katze، ومعناها قطة.",
-   "onscreen": "Katze = قطة",
-   "card": "letter",
-   "big": "K k",
-   "heading": "اسم الحرف: كا · Kah",
-   "bar": "قطة"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Hund",
+   "card": "board",
+   "bar": "",
+   "ar_line": "كلب"
   },
   {
    "n": 43,
    "speaker": "target",
-   "text": "Katze.",
-   "onscreen": "Katze — قطة",
-   "card": "letter",
-   "big": "K k",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "قطة"
+   "text": "Hund. Hund.",
+   "onscreen": "Hund",
+   "card": "board",
+   "bar": "كلب",
+   "ar_line": "كلب",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 44,
-   "speaker": "target",
-   "text": "Katze … Katze.",
-   "onscreen": "Katze",
+   "speaker": "narration",
+   "text": "كلب.",
+   "onscreen": "Hund",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "bar": "كلب",
+   "ar_line": "كلب"
   },
   {
    "n": 45,
-   "speaker": "target",
-   "text": "Kind … Kind.",
-   "onscreen": "Kind = طفل",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "haben",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "طفل",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "يملك"
   },
   {
    "n": 46,
    "speaker": "target",
-   "text": "Kaffee … Kaffee.",
-   "onscreen": "Kaffee = قهوة",
+   "text": "haben. haben.",
+   "onscreen": "haben",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "قهوة",
-   "rate": "-12%"
+   "bar": "يملك",
+   "ar_line": "يملك",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 47,
    "speaker": "narration",
-   "text": "انتبه هنا: أخرج الكاف من سقف الحلق، فالألمانية تفرّق بينها وبين الكاف العادية.",
-   "onscreen": "انتبه",
+   "text": "يملك.",
+   "onscreen": "haben",
    "card": "board",
-   "bar": ""
+   "bar": "يملك",
+   "ar_line": "يملك"
   },
   {
    "n": 48,
-   "speaker": "target",
-   "text": "Kah, Ah, Teh, Zett, Eh. Katze. Katze.",
-   "onscreen": "Kah · Ah · Teh · Zett · Eh — Katze",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "قطة",
-   "rate": "-12%"
-  },
-  {
-   "n": 49,
    "speaker": "narration",
-   "text": "Katze فيها خمسة أحرف. أول حرف كا، وبعده آه وتيه وتسيت وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "H h",
+   "heading": "Ha · /h/ · Konsonant",
    "bar": ""
   },
   {
+   "n": 49,
+   "speaker": "target",
+   "text": "Ha. Haus.",
+   "onscreen": "Ha · Haus",
+   "card": "letter",
+   "big": "H h",
+   "heading": "Ha · /h/ · Konsonant",
+   "ar_line": "بيت",
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
    "n": 50,
-   "speaker": "wordlist",
-   "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
-   "onscreen": "كلمات الدرس",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Fisch",
-     "tr": "سمكة"
-    },
-    {
-     "word": "Garten",
-     "tr": "حديقة"
-    },
-    {
-     "word": "Haus",
-     "tr": "بيت"
-    },
-    {
-     "word": "ist",
-     "tr": "هو"
-    },
-    {
-     "word": "Ja",
-     "tr": "نعم"
-    },
-    {
-     "word": "Katze",
-     "tr": "قطة"
-    }
-   ],
-   "bar": "كلمات الدرس"
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": ""
   },
   {
    "n": 51,
    "speaker": "target",
-   "text": "Fisch · Garten · Haus.",
-   "onscreen": "Fisch · Garten · Haus",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Fisch",
-     "tr": "سمكة"
-    },
-    {
-     "word": "Garten",
-     "tr": "حديقة"
-    },
-    {
-     "word": "Haus",
-     "tr": "بيت"
-    }
-   ],
-   "extra_pause": 2.5,
-   "bar": "كلمات الدرس"
+   "text": "Ih. Ih.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": "Ih",
+   "rate": "-12%"
   },
   {
    "n": 52,
-   "speaker": "target",
-   "text": "ist · Ja · Katze.",
-   "onscreen": "ist · Ja · Katze",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "ist",
-     "tr": "هو"
-    },
-    {
-     "word": "Ja",
-     "tr": "نعم"
-    },
-    {
-     "word": "Katze",
-     "tr": "قطة"
-    }
-   ],
-   "extra_pause": 2.5,
-   "bar": "كلمات الدرس"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت متحرك. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": ""
   },
   {
    "n": 53,
    "speaker": "target",
-   "text": "Fisch: Ef, Ih, Es, Zeh, Ha. Fisch. Fisch.",
-   "onscreen": "Fisch — Ef, Ih, Es, Zeh, Ha",
-   "card": "board",
-   "extra_pause": 2.5,
-   "bar": "سمكة"
+   "text": "Vokal. Vokal.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "ar_line": "صوت متحرك",
+   "bar": "Vokal",
+   "rate": "-12%"
   },
   {
    "n": 54,
-   "speaker": "target",
-   "text": "Garten: Geh, Ah, Er, Teh, Eh, En. Garten. Garten.",
-   "onscreen": "Garten — Geh, Ah, Er, Teh, Eh, En",
-   "card": "board",
-   "extra_pause": 2.5,
-   "bar": "حديقة"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": ""
   },
   {
    "n": 55,
-   "speaker": "target",
-   "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
-   "onscreen": "Haus — Ha, Ah, Uh, Es",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "ist",
    "card": "board",
-   "extra_pause": 2.5,
-   "bar": "بيت"
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 56,
    "speaker": "target",
-   "text": "Miete … Mitte … Miete.",
-   "onscreen": "Miete · Mitte · Miete",
+   "text": "ist. ist.",
+   "onscreen": "ist",
    "card": "board",
-   "extra_pause": 3.0,
-   "bar": ""
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 57,
    "speaker": "narration",
-   "text": "استمع إلى الفرق: Miete، إي طويلة طويلة، ومعناها إيجار. وMitte، إ قصيرة قصيرة، ومعناها وسط. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
-   "onscreen": "فرق المدة",
+   "text": "اسمع فقط.",
+   "onscreen": "ist",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 58,
    "speaker": "narration",
-   "text": "جملة تدريب: Fisch beginnt mit F. ومعناها أن كلمة Fisch تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Fisch beginnt mit F.",
+   "text": "كلمة:",
+   "onscreen": "Kino",
    "card": "board",
-   "bar": "كلمة Fisch تبدأ بحرف F"
+   "bar": "",
+   "ar_line": "سينما"
   },
   {
    "n": 59,
    "speaker": "target",
-   "text": "Fisch beginnt mit F.",
-   "onscreen": "Fisch beginnt mit F.",
+   "text": "Kino. Kino.",
+   "onscreen": "Kino",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Fisch تبدأ بحرف F"
+   "bar": "سينما",
+   "ar_line": "سينما",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 60,
    "speaker": "narration",
-   "text": "جملة تدريب: Garten beginnt mit G. ومعناها أن كلمة Garten تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Garten beginnt mit G.",
+   "text": "سينما.",
+   "onscreen": "Kino",
    "card": "board",
-   "bar": "كلمة Garten تبدأ بحرف G"
+   "bar": "سينما",
+   "ar_line": "سينما"
   },
   {
    "n": 61,
-   "speaker": "target",
-   "text": "Garten beginnt mit G.",
-   "onscreen": "Garten beginnt mit G.",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Fisch",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Garten تبدأ بحرف G"
+   "bar": "",
+   "ar_line": "سمكة"
   },
   {
    "n": 62,
-   "speaker": "narration",
-   "text": "جملة تدريب: Haus beginnt mit H. ومعناها أن كلمة Haus تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Haus beginnt mit H.",
+   "speaker": "target",
+   "text": "Fisch. Fisch.",
+   "onscreen": "Fisch",
    "card": "board",
-   "bar": "كلمة Haus تبدأ بحرف H"
+   "bar": "سمكة",
+   "ar_line": "سمكة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 63,
-   "speaker": "target",
-   "text": "Haus beginnt mit H.",
-   "onscreen": "Haus beginnt mit H.",
+   "speaker": "narration",
+   "text": "سمكة.",
+   "onscreen": "Fisch",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Haus تبدأ بحرف H"
+   "bar": "سمكة",
+   "ar_line": "سمكة"
   },
   {
    "n": 64,
    "speaker": "narration",
-   "text": "جملة ثانية: Das Wort ist hat 3 Buchstaben. ومعناها أن عدد أحرف كلمة ist هو ثلاثة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort ist hat 3 Buchstaben.",
-   "card": "board",
-   "bar": "كلمة ist تبدأ بحرف I"
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": ""
   },
   {
    "n": 65,
    "speaker": "target",
-   "text": "Das Wort ist hat 3 Buchstaben.",
-   "onscreen": "Das Wort ist hat 3 Buchstaben.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة ist تبدأ بحرف I"
+   "text": "Ih. ist.",
+   "onscreen": "Ih · ist",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "ar_line": "هو",
+   "bar": "هو",
+   "rate": "-12%"
   },
   {
    "n": 66,
    "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Ja hat 2 Buchstaben. ومعناها أن عدد أحرف كلمة Ja هو 2. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Ja hat 2 Buchstaben.",
-   "card": "board",
-   "bar": "كلمة Ja تبدأ بحرف J"
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "J j",
+   "heading": "Jott · /j/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 67,
    "speaker": "target",
-   "text": "Das Wort Ja hat 2 Buchstaben.",
-   "onscreen": "Das Wort Ja hat 2 Buchstaben.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Ja تبدأ بحرف J"
+   "text": "Jott. Jott.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "J j",
+   "heading": "Jott · /j/ · Konsonant",
+   "bar": "Jott",
+   "rate": "-12%"
   },
   {
    "n": 68,
    "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Katze hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Katze هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Katze hat fünf Buchstaben.",
-   "card": "board",
-   "bar": "كلمة Katze تبدأ بحرف K"
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "J j",
+   "heading": "Jott · /j/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 69,
    "speaker": "target",
-   "text": "Das Wort Katze hat fünf Buchstaben.",
-   "onscreen": "Das Wort Katze hat fünf Buchstaben.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Katze تبدأ بحرف K"
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "J j",
+   "heading": "Jott · /j/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
+   "rate": "-12%"
   },
   {
    "n": 70,
    "speaker": "narration",
-   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
-   "onscreen": "مراجعة",
-   "card": "board",
-   "bar": "الكلمات الست"
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "J j",
+   "heading": "Jott · /j/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 71,
-   "speaker": "target",
-   "text": "Fisch.",
-   "onscreen": "Fisch — سمكة",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Fisch",
-     "tr": "سمكة"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "سمكة"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Ja",
+   "card": "board",
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 72,
    "speaker": "target",
-   "text": "Garten.",
-   "onscreen": "Garten — حديقة",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Garten",
-     "tr": "حديقة"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "حديقة"
+   "text": "Ja. Ja.",
+   "onscreen": "Ja",
+   "card": "board",
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 73,
-   "speaker": "target",
-   "text": "Haus.",
-   "onscreen": "Haus — بيت",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Haus",
-     "tr": "بيت"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "بيت"
+   "speaker": "narration",
+   "text": "اسمع فقط.",
+   "onscreen": "Ja",
+   "card": "board",
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 74,
-   "speaker": "target",
-   "text": "ist.",
-   "onscreen": "ist — هو",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "ist",
-     "tr": "هو"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "هو"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Jahr",
+   "card": "board",
+   "bar": "",
+   "ar_line": "سنة"
   },
   {
    "n": 75,
    "speaker": "target",
-   "text": "Ja.",
-   "onscreen": "Ja — نعم",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Ja",
-     "tr": "نعم"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "نعم"
+   "text": "Jahr. Jahr.",
+   "onscreen": "Jahr",
+   "card": "board",
+   "bar": "سنة",
+   "ar_line": "سنة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 76,
-   "speaker": "target",
-   "text": "Katze.",
-   "onscreen": "Katze — قطة",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Katze",
-     "tr": "قطة"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "قطة"
+   "speaker": "narration",
+   "text": "سنة.",
+   "onscreen": "Jahr",
+   "card": "board",
+   "bar": "سنة",
+   "ar_line": "سنة"
   },
   {
    "n": 77,
-   "speaker": "quiz",
-   "text": "السؤال رقم 1: ما معنى كلمة Fisch؟",
-   "onscreen": "Fisch = ؟",
-   "card": "quiz",
-   "options": [
-    "سمكة",
-    "حديقة",
-    "بيت"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "jung",
+   "card": "board",
+   "bar": "",
+   "ar_line": "شاب"
   },
   {
    "n": 78,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: سمكة. وفيها الحرف F الذي أخذناه.",
-   "onscreen": "الإجابة: سمكة",
+   "speaker": "target",
+   "text": "jung. jung.",
+   "onscreen": "jung",
    "card": "board",
-   "bar": "Fisch = سمكة"
+   "bar": "شاب",
+   "ar_line": "شاب",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 79,
-   "speaker": "quiz",
-   "text": "السؤال رقم 2: ما معنى كلمة Garten؟",
-   "onscreen": "Garten = ؟",
-   "card": "quiz",
-   "options": [
-    "حديقة",
-    "سمكة",
-    "بيت"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "narration",
+   "text": "شاب.",
+   "onscreen": "jung",
+   "card": "board",
+   "bar": "شاب",
+   "ar_line": "شاب"
   },
   {
    "n": 80,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: حديقة. وفيها الحرف G الذي أخذناه.",
-   "onscreen": "الإجابة: حديقة",
-   "card": "board",
-   "bar": "Garten = حديقة"
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "J j",
+   "heading": "Jott · /j/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 81,
-   "speaker": "quiz",
-   "text": "السؤال رقم 3: ما معنى كلمة Haus؟",
-   "onscreen": "Haus = ؟",
-   "card": "quiz",
-   "options": [
-    "بيت",
-    "سمكة",
-    "حديقة"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "target",
+   "text": "Jott. Ja.",
+   "onscreen": "Jott · Ja",
+   "card": "letter",
+   "big": "J j",
+   "heading": "Jott · /j/ · Konsonant",
+   "ar_line": "نعم",
+   "bar": "نعم",
+   "rate": "-12%"
   },
   {
    "n": 82,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: بيت. وفيها الحرف H الذي أخذناه.",
-   "onscreen": "الإجابة: بيت",
-   "card": "board",
-   "bar": "Haus = بيت"
+   "text": "نراجع الآن الحروف الخمسة: الاسم، ثم كلمة واحدة من كل حرف.",
+   "onscreen": "مراجعة",
+   "card": "title",
+   "sub": "مراجعة",
+   "bar": ""
   },
   {
    "n": 83,
-   "speaker": "quiz",
-   "text": "السؤال رقم 4: ما معنى كلمة ist؟",
-   "onscreen": "ist = ؟",
-   "card": "quiz",
-   "options": [
-    "هو",
-    "سمكة",
-    "حديقة"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "target",
+   "text": "Ef. Fisch.",
+   "onscreen": "Ef · Fisch",
+   "card": "board",
+   "bar": "سمكة",
+   "ar_line": "سمكة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 84,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: هو. وفيها الحرف I الذي أخذناه.",
-   "onscreen": "الإجابة: هو",
+   "speaker": "target",
+   "text": "Geh. Garten.",
+   "onscreen": "Geh · Garten",
    "card": "board",
-   "bar": "ist = هو"
+   "bar": "حديقة",
+   "ar_line": "حديقة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 85,
-   "speaker": "quiz",
-   "text": "السؤال رقم 5: ما معنى كلمة Ja؟",
-   "onscreen": "Ja = ؟",
-   "card": "quiz",
-   "options": [
-    "نعم",
-    "سمكة",
-    "حديقة"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "target",
+   "text": "Ha. Haus.",
+   "onscreen": "Ha · Haus",
+   "card": "board",
+   "bar": "بيت",
+   "ar_line": "بيت",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 86,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: نعم. وفيها الحرف J الذي أخذناه.",
-   "onscreen": "الإجابة: نعم",
+   "speaker": "target",
+   "text": "Ih. ist.",
+   "onscreen": "Ih · ist",
    "card": "board",
-   "bar": "Ja = نعم"
+   "bar": "هو",
+   "ar_line": "هو",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 87,
-   "speaker": "narration",
-   "text": "لنلخص. أخذنا اليوم F وG وH وI وJ وK. القاعدة التي يجب أن تتذكرها: الحرف V أيضاً يُنطق ف، فكلمة Vater تُنطق Fater لا ڤاتر. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
-   "onscreen": "الخلاصة",
+   "speaker": "target",
+   "text": "Jott. Ja.",
+   "onscreen": "Jott · Ja",
    "card": "board",
-   "bar": "خلاصة الدرس"
+   "bar": "نعم",
+   "ar_line": "نعم",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 88,
    "speaker": "narration",
-   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
-   "onscreen": "واجبك",
-   "card": "board",
-   "bar": "الواجب"
-  },
-  {
-   "n": 89,
-   "speaker": "narration",
-   "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
+   "text": "انتهى هذا الجزء. في الجزء القادم نكمل الحروف التالية.",
    "onscreen": "الدرس القادم",
    "card": "title",
    "sub": "إلى اللقاء",
-   "bar": "إلى اللقاء"
+   "bar": ""
   }
  ]
 }

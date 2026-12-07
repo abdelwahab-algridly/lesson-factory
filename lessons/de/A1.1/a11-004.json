@@ -1,6 +1,6 @@
 {
  "id": "a11-004",
- "title": "الحروف الألمانية: R · S · T · U · V · W",
+ "title": "أصوات الحروف وأسماؤها: P · Q · R · S · T",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
@@ -8,933 +8,904 @@
   "narration": "ar-SY-AmanyNeural",
   "target": "de-DE-TanjaNeural"
  },
- "duration_target_sec": 600,
+ "duration_target_sec": 360,
  "footer": "الدرس 4 · A1.1",
+ "duration_window_sec": [
+  300,
+  420
+ ],
  "blocks": [
   {
    "n": 1,
    "speaker": "title",
-   "text": "أهلاً بك في الدرس رقم 4. نواصل اليوم طريق النطق الألماني، وسنأخذ ستة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
-   "onscreen": "الدرس 4: الحروف الألمانية: R · S · T · U · V · W",
+   "text": "في هذا الدرس نأخذ خمسة أصوات: اسم كل حرف بالألماني، ثم نوعه: صوت متحرك أم ساكن، ثم صوته في ثلاث كلمات، ثم الاسم والصوت معاً. استمع وكرر بصوت عالٍ.",
+   "onscreen": "أصوات الحروف وأسماؤها: P · Q · R · S · T",
    "card": "title",
-   "sub": "A1.1 · النطق",
+   "sub": "الدرس 4 · A1.1",
    "bar": ""
   },
   {
    "n": 2,
-   "speaker": "letter",
-   "text": "نبدأ بالحرف R. يُسمى في الألمانية إر، وصوته ر. أول كلمة: Rot، ومعناها أحمر.",
-   "onscreen": "Rot = أحمر",
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
    "card": "letter",
-   "big": "R r",
-   "heading": "اسم الحرف: إر · Er",
-   "bar": "أحمر"
+   "big": "P p",
+   "heading": "Peh · /p/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 3,
    "speaker": "target",
-   "text": "Rot.",
-   "onscreen": "Rot — أحمر",
+   "text": "Peh. Peh.",
+   "onscreen": "",
    "card": "letter",
-   "big": "R r",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "أحمر"
+   "big": "P p",
+   "heading": "Peh · /p/ · Konsonant",
+   "bar": "Peh",
+   "rate": "-12%"
   },
   {
    "n": 4,
-   "speaker": "target",
-   "text": "Rot … Rot.",
-   "onscreen": "Rot",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "P p",
+   "heading": "Peh · /p/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 5,
    "speaker": "target",
-   "text": "Rad … Rad.",
-   "onscreen": "Rad = عجلة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "عجلة",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "P p",
+   "heading": "Peh · /p/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
    "rate": "-12%"
   },
   {
    "n": 6,
-   "speaker": "target",
-   "text": "Reise … Reise.",
-   "onscreen": "Reise = رحلة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "رحلة",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "P p",
+   "heading": "Peh · /p/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 7,
    "speaker": "narration",
-   "text": "انتبه هنا: الراء الألمانية من الحلق، قريبة من الغين الخفيفة في أول الكلمة.",
-   "onscreen": "انتبه",
+   "text": "كلمة:",
+   "onscreen": "Papier",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 8,
    "speaker": "target",
-   "text": "Er, Oh, Teh. Rot. Rot.",
-   "onscreen": "Er · Oh · Teh — Rot",
+   "text": "Papier. Papier.",
+   "onscreen": "Papier",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "أحمر",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 9,
    "speaker": "narration",
-   "text": "Rot فيها ثلاثة أحرف. أول حرف إر، وبعده أو وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "text": "اسمع فقط.",
+   "onscreen": "Papier",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 10,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف S. يُسمى إس، وصوته ز في الأول، س في الآخر. وكلمة Sonne معناها شمس.",
-   "onscreen": "Sonne = شمس",
-   "card": "letter",
-   "big": "S s",
-   "heading": "اسم الحرف: إس · Es",
-   "bar": "شمس"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Pilz",
+   "card": "board",
+   "bar": "",
+   "ar_line": "فطر"
   },
   {
    "n": 11,
    "speaker": "target",
-   "text": "Sonne.",
-   "onscreen": "Sonne — شمس",
-   "card": "letter",
-   "big": "S s",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "شمس"
+   "text": "Pilz. Pilz.",
+   "onscreen": "Pilz",
+   "card": "board",
+   "bar": "فطر",
+   "ar_line": "فطر",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 12,
-   "speaker": "target",
-   "text": "Sonne … Sonne.",
-   "onscreen": "Sonne = شمس",
+   "speaker": "narration",
+   "text": "فطر.",
+   "onscreen": "Pilz",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "شمس",
-   "rate": "-12%"
+   "bar": "فطر",
+   "ar_line": "فطر"
   },
   {
    "n": 13,
-   "speaker": "target",
-   "text": "Haus … Haus.",
-   "onscreen": "Haus = بيت",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Plan",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "بيت",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "خطة"
   },
   {
    "n": 14,
    "speaker": "target",
-   "text": "sagen … sagen.",
-   "onscreen": "sagen = يقول",
+   "text": "Plan. Plan.",
+   "onscreen": "Plan",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يقول",
-   "rate": "-12%"
+   "bar": "خطة",
+   "ar_line": "خطة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 15,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف S في أول الكلمة قبل متحرك يُنطق ز، وفي آخر الكلمة س.",
-   "onscreen": "انتبه",
+   "text": "خطة.",
+   "onscreen": "Plan",
    "card": "board",
-   "bar": ""
+   "bar": "خطة",
+   "ar_line": "خطة"
   },
   {
    "n": 16,
-   "speaker": "target",
-   "text": "Es, Oh, En, En, Eh. Sonne. Sonne.",
-   "onscreen": "Es · Oh · En · En · Eh — Sonne",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "شمس",
-   "rate": "-12%"
-  },
-  {
-   "n": 17,
    "speaker": "narration",
-   "text": "Sonne فيها خمسة أحرف. أول حرف إس، وبعده أو وإن وإن وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "P p",
+   "heading": "Peh · /p/ · Konsonant",
    "bar": ""
   },
   {
-   "n": 18,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف T. يُسمى تيه، وصوته ت. وكلمة Tag معناها يوم.",
-   "onscreen": "Tag = يوم",
+   "n": 17,
+   "speaker": "target",
+   "text": "Peh. Papier.",
+   "onscreen": "Peh · Papier",
    "card": "letter",
-   "big": "T t",
-   "heading": "اسم الحرف: تيه · Teh",
-   "bar": "يوم"
+   "big": "P p",
+   "heading": "Peh · /p/ · Konsonant",
+   "ar_line": "ورق",
+   "bar": "ورق",
+   "rate": "-12%"
+  },
+  {
+   "n": 18,
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Q q",
+   "heading": "Kuh · /k/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 19,
    "speaker": "target",
-   "text": "Tag.",
-   "onscreen": "Tag — يوم",
+   "text": "Kuh. Kuh.",
+   "onscreen": "",
    "card": "letter",
-   "big": "T t",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "يوم"
+   "big": "Q q",
+   "heading": "Kuh · /k/ · Konsonant",
+   "bar": "Kuh",
+   "rate": "-12%"
   },
   {
    "n": 20,
-   "speaker": "target",
-   "text": "Tag … Tag.",
-   "onscreen": "Tag",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Q q",
+   "heading": "Kuh · /k/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "Tisch … Tisch.",
-   "onscreen": "Tisch = طاولة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "طاولة",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Q q",
+   "heading": "Kuh · /k/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
    "rate": "-12%"
   },
   {
    "n": 22,
-   "speaker": "target",
-   "text": "Tante … Tante.",
-   "onscreen": "Tante = خالة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "خالة",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Q q",
+   "heading": "Kuh · /k/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 23,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف T كالعربية، ولا تخلطه بالحرف D.",
-   "onscreen": "انتبه",
+   "text": "كلمة:",
+   "onscreen": "Quelle",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 24,
    "speaker": "target",
-   "text": "Teh, Ah, Geh. Tag. Tag.",
-   "onscreen": "Teh · Ah · Geh — Tag",
+   "text": "Quelle. Quelle.",
+   "onscreen": "Quelle",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "يوم",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 25,
    "speaker": "narration",
-   "text": "Tag فيها ثلاثة أحرف. أول حرف تيه، وبعده آه وجيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "text": "اسمع فقط.",
+   "onscreen": "Quelle",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 26,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف U. يُسمى أو، وصوته أو مضمومة. وكلمة Uhr معناها ساعة.",
-   "onscreen": "Uhr = ساعة",
-   "card": "letter",
-   "big": "U u",
-   "heading": "اسم الحرف: أو · Uh",
-   "bar": "ساعة"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Quark",
+   "card": "board",
+   "bar": "",
+   "ar_line": "جبن طازج"
   },
   {
    "n": 27,
    "speaker": "target",
-   "text": "Uhr.",
-   "onscreen": "Uhr — ساعة",
-   "card": "letter",
-   "big": "U u",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "ساعة"
+   "text": "Quark. Quark.",
+   "onscreen": "Quark",
+   "card": "board",
+   "bar": "جبن طازج",
+   "ar_line": "جبن طازج",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 28,
-   "speaker": "target",
-   "text": "Uhr … Uhr.",
-   "onscreen": "Uhr = ساعة",
+   "speaker": "narration",
+   "text": "جبن طازج.",
+   "onscreen": "Quark",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ساعة",
-   "rate": "-12%"
+   "bar": "جبن طازج",
+   "ar_line": "جبن طازج"
   },
   {
    "n": 29,
-   "speaker": "target",
-   "text": "Mutter … Mutter.",
-   "onscreen": "Mutter = أم",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Qualität",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "أم",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "جودة"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "gut … gut.",
-   "onscreen": "gut = جيد",
+   "text": "Qualität. Qualität.",
+   "onscreen": "Qualität",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "جيد",
-   "rate": "-12%"
+   "bar": "جودة",
+   "ar_line": "جودة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 31,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف U طويل كما في Uhr وقصير كما في Mutter، والشفتان مستديرتان.",
-   "onscreen": "انتبه",
+   "text": "جودة.",
+   "onscreen": "Qualität",
    "card": "board",
-   "bar": ""
+   "bar": "جودة",
+   "ar_line": "جودة"
   },
   {
    "n": 32,
-   "speaker": "target",
-   "text": "Uh, Ha, Er. Uhr. Uhr.",
-   "onscreen": "Uh · Ha · Er — Uhr",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "ساعة",
-   "rate": "-12%"
-  },
-  {
-   "n": 33,
    "speaker": "narration",
-   "text": "Uhr فيها ثلاثة أحرف. أول حرف أو، وبعده ها وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "Q q",
+   "heading": "Kuh · /k/ · Konsonant",
    "bar": ""
   },
   {
-   "n": 34,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف V. يُسمى فاو، وصوته ف. وكلمة Vater معناها أب.",
-   "onscreen": "Vater = أب",
+   "n": 33,
+   "speaker": "target",
+   "text": "Kuh. Quelle.",
+   "onscreen": "Kuh · Quelle",
    "card": "letter",
-   "big": "V v",
-   "heading": "اسم الحرف: فاو · Vau",
-   "bar": "أب"
+   "big": "Q q",
+   "heading": "Kuh · /k/ · Konsonant",
+   "ar_line": "مصدر",
+   "bar": "مصدر",
+   "rate": "-12%"
+  },
+  {
+   "n": 34,
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "R r",
+   "heading": "Err · /r/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 35,
    "speaker": "target",
-   "text": "Vater.",
-   "onscreen": "Vater — أب",
+   "text": "Err. Err.",
+   "onscreen": "",
    "card": "letter",
-   "big": "V v",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "أب"
+   "big": "R r",
+   "heading": "Err · /r/ · Konsonant",
+   "bar": "Err",
+   "rate": "-12%"
   },
   {
    "n": 36,
-   "speaker": "target",
-   "text": "Vater … Vater.",
-   "onscreen": "Vater",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "R r",
+   "heading": "Err · /r/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "vier … vier.",
-   "onscreen": "vier = أربعة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "أربعة",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "R r",
+   "heading": "Err · /r/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
    "rate": "-12%"
   },
   {
    "n": 38,
-   "speaker": "target",
-   "text": "Vogel … Vogel.",
-   "onscreen": "Vogel = طائر",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "طائر",
-   "rate": "-12%"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "R r",
+   "heading": "Err · /r/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 39,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف V يُنطق ف غالباً، وفي كلمات أجنبية فقط يُنطق ڤ.",
-   "onscreen": "انتبه",
+   "text": "كلمة:",
+   "onscreen": "Rot",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 40,
    "speaker": "target",
-   "text": "Vau, Ah, Teh, Eh, Er. Vater. Vater.",
-   "onscreen": "Vau · Ah · Teh · Eh · Er — Vater",
+   "text": "Rot. Rot.",
+   "onscreen": "Rot",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "أب",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 41,
    "speaker": "narration",
-   "text": "Vater فيها خمسة أحرف. أول حرف فاو، وبعده آه وتيه وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "text": "اسمع فقط.",
+   "onscreen": "Rot",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 42,
-   "speaker": "letter",
-   "text": "الحرف التالي W. يُسمى فيه، وصوته ڤ. ومثال عليه: Wasser، ومعناها ماء.",
-   "onscreen": "Wasser = ماء",
-   "card": "letter",
-   "big": "W w",
-   "heading": "اسم الحرف: فيه · Weh",
-   "bar": "ماء"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Rad",
+   "card": "board",
+   "bar": "",
+   "ar_line": "عجلة"
   },
   {
    "n": 43,
    "speaker": "target",
-   "text": "Wasser.",
-   "onscreen": "Wasser — ماء",
-   "card": "letter",
-   "big": "W w",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "ماء"
+   "text": "Rad. Rad.",
+   "onscreen": "Rad",
+   "card": "board",
+   "bar": "عجلة",
+   "ar_line": "عجلة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 44,
-   "speaker": "target",
-   "text": "Wasser … Wasser.",
-   "onscreen": "Wasser",
+   "speaker": "narration",
+   "text": "عجلة.",
+   "onscreen": "Rad",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
+   "bar": "عجلة",
+   "ar_line": "عجلة"
   },
   {
    "n": 45,
-   "speaker": "target",
-   "text": "Wein … Wein.",
-   "onscreen": "Wein = نبيذ",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Reise",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "نبيذ",
-   "rate": "-12%"
+   "bar": "",
+   "ar_line": "رحلة"
   },
   {
    "n": 46,
    "speaker": "target",
-   "text": "warm … warm.",
-   "onscreen": "warm = دافئ",
+   "text": "Reise. Reise.",
+   "onscreen": "Reise",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "دافئ",
-   "rate": "-12%"
+   "bar": "رحلة",
+   "ar_line": "رحلة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 47,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرف W يُنطق ڤ لا و. Wasser = ڤاسر.",
-   "onscreen": "انتبه",
+   "text": "رحلة.",
+   "onscreen": "Reise",
    "card": "board",
-   "bar": ""
+   "bar": "رحلة",
+   "ar_line": "رحلة"
   },
   {
    "n": 48,
-   "speaker": "target",
-   "text": "Weh, Ah, Es, Es, Eh, Er. Wasser. Wasser.",
-   "onscreen": "Weh · Ah · Es · Es · Eh · Er — Wasser",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "ماء",
-   "rate": "-12%"
-  },
-  {
-   "n": 49,
    "speaker": "narration",
-   "text": "Wasser فيها ستة أحرف. أول حرف فيه، وبعده آه وإس وإس وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "R r",
+   "heading": "Err · /r/ · Konsonant",
    "bar": ""
   },
   {
+   "n": 49,
+   "speaker": "target",
+   "text": "Err. Rot.",
+   "onscreen": "Err · Rot",
+   "card": "letter",
+   "big": "R r",
+   "heading": "Err · /r/ · Konsonant",
+   "ar_line": "أحمر",
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
    "n": 50,
-   "speaker": "wordlist",
-   "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
-   "onscreen": "كلمات الدرس",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Rot",
-     "tr": "أحمر"
-    },
-    {
-     "word": "Sonne",
-     "tr": "شمس"
-    },
-    {
-     "word": "Tag",
-     "tr": "يوم"
-    },
-    {
-     "word": "Uhr",
-     "tr": "ساعة"
-    },
-    {
-     "word": "Vater",
-     "tr": "أب"
-    },
-    {
-     "word": "Wasser",
-     "tr": "ماء"
-    }
-   ],
-   "bar": "كلمات الدرس"
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "S s",
+   "heading": "Es · /s/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 51,
    "speaker": "target",
-   "text": "Rot · Sonne · Tag.",
-   "onscreen": "Rot · Sonne · Tag",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Rot",
-     "tr": "أحمر"
-    },
-    {
-     "word": "Sonne",
-     "tr": "شمس"
-    },
-    {
-     "word": "Tag",
-     "tr": "يوم"
-    }
-   ],
-   "extra_pause": 2.5,
-   "bar": "كلمات الدرس"
+   "text": "Es. Es.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "S s",
+   "heading": "Es · /s/ · Konsonant",
+   "bar": "Es",
+   "rate": "-12%"
   },
   {
    "n": 52,
-   "speaker": "target",
-   "text": "Uhr · Vater · Wasser.",
-   "onscreen": "Uhr · Vater · Wasser",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Uhr",
-     "tr": "ساعة"
-    },
-    {
-     "word": "Vater",
-     "tr": "أب"
-    },
-    {
-     "word": "Wasser",
-     "tr": "ماء"
-    }
-   ],
-   "extra_pause": 2.5,
-   "bar": "كلمات الدرس"
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "S s",
+   "heading": "Es · /s/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 53,
    "speaker": "target",
-   "text": "Rot: Er, Oh, Teh. Rot. Rot.",
-   "onscreen": "Rot — Er, Oh, Teh",
-   "card": "board",
-   "extra_pause": 2.5,
-   "bar": "أحمر"
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "S s",
+   "heading": "Es · /s/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
+   "rate": "-12%"
   },
   {
    "n": 54,
-   "speaker": "target",
-   "text": "Sonne: Es, Oh, En, En, Eh. Sonne. Sonne.",
-   "onscreen": "Sonne — Es, Oh, En, En, Eh",
-   "card": "board",
-   "extra_pause": 2.5,
-   "bar": "شمس"
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "S s",
+   "heading": "Es · /s/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 55,
-   "speaker": "target",
-   "text": "Tag: Teh, Ah, Geh. Tag. Tag.",
-   "onscreen": "Tag — Teh, Ah, Geh",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Sonne",
    "card": "board",
-   "extra_pause": 2.5,
-   "bar": "يوم"
+   "bar": "",
+   "ar_line": "شمس"
   },
   {
    "n": 56,
    "speaker": "target",
-   "text": "Uhr … Mutter … Uhr.",
-   "onscreen": "Uhr · Mutter · Uhr",
+   "text": "Sonne. Sonne.",
+   "onscreen": "Sonne",
    "card": "board",
-   "extra_pause": 3.0,
-   "bar": ""
+   "bar": "شمس",
+   "ar_line": "شمس",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 57,
    "speaker": "narration",
-   "text": "استمع إلى الفرق: Uhr، أو طويلة طويلة، ومعناها ساعة. وMutter، أو قصيرة قصيرة، ومعناها أم. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
-   "onscreen": "فرق المدة",
+   "text": "شمس.",
+   "onscreen": "Sonne",
    "card": "board",
-   "bar": ""
+   "bar": "شمس",
+   "ar_line": "شمس"
   },
   {
    "n": 58,
    "speaker": "narration",
-   "text": "جملة تدريب: Rot beginnt mit R. ومعناها أن كلمة Rot تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Rot beginnt mit R.",
+   "text": "كلمة:",
+   "onscreen": "Haus",
    "card": "board",
-   "bar": "كلمة Rot تبدأ بحرف R"
+   "bar": "",
+   "ar_line": "بيت"
   },
   {
    "n": 59,
    "speaker": "target",
-   "text": "Rot beginnt mit R.",
-   "onscreen": "Rot beginnt mit R.",
+   "text": "Haus. Haus.",
+   "onscreen": "Haus",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Rot تبدأ بحرف R"
+   "bar": "بيت",
+   "ar_line": "بيت",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 60,
    "speaker": "narration",
-   "text": "جملة تدريب: Sonne beginnt mit S. ومعناها أن كلمة Sonne تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Sonne beginnt mit S.",
+   "text": "بيت.",
+   "onscreen": "Haus",
    "card": "board",
-   "bar": "كلمة Sonne تبدأ بحرف S"
+   "bar": "بيت",
+   "ar_line": "بيت"
   },
   {
    "n": 61,
-   "speaker": "target",
-   "text": "Sonne beginnt mit S.",
-   "onscreen": "Sonne beginnt mit S.",
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "sagen",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Sonne تبدأ بحرف S"
+   "bar": "",
+   "ar_line": "يقول"
   },
   {
    "n": 62,
-   "speaker": "narration",
-   "text": "جملة تدريب: Tag beginnt mit T. ومعناها أن كلمة Tag تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Tag beginnt mit T.",
+   "speaker": "target",
+   "text": "sagen. sagen.",
+   "onscreen": "sagen",
    "card": "board",
-   "bar": "كلمة Tag تبدأ بحرف T"
+   "bar": "يقول",
+   "ar_line": "يقول",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 63,
-   "speaker": "target",
-   "text": "Tag beginnt mit T.",
-   "onscreen": "Tag beginnt mit T.",
+   "speaker": "narration",
+   "text": "يقول.",
+   "onscreen": "sagen",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Tag تبدأ بحرف T"
+   "bar": "يقول",
+   "ar_line": "يقول"
   },
   {
    "n": 64,
    "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Uhr hat 3 Buchstaben. ومعناها أن عدد أحرف كلمة Uhr هو ثلاثة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Uhr hat 3 Buchstaben.",
-   "card": "board",
-   "bar": "كلمة Uhr تبدأ بحرف U"
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "S s",
+   "heading": "Es · /s/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 65,
    "speaker": "target",
-   "text": "Das Wort Uhr hat 3 Buchstaben.",
-   "onscreen": "Das Wort Uhr hat 3 Buchstaben.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Uhr تبدأ بحرف U"
+   "text": "Es. Sonne.",
+   "onscreen": "Es · Sonne",
+   "card": "letter",
+   "big": "S s",
+   "heading": "Es · /s/ · Konsonant",
+   "ar_line": "شمس",
+   "bar": "شمس",
+   "rate": "-12%"
   },
   {
    "n": 66,
    "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Vater hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Vater هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Vater hat fünf Buchstaben.",
-   "card": "board",
-   "bar": "كلمة Vater تبدأ بحرف V"
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "T t",
+   "heading": "Teh · /t/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 67,
    "speaker": "target",
-   "text": "Das Wort Vater hat fünf Buchstaben.",
-   "onscreen": "Das Wort Vater hat fünf Buchstaben.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Vater تبدأ بحرف V"
+   "text": "Teh. Teh.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "T t",
+   "heading": "Teh · /t/ · Konsonant",
+   "bar": "Teh",
+   "rate": "-12%"
   },
   {
    "n": 68,
    "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Wasser hat sechs Buchstaben. ومعناها أن عدد أحرف كلمة Wasser هو ستة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Wasser hat sechs Buchstaben.",
-   "card": "board",
-   "bar": "كلمة Wasser تبدأ بحرف W"
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "T t",
+   "heading": "Teh · /t/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 69,
    "speaker": "target",
-   "text": "Das Wort Wasser hat sechs Buchstaben.",
-   "onscreen": "Das Wort Wasser hat sechs Buchstaben.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Wasser تبدأ بحرف W"
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "T t",
+   "heading": "Teh · /t/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
+   "rate": "-12%"
   },
   {
    "n": 70,
    "speaker": "narration",
-   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
-   "onscreen": "مراجعة",
-   "card": "board",
-   "bar": "الكلمات الست"
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "T t",
+   "heading": "Teh · /t/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 71,
-   "speaker": "target",
-   "text": "Rot.",
-   "onscreen": "Rot — أحمر",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Rot",
-     "tr": "أحمر"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "أحمر"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Tag",
+   "card": "board",
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 72,
    "speaker": "target",
-   "text": "Sonne.",
-   "onscreen": "Sonne — شمس",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Sonne",
-     "tr": "شمس"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "شمس"
+   "text": "Tag. Tag.",
+   "onscreen": "Tag",
+   "card": "board",
+   "bar": "",
+   "ar_line": "",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 73,
-   "speaker": "target",
-   "text": "Tag.",
-   "onscreen": "Tag — يوم",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Tag",
-     "tr": "يوم"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "يوم"
+   "speaker": "narration",
+   "text": "اسمع فقط.",
+   "onscreen": "Tag",
+   "card": "board",
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 74,
-   "speaker": "target",
-   "text": "Uhr.",
-   "onscreen": "Uhr — ساعة",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Uhr",
-     "tr": "ساعة"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "ساعة"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Tisch",
+   "card": "board",
+   "bar": "",
+   "ar_line": "طاولة"
   },
   {
    "n": 75,
    "speaker": "target",
-   "text": "Vater.",
-   "onscreen": "Vater — أب",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Vater",
-     "tr": "أب"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "أب"
+   "text": "Tisch. Tisch.",
+   "onscreen": "Tisch",
+   "card": "board",
+   "bar": "طاولة",
+   "ar_line": "طاولة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 76,
-   "speaker": "target",
-   "text": "Wasser.",
-   "onscreen": "Wasser — ماء",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Wasser",
-     "tr": "ماء"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "ماء"
+   "speaker": "narration",
+   "text": "طاولة.",
+   "onscreen": "Tisch",
+   "card": "board",
+   "bar": "طاولة",
+   "ar_line": "طاولة"
   },
   {
    "n": 77,
-   "speaker": "quiz",
-   "text": "السؤال رقم 1: ما معنى كلمة Rot؟",
-   "onscreen": "Rot = ؟",
-   "card": "quiz",
-   "options": [
-    "أحمر",
-    "شمس",
-    "يوم"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Tante",
+   "card": "board",
+   "bar": "",
+   "ar_line": "خالة"
   },
   {
    "n": 78,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: أحمر. وفيها الحرف R الذي أخذناه.",
-   "onscreen": "الإجابة: أحمر",
+   "speaker": "target",
+   "text": "Tante. Tante.",
+   "onscreen": "Tante",
    "card": "board",
-   "bar": "Rot = أحمر"
+   "bar": "خالة",
+   "ar_line": "خالة",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 79,
-   "speaker": "quiz",
-   "text": "السؤال رقم 2: ما معنى كلمة Sonne؟",
-   "onscreen": "Sonne = ؟",
-   "card": "quiz",
-   "options": [
-    "شمس",
-    "أحمر",
-    "يوم"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "narration",
+   "text": "خالة.",
+   "onscreen": "Tante",
+   "card": "board",
+   "bar": "خالة",
+   "ar_line": "خالة"
   },
   {
    "n": 80,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: شمس. وفيها الحرف S الذي أخذناه.",
-   "onscreen": "الإجابة: شمس",
-   "card": "board",
-   "bar": "Sonne = شمس"
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "T t",
+   "heading": "Teh · /t/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 81,
-   "speaker": "quiz",
-   "text": "السؤال رقم 3: ما معنى كلمة Tag؟",
-   "onscreen": "Tag = ؟",
-   "card": "quiz",
-   "options": [
-    "يوم",
-    "أحمر",
-    "شمس"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "target",
+   "text": "Teh. Tag.",
+   "onscreen": "Teh · Tag",
+   "card": "letter",
+   "big": "T t",
+   "heading": "Teh · /t/ · Konsonant",
+   "ar_line": "يوم",
+   "bar": "يوم",
+   "rate": "-12%"
   },
   {
    "n": 82,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: يوم. وفيها الحرف T الذي أخذناه.",
-   "onscreen": "الإجابة: يوم",
-   "card": "board",
-   "bar": "Tag = يوم"
+   "text": "نراجع الآن الحروف الخمسة: الاسم، ثم كلمة واحدة من كل حرف.",
+   "onscreen": "مراجعة",
+   "card": "title",
+   "sub": "مراجعة",
+   "bar": ""
   },
   {
    "n": 83,
-   "speaker": "quiz",
-   "text": "السؤال رقم 4: ما معنى كلمة Uhr؟",
-   "onscreen": "Uhr = ؟",
-   "card": "quiz",
-   "options": [
-    "ساعة",
-    "أحمر",
-    "شمس"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "target",
+   "text": "Peh. Papier.",
+   "onscreen": "Peh · Papier",
+   "card": "board",
+   "bar": "ورق",
+   "ar_line": "ورق",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 84,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: ساعة. وفيها الحرف U الذي أخذناه.",
-   "onscreen": "الإجابة: ساعة",
+   "speaker": "target",
+   "text": "Kuh. Quelle.",
+   "onscreen": "Kuh · Quelle",
    "card": "board",
-   "bar": "Uhr = ساعة"
+   "bar": "مصدر",
+   "ar_line": "مصدر",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 85,
-   "speaker": "quiz",
-   "text": "السؤال رقم 5: ما معنى كلمة Vater؟",
-   "onscreen": "Vater = ؟",
-   "card": "quiz",
-   "options": [
-    "أب",
-    "أحمر",
-    "شمس"
-   ],
-   "bar": "اختر معنى الكلمة"
+   "speaker": "target",
+   "text": "Err. Rot.",
+   "onscreen": "Err · Rot",
+   "card": "board",
+   "bar": "أحمر",
+   "ar_line": "أحمر",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 86,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: أب. وفيها الحرف V الذي أخذناه.",
-   "onscreen": "الإجابة: أب",
+   "speaker": "target",
+   "text": "Es. Sonne.",
+   "onscreen": "Es · Sonne",
    "card": "board",
-   "bar": "Vater = أب"
+   "bar": "شمس",
+   "ar_line": "شمس",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 87,
-   "speaker": "narration",
-   "text": "لنلخص. أخذنا اليوم R وS وT وU وV وW. القاعدة التي يجب أن تتذكرها: الراء الألمانية من الحلق، قريبة من الغين الخفيفة في أول الكلمة. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
-   "onscreen": "الخلاصة",
+   "speaker": "target",
+   "text": "Teh. Tag.",
+   "onscreen": "Teh · Tag",
    "card": "board",
-   "bar": "خلاصة الدرس"
+   "bar": "يوم",
+   "ar_line": "يوم",
+   "rate": "-12%",
+   "extra_pause": 0.8
   },
   {
    "n": 88,
    "speaker": "narration",
-   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
-   "onscreen": "واجبك",
-   "card": "board",
-   "bar": "الواجب"
-  },
-  {
-   "n": 89,
-   "speaker": "narration",
-   "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
+   "text": "انتهى هذا الجزء. في الجزء القادم نكمل الحروف التالية.",
    "onscreen": "الدرس القادم",
    "card": "title",
    "sub": "إلى اللقاء",
-   "bar": "إلى اللقاء"
+   "bar": ""
   }
  ]
 }

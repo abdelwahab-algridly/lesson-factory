@@ -1,6 +1,6 @@
 {
  "id": "a11-011",
- "title": "نقرأ كلمات كاملة مقطعاً مقطعاً",
+ "title": "الصوتان ch و h",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
@@ -8,696 +8,668 @@
   "narration": "ar-SY-AmanyNeural",
   "target": "de-DE-TanjaNeural"
  },
- "duration_target_sec": 600,
+ "duration_target_sec": 360,
  "footer": "الدرس 11 · A1.1",
+ "duration_window_sec": [
+  300,
+  420
+ ],
  "blocks": [
   {
    "n": 1,
    "speaker": "title",
-   "text": "أهلاً بك في الدرس رقم 11. أخذنا حتى الآن الحروف والأصوات. اليوم نعمل شيئاً مختلفاً: نأخذ كلمات ألمانية حقيقية ونقرأها مقطعاً مقطعاً، كما يتعلم الطفل القراءة. تقسم الكلمة الطويلة إلى أجزاء صغيرة، وتقرأ كل جزء، ثم تجمعها.",
-   "onscreen": "نقرأ كلمات كاملة مقطعاً مقطعاً",
+   "text": "أهلاً بك في الدرس رقم 11. نواصل اليوم طريق النطق الألماني، وسنأخذ 2 عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
+   "onscreen": "الدرس 11: الصوتان ch و h",
    "card": "title",
-   "sub": "الدرس 11 · A1.1",
-   "bar": "الدرس 11"
+   "sub": "A1.1 · النطق",
+   "bar": ""
   },
   {
    "n": 2,
-   "speaker": "narration",
-   "text": "الكلمة رقم 1: Schule، ومعناها مدرسة. مقاطعها شو، له. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
-   "onscreen": "Schule = مدرسة",
-   "card": "board",
-   "bar": "مدرسة"
+   "speaker": "letter",
+   "text": "نبدأ بالصوت المركب CH. يُسمى في الألمانية تسيه ها، وصوته خ أو ش خفيفة. أول كلمة: Buch، ومعناها كتاب.",
+   "onscreen": "Buch = كتاب",
+   "card": "letter",
+   "big": "CH",
+   "heading": "اسم الحرف: تسيه ها · CH",
+   "bar": ""
   },
   {
    "n": 3,
    "speaker": "target",
-   "text": "Schu … le.",
-   "onscreen": "Schu · le",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مقاطع الكلمة"
+   "text": "Buch.",
+   "onscreen": "Buch — كتاب",
+   "card": "letter",
+   "big": "CH",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "كتاب"
   },
   {
    "n": 4,
    "speaker": "target",
-   "text": "Schule.",
-   "onscreen": "Schule",
+   "text": "Buch … Buch.",
+   "onscreen": "Buch",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "مدرسة"
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 5,
-   "speaker": "narration",
-   "text": "انتبه: الحرفان SCH في أول الكلمة يُنطقان ش، والمقطع LE في الآخر خفيف.",
-   "onscreen": "انتبه",
+   "speaker": "target",
+   "text": "ich … ich.",
+   "onscreen": "ich = أنا",
    "card": "board",
-   "bar": "Schule"
+   "extra_pause": 1.5,
+   "bar": "أنا",
+   "rate": "-12%"
   },
   {
    "n": 6,
-   "speaker": "narration",
-   "text": "الكلمة رقم 2: Wasser، ومعناها ماء. مقاطعها ڤا، سر. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
-   "onscreen": "Wasser = ماء",
+   "speaker": "target",
+   "text": "Nacht … Nacht.",
+   "onscreen": "Nacht = ليل",
    "card": "board",
-   "bar": "ماء"
+   "extra_pause": 1.5,
+   "bar": "ليل",
+   "rate": "-12%"
   },
   {
    "n": 7,
-   "speaker": "target",
-   "text": "Was … ser.",
-   "onscreen": "Was · ser",
+   "speaker": "narration",
+   "text": "انتبه هنا: بعد A وO وU يُنطق خ، وبعد I وE يُنطق ش خفيفة.",
+   "onscreen": "انتبه",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مقاطع الكلمة"
+   "bar": ""
   },
   {
    "n": 8,
    "speaker": "target",
-   "text": "Wasser.",
-   "onscreen": "Wasser",
+   "text": "Beh, Uh, Tseh, Ha. Buch. Buch.",
+   "onscreen": "Beh · Uh · Tseh · Ha — Buch",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ماء"
+   "extra_pause": 2.0,
+   "bar": "كتاب",
+   "rate": "-12%"
   },
   {
    "n": 9,
    "speaker": "narration",
-   "text": "انتبه: الحرف W يُنطق ڤ، والحرفان SS في الوسط يقصران الحركة قبلهما.",
-   "onscreen": "انتبه",
+   "text": "Buch فيها أربعة أحرف. أول حرف بيه، وبعده أو وتسيه وها. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "bar": "Wasser"
+   "bar": ""
   },
   {
    "n": 10,
-   "speaker": "narration",
-   "text": "الكلمة رقم 3: Brötchen، ومعناها خبز صغير. مقاطعها بروت، خن. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
-   "onscreen": "Brötchen = خبز صغير",
-   "card": "board",
-   "bar": "خبز صغير"
+   "speaker": "letter",
+   "text": "الحرف التالي H. يُسمى ها، وصوته ه. ومثال عليه: Haus، ومعناها بيت.",
+   "onscreen": "Haus = بيت",
+   "card": "letter",
+   "big": "H h",
+   "heading": "اسم الحرف: ها · Ha",
+   "bar": ""
   },
   {
    "n": 11,
    "speaker": "target",
-   "text": "Bröt … chen.",
-   "onscreen": "Bröt · chen",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مقاطع الكلمة"
+   "text": "Haus.",
+   "onscreen": "Haus — بيت",
+   "card": "letter",
+   "big": "H h",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "بيت"
   },
   {
    "n": 12,
    "speaker": "target",
-   "text": "Brötchen.",
-   "onscreen": "Brötchen",
+   "text": "Haus … Haus.",
+   "onscreen": "Haus = بيت",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "خبز صغير"
+   "bar": "بيت",
+   "rate": "-12%"
   },
   {
    "n": 13,
-   "speaker": "narration",
-   "text": "انتبه: الحرف Ö بشفتين مستديرتين، والحروف CHEN في الآخر تُنطق خن خفيفة.",
-   "onscreen": "انتبه",
+   "speaker": "target",
+   "text": "Hund … Hund.",
+   "onscreen": "Hund = كلب",
    "card": "board",
-   "bar": "Brötchen"
+   "extra_pause": 1.5,
+   "bar": "كلب",
+   "rate": "-12%"
   },
   {
    "n": 14,
-   "speaker": "narration",
-   "text": "الكلمة رقم 4: Krankenhaus، ومعناها مستشفى. مقاطعها كران، كن، هاوس. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
-   "onscreen": "Krankenhaus = مستشفى",
+   "speaker": "target",
+   "text": "haben … haben.",
+   "onscreen": "haben = يملك",
    "card": "board",
-   "bar": "مستشفى"
+   "extra_pause": 1.5,
+   "bar": "يملك",
+   "rate": "-12%"
   },
   {
    "n": 15,
-   "speaker": "target",
-   "text": "Kran … ken … haus.",
-   "onscreen": "Kran · ken · haus",
+   "speaker": "narration",
+   "text": "انتبه هنا: الحرف H بعد حرف متحرك لا يُنطق، ويطيل الحركة، كما في Zahl.",
+   "onscreen": "انتبه",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مقاطع الكلمة"
+   "bar": ""
   },
   {
    "n": 16,
    "speaker": "target",
-   "text": "Krankenhaus.",
-   "onscreen": "Krankenhaus",
+   "text": "Ha, Ah, Uh, Es. Haus. Haus.",
+   "onscreen": "Ha · Ah · Uh · Es — Haus",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "مستشفى"
+   "extra_pause": 2.0,
+   "bar": "بيت",
+   "rate": "-12%"
   },
   {
    "n": 17,
    "speaker": "narration",
-   "text": "انتبه: كلمة مركبة من Kranken بمعنى مرضى وHaus بمعنى بيت، فمعناها بيت المرضى.",
-   "onscreen": "انتبه",
+   "text": "Haus فيها أربعة أحرف. أول حرف ها، وبعده آه وأو وإس. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "bar": "Krankenhaus"
+   "bar": ""
   },
   {
    "n": 18,
-   "speaker": "narration",
-   "text": "الكلمة رقم 5: Flughafen، ومعناها مطار. مقاطعها فلوغ، ها، فن. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
-   "onscreen": "Flughafen = مطار",
-   "card": "board",
-   "bar": "مطار"
-  },
-  {
-   "n": 19,
-   "speaker": "target",
-   "text": "Flug … ha … fen.",
-   "onscreen": "Flug · ha · fen",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مقاطع الكلمة"
-  },
-  {
-   "n": 20,
-   "speaker": "target",
-   "text": "Flughafen.",
-   "onscreen": "Flughafen",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "مطار"
-  },
-  {
-   "n": 21,
-   "speaker": "narration",
-   "text": "انتبه: الحرف H في الوسط يفصل المقطعين، فلا تصلهما.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": "Flughafen"
-  },
-  {
-   "n": 22,
-   "speaker": "narration",
-   "text": "الكلمة رقم 6: Straßenbahn، ومعناها ترام. مقاطعها شترا، سن، بان. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
-   "onscreen": "Straßenbahn = ترام",
-   "card": "board",
-   "bar": "ترام"
-  },
-  {
-   "n": 23,
-   "speaker": "target",
-   "text": "Stra … ßen … bahn.",
-   "onscreen": "Stra · ßen · bahn",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مقاطع الكلمة"
-  },
-  {
-   "n": 24,
-   "speaker": "target",
-   "text": "Straßenbahn.",
-   "onscreen": "Straßenbahn",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ترام"
-  },
-  {
-   "n": 25,
-   "speaker": "narration",
-   "text": "انتبه: الحرف ß يُنطق س قوية، والكلمة مركبة من Straße أي شارع وBahn أي خط.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": "Straßenbahn"
-  },
-  {
-   "n": 26,
-   "speaker": "narration",
-   "text": "الكلمة رقم 7: Bahnhof، ومعناها محطة القطار. مقاطعها بان، هوف. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
-   "onscreen": "Bahnhof = محطة القطار",
-   "card": "board",
-   "bar": "محطة القطار"
-  },
-  {
-   "n": 27,
-   "speaker": "target",
-   "text": "Bahn … hof.",
-   "onscreen": "Bahn · hof",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مقاطع الكلمة"
-  },
-  {
-   "n": 28,
-   "speaker": "target",
-   "text": "Bahnhof.",
-   "onscreen": "Bahnhof",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "محطة القطار"
-  },
-  {
-   "n": 29,
-   "speaker": "narration",
-   "text": "انتبه: كلمة مركبة من Bahn قطار وHof ساحة، والحرف H في الوسط يفصل المقطعين.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": "Bahnhof"
-  },
-  {
-   "n": 30,
-   "speaker": "narration",
-   "text": "الكلمة رقم 8: Apotheke، ومعناها صيدلية. مقاطعها آ، بو، تيه، كه. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
-   "onscreen": "Apotheke = صيدلية",
-   "card": "board",
-   "bar": "صيدلية"
-  },
-  {
-   "n": 31,
-   "speaker": "target",
-   "text": "Apo … the … ke.",
-   "onscreen": "Apo · the · ke",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مقاطع الكلمة"
-  },
-  {
-   "n": 32,
-   "speaker": "target",
-   "text": "Apotheke.",
-   "onscreen": "Apotheke",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "صيدلية"
-  },
-  {
-   "n": 33,
-   "speaker": "narration",
-   "text": "انتبه: الحرفان PH في الوسط يُنطقان ف، والحرف E في الآخر خفيف.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": "Apotheke"
-  },
-  {
-   "n": 34,
-   "speaker": "narration",
-   "text": "الكلمة رقم 9: Entschuldigung، ومعناها عذراً / من فضلك. مقاطعها إنت، شول، دي، غونغ. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
-   "onscreen": "Entschuldigung = عذراً / من فضلك",
-   "card": "board",
-   "bar": "عذراً / من فضلك"
-  },
-  {
-   "n": 35,
-   "speaker": "target",
-   "text": "Ent … schul … di … gung.",
-   "onscreen": "Ent · schul · di · gung",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مقاطع الكلمة"
-  },
-  {
-   "n": 36,
-   "speaker": "target",
-   "text": "Entschuldigung.",
-   "onscreen": "Entschuldigung",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "عذراً / من فضلك"
-  },
-  {
-   "n": 37,
-   "speaker": "narration",
-   "text": "انتبه: أطول كلمة في الدرس. الحروف SCH في الوسط تُنطق ش، والحرف G في الآخر خفيف.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": "Entschuldigung"
-  },
-  {
-   "n": 38,
-   "speaker": "narration",
-   "text": "الكلمة رقم 10: Freund، ومعناها صديق. مقاطعها فرويند. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
-   "onscreen": "Freund = صديق",
-   "card": "board",
-   "bar": "صديق"
-  },
-  {
-   "n": 39,
-   "speaker": "target",
-   "text": "Freund.",
-   "onscreen": "Freund",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مقاطع الكلمة"
-  },
-  {
-   "n": 40,
-   "speaker": "target",
-   "text": "Freund.",
-   "onscreen": "Freund",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "صديق"
-  },
-  {
-   "n": 41,
-   "speaker": "narration",
-   "text": "انتبه: الحرفان EU يُنطقان أوي، والحرف D في الآخر يتحول إلى ت: فروينت.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": "Freund"
-  },
-  {
-   "n": 42,
    "speaker": "wordlist",
-   "text": "قائمة كلمات الدرس. سأقرؤها كلها مرة واحدة بسرعة طبيعية، ثم نعود إلى الصعب.",
+   "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
    "onscreen": "كلمات الدرس",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Schule",
-     "tr": "مدرسة"
+     "word": "Buch",
+     "tr": "كتاب"
     },
     {
-     "word": "Wasser",
-     "tr": "ماء"
-    },
-    {
-     "word": "Brötchen",
-     "tr": "خبز صغير"
-    },
-    {
-     "word": "Krankenhaus",
-     "tr": "مستشفى"
-    },
-    {
-     "word": "Flughafen",
-     "tr": "مطار"
-    },
-    {
-     "word": "Straßenbahn",
-     "tr": "ترام"
+     "word": "Haus",
+     "tr": "بيت"
     }
    ],
    "bar": "كلمات الدرس"
   },
   {
-   "n": 43,
+   "n": 19,
    "speaker": "target",
-   "text": "Schule · Wasser · Brötchen · Krankenhaus · Flughafen · Straßenbahn.",
-   "onscreen": "Schule · Wasser · Brötchen · Krankenhaus · Flughafen · Straßenbahn",
+   "text": "Buch.",
+   "onscreen": "Buch",
    "card": "wordlist",
-   "extra_pause": 3.0,
+   "rows": [
+    {
+     "word": "Buch",
+     "tr": "كتاب"
+    }
+   ],
+   "extra_pause": 2.5,
    "bar": "كلمات الدرس"
   },
   {
-   "n": 44,
-   "speaker": "narration",
-   "text": "جملة تدريب: Das Wort Schule hat 2 Silben. ومعناها أن كلمة Schule فيها 2 مقاطع. استمع ثم كرر.",
-   "onscreen": "Das Wort Schule hat 2 Silben.",
-   "card": "board",
-   "bar": "عدد مقاطع كلمة Schule هو 2"
+   "n": 20,
+   "speaker": "target",
+   "text": "Haus.",
+   "onscreen": "Haus",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Haus",
+     "tr": "بيت"
+    }
+   ],
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
   },
   {
-   "n": 45,
+   "n": 21,
    "speaker": "target",
-   "text": "Das Wort Schule hat 2 Silben.",
-   "onscreen": "Das Wort Schule hat 2 Silben.",
+   "text": "Buch: Beh, Uh, Tseh, Ha. Buch. Buch.",
+   "onscreen": "Buch — Beh, Uh, Tseh, Ha",
+   "card": "board",
+   "extra_pause": 2.5,
+   "bar": "كتاب"
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
+   "onscreen": "Haus — Ha, Ah, Uh, Es",
+   "card": "board",
+   "extra_pause": 2.5,
+   "bar": "بيت"
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "جملة تدريب: Buch beginnt mit CH. ومعناها أن كلمة Buch تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Buch beginnt mit CH.",
+   "card": "board",
+   "bar": "كلمة Buch تبدأ بحرف CH"
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "Buch beginnt mit CH.",
+   "onscreen": "Buch beginnt mit CH.",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "عدد مقاطع كلمة Schule هو 2"
+   "bar": "كلمة Buch تبدأ بحرف CH"
   },
   {
-   "n": 46,
+   "n": 25,
    "speaker": "narration",
-   "text": "جملة تدريب: Das Wort Wasser hat 2 Silben. ومعناها أن كلمة Wasser فيها 2 مقاطع. استمع ثم كرر.",
-   "onscreen": "Das Wort Wasser hat 2 Silben.",
+   "text": "جملة تدريب: Haus beginnt mit H. ومعناها أن كلمة Haus تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Haus beginnt mit H.",
    "card": "board",
-   "bar": "عدد مقاطع كلمة Wasser هو 2"
+   "bar": "كلمة Haus تبدأ بحرف H"
   },
   {
-   "n": 47,
+   "n": 26,
    "speaker": "target",
-   "text": "Das Wort Wasser hat 2 Silben.",
-   "onscreen": "Das Wort Wasser hat 2 Silben.",
+   "text": "Haus beginnt mit H.",
+   "onscreen": "Haus beginnt mit H.",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "عدد مقاطع كلمة Wasser هو 2"
+   "bar": "كلمة Haus تبدأ بحرف H"
   },
   {
-   "n": 48,
+   "n": 27,
    "speaker": "narration",
-   "text": "جملة تدريب: Das Wort Brötchen hat 2 Silben. ومعناها أن كلمة Brötchen فيها 2 مقاطع. استمع ثم كرر.",
-   "onscreen": "Das Wort Brötchen hat 2 Silben.",
-   "card": "board",
-   "bar": "عدد مقاطع كلمة Brötchen هو 2"
-  },
-  {
-   "n": 49,
-   "speaker": "target",
-   "text": "Das Wort Brötchen hat 2 Silben.",
-   "onscreen": "Das Wort Brötchen hat 2 Silben.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "عدد مقاطع كلمة Brötchen هو 2"
-  },
-  {
-   "n": 50,
-   "speaker": "narration",
-   "text": "جملة تدريب: Das Wort Krankenhaus hat 3 Silben. ومعناها أن كلمة Krankenhaus فيها ثلاثة مقاطع. استمع ثم كرر.",
-   "onscreen": "Das Wort Krankenhaus hat 3 Silben.",
-   "card": "board",
-   "bar": "عدد مقاطع كلمة Krankenhaus هو ثلاثة"
-  },
-  {
-   "n": 51,
-   "speaker": "target",
-   "text": "Das Wort Krankenhaus hat 3 Silben.",
-   "onscreen": "Das Wort Krankenhaus hat 3 Silben.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "عدد مقاطع كلمة Krankenhaus هو ثلاثة"
-  },
-  {
-   "n": 52,
-   "speaker": "narration",
-   "text": "مراجعة أخيرة قبل الأسئلة: سأقرأ كلمات الدرس مرة أخرى واحدة واحدة، وتكرر بعد كل كلمة.",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
    "onscreen": "مراجعة",
    "card": "board",
    "bar": "الكلمات الست"
   },
   {
-   "n": 53,
+   "n": 28,
    "speaker": "target",
-   "text": "Schule.",
-   "onscreen": "Schule — مدرسة",
+   "text": "Buch.",
+   "onscreen": "Buch — كتاب",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Schule",
-     "tr": "مدرسة"
+     "word": "Buch",
+     "tr": "كتاب"
     }
    ],
    "extra_pause": 2.0,
-   "bar": "مدرسة"
+   "bar": "كتاب"
   },
   {
-   "n": 54,
+   "n": 29,
    "speaker": "target",
-   "text": "Wasser.",
-   "onscreen": "Wasser — ماء",
+   "text": "Haus.",
+   "onscreen": "Haus — بيت",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Wasser",
-     "tr": "ماء"
+     "word": "Haus",
+     "tr": "بيت"
     }
    ],
    "extra_pause": 2.0,
-   "bar": "ماء"
+   "bar": "بيت"
   },
   {
-   "n": 55,
-   "speaker": "target",
-   "text": "Brötchen.",
-   "onscreen": "Brötchen — خبز صغير",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Brötchen",
-     "tr": "خبز صغير"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "خبز صغير"
-  },
-  {
-   "n": 56,
-   "speaker": "target",
-   "text": "Krankenhaus.",
-   "onscreen": "Krankenhaus — مستشفى",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Krankenhaus",
-     "tr": "مستشفى"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "مستشفى"
-  },
-  {
-   "n": 57,
-   "speaker": "target",
-   "text": "Flughafen.",
-   "onscreen": "Flughafen — مطار",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Flughafen",
-     "tr": "مطار"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "مطار"
-  },
-  {
-   "n": 58,
-   "speaker": "target",
-   "text": "Straßenbahn.",
-   "onscreen": "Straßenbahn — ترام",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Straßenbahn",
-     "tr": "ترام"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "ترام"
-  },
-  {
-   "n": 59,
+   "n": 30,
    "speaker": "quiz",
-   "text": "السؤال رقم 1: ما معنى كلمة Schule؟",
-   "onscreen": "Schule = ؟",
+   "text": "السؤال رقم 1: ما معنى كلمة Buch؟",
+   "onscreen": "Buch = ؟",
    "card": "quiz",
    "options": [
-    "مدرسة",
-    "ماء",
-    "خبز صغير"
+    "كتاب",
+    "بيت",
+    "كلمة أخرى"
    ],
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 60,
+   "n": 31,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: مدرسة. مقاطعها شو وله.",
-   "onscreen": "الإجابة: مدرسة",
+   "text": "الإجابة الصحيحة: كتاب. وفيها الصوت CH الذي أخذناه.",
+   "onscreen": "الإجابة: كتاب",
    "card": "board",
-   "bar": "Schule = مدرسة"
+   "bar": "Buch = كتاب"
   },
   {
-   "n": 61,
+   "n": 32,
    "speaker": "quiz",
-   "text": "السؤال رقم 2: ما معنى كلمة Wasser؟",
-   "onscreen": "Wasser = ؟",
+   "text": "السؤال رقم 2: ما معنى كلمة Haus؟",
+   "onscreen": "Haus = ؟",
    "card": "quiz",
    "options": [
-    "ماء",
-    "مدرسة",
-    "خبز صغير"
+    "بيت",
+    "كتاب",
+    "كلمة أخرى"
    ],
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 62,
+   "n": 33,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: ماء. مقاطعها ڤا وسر.",
-   "onscreen": "الإجابة: ماء",
+   "text": "الإجابة الصحيحة: بيت. وفيها الحرف H الذي أخذناه.",
+   "onscreen": "الإجابة: بيت",
    "card": "board",
-   "bar": "Wasser = ماء"
+   "bar": "Haus = بيت"
   },
   {
-   "n": 63,
-   "speaker": "quiz",
-   "text": "السؤال رقم 3: ما معنى كلمة Brötchen؟",
-   "onscreen": "Brötchen = ؟",
-   "card": "quiz",
-   "options": [
-    "خبز صغير",
-    "مدرسة",
-    "ماء"
-   ],
-   "bar": "اختر معنى الكلمة"
-  },
-  {
-   "n": 64,
+   "n": 34,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: خبز صغير. مقاطعها بروت وخن.",
-   "onscreen": "الإجابة: خبز صغير",
-   "card": "board",
-   "bar": "Brötchen = خبز صغير"
-  },
-  {
-   "n": 65,
-   "speaker": "quiz",
-   "text": "السؤال رقم 4: ما معنى كلمة Krankenhaus؟",
-   "onscreen": "Krankenhaus = ؟",
-   "card": "quiz",
-   "options": [
-    "مستشفى",
-    "مدرسة",
-    "ماء"
-   ],
-   "bar": "اختر معنى الكلمة"
-  },
-  {
-   "n": 66,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: مستشفى. مقاطعها كران وكن وهاوس.",
-   "onscreen": "الإجابة: مستشفى",
-   "card": "board",
-   "bar": "Krankenhaus = مستشفى"
-  },
-  {
-   "n": 67,
-   "speaker": "quiz",
-   "text": "السؤال رقم 5: ما معنى كلمة Flughafen؟",
-   "onscreen": "Flughafen = ؟",
-   "card": "quiz",
-   "options": [
-    "مطار",
-    "مدرسة",
-    "ماء"
-   ],
-   "bar": "اختر معنى الكلمة"
-  },
-  {
-   "n": 68,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: مطار. مقاطعها فلوغ وها وفن.",
-   "onscreen": "الإجابة: مطار",
-   "card": "board",
-   "bar": "Flughafen = مطار"
-  },
-  {
-   "n": 69,
-   "speaker": "narration",
-   "text": "لنلخص. أخذنا اليوم كلمات كاملة وقاعدة التقطيع. القاعدة التي يجب أن تتذكرها: الحرفان SCH في أول الكلمة يُنطقان ش، والمقطع LE في الآخر خفيف. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
+   "text": "لنلخص. أخذنا اليوم CH وH. القاعدة التي يجب أن تتذكرها: بعد A وO وU يُنطق خ، وبعد I وE يُنطق ش خفيفة. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board",
    "bar": "خلاصة الدرس"
   },
   {
-   "n": 70,
+   "n": 35,
    "speaker": "narration",
-   "text": "واجبك: اكتب كلمات الدرس في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
+   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board",
    "bar": "الواجب"
   },
   {
-   "n": 71,
+   "n": 36,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",
    "card": "title",
    "sub": "إلى اللقاء",
    "bar": "إلى اللقاء"
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 38,
+   "speaker": "target",
+   "text": "Buch … Buch.",
+   "onscreen": "Buch = كتاب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 39,
+   "speaker": "target",
+   "text": "Buch: Beh, Uh, Tseh, Ha. Buch. Buch.",
+   "onscreen": "Buch — Beh, Uh, Tseh, Ha",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 40,
+   "speaker": "target",
+   "text": "Haus … Haus.",
+   "onscreen": "Haus = بيت",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 41,
+   "speaker": "target",
+   "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
+   "onscreen": "Haus — Ha, Ah, Uh, Es",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 42,
+   "speaker": "narration",
+   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 43,
+   "speaker": "target",
+   "text": "Buch … Buch.",
+   "onscreen": "Buch = كتاب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 44,
+   "speaker": "target",
+   "text": "Buch: Beh, Uh, Tseh, Ha. Buch. Buch.",
+   "onscreen": "Buch — Beh, Uh, Tseh, Ha",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 45,
+   "speaker": "target",
+   "text": "Haus … Haus.",
+   "onscreen": "Haus = بيت",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 46,
+   "speaker": "target",
+   "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
+   "onscreen": "Haus — Ha, Ah, Uh, Es",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 47,
+   "speaker": "narration",
+   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 48,
+   "speaker": "target",
+   "text": "Buch … Buch.",
+   "onscreen": "Buch = كتاب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "Buch: Beh, Uh, Tseh, Ha. Buch. Buch.",
+   "onscreen": "Buch — Beh, Uh, Tseh, Ha",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 50,
+   "speaker": "target",
+   "text": "Haus … Haus.",
+   "onscreen": "Haus = بيت",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
+   "onscreen": "Haus — Ha, Ah, Uh, Es",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 53,
+   "speaker": "target",
+   "text": "Buch … Buch.",
+   "onscreen": "Buch = كتاب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 54,
+   "speaker": "target",
+   "text": "Buch: Beh, Uh, Tseh, Ha. Buch. Buch.",
+   "onscreen": "Buch — Beh, Uh, Tseh, Ha",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 55,
+   "speaker": "target",
+   "text": "Haus … Haus.",
+   "onscreen": "Haus = بيت",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 56,
+   "speaker": "target",
+   "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
+   "onscreen": "Haus — Ha, Ah, Uh, Es",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 57,
+   "speaker": "narration",
+   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 58,
+   "speaker": "target",
+   "text": "Buch … Buch.",
+   "onscreen": "Buch = كتاب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 59,
+   "speaker": "target",
+   "text": "Buch: Beh, Uh, Tseh, Ha. Buch. Buch.",
+   "onscreen": "Buch — Beh, Uh, Tseh, Ha",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 60,
+   "speaker": "target",
+   "text": "Haus … Haus.",
+   "onscreen": "Haus = بيت",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 61,
+   "speaker": "target",
+   "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
+   "onscreen": "Haus — Ha, Ah, Uh, Es",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 62,
+   "speaker": "narration",
+   "text": "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 63,
+   "speaker": "target",
+   "text": "Buch … Buch.",
+   "onscreen": "Buch = كتاب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 64,
+   "speaker": "target",
+   "text": "Buch: Beh, Uh, Tseh, Ha. Buch. Buch.",
+   "onscreen": "Buch — Beh, Uh, Tseh, Ha",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 65,
+   "speaker": "target",
+   "text": "Haus … Haus.",
+   "onscreen": "Haus = بيت",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 66,
+   "speaker": "target",
+   "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
+   "onscreen": "Haus — Ha, Ah, Uh, Es",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
   }
  ]
 }

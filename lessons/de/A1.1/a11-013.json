@@ -1,0 +1,672 @@
+{
+ "id": "a11-013",
+ "title": "الأصوات الساكنة: p v w j",
+ "lang": "de",
+ "level": "A1.1",
+ "teacher": "teacher_f1",
+ "voice": {
+  "narration": "ar-SY-AmanyNeural",
+  "target": "de-DE-TanjaNeural"
+ },
+ "duration_target_sec": 360,
+ "footer": "الدرس 13 · A1.1",
+ "duration_window_sec": [
+  300,
+  420
+ ],
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "أهلاً بك في الدرس رقم 13. نواصل اليوم طريق النطق الألماني، وسنأخذ أربعة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
+   "onscreen": "الدرس 13: الأصوات الساكنة: p v w j",
+   "card": "title",
+   "sub": "A1.1 · النطق",
+   "bar": ""
+  },
+  {
+   "n": 2,
+   "speaker": "letter",
+   "text": "نبدأ بالحرف P. يُسمى في الألمانية بيه، وصوته پ. أول كلمة: Papier، ومعناها ورق.",
+   "onscreen": "Papier = ورق",
+   "card": "letter",
+   "big": "P p",
+   "heading": "اسم الحرف: بيه · Peh",
+   "bar": ""
+  },
+  {
+   "n": 3,
+   "speaker": "target",
+   "text": "Papier.",
+   "onscreen": "Papier — ورق",
+   "card": "letter",
+   "big": "P p",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "ورق"
+  },
+  {
+   "n": 4,
+   "speaker": "target",
+   "text": "Papier … Papier.",
+   "onscreen": "Papier",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
+  },
+  {
+   "n": 5,
+   "speaker": "target",
+   "text": "Pilz … Pilz.",
+   "onscreen": "Pilz = فطر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "فطر",
+   "rate": "-12%"
+  },
+  {
+   "n": 6,
+   "speaker": "target",
+   "text": "Plan … Plan.",
+   "onscreen": "Plan = خطة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "خطة",
+   "rate": "-12%"
+  },
+  {
+   "n": 7,
+   "speaker": "narration",
+   "text": "انتبه هنا: الحرف P يختلف عن B، ففي P يخرج نفس هواء وفي B لا.",
+   "onscreen": "انتبه",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 8,
+   "speaker": "target",
+   "text": "Peh, Ah, Peh, Ih, Eh, Err. Papier. Papier.",
+   "onscreen": "Peh · Ah · Peh · Ih · Eh · Err — Papier",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "ورق",
+   "rate": "-12%"
+  },
+  {
+   "n": 9,
+   "speaker": "narration",
+   "text": "Papier فيها ستة أحرف. أول حرف بيه، وبعده آه وبيه وإي وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 10,
+   "speaker": "letter",
+   "text": "ننتقل إلى الحرف V. يُسمى فاو، وصوته ف. وكلمة Vater معناها أب.",
+   "onscreen": "Vater = أب",
+   "card": "letter",
+   "big": "V v",
+   "heading": "اسم الحرف: فاو · Vau",
+   "bar": ""
+  },
+  {
+   "n": 11,
+   "speaker": "target",
+   "text": "Vater.",
+   "onscreen": "Vater — أب",
+   "card": "letter",
+   "big": "V v",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "أب"
+  },
+  {
+   "n": 12,
+   "speaker": "target",
+   "text": "Vater … Vater.",
+   "onscreen": "Vater",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
+  },
+  {
+   "n": 13,
+   "speaker": "target",
+   "text": "vier … vier.",
+   "onscreen": "vier = أربعة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أربعة",
+   "rate": "-12%"
+  },
+  {
+   "n": 14,
+   "speaker": "target",
+   "text": "Vogel … Vogel.",
+   "onscreen": "Vogel = طائر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "طائر",
+   "rate": "-12%"
+  },
+  {
+   "n": 15,
+   "speaker": "narration",
+   "text": "انتبه هنا: الحرف V يُنطق ف غالباً، وفي كلمات أجنبية فقط يُنطق ڤ.",
+   "onscreen": "انتبه",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 16,
+   "speaker": "target",
+   "text": "Vau, Ah, Teh, Eh, Err. Vater. Vater.",
+   "onscreen": "Vau · Ah · Teh · Eh · Err — Vater",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "أب",
+   "rate": "-12%"
+  },
+  {
+   "n": 17,
+   "speaker": "narration",
+   "text": "Vater فيها خمسة أحرف. أول حرف فاو، وبعده آه وتيه وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 18,
+   "speaker": "letter",
+   "text": "ننتقل إلى الحرف W. يُسمى فيه، وصوته ڤ. وكلمة Wasser معناها ماء.",
+   "onscreen": "Wasser = ماء",
+   "card": "letter",
+   "big": "W w",
+   "heading": "اسم الحرف: فيه · Weh",
+   "bar": ""
+  },
+  {
+   "n": 19,
+   "speaker": "target",
+   "text": "Wasser.",
+   "onscreen": "Wasser — ماء",
+   "card": "letter",
+   "big": "W w",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "ماء"
+  },
+  {
+   "n": 20,
+   "speaker": "target",
+   "text": "Wasser … Wasser.",
+   "onscreen": "Wasser",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
+  },
+  {
+   "n": 21,
+   "speaker": "target",
+   "text": "Wein … Wein.",
+   "onscreen": "Wein = نبيذ",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "نبيذ",
+   "rate": "-12%"
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "warm … warm.",
+   "onscreen": "warm = دافئ",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "دافئ",
+   "rate": "-12%"
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "انتبه هنا: الحرف W يُنطق ڤ لا و. Wasser = ڤاسر.",
+   "onscreen": "انتبه",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "Weh, Ah, Es, Es, Eh, Err. Wasser. Wasser.",
+   "onscreen": "Weh · Ah · Es · Es · Eh · Err — Wasser",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "ماء",
+   "rate": "-12%"
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "Wasser فيها ستة أحرف. أول حرف فيه، وبعده آه وإس وإس وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 26,
+   "speaker": "letter",
+   "text": "الحرف التالي J. يُسمى يوت، وصوته ي. ومثال عليه: Ja، ومعناها نعم.",
+   "onscreen": "Ja = نعم",
+   "card": "letter",
+   "big": "J j",
+   "heading": "اسم الحرف: يوت · Jott",
+   "bar": ""
+  },
+  {
+   "n": 27,
+   "speaker": "target",
+   "text": "Ja.",
+   "onscreen": "Ja — نعم",
+   "card": "letter",
+   "big": "J j",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "نعم"
+  },
+  {
+   "n": 28,
+   "speaker": "target",
+   "text": "Ja … Ja.",
+   "onscreen": "Ja",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
+  },
+  {
+   "n": 29,
+   "speaker": "target",
+   "text": "Jahr … Jahr.",
+   "onscreen": "Jahr = سنة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "سنة",
+   "rate": "-12%"
+  },
+  {
+   "n": 30,
+   "speaker": "target",
+   "text": "jung … jung.",
+   "onscreen": "jung = شاب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "شاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 31,
+   "speaker": "narration",
+   "text": "انتبه هنا: الحرف J يُنطق ي لا ج، فكلمة Jahr تُنطق يار.",
+   "onscreen": "انتبه",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 32,
+   "speaker": "target",
+   "text": "Jott, Ah. Ja. Ja.",
+   "onscreen": "Jott · Ah — Ja",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "نعم",
+   "rate": "-12%"
+  },
+  {
+   "n": 33,
+   "speaker": "narration",
+   "text": "Ja فيها 2 أحرف. أول حرف يوت، وبعده آه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 34,
+   "speaker": "wordlist",
+   "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
+   "onscreen": "كلمات الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Papier",
+     "tr": "ورق"
+    },
+    {
+     "word": "Vater",
+     "tr": "أب"
+    },
+    {
+     "word": "Wasser",
+     "tr": "ماء"
+    },
+    {
+     "word": "Ja",
+     "tr": "نعم"
+    }
+   ],
+   "bar": "كلمات الدرس"
+  },
+  {
+   "n": 35,
+   "speaker": "target",
+   "text": "Papier · Vater.",
+   "onscreen": "Papier · Vater",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Papier",
+     "tr": "ورق"
+    },
+    {
+     "word": "Vater",
+     "tr": "أب"
+    }
+   ],
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
+  },
+  {
+   "n": 36,
+   "speaker": "target",
+   "text": "Wasser · Ja.",
+   "onscreen": "Wasser · Ja",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Wasser",
+     "tr": "ماء"
+    },
+    {
+     "word": "Ja",
+     "tr": "نعم"
+    }
+   ],
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
+  },
+  {
+   "n": 37,
+   "speaker": "target",
+   "text": "Papier: Peh, Ah, Peh, Ih, Eh, Err. Papier. Papier.",
+   "onscreen": "Papier — Peh, Ah, Peh, Ih, Eh, Err",
+   "card": "board",
+   "extra_pause": 2.5,
+   "bar": "ورق"
+  },
+  {
+   "n": 38,
+   "speaker": "target",
+   "text": "Vater: Vau, Ah, Teh, Eh, Err. Vater. Vater.",
+   "onscreen": "Vater — Vau, Ah, Teh, Eh, Err",
+   "card": "board",
+   "extra_pause": 2.5,
+   "bar": "أب"
+  },
+  {
+   "n": 39,
+   "speaker": "target",
+   "text": "Wasser: Weh, Ah, Es, Es, Eh, Err. Wasser. Wasser.",
+   "onscreen": "Wasser — Weh, Ah, Es, Es, Eh, Err",
+   "card": "board",
+   "extra_pause": 2.5,
+   "bar": "ماء"
+  },
+  {
+   "n": 40,
+   "speaker": "narration",
+   "text": "جملة تدريب: Papier beginnt mit P. ومعناها أن كلمة Papier تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Papier beginnt mit P.",
+   "card": "board",
+   "bar": "كلمة Papier تبدأ بحرف P"
+  },
+  {
+   "n": 41,
+   "speaker": "target",
+   "text": "Papier beginnt mit P.",
+   "onscreen": "Papier beginnt mit P.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة Papier تبدأ بحرف P"
+  },
+  {
+   "n": 42,
+   "speaker": "narration",
+   "text": "جملة تدريب: Vater beginnt mit V. ومعناها أن كلمة Vater تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Vater beginnt mit V.",
+   "card": "board",
+   "bar": "كلمة Vater تبدأ بحرف V"
+  },
+  {
+   "n": 43,
+   "speaker": "target",
+   "text": "Vater beginnt mit V.",
+   "onscreen": "Vater beginnt mit V.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة Vater تبدأ بحرف V"
+  },
+  {
+   "n": 44,
+   "speaker": "narration",
+   "text": "جملة تدريب: Wasser beginnt mit W. ومعناها أن كلمة Wasser تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Wasser beginnt mit W.",
+   "card": "board",
+   "bar": "كلمة Wasser تبدأ بحرف W"
+  },
+  {
+   "n": 45,
+   "speaker": "target",
+   "text": "Wasser beginnt mit W.",
+   "onscreen": "Wasser beginnt mit W.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة Wasser تبدأ بحرف W"
+  },
+  {
+   "n": 46,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Ja hat 2 Buchstaben. ومعناها أن عدد أحرف كلمة Ja هو 2. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Ja hat 2 Buchstaben.",
+   "card": "board",
+   "bar": "كلمة Ja تبدأ بحرف J"
+  },
+  {
+   "n": 47,
+   "speaker": "target",
+   "text": "Das Wort Ja hat 2 Buchstaben.",
+   "onscreen": "Das Wort Ja hat 2 Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة Ja تبدأ بحرف J"
+  },
+  {
+   "n": 48,
+   "speaker": "narration",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": "الكلمات الست"
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "Papier.",
+   "onscreen": "Papier — ورق",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Papier",
+     "tr": "ورق"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "ورق"
+  },
+  {
+   "n": 50,
+   "speaker": "target",
+   "text": "Vater.",
+   "onscreen": "Vater — أب",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Vater",
+     "tr": "أب"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "أب"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Wasser.",
+   "onscreen": "Wasser — ماء",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Wasser",
+     "tr": "ماء"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "ماء"
+  },
+  {
+   "n": 52,
+   "speaker": "target",
+   "text": "Ja.",
+   "onscreen": "Ja — نعم",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Ja",
+     "tr": "نعم"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "نعم"
+  },
+  {
+   "n": 53,
+   "speaker": "quiz",
+   "text": "السؤال رقم 1: ما معنى كلمة Papier؟",
+   "onscreen": "Papier = ؟",
+   "card": "quiz",
+   "options": [
+    "ورق",
+    "أب",
+    "ماء"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 54,
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: ورق. وفيها الحرف P الذي أخذناه.",
+   "onscreen": "الإجابة: ورق",
+   "card": "board",
+   "bar": "Papier = ورق"
+  },
+  {
+   "n": 55,
+   "speaker": "quiz",
+   "text": "السؤال رقم 2: ما معنى كلمة Vater؟",
+   "onscreen": "Vater = ؟",
+   "card": "quiz",
+   "options": [
+    "أب",
+    "ورق",
+    "ماء"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 56,
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: أب. وفيها الحرف V الذي أخذناه.",
+   "onscreen": "الإجابة: أب",
+   "card": "board",
+   "bar": "Vater = أب"
+  },
+  {
+   "n": 57,
+   "speaker": "quiz",
+   "text": "السؤال رقم 3: ما معنى كلمة Wasser؟",
+   "onscreen": "Wasser = ؟",
+   "card": "quiz",
+   "options": [
+    "ماء",
+    "ورق",
+    "أب"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 58,
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: ماء. وفيها الحرف W الذي أخذناه.",
+   "onscreen": "الإجابة: ماء",
+   "card": "board",
+   "bar": "Wasser = ماء"
+  },
+  {
+   "n": 59,
+   "speaker": "quiz",
+   "text": "السؤال رقم 4: ما معنى كلمة Ja؟",
+   "onscreen": "Ja = ؟",
+   "card": "quiz",
+   "options": [
+    "نعم",
+    "ورق",
+    "أب"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 60,
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: نعم. وفيها الحرف J الذي أخذناه.",
+   "onscreen": "الإجابة: نعم",
+   "card": "board",
+   "bar": "Ja = نعم"
+  },
+  {
+   "n": 61,
+   "speaker": "narration",
+   "text": "لنلخص. أخذنا اليوم P وV وW وJ. القاعدة التي يجب أن تتذكرها: الحرف P يختلف عن B، ففي P يخرج نفس هواء وفي B لا. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
+   "onscreen": "الخلاصة",
+   "card": "board",
+   "bar": "خلاصة الدرس"
+  },
+  {
+   "n": 62,
+   "speaker": "narration",
+   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
+   "onscreen": "واجبك",
+   "card": "board",
+   "bar": "الواجب"
+  },
+  {
+   "n": 63,
+   "speaker": "narration",
+   "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
+   "onscreen": "الدرس القادم",
+   "card": "title",
+   "sub": "إلى اللقاء",
+   "bar": "إلى اللقاء"
+  }
+ ]
+}
