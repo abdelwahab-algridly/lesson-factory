@@ -69,7 +69,7 @@ CASES = {
         ],
         short_rules=[
             ("das Bett", "حرفان ساكنان يقصّران الحركة", "السرير"),
-            ("die Tasche", "الياء في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً", "الحقيبة"),
+            ("die Tasche", "الـ e في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً", "الحقيبة"),
         ],
         neighbours=[
             ("ei", "/ai/", "die Zeit", "إذا جاء بعده صوت الياء صارا صوتاً واحداً", "الوقت"),
@@ -105,7 +105,7 @@ CASES = {
             ("die Mitte", "حرفان ساكنان في الوسط يقصّران الحركة", "الوسط"),
         ],
         neighbours=[
-            ("ie", "[iː]", "das Spiel", "الحرفان معاً يُنطقان ياءً طويلة", "اللعبة"),
+            ("ie", "[iː]", "das Spiel", "الحرفان ie معاً يُنطقان ياءً طويلة", "اللعبة"),
             ("ig", "/ich/", "der König", "آخر الكلمة يصير صوتاً رقيقاً كالهمس", "الملك"),
             ("sch", "[ʃ]", "der Fisch", "الحروف الثلاثة معاً تُنطق شيناً مهموساً", "السمكة"),
         ],
@@ -346,7 +346,7 @@ CASES = {
         ],
         neighbours=[
             ("d + حرف ساكن", "/t/", "das Rad", "إذا جاء في آخر المقطع صار مهموساً", "العجلة"),
-            ("dt", "/t/", "die Stadt", "الحرفان معاً صوت واحد مهموس", "المدينة"),
+            ("dt", "/t/", "die Stadt", "الحرفان dt معاً صوت واحد مهموس", "المدينة"),
         ],
         positions=[
             ("في البداية", "der Tag", "اليوم"),
@@ -386,21 +386,21 @@ SHORT_RULES = [
       "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة.",
       "der Mann", "الرجل", G_G2, counter="das Obst", counter_tr="الفاكهة"),
     R("ß بعد حركة قصيرة",
-      "حرف السين المشددة بعد حركة قصيرة يُكتب حرفين. وبعد حركة طويلة يبقى واحداً.",
+      "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß.",
       "das Wasser", "الماء", G_G25, counter="die Straße", counter_tr="الشارع"),
     R("e في المقطع الأخير",
-      "الياء في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً لا حركة كاملة.",
+      "الـ e في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً (ə)، لا حركة كاملة.",
       "die Blume", "الزهرة", G_G1, counter="die Katze", counter_tr="القطة"),
 ]
 LONG_RULES = [
     R("حرفان متطابقان من الحركة",
-      "الحركة تُكتب مرتين فتطول.",
+      "الحركة تُكتب مرتين (aa, ee, oo) فتطول.",
       "das Haar", "الشعر", G_G9, counter="der See", counter_tr="البحيرة"),
     R("هاء صامتة بعد الحركة",
       "الهاء بعد الحركة لا تُنطق وتطول الحركة.",
       "die Zahl", "الرقم", G_G8, counter="die Uhr", counter_tr="الساعة"),
     R("ie",
-      "الحرفان معاً يُنطقان ياءً طويلة.",
+      "الحرفان ie معاً يُنطقان ياءً طويلة.",
       "die Liebe", "الحب", G_G11, counter="das Spiel", counter_tr="اللعبة"),
     R("مقطع مفتوح",
       "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة.",
@@ -409,7 +409,7 @@ LONG_RULES = [
       "الحركة في آخر الكلمة المشددة تُنطق طويلة.",
       "die Oma", "الجدة", G_G6, counter="das Kino", counter_tr="السينما"),
     R("ß بعد حركة طويلة",
-      "حرف السين المشددة بعد حركة طويلة أو مركبة.",
+      "ß بعد حركة طويلة أو مركبة.",
       "die Straße", "الشارع", G_G25, counter="das Maß", counter_tr="المقياس"),
 ]
 SPECIAL_RULES = [
@@ -423,16 +423,38 @@ SPECIAL_RULES = [
       "النهاية في آخر الكلمة تخفّ فيها الحركة.",
       "sagen", "يقول", G_G1, counter="haben", counter_tr="يملك"),
     R("au",
-      "الحرفان معاً يُنطقان حركة مركبة واحدة.",
+      "الحرفان au معاً يُنطقان حركة مركبة واحدة [aʊ̯].",
       "das Haus", "البيت", G_G1, counter=None, counter_tr=None),
     R("ei · ai",
-      "الحرفان معاً يُنطقان حركة مركبة واحدة.",
+      "الحرفان ei (و ai) معاً يُنطقان حركة مركبة واحدة [aɪ̯].",
       "der Mai", "شهر مايو", G_G1, counter=None, counter_tr=None),
     R("eu · äu",
-      "الحرفان معاً يُنطقان حركة مركبة واحدة.",
+      "الحرفان eu (و äu) معاً يُنطقان حركة مركبة واحدة [ɔʏ̯].",
       "die Häuser", "البيوت", G_G1, counter=None, counter_tr=None),
 ]
 CAVEATS = {}
+# The reference behind each rule, with the page it can be opened at. A section
+# whose page has not been confirmed is left without a URL rather than linked to
+# a guess.
+SOURCE_URLS = {
+    "grammis § 1.1": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+    "grammis § 1.3": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+    "grammis § 6": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+    "grammis § 8": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+    "grammis § 9": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+    "grammis § 11": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+    "grammis § 2": None,
+    "grammis § 25": None,
+}
+
+
+def source_url(src):
+    for prefix, url in SOURCE_URLS.items():
+        if str(src or "").startswith(prefix):
+            return url
+    return None
+
+
 SOURCES = {
     "grammis": "https://grammis.ids-mannheim.de/rechtschreibung/",
     "duden": "https://www.duden.de/sprachwissen/sprachratgeber/Das-Dehnungs-%E2%80%9Ch%E2%80%9C",

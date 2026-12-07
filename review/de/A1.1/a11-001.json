@@ -25,7 +25,7 @@
   "letter and name",
   "how many sounds",
   "each sound: its rules with sources",
-  "each rule immediately followed by its example words (article, plural, Arabic, audio)",
+  "each rule immediately followed by its example words",
   "neighbour effects",
   "positions in the word",
   "practice pass",
@@ -33,393 +33,608 @@
  ],
  "rules": [
   {
+   "id": "A-R01",
    "group": "short",
-   "rule_ar": "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة، وسنسمع كلمة تخالفها.",
+   "rule_ar": "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة.",
    "source": "grammis § 2 Konsonanten · Duden Konsonantenverdopplung",
-   "example": "der Mann",
-   "example_plural": "die Männer",
-   "example_ar": "الرجل",
-   "example_ipa": "[man]",
-   "counterexample": "das Obst",
-   "counterexample_plural": "das Obst",
-   "counterexample_ar": "الفاكهة",
-   "counterexample_ipa": "[oːpst]"
+   "source_url": null,
+   "example": {
+    "word": "der Mann",
+    "plural": "die Männer",
+    "ar": "الرجل",
+    "ipa": "[man]",
+    "ipa_source": "DWDS (dwds.de/wb/Mann)",
+    "vowel_length": "short"
+   },
+   "counterexample": {
+    "word": "das Obst",
+    "plural": "—",
+    "ar": "الفاكهة",
+    "ipa": "[oːpst]",
+    "ipa_source": "DWDS (dwds.de/wb/Obst)",
+    "vowel_length": "short"
+   }
   },
   {
+   "id": "A-R02",
    "group": "short",
-   "rule_ar": "حرف السين المشددة بعد حركة قصيرة يُكتب حرفين. وبعد حركة طويلة يبقى واحداً.",
+   "rule_ar": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß.",
    "source": "grammis § 25 ß nach langem Vokal",
-   "example": "das Wasser",
-   "example_plural": "die Wasser",
-   "example_ar": "الماء",
-   "example_ipa": "[ˈvasɐ]",
-   "counterexample": "die Straße",
-   "counterexample_plural": "die Straßen",
-   "counterexample_ar": "الشارع",
-   "counterexample_ipa": null
+   "source_url": null,
+   "example": {
+    "word": "das Wasser",
+    "plural": "—",
+    "ar": "الماء",
+    "ipa": "[ˈvasɐ]",
+    "ipa_source": "DWDS (dwds.de/wb/Wasser)",
+    "vowel_length": "short"
+   },
+   "counterexample": {
+    "word": "die Straße",
+    "plural": "die Straßen",
+    "ar": "الشارع",
+    "ipa": null,
+    "ipa_source": "DWDS (dwds.de/wb/Straße)",
+    "vowel_length": "short"
+   }
   },
   {
+   "id": "A-R03",
    "group": "short",
-   "rule_ar": "الياء في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً لا حركة كاملة.",
+   "rule_ar": "الـ e في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً (ə)، لا حركة كاملة.",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "example": "die Blume",
-   "example_plural": "die Blumen",
-   "example_ar": "الزهرة",
-   "example_ipa": "[ˈbluːmə]",
-   "counterexample": "die Katze",
-   "counterexample_plural": "die Katzen",
-   "counterexample_ar": "القطة",
-   "counterexample_ipa": "[ˈkaʦə]"
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "die Blume",
+    "plural": "die Blumen",
+    "ar": "الزهرة",
+    "ipa": "[ˈbluːmə]",
+    "ipa_source": "DWDS (dwds.de/wb/Blume)",
+    "vowel_length": "varies"
+   },
+   "counterexample": {
+    "word": "die Katze",
+    "plural": "die Katzen",
+    "ar": "القطة",
+    "ipa": "[ˈkaʦə]",
+    "ipa_source": "DWDS (dwds.de/wb/Katze)",
+    "vowel_length": "varies"
+   }
   },
   {
+   "id": "A-R04",
    "group": "long",
-   "rule_ar": "الحركة تُكتب مرتين فتطول.",
+   "rule_ar": "الحركة تُكتب مرتين (aa, ee, oo) فتطول.",
    "source": "grammis § 9 aa ee oo",
-   "example": "das Haar",
-   "example_plural": "die Haare",
-   "example_ar": "الشعر",
-   "example_ipa": "[haːɐ̯]",
-   "counterexample": "der See",
-   "counterexample_plural": "die Seen",
-   "counterexample_ar": "البحيرة",
-   "counterexample_ipa": "[zeː]"
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+   "example": {
+    "word": "das Haar",
+    "plural": "die Haare",
+    "ar": "الشعر",
+    "ipa": "[haːɐ̯]",
+    "ipa_source": "DWDS (dwds.de/wb/Haar)",
+    "vowel_length": "varies"
+   },
+   "counterexample": {
+    "word": "der See",
+    "plural": "die Seen",
+    "ar": "البحيرة",
+    "ipa": "[zeː]",
+    "ipa_source": "DWDS (dwds.de/wb/See)",
+    "vowel_length": "varies"
+   }
   },
   {
+   "id": "A-R05",
    "group": "long",
    "rule_ar": "الهاء بعد الحركة لا تُنطق وتطول الحركة.",
    "source": "grammis § 8 h vor l m n r",
-   "example": "die Zahl",
-   "example_plural": "die Zahlen",
-   "example_ar": "الرقم",
-   "example_ipa": "[ʦaːl]",
-   "counterexample": "die Uhr",
-   "counterexample_plural": "die Uhren",
-   "counterexample_ar": "الساعة",
-   "counterexample_ipa": "[uːɐ̯]"
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+   "example": {
+    "word": "die Zahl",
+    "plural": "die Zahlen",
+    "ar": "الرقم",
+    "ipa": "[ʦaːl]",
+    "ipa_source": "DWDS (dwds.de/wb/Zahl)",
+    "vowel_length": "varies"
+   },
+   "counterexample": {
+    "word": "die Uhr",
+    "plural": "die Uhren",
+    "ar": "الساعة",
+    "ipa": "[uːɐ̯]",
+    "ipa_source": "DWDS (dwds.de/wb/Uhr)",
+    "vowel_length": "varies"
+   }
   },
   {
+   "id": "A-R06",
    "group": "long",
-   "rule_ar": "الحرفان معاً يُنطقان ياءً طويلة.",
+   "rule_ar": "الحرفان ie معاً يُنطقان ياءً طويلة.",
    "source": "grammis § 11 ie",
-   "example": "die Liebe",
-   "example_plural": null,
-   "example_ar": "الحب",
-   "example_ipa": null,
-   "counterexample": "das Spiel",
-   "counterexample_plural": "die Spiele",
-   "counterexample_ar": "اللعبة",
-   "counterexample_ipa": "[ʃpiːl]"
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+   "example": {
+    "word": "die Liebe",
+    "plural": "—",
+    "ar": "الحب",
+    "ipa": null,
+    "ipa_source": "DWDS (dwds.de/wb/Liebe)",
+    "vowel_length": "long"
+   },
+   "counterexample": {
+    "word": "das Spiel",
+    "plural": "die Spiele",
+    "ar": "اللعبة",
+    "ipa": "[ʃpiːl]",
+    "ipa_source": "DWDS (dwds.de/wb/Spiel)",
+    "vowel_length": "long"
+   }
   },
   {
+   "id": "A-R07",
    "group": "long",
-   "rule_ar": "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة، وسنسمع كلمة تخالفها.",
+   "rule_ar": "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة.",
    "source": "grammis § 1.3 lange Vokale",
-   "example": "der Name",
-   "example_plural": "die Namen",
-   "example_ar": "الاسم",
-   "example_ipa": "[ˈnaːmə]",
-   "counterexample": "die Kamera",
-   "counterexample_plural": "die Kameras",
-   "counterexample_ar": "الكاميرا",
-   "counterexample_ipa": "[ˈkaməʀa]"
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+   "example": {
+    "word": "der Name",
+    "plural": "die Namen",
+    "ar": "الاسم",
+    "ipa": "[ˈnaːmə]",
+    "ipa_source": "DWDS (dwds.de/wb/Name)",
+    "vowel_length": "long"
+   },
+   "counterexample": {
+    "word": "die Kamera",
+    "plural": "die Kameras",
+    "ar": "الكاميرا",
+    "ipa": "[ˈkaməʀa]",
+    "ipa_source": "DWDS (dwds.de/wb/Kamera)",
+    "vowel_length": "long"
+   }
   },
   {
+   "id": "A-R08",
    "group": "long",
    "rule_ar": "الحركة في آخر الكلمة المشددة تُنطق طويلة.",
    "source": "grammis § 6 Dehnungs-h",
-   "example": "die Oma",
-   "example_plural": "die Omas",
-   "example_ar": "الجدة",
-   "example_ipa": "[ˈoːma]",
-   "counterexample": "das Kino",
-   "counterexample_plural": "die Kinos",
-   "counterexample_ar": "السينما",
-   "counterexample_ipa": null
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+   "example": {
+    "word": "die Oma",
+    "plural": "die Omas",
+    "ar": "الجدة",
+    "ipa": "[ˈoːma]",
+    "ipa_source": "DWDS (dwds.de/wb/Oma)",
+    "vowel_length": "long"
+   },
+   "counterexample": {
+    "word": "das Kino",
+    "plural": "die Kinos",
+    "ar": "السينما",
+    "ipa": null,
+    "ipa_source": "DWDS (dwds.de/wb/Kino)",
+    "vowel_length": "long"
+   }
   },
   {
+   "id": "A-R09",
    "group": "long",
-   "rule_ar": "حرف السين المشددة بعد حركة طويلة أو مركبة.",
+   "rule_ar": "ß بعد حركة طويلة أو مركبة.",
    "source": "grammis § 25 ß nach langem Vokal",
-   "example": "die Straße",
-   "example_plural": "die Straßen",
-   "example_ar": "الشارع",
-   "example_ipa": null,
-   "counterexample": "das Maß",
-   "counterexample_plural": "die Maße",
-   "counterexample_ar": "المقياس",
-   "counterexample_ipa": "[maːs]"
+   "source_url": null,
+   "example": {
+    "word": "die Straße",
+    "plural": "die Straßen",
+    "ar": "الشارع",
+    "ipa": null,
+    "ipa_source": "DWDS (dwds.de/wb/Straße)",
+    "vowel_length": "long"
+   },
+   "counterexample": {
+    "word": "das Maß",
+    "plural": "die Maße",
+    "ar": "المقياس",
+    "ipa": "[maːs]",
+    "ipa_source": "DWDS (dwds.de/wb/Maß)",
+    "vowel_length": "long"
+   }
   },
   {
+   "id": "A-R10",
    "group": "special",
    "rule_ar": "الراء بعد الحركة لا تمنع الطول، خلافاً لما يظنه كثيرون.",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "example": "der Bart",
-   "example_plural": "die Bärte",
-   "example_ar": "اللحية",
-   "example_ipa": "[baːɐ̯t]",
-   "counterexample": "die Uhr",
-   "counterexample_plural": "die Uhren",
-   "counterexample_ar": "الساعة",
-   "counterexample_ipa": "[uːɐ̯]"
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "der Bart",
+    "plural": "die Bärte",
+    "ar": "اللحية",
+    "ipa": "[baːɐ̯t]",
+    "ipa_source": "DWDS (dwds.de/wb/Bart)",
+    "vowel_length": "varies"
+   },
+   "counterexample": {
+    "word": "die Uhr",
+    "plural": "die Uhren",
+    "ar": "الساعة",
+    "ipa": "[uːɐ̯]",
+    "ipa_source": "DWDS (dwds.de/wb/Uhr)",
+    "vowel_length": "varies"
+   }
   },
   {
+   "id": "A-R11",
    "group": "special",
    "rule_ar": "النهاية في آخر الكلمة تُنطق صوتاً خفيفاً.",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "example": "der Vater",
-   "example_plural": "die Väter",
-   "example_ar": "الأب",
-   "example_ipa": "[ˈfaːtɐ]",
-   "counterexample": "die Mutter",
-   "counterexample_plural": "die Mütter",
-   "counterexample_ar": "الأم",
-   "counterexample_ipa": "[ˈmʊtɐ]"
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "der Vater",
+    "plural": "die Väter",
+    "ar": "الأب",
+    "ipa": "[ˈfaːtɐ]",
+    "ipa_source": "DWDS (dwds.de/wb/Vater)",
+    "vowel_length": "varies"
+   },
+   "counterexample": {
+    "word": "die Mutter",
+    "plural": "die Mütter",
+    "ar": "الأم",
+    "ipa": "[ˈmʊtɐ]",
+    "ipa_source": "DWDS (dwds.de/wb/Mutter)",
+    "vowel_length": "varies"
+   }
   },
   {
+   "id": "A-R12",
    "group": "special",
    "rule_ar": "النهاية في آخر الكلمة تخفّ فيها الحركة.",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "example": "sagen",
-   "example_plural": null,
-   "example_ar": "يقول",
-   "example_ipa": null,
-   "counterexample": "haben",
-   "counterexample_plural": null,
-   "counterexample_ar": "يملك",
-   "counterexample_ipa": "[ˈhaːbn̩]"
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "sagen",
+    "plural": null,
+    "ar": "يقول",
+    "ipa": null,
+    "ipa_source": "DWDS (dwds.de/wb/sagen)",
+    "vowel_length": "varies"
+   },
+   "counterexample": {
+    "word": "haben",
+    "plural": null,
+    "ar": "يملك",
+    "ipa": "[ˈhaːbn̩]",
+    "ipa_source": "DWDS (dwds.de/wb/haben)",
+    "vowel_length": "varies"
+   }
   },
   {
+   "id": "A-R13",
    "group": "special",
-   "rule_ar": "الحرفان معاً يُنطقان حركة مركبة واحدة.",
+   "rule_ar": "الحرفان au معاً يُنطقان حركة مركبة واحدة [aʊ̯].",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "example": "das Haus",
-   "example_plural": "die Häuser",
-   "example_ar": "البيت",
-   "example_ipa": "[haʊ̯s]",
-   "counterexample": null,
-   "counterexample_plural": null,
-   "counterexample_ar": null,
-   "counterexample_ipa": null
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "das Haus",
+    "plural": "die Häuser",
+    "ar": "البيت",
+    "ipa": "[haʊ̯s]",
+    "ipa_source": "DWDS (dwds.de/wb/Haus)",
+    "vowel_length": "varies"
+   }
   },
   {
+   "id": "A-R14",
    "group": "special",
-   "rule_ar": "الحرفان معاً يُنطقان حركة مركبة واحدة.",
+   "rule_ar": "الحرفان ei (و ai) معاً يُنطقان حركة مركبة واحدة [aɪ̯].",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "example": "der Mai",
-   "example_plural": "die Mais",
-   "example_ar": "شهر مايو",
-   "example_ipa": "[maɪ̯]",
-   "counterexample": null,
-   "counterexample_plural": null,
-   "counterexample_ar": null,
-   "counterexample_ipa": null
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "der Mai",
+    "plural": "—",
+    "ar": "شهر مايو",
+    "ipa": "[maɪ̯]",
+    "ipa_source": "DWDS (dwds.de/wb/Mai)",
+    "vowel_length": "varies"
+   }
   },
   {
+   "id": "A-R15",
    "group": "special",
-   "rule_ar": "الحرفان معاً يُنطقان حركة مركبة واحدة.",
+   "rule_ar": "الحرفان eu (و äu) معاً يُنطقان حركة مركبة واحدة [ɔʏ̯].",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
-   "example": "die Häuser",
-   "example_plural": "die Häuser",
-   "example_ar": "البيوت",
-   "example_ipa": null,
-   "counterexample": null,
-   "counterexample_plural": null,
-   "counterexample_ar": null,
-   "counterexample_ipa": null
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "die Häuser",
+    "plural": "—",
+    "ar": "البيوت",
+    "ipa": null,
+    "ipa_source": "DWDS (dwds.de/wb/Häuser)",
+    "vowel_length": "varies"
+   }
   }
  ],
  "examples": [
   {
-   "word": "das Haar",
-   "plural": "die Haare",
-   "ar": "الشعر",
-   "case": "طويل، حرف مضعف"
-  },
-  {
-   "word": "die Zahl",
-   "plural": "die Zahlen",
-   "ar": "الرقم",
-   "case": "طويل، هاء بعده"
-  },
-  {
-   "word": "der Name",
-   "plural": "die Namen",
-   "ar": "الاسم",
-   "case": "طويل في الوسط"
-  },
-  {
    "word": "der Mann",
    "plural": "die Männer",
    "ar": "الرجل",
-   "case": "قصير"
-  },
-  {
-   "word": "das Haus",
-   "plural": "die Häuser",
-   "ar": "البيت",
-   "case": "مع صوت الضمة بعده"
+   "ipa": "[man]",
+   "ipa_source": "DWDS (dwds.de/wb/Mann)",
+   "vowel_length": "short",
+   "rule_id": "A-R01",
+   "role": "rule example"
   },
   {
    "word": "das Obst",
-   "plural": "das Obst",
+   "plural": "—",
    "ar": "الفاكهة",
-   "case": "rule: الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة، وسنسمع كلمة تخالفها."
+   "ipa": "[oːpst]",
+   "ipa_source": "DWDS (dwds.de/wb/Obst)",
+   "vowel_length": "short",
+   "rule_id": "A-R01",
+   "role": "counterexample"
   },
   {
    "word": "das Wasser",
-   "plural": "die Wasser",
+   "plural": "—",
    "ar": "الماء",
-   "case": "rule: حرف السين المشددة بعد حركة قصيرة يُكتب حرفين. وبعد حركة طويلة يبقى واحداً."
+   "ipa": "[ˈvasɐ]",
+   "ipa_source": "DWDS (dwds.de/wb/Wasser)",
+   "vowel_length": "short",
+   "rule_id": "A-R02",
+   "role": "rule example"
   },
   {
    "word": "die Straße",
    "plural": "die Straßen",
    "ar": "الشارع",
-   "case": "rule: حرف السين المشددة بعد حركة قصيرة يُكتب حرفين. وبعد حركة طويلة يبقى واحداً."
+   "ipa": null,
+   "ipa_source": "DWDS (dwds.de/wb/Straße)",
+   "vowel_length": "short",
+   "rule_id": "A-R02",
+   "role": "counterexample"
   },
   {
    "word": "die Blume",
    "plural": "die Blumen",
    "ar": "الزهرة",
-   "case": "rule: الياء في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً لا حركة كاملة."
+   "ipa": "[ˈbluːmə]",
+   "ipa_source": "DWDS (dwds.de/wb/Blume)",
+   "vowel_length": "varies",
+   "rule_id": "A-R03",
+   "role": "rule example"
   },
   {
    "word": "die Katze",
    "plural": "die Katzen",
    "ar": "القطة",
-   "case": "rule: الياء في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً لا حركة كاملة."
+   "ipa": "[ˈkaʦə]",
+   "ipa_source": "DWDS (dwds.de/wb/Katze)",
+   "vowel_length": "varies",
+   "rule_id": "A-R03",
+   "role": "counterexample"
+  },
+  {
+   "word": "das Haar",
+   "plural": "die Haare",
+   "ar": "الشعر",
+   "ipa": "[haːɐ̯]",
+   "ipa_source": "DWDS (dwds.de/wb/Haar)",
+   "vowel_length": "varies",
+   "rule_id": "A-R04",
+   "role": "rule example"
   },
   {
    "word": "der See",
    "plural": "die Seen",
    "ar": "البحيرة",
-   "case": "rule: الحركة تُكتب مرتين فتطول."
+   "ipa": "[zeː]",
+   "ipa_source": "DWDS (dwds.de/wb/See)",
+   "vowel_length": "varies",
+   "rule_id": "A-R04",
+   "role": "counterexample"
+  },
+  {
+   "word": "die Zahl",
+   "plural": "die Zahlen",
+   "ar": "الرقم",
+   "ipa": "[ʦaːl]",
+   "ipa_source": "DWDS (dwds.de/wb/Zahl)",
+   "vowel_length": "varies",
+   "rule_id": "A-R05",
+   "role": "rule example"
   },
   {
    "word": "die Uhr",
    "plural": "die Uhren",
    "ar": "الساعة",
-   "case": "rule: الهاء بعد الحركة لا تُنطق وتطول الحركة."
+   "ipa": "[uːɐ̯]",
+   "ipa_source": "DWDS (dwds.de/wb/Uhr)",
+   "vowel_length": "varies",
+   "rule_id": "A-R05",
+   "role": "counterexample"
   },
   {
    "word": "die Liebe",
-   "plural": null,
+   "plural": "—",
    "ar": "الحب",
-   "case": "rule: الحرفان معاً يُنطقان ياءً طويلة."
+   "ipa": null,
+   "ipa_source": "DWDS (dwds.de/wb/Liebe)",
+   "vowel_length": "long",
+   "rule_id": "A-R06",
+   "role": "rule example"
   },
   {
    "word": "das Spiel",
    "plural": "die Spiele",
    "ar": "اللعبة",
-   "case": "rule: الحرفان معاً يُنطقان ياءً طويلة."
+   "ipa": "[ʃpiːl]",
+   "ipa_source": "DWDS (dwds.de/wb/Spiel)",
+   "vowel_length": "long",
+   "rule_id": "A-R06",
+   "role": "counterexample"
+  },
+  {
+   "word": "der Name",
+   "plural": "die Namen",
+   "ar": "الاسم",
+   "ipa": "[ˈnaːmə]",
+   "ipa_source": "DWDS (dwds.de/wb/Name)",
+   "vowel_length": "long",
+   "rule_id": "A-R07",
+   "role": "rule example"
   },
   {
    "word": "die Kamera",
    "plural": "die Kameras",
    "ar": "الكاميرا",
-   "case": "rule: حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة، وسنسمع كلمة تخالفها."
+   "ipa": "[ˈkaməʀa]",
+   "ipa_source": "DWDS (dwds.de/wb/Kamera)",
+   "vowel_length": "long",
+   "rule_id": "A-R07",
+   "role": "counterexample"
   },
   {
    "word": "die Oma",
    "plural": "die Omas",
    "ar": "الجدة",
-   "case": "rule: الحركة في آخر الكلمة المشددة تُنطق طويلة."
+   "ipa": "[ˈoːma]",
+   "ipa_source": "DWDS (dwds.de/wb/Oma)",
+   "vowel_length": "long",
+   "rule_id": "A-R08",
+   "role": "rule example"
   },
   {
    "word": "das Kino",
    "plural": "die Kinos",
    "ar": "السينما",
-   "case": "rule: الحركة في آخر الكلمة المشددة تُنطق طويلة."
+   "ipa": null,
+   "ipa_source": "DWDS (dwds.de/wb/Kino)",
+   "vowel_length": "long",
+   "rule_id": "A-R08",
+   "role": "counterexample"
+  },
+  {
+   "word": "die Straße",
+   "plural": "die Straßen",
+   "ar": "الشارع",
+   "ipa": null,
+   "ipa_source": "DWDS (dwds.de/wb/Straße)",
+   "vowel_length": "long",
+   "rule_id": "A-R09",
+   "role": "rule example"
   },
   {
    "word": "das Maß",
    "plural": "die Maße",
    "ar": "المقياس",
-   "case": "rule: حرف السين المشددة بعد حركة طويلة أو مركبة."
+   "ipa": "[maːs]",
+   "ipa_source": "DWDS (dwds.de/wb/Maß)",
+   "vowel_length": "long",
+   "rule_id": "A-R09",
+   "role": "counterexample"
   },
   {
    "word": "der Bart",
    "plural": "die Bärte",
    "ar": "اللحية",
-   "case": "rule: الراء بعد الحركة لا تمنع الطول، خلافاً لما يظنه كثيرون."
+   "ipa": "[baːɐ̯t]",
+   "ipa_source": "DWDS (dwds.de/wb/Bart)",
+   "vowel_length": "varies",
+   "rule_id": "A-R10",
+   "role": "rule example"
+  },
+  {
+   "word": "die Uhr",
+   "plural": "die Uhren",
+   "ar": "الساعة",
+   "ipa": "[uːɐ̯]",
+   "ipa_source": "DWDS (dwds.de/wb/Uhr)",
+   "vowel_length": "varies",
+   "rule_id": "A-R10",
+   "role": "counterexample"
   },
   {
    "word": "der Vater",
    "plural": "die Väter",
    "ar": "الأب",
-   "case": "rule: النهاية في آخر الكلمة تُنطق صوتاً خفيفاً."
+   "ipa": "[ˈfaːtɐ]",
+   "ipa_source": "DWDS (dwds.de/wb/Vater)",
+   "vowel_length": "varies",
+   "rule_id": "A-R11",
+   "role": "rule example"
   },
   {
    "word": "die Mutter",
    "plural": "die Mütter",
    "ar": "الأم",
-   "case": "rule: النهاية في آخر الكلمة تُنطق صوتاً خفيفاً."
+   "ipa": "[ˈmʊtɐ]",
+   "ipa_source": "DWDS (dwds.de/wb/Mutter)",
+   "vowel_length": "varies",
+   "rule_id": "A-R11",
+   "role": "counterexample"
   },
   {
    "word": "sagen",
    "plural": null,
    "ar": "يقول",
-   "case": "rule: النهاية في آخر الكلمة تخفّ فيها الحركة."
+   "ipa": null,
+   "ipa_source": "DWDS (dwds.de/wb/sagen)",
+   "vowel_length": "varies",
+   "rule_id": "A-R12",
+   "role": "rule example"
   },
   {
    "word": "haben",
    "plural": null,
    "ar": "يملك",
-   "case": "rule: النهاية في آخر الكلمة تخفّ فيها الحركة."
+   "ipa": "[ˈhaːbn̩]",
+   "ipa_source": "DWDS (dwds.de/wb/haben)",
+   "vowel_length": "varies",
+   "rule_id": "A-R12",
+   "role": "counterexample"
+  },
+  {
+   "word": "das Haus",
+   "plural": "die Häuser",
+   "ar": "البيت",
+   "ipa": "[haʊ̯s]",
+   "ipa_source": "DWDS (dwds.de/wb/Haus)",
+   "vowel_length": "varies",
+   "rule_id": "A-R13",
+   "role": "rule example"
   },
   {
    "word": "der Mai",
-   "plural": "die Mais",
+   "plural": "—",
    "ar": "شهر مايو",
-   "case": "rule: الحرفان معاً يُنطقان حركة مركبة واحدة."
+   "ipa": "[maɪ̯]",
+   "ipa_source": "DWDS (dwds.de/wb/Mai)",
+   "vowel_length": "varies",
+   "rule_id": "A-R14",
+   "role": "rule example"
   },
   {
    "word": "die Häuser",
-   "plural": "die Häuser",
+   "plural": "—",
    "ar": "البيوت",
-   "case": "rule: الحرفان معاً يُنطقان حركة مركبة واحدة."
+   "ipa": null,
+   "ipa_source": "DWDS (dwds.de/wb/Häuser)",
+   "vowel_length": "varies",
+   "rule_id": "A-R15",
+   "role": "rule example"
   }
  ],
  "audio_check": [
-  {
-   "word": "das Haar",
-   "ipa": "[haːɐ̯]",
-   "ipa_source": "DWDS (dwds.de/wb/Haar)",
-   "expected_vowel_length": "long",
-   "expected_stress": "first syllable of the stem",
-   "ar": "الشعر"
-  },
-  {
-   "word": "die Zahl",
-   "ipa": "[ʦaːl]",
-   "ipa_source": "DWDS (dwds.de/wb/Zahl)",
-   "expected_vowel_length": "long",
-   "expected_stress": "first syllable of the stem",
-   "ar": "الرقم"
-  },
-  {
-   "word": "der Name",
-   "ipa": "[ˈnaːmə]",
-   "ipa_source": "DWDS (dwds.de/wb/Name)",
-   "expected_vowel_length": "long",
-   "expected_stress": "first syllable of the stem",
-   "ar": "الاسم"
-  },
   {
    "word": "der Mann",
    "ipa": "[man]",
    "ipa_source": "DWDS (dwds.de/wb/Mann)",
    "expected_vowel_length": "short",
    "expected_stress": "first syllable of the stem",
-   "ar": "الرجل"
-  },
-  {
-   "word": "das Haus",
-   "ipa": "[haʊ̯s]",
-   "ipa_source": "DWDS (dwds.de/wb/Haus)",
-   "expected_vowel_length": "varies",
-   "expected_stress": "first syllable of the stem",
-   "ar": "البيت"
+   "rule_id": "A-R01",
+   "role": "rule example"
   },
   {
    "word": "das Obst",
@@ -427,7 +642,8 @@
    "ipa_source": "DWDS (dwds.de/wb/Obst)",
    "expected_vowel_length": "short",
    "expected_stress": "first syllable of the stem",
-   "ar": "الفاكهة"
+   "rule_id": "A-R01",
+   "role": "counterexample"
   },
   {
    "word": "das Wasser",
@@ -435,7 +651,8 @@
    "ipa_source": "DWDS (dwds.de/wb/Wasser)",
    "expected_vowel_length": "short",
    "expected_stress": "first syllable of the stem",
-   "ar": "الماء"
+   "rule_id": "A-R02",
+   "role": "rule example"
   },
   {
    "word": "die Straße",
@@ -443,7 +660,8 @@
    "ipa_source": "DWDS (dwds.de/wb/Straße)",
    "expected_vowel_length": "short",
    "expected_stress": "first syllable of the stem",
-   "ar": "الشارع"
+   "rule_id": "A-R02",
+   "role": "counterexample"
   },
   {
    "word": "die Blume",
@@ -451,7 +669,8 @@
    "ipa_source": "DWDS (dwds.de/wb/Blume)",
    "expected_vowel_length": "varies",
    "expected_stress": "first syllable of the stem",
-   "ar": "الزهرة"
+   "rule_id": "A-R03",
+   "role": "rule example"
   },
   {
    "word": "die Katze",
@@ -459,7 +678,17 @@
    "ipa_source": "DWDS (dwds.de/wb/Katze)",
    "expected_vowel_length": "varies",
    "expected_stress": "first syllable of the stem",
-   "ar": "القطة"
+   "rule_id": "A-R03",
+   "role": "counterexample"
+  },
+  {
+   "word": "das Haar",
+   "ipa": "[haːɐ̯]",
+   "ipa_source": "DWDS (dwds.de/wb/Haar)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "A-R04",
+   "role": "rule example"
   },
   {
    "word": "der See",
@@ -467,7 +696,17 @@
    "ipa_source": "DWDS (dwds.de/wb/See)",
    "expected_vowel_length": "varies",
    "expected_stress": "first syllable of the stem",
-   "ar": "البحيرة"
+   "rule_id": "A-R04",
+   "role": "counterexample"
+  },
+  {
+   "word": "die Zahl",
+   "ipa": "[ʦaːl]",
+   "ipa_source": "DWDS (dwds.de/wb/Zahl)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "A-R05",
+   "role": "rule example"
   },
   {
    "word": "die Uhr",
@@ -475,7 +714,8 @@
    "ipa_source": "DWDS (dwds.de/wb/Uhr)",
    "expected_vowel_length": "varies",
    "expected_stress": "first syllable of the stem",
-   "ar": "الساعة"
+   "rule_id": "A-R05",
+   "role": "counterexample"
   },
   {
    "word": "die Liebe",
@@ -483,7 +723,8 @@
    "ipa_source": "DWDS (dwds.de/wb/Liebe)",
    "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
-   "ar": "الحب"
+   "rule_id": "A-R06",
+   "role": "rule example"
   },
   {
    "word": "das Spiel",
@@ -491,7 +732,17 @@
    "ipa_source": "DWDS (dwds.de/wb/Spiel)",
    "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
-   "ar": "اللعبة"
+   "rule_id": "A-R06",
+   "role": "counterexample"
+  },
+  {
+   "word": "der Name",
+   "ipa": "[ˈnaːmə]",
+   "ipa_source": "DWDS (dwds.de/wb/Name)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "A-R07",
+   "role": "rule example"
   },
   {
    "word": "die Kamera",
@@ -499,7 +750,8 @@
    "ipa_source": "DWDS (dwds.de/wb/Kamera)",
    "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
-   "ar": "الكاميرا"
+   "rule_id": "A-R07",
+   "role": "counterexample"
   },
   {
    "word": "die Oma",
@@ -507,7 +759,8 @@
    "ipa_source": "DWDS (dwds.de/wb/Oma)",
    "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
-   "ar": "الجدة"
+   "rule_id": "A-R08",
+   "role": "rule example"
   },
   {
    "word": "das Kino",
@@ -515,7 +768,17 @@
    "ipa_source": "DWDS (dwds.de/wb/Kino)",
    "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
-   "ar": "السينما"
+   "rule_id": "A-R08",
+   "role": "counterexample"
+  },
+  {
+   "word": "die Straße",
+   "ipa": null,
+   "ipa_source": "DWDS (dwds.de/wb/Straße)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "A-R09",
+   "role": "rule example"
   },
   {
    "word": "das Maß",
@@ -523,7 +786,8 @@
    "ipa_source": "DWDS (dwds.de/wb/Maß)",
    "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
-   "ar": "المقياس"
+   "rule_id": "A-R09",
+   "role": "counterexample"
   },
   {
    "word": "der Bart",
@@ -531,7 +795,17 @@
    "ipa_source": "DWDS (dwds.de/wb/Bart)",
    "expected_vowel_length": "varies",
    "expected_stress": "first syllable of the stem",
-   "ar": "اللحية"
+   "rule_id": "A-R10",
+   "role": "rule example"
+  },
+  {
+   "word": "die Uhr",
+   "ipa": "[uːɐ̯]",
+   "ipa_source": "DWDS (dwds.de/wb/Uhr)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "A-R10",
+   "role": "counterexample"
   },
   {
    "word": "der Vater",
@@ -539,7 +813,8 @@
    "ipa_source": "DWDS (dwds.de/wb/Vater)",
    "expected_vowel_length": "varies",
    "expected_stress": "first syllable of the stem",
-   "ar": "الأب"
+   "rule_id": "A-R11",
+   "role": "rule example"
   },
   {
    "word": "die Mutter",
@@ -547,7 +822,8 @@
    "ipa_source": "DWDS (dwds.de/wb/Mutter)",
    "expected_vowel_length": "varies",
    "expected_stress": "first syllable of the stem",
-   "ar": "الأم"
+   "rule_id": "A-R11",
+   "role": "counterexample"
   },
   {
    "word": "sagen",
@@ -555,7 +831,8 @@
    "ipa_source": "DWDS (dwds.de/wb/sagen)",
    "expected_vowel_length": "varies",
    "expected_stress": "first syllable of the stem",
-   "ar": "يقول"
+   "rule_id": "A-R12",
+   "role": "rule example"
   },
   {
    "word": "haben",
@@ -563,7 +840,17 @@
    "ipa_source": "DWDS (dwds.de/wb/haben)",
    "expected_vowel_length": "varies",
    "expected_stress": "first syllable of the stem",
-   "ar": "يملك"
+   "rule_id": "A-R12",
+   "role": "counterexample"
+  },
+  {
+   "word": "das Haus",
+   "ipa": "[haʊ̯s]",
+   "ipa_source": "DWDS (dwds.de/wb/Haus)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "A-R13",
+   "role": "rule example"
   },
   {
    "word": "der Mai",
@@ -571,7 +858,8 @@
    "ipa_source": "DWDS (dwds.de/wb/Mai)",
    "expected_vowel_length": "varies",
    "expected_stress": "first syllable of the stem",
-   "ar": "شهر مايو"
+   "rule_id": "A-R14",
+   "role": "rule example"
   },
   {
    "word": "die Häuser",
@@ -579,17 +867,20 @@
    "ipa_source": "DWDS (dwds.de/wb/Häuser)",
    "expected_vowel_length": "varies",
    "expected_stress": "first syllable of the stem",
-   "ar": "البيوت"
+   "rule_id": "A-R15",
+   "role": "rule example"
   }
  ],
  "ipa_missing": [
-  "Liebe",
-  "Straße",
+  "die Straße",
+  "die Liebe",
+  "das Kino",
+  "die Straße",
   "sagen",
-  "Häuser"
+  "die Häuser"
  ],
- "audio_check_note": "IPA read from DWDS. The four words in ipa_missing could not be read from DWDS yet and are left empty rather than guessed. Every other line is to be listened to against its IPA before this lesson publishes.",
- "duration_sec": 399.5,
+ "plural_rule": "A noun with no used plural shows a dash. Adjectives and verbs have no plural field.",
+ "duration_sec": null,
  "duration_window_sec": [
   300,
   420

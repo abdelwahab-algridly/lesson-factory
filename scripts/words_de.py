@@ -64,7 +64,7 @@ PLURAL = {
     "Matratze": "die Matratzen", "Geschenk": "die Geschenke", "Tasche": "die Taschen",
     "Mitte": "die Mitten", "Bart": "die Bärte", "Art": "die Arten", "Kälte": "die Kälten",
     "Ebbe": "die Ebben", "Stadt": "die Städte", "Rad": "die Räder", "Weg": "die Wege",
-    "Reh": "die Rehe", "Meer": "die Meere", "Zeit": "die Zeiten", "Mai": "die Mais",
+    "Reh": "die Rehe", "Meer": "die Meere", "Zeit": "die Zeiten", "Mai": "",
     "Leute": "die Leute", "Esel": "die Esel", "Igel": "die Igel", "Tiger": "die Tiger",
     "Ofen": "die Öfen", "Boot": "die Boote", "Kuh": "die Kühe", "Ufer": "die Ufer",
     "Bruder": "die Brüder", "Sonne": "die Sonnen", "Quelle": "die Quellen",
@@ -92,13 +92,24 @@ PLURAL.update({
 
 
 def plural(word):
-    """The plural form for the reviewer's data and the word list, if it is a noun."""
+    """The plural of a noun, "—" when it has no used plural, None for a word
+    that is not a noun (adjective, verb). Never a copy of the singular and
+    never a form nothing supports."""
     w = str(word or "").strip()
+    is_noun = False
     for art in ("der ", "die ", "das "):
         if w.startswith(art):
             w = w[len(art):]
+            is_noun = True
             break
-    return PLURAL.get(w, "")
+    if not is_noun:
+        return None
+    p = PLURAL.get(w)
+    if not p:
+        return "—"
+    if p.split()[-1] == w:
+        return "—"
+    return p
 
 
 def shown(word):
