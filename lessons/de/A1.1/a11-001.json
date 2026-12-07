@@ -81,7 +81,7 @@
    "n": 7,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Apfel",
+   "onscreen": "der Apfel",
    "card": "board",
    "bar": "",
    "ar_line": "تفاحة"
@@ -89,8 +89,8 @@
   {
    "n": 8,
    "speaker": "target",
-   "text": "Apfel. Apfel.",
-   "onscreen": "Apfel",
+   "text": "der Apfel. der Apfel.",
+   "onscreen": "der Apfel",
    "card": "board",
    "bar": "تفاحة",
    "ar_line": "تفاحة",
@@ -101,7 +101,7 @@
    "n": 9,
    "speaker": "narration",
    "text": "تفاحة.",
-   "onscreen": "Apfel",
+   "onscreen": "der Apfel",
    "card": "board",
    "bar": "تفاحة",
    "ar_line": "تفاحة"
@@ -110,7 +110,7 @@
    "n": 10,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Name",
+   "onscreen": "der Name",
    "card": "board",
    "bar": "",
    "ar_line": "اسم"
@@ -118,8 +118,8 @@
   {
    "n": 11,
    "speaker": "target",
-   "text": "Name. Name.",
-   "onscreen": "Name",
+   "text": "der Name. der Name.",
+   "onscreen": "der Name",
    "card": "board",
    "bar": "اسم",
    "ar_line": "اسم",
@@ -130,7 +130,7 @@
    "n": 12,
    "speaker": "narration",
    "text": "اسم.",
-   "onscreen": "Name",
+   "onscreen": "der Name",
    "card": "board",
    "bar": "اسم",
    "ar_line": "اسم"
@@ -139,7 +139,7 @@
    "n": 13,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Mann",
+   "onscreen": "der Mann",
    "card": "board",
    "bar": "",
    "ar_line": "رجل"
@@ -147,8 +147,8 @@
   {
    "n": 14,
    "speaker": "target",
-   "text": "Mann. Mann.",
-   "onscreen": "Mann",
+   "text": "der Mann. der Mann.",
+   "onscreen": "der Mann",
    "card": "board",
    "bar": "رجل",
    "ar_line": "رجل",
@@ -159,7 +159,7 @@
    "n": 15,
    "speaker": "narration",
    "text": "رجل.",
-   "onscreen": "Mann",
+   "onscreen": "der Mann",
    "card": "board",
    "bar": "رجل",
    "ar_line": "رجل"
@@ -177,7 +177,7 @@
   {
    "n": 17,
    "speaker": "target",
-   "text": "Ah. Apfel.",
+   "text": "Ah. der Apfel.",
    "onscreen": "Ah · Apfel",
    "card": "letter",
    "big": "A a",
@@ -243,7 +243,7 @@
    "n": 23,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Buch",
+   "onscreen": "das Buch",
    "card": "board",
    "bar": "",
    "ar_line": ""
@@ -251,8 +251,8 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "Buch. Buch.",
-   "onscreen": "Buch",
+   "text": "das Buch. das Buch.",
+   "onscreen": "das Buch",
    "card": "board",
    "bar": "",
    "ar_line": "",
@@ -263,7 +263,7 @@
    "n": 25,
    "speaker": "narration",
    "text": "اسمع فقط.",
-   "onscreen": "Buch",
+   "onscreen": "das Buch",
    "card": "board",
    "bar": "",
    "ar_line": ""
@@ -271,7 +271,7 @@
   {
    "n": 26,
    "speaker": "narration",
-   "text": "كلمة:",
+   "text": "تعبير:",
    "onscreen": "bitte",
    "card": "board",
    "bar": "",
@@ -301,7 +301,7 @@
    "n": 29,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Ball",
+   "onscreen": "der Ball",
    "card": "board",
    "bar": "",
    "ar_line": "كرة"
@@ -309,8 +309,8 @@
   {
    "n": 30,
    "speaker": "target",
-   "text": "Ball. Ball.",
-   "onscreen": "Ball",
+   "text": "der Ball. der Ball.",
+   "onscreen": "der Ball",
    "card": "board",
    "bar": "كرة",
    "ar_line": "كرة",
@@ -321,7 +321,7 @@
    "n": 31,
    "speaker": "narration",
    "text": "كرة.",
-   "onscreen": "Ball",
+   "onscreen": "der Ball",
    "card": "board",
    "bar": "كرة",
    "ar_line": "كرة"
@@ -339,7 +339,7 @@
   {
    "n": 33,
    "speaker": "target",
-   "text": "Beh. Buch.",
+   "text": "Beh. das Buch.",
    "onscreen": "Beh · Buch",
    "card": "letter",
    "big": "B b",
@@ -405,7 +405,7 @@
    "n": 39,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Computer",
+   "onscreen": "der Computer",
    "card": "board",
    "bar": "",
    "ar_line": ""
@@ -413,8 +413,8 @@
   {
    "n": 40,
    "speaker": "target",
-   "text": "Computer. Computer.",
-   "onscreen": "Computer",
+   "text": "der Computer. der Computer.",
+   "onscreen": "der Computer",
    "card": "board",
    "bar": "",
    "ar_line": "",
@@ -425,7 +425,7 @@
    "n": 41,
    "speaker": "narration",
    "text": "اسمع فقط.",
-   "onscreen": "Computer",
+   "onscreen": "der Computer",
    "card": "board",
    "bar": "",
    "ar_line": ""
@@ -433,7 +433,7 @@
   {
    "n": 42,
    "speaker": "narration",
-   "text": "كلمة:",
+   "text": "وحدة قياس:",
    "onscreen": "Celsius",
    "card": "board",
    "bar": "",
@@ -462,7 +462,7 @@
   {
    "n": 45,
    "speaker": "narration",
-   "text": "كلمة:",
+   "text": "ظرف:",
    "onscreen": "circa",
    "card": "board",
    "bar": "",
@@ -501,7 +501,7 @@
   {
    "n": 49,
    "speaker": "target",
-   "text": "Tseh. Computer.",
+   "text": "Tseh. der Computer.",
    "onscreen": "Tseh · Computer",
    "card": "letter",
    "big": "C c",
@@ -566,7 +566,7 @@
   {
    "n": 55,
    "speaker": "narration",
-   "text": "كلمة:",
+   "text": "تعبير:",
    "onscreen": "Danke",
    "card": "board",
    "bar": "",
@@ -595,7 +595,7 @@
   {
    "n": 58,
    "speaker": "narration",
-   "text": "كلمة:",
+   "text": "ضمير:",
    "onscreen": "du",
    "card": "board",
    "bar": "",
@@ -624,7 +624,7 @@
   {
    "n": 61,
    "speaker": "narration",
-   "text": "كلمة:",
+   "text": "ضمير:",
    "onscreen": "dir",
    "card": "board",
    "bar": "",
@@ -729,7 +729,7 @@
    "n": 71,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Elefant",
+   "onscreen": "der Elefant",
    "card": "board",
    "bar": "",
    "ar_line": ""
@@ -737,8 +737,8 @@
   {
    "n": 72,
    "speaker": "target",
-   "text": "Elefant. Elefant.",
-   "onscreen": "Elefant",
+   "text": "der Elefant. der Elefant.",
+   "onscreen": "der Elefant",
    "card": "board",
    "bar": "",
    "ar_line": "",
@@ -749,7 +749,7 @@
    "n": 73,
    "speaker": "narration",
    "text": "اسمع فقط.",
-   "onscreen": "Elefant",
+   "onscreen": "der Elefant",
    "card": "board",
    "bar": "",
    "ar_line": ""
@@ -758,7 +758,7 @@
    "n": 74,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Bett",
+   "onscreen": "das Bett",
    "card": "board",
    "bar": "",
    "ar_line": "سرير"
@@ -766,8 +766,8 @@
   {
    "n": 75,
    "speaker": "target",
-   "text": "Bett. Bett.",
-   "onscreen": "Bett",
+   "text": "das Bett. das Bett.",
+   "onscreen": "das Bett",
    "card": "board",
    "bar": "سرير",
    "ar_line": "سرير",
@@ -778,7 +778,7 @@
    "n": 76,
    "speaker": "narration",
    "text": "سرير.",
-   "onscreen": "Bett",
+   "onscreen": "das Bett",
    "card": "board",
    "bar": "سرير",
    "ar_line": "سرير"
@@ -787,7 +787,7 @@
    "n": 77,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Beet",
+   "onscreen": "das Beet",
    "card": "board",
    "bar": "",
    "ar_line": "حوض نباتات"
@@ -795,8 +795,8 @@
   {
    "n": 78,
    "speaker": "target",
-   "text": "Beet. Beet.",
-   "onscreen": "Beet",
+   "text": "das Beet. das Beet.",
+   "onscreen": "das Beet",
    "card": "board",
    "bar": "حوض نباتات",
    "ar_line": "حوض نباتات",
@@ -807,7 +807,7 @@
    "n": 79,
    "speaker": "narration",
    "text": "حوض نباتات.",
-   "onscreen": "Beet",
+   "onscreen": "das Beet",
    "card": "board",
    "bar": "حوض نباتات",
    "ar_line": "حوض نباتات"
@@ -825,7 +825,7 @@
   {
    "n": 81,
    "speaker": "target",
-   "text": "Eh. Elefant.",
+   "text": "Eh. der Elefant.",
    "onscreen": "Eh · Elefant",
    "card": "letter",
    "big": "E e",
@@ -846,8 +846,8 @@
   {
    "n": 83,
    "speaker": "target",
-   "text": "Ah. Apfel.",
-   "onscreen": "Ah · Apfel",
+   "text": "Ah. der Apfel.",
+   "onscreen": "Ah · der Apfel",
    "card": "board",
    "bar": "تفاحة",
    "ar_line": "تفاحة",
@@ -857,8 +857,8 @@
   {
    "n": 84,
    "speaker": "target",
-   "text": "Beh. Buch.",
-   "onscreen": "Beh · Buch",
+   "text": "Beh. das Buch.",
+   "onscreen": "Beh · das Buch",
    "card": "board",
    "bar": "كتاب",
    "ar_line": "كتاب",
@@ -868,8 +868,8 @@
   {
    "n": 85,
    "speaker": "target",
-   "text": "Tseh. Computer.",
-   "onscreen": "Tseh · Computer",
+   "text": "Tseh. der Computer.",
+   "onscreen": "Tseh · der Computer",
    "card": "board",
    "bar": "حاسوب",
    "ar_line": "حاسوب",
@@ -890,8 +890,8 @@
   {
    "n": 87,
    "speaker": "target",
-   "text": "Eh. Elefant.",
-   "onscreen": "Eh · Elefant",
+   "text": "Eh. der Elefant.",
+   "onscreen": "Eh · der Elefant",
    "card": "board",
    "bar": "فيل",
    "ar_line": "فيل",

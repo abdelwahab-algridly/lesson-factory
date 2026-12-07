@@ -10,6 +10,8 @@ homework and a bridge to the next lesson.
 """
 import argparse
 import json
+
+from words_de import shown as de_shown, narration as de_narration
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -532,17 +534,18 @@ def build_alphabet(spec_num, title, items):
                        dict(head, onscreen="", bar="")))
         for w in [it["word"]] + list(it["more"]):
             tr = MORE_TR.get(w.lower(), "")
-            blocks.append(("narration", "كلمة:", w, "board",
+            full = de_shown(w)
+            blocks.append(("narration", de_narration(w), full, "board",
                            {"bar": "", "ar_line": tr}))
-            blocks.append(("target", "%s. %s." % (w, w), w, "board",
+            blocks.append(("target", "%s. %s." % (full, full), full, "board",
                            {"bar": tr, "ar_line": tr, "rate": "-12%", "extra_pause": 0.8}))
-            blocks.append(("narration", "%s." % tr if tr else "اسمع فقط.", w, "board",
+            blocks.append(("narration", "%s." % tr if tr else "اسمع فقط.", full, "board",
                            {"bar": tr, "ar_line": tr}))
         # 4. name and sound joined
         blocks.append(("narration", "الاسم والصوت معاً:", "%s %s" % (k, low), "letter",
                        dict(head, onscreen="", bar="")))
-        blocks.append(("target", "%s. %s." % (latin, it["word"]),
-                       "%s · %s" % (latin, it["word"]), "letter",
+        blocks.append(("target", "%s. %s." % (latin, de_shown(it["word"])),
+                       "%s · %s" % (latin, de_shown(it["word"])), "letter",
                        dict(head, onscreen="%s · %s" % (latin, it["word"]),
                             ar_line=it["tr"], bar=it["tr"], rate="-12%")))
     # practice pass over the whole video
@@ -551,8 +554,8 @@ def build_alphabet(spec_num, title, items):
     for k in items:
         it = LETTERS[k]
         latin = LATIN_NAMES.get(k, k)
-        blocks.append(("target", "%s. %s." % (latin, it["word"]),
-                       "%s · %s" % (latin, it["word"]), "board",
+        blocks.append(("target", "%s. %s." % (latin, de_shown(it["word"])),
+                       "%s · %s" % (latin, de_shown(it["word"])), "board",
                        {"bar": it["tr"], "ar_line": it["tr"], "rate": "-12%", "extra_pause": 0.8}))
     blocks.append(("narration", "انتهى هذا الجزء. في الجزء القادم نكمل الحروف التالية.",
                    "الدرس القادم", "title", {"sub": "إلى اللقاء", "bar": ""}))
