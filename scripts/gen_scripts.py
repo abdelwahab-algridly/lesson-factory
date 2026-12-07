@@ -17,6 +17,8 @@ LANG = {"lang": "de", "level": "A1.1", "teacher": "teacher_f1",
         "voice": {"narration": "ar-SY-AmanyNeural", "target": "de-DE-TanjaNeural"},
         "duration_target_sec": 600}
 
+LATIN_NAMES = {'A': 'Ah', 'B': 'Beh', 'C': 'Zeh', 'D': 'Deh', 'E': 'Eh', 'F': 'Ef', 'G': 'Geh', 'H': 'Ha', 'I': 'Ih', 'J': 'Jott', 'K': 'Kah', 'L': 'El', 'M': 'Em', 'N': 'En', 'O': 'Oh', 'P': 'Peh', 'Q': 'Kuh', 'R': 'Er', 'S': 'Es', 'T': 'Teh', 'U': 'Uh', 'V': 'Vau', 'W': 'Weh', 'X': 'Iks', 'Y': 'Ypsilon', 'Z': 'Zett', 'Ä': 'Äh', 'Ö': 'Öh', 'Ü': 'Üh'}
+
 MORE_TR = {'name': 'اسم', 'mann': 'رجل', 'bitte': 'من فضلك', 'ball': 'كرة', 'celsius': 'مئوية', 'circa': 'حوالي', 'du': 'أنت', 'dir': 'لك', 'bett': 'سرير', 'beet': 'حوض نباتات', 'frau': 'امرأة', 'frei': 'حر', 'gut': 'جيد', 'gehen': 'يمشي', 'hund': 'كلب', 'haben': 'يملك', 'kino': 'سينما', 'fisch': 'سمكة', 'jahr': 'سنة', 'jung': 'شاب', 'kind': 'طفل', 'kaffee': 'قهوة', 'liebe': 'حب', 'lila': 'بنفسجي', 'milch': 'حليب', 'mutter': 'أم', 'neun': 'تسعة', 'nicht': 'ليس', 'sohn': 'ابن', 'sonne': 'شمس', 'pilz': 'فطر', 'plan': 'خطة', 'quark': 'جبن طازج', 'qualität': 'جودة', 'rad': 'عجلة', 'reise': 'رحلة', 'haus': 'بيت', 'sagen': 'يقول', 'tisch': 'طاولة', 'tante': 'خالة', 'uhr': 'ساعة', 'vier': 'أربعة', 'vogel': 'طائر', 'wein': 'نبيذ', 'warm': 'دافئ', 'text': 'نص', 'box': 'صندوق', 'typ': 'نوع', 'system': 'نظام', 'zeit': 'وقت', 'zug': 'قطار', 'bär': 'دب', 'spät': 'متأخر', 'schön': 'جميل', 'könig': 'ملك', 'für': 'من أجل', 'müde': 'متعب', 'heißen': 'يُسمى', 'groß': 'كبير', 'ich': 'أنا', 'nacht': 'ليل', 'mein': 'خاصتي', 'bier': 'بيرة', 'baum': 'شجرة', 'häuser': 'بيوت', 'straße': 'شارع', 'sport': 'رياضة', 'spiel': 'لعبة', 'packen': 'يحزم', 'brücke': 'جسر', 'kopf': 'رأس', 'pflanze': 'نبات', 'deutsch': 'الألمانية', 'matsch': 'طين', 'singen': 'يغني', 'lange': 'طويلاً', 'apfel': 'تفاحة'}
 
 
@@ -190,8 +192,13 @@ def de_sentence(text):
 
 
 def spell(word):
-    """Letter names for a German word, for the spelling drill."""
+    """Letter names for a German word, for the spelling drill (on screen, Arabic)."""
     return " · ".join(NAMES.get(c.upper(), c.upper()) for c in word)
+
+
+def spell_latin(word):
+    """Same letter names in Latin script, for the German voice."""
+    return ", ".join(LATIN_NAMES.get(c.upper(), c.upper()) for c in word)
 
 
 def seg_letter(key, item, first, last):
@@ -207,21 +214,22 @@ def seg_letter(key, item, first, last):
     more_blocks = []
     for w in [item["word"]] + list(item["more"]):
         tr = MORE_TR.get(w.lower(), "")
-        more_blocks.append(("target", "%s … %s." % (w, tr) if tr else "%s." % w,
+        more_blocks.append(("target", "%s … %s." % (w, w),
                             "%s = %s" % (w, tr) if tr else w, "board",
-                            {"extra_pause": 1.5, "bar": tr}))
+                            {"extra_pause": 1.5, "bar": tr, "rate": "-12%"}))
     out = [
         ("letter", lead, "%s — %s" % (key, item["sound"]), "letter",
-         {"big": big, "heading": "صوت الحرف: " + item["sound"],
+         {"big": big, "heading": "اسم الحرف: %s · %s" % (item["name"], key),
           "onscreen": "%s = %s" % (item["word"], item["tr"]), "bar": ""}),
         ("target", de_sentence(item["word"]), item["word"], "letter",
          {"big": big, "heading": "أعد بعدي", "onscreen": "%s — %s" % (item["word"], item["tr"]),
           "extra_pause": 1.5, "bar": item["tr"]}),
     ] + more_blocks + [
         ("narration", "انتبه هنا: %s." % item["note"], "انتبه", "board", {"bar": ""}),
-        ("target", " · ".join(c.upper() for c in item["word"] if c.isalpha()) + " … " + item["word"] + ".",
+        ("target", ", ".join(LATIN_NAMES.get(c.upper(), c.upper()) for c in item["word"] if c.isalpha())
+                   + ". " + item["word"] + ". " + item["word"] + ".",
          "%s — %s" % (" · ".join(c.upper() for c in item["word"] if c.isalpha()), item["word"]),
-         "board", {"extra_pause": 2.0, "bar": item["tr"]}),
+         "board", {"extra_pause": 2.0, "bar": item["tr"], "rate": "-12%"}),
         ("narration",
          "%s فيها %s أحرف. أول حرف %s، وبعده %s. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ." % (
              item["word"], COUNT.get(len(item["word"]), str(len(item["word"]))),
@@ -315,7 +323,7 @@ def build_letters(num, title, items):
                        " · ".join(w["word"] for w in part), "wordlist",
                        {"rows": part, "extra_pause": 2.5}))
     for w in words[:3]:
-        blocks.append(("target", "%s: %s. %s." % (w["word"], spell(w["word"]), w["word"]),
+        blocks.append(("target", "%s: %s. %s. %s." % (w["word"], spell_latin(w["word"]), w["word"], w["word"]),
                        "%s — %s" % (w["word"], spell(w["word"])), "board",
                        {"extra_pause": 2.5, "bar": w["tr"]}))
     for k in items:

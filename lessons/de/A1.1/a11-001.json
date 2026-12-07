@@ -27,7 +27,7 @@
    "onscreen": "Apfel = تفاحة",
    "card": "letter",
    "big": "A a",
-   "heading": "صوت الحرف: آه مفتوحة",
+   "heading": "اسم الحرف: آه · A",
    "bar": "تفاحة"
   },
   {
@@ -44,29 +44,32 @@
   {
    "n": 4,
    "speaker": "target",
-   "text": "Apfel … تفاحة.",
+   "text": "Apfel … Apfel.",
    "onscreen": "Apfel = تفاحة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "تفاحة"
+   "bar": "تفاحة",
+   "rate": "-12%"
   },
   {
    "n": 5,
    "speaker": "target",
-   "text": "Name … اسم.",
+   "text": "Name … Name.",
    "onscreen": "Name = اسم",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "اسم"
+   "bar": "اسم",
+   "rate": "-12%"
   },
   {
    "n": 6,
    "speaker": "target",
-   "text": "Mann … رجل.",
+   "text": "Mann … Mann.",
    "onscreen": "Mann = رجل",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "رجل"
+   "bar": "رجل",
+   "rate": "-12%"
   },
   {
    "n": 7,
@@ -79,11 +82,12 @@
   {
    "n": 8,
    "speaker": "target",
-   "text": "A · P · F · E · L … Apfel.",
+   "text": "Ah, Peh, Ef, Eh, El. Apfel. Apfel.",
    "onscreen": "A · P · F · E · L — Apfel",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "تفاحة"
+   "bar": "تفاحة",
+   "rate": "-12%"
   },
   {
    "n": 9,
@@ -100,7 +104,7 @@
    "onscreen": "Buch = كتاب",
    "card": "letter",
    "big": "B b",
-   "heading": "صوت الحرف: ب",
+   "heading": "اسم الحرف: بيه · B",
    "bar": "كتاب"
   },
   {
@@ -117,29 +121,32 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "Buch.",
+   "text": "Buch … Buch.",
    "onscreen": "Buch",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 13,
    "speaker": "target",
-   "text": "bitte … من فضلك.",
+   "text": "bitte … bitte.",
    "onscreen": "bitte = من فضلك",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "من فضلك"
+   "bar": "من فضلك",
+   "rate": "-12%"
   },
   {
    "n": 14,
    "speaker": "target",
-   "text": "Ball … كرة.",
+   "text": "Ball … Ball.",
    "onscreen": "Ball = كرة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "كرة"
+   "bar": "كرة",
+   "rate": "-12%"
   },
   {
    "n": 15,
@@ -152,11 +159,12 @@
   {
    "n": 16,
    "speaker": "target",
-   "text": "B · U · C · H … Buch.",
+   "text": "Beh, Uh, Zeh, Ha. Buch. Buch.",
    "onscreen": "B · U · C · H — Buch",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "كتاب"
+   "bar": "كتاب",
+   "rate": "-12%"
   },
   {
    "n": 17,
@@ -173,7 +181,7 @@
    "onscreen": "Computer = حاسوب",
    "card": "letter",
    "big": "C c",
-   "heading": "صوت الحرف: تس أو كاف",
+   "heading": "اسم الحرف: تسيه · C",
    "bar": "حاسوب"
   },
   {
@@ -190,29 +198,32 @@
   {
    "n": 20,
    "speaker": "target",
-   "text": "Computer.",
+   "text": "Computer … Computer.",
    "onscreen": "Computer",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "Celsius … مئوية.",
+   "text": "Celsius … Celsius.",
    "onscreen": "Celsius = مئوية",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "مئوية"
+   "bar": "مئوية",
+   "rate": "-12%"
   },
   {
    "n": 22,
    "speaker": "target",
-   "text": "circa … حوالي.",
+   "text": "circa … circa.",
    "onscreen": "circa = حوالي",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "حوالي"
+   "bar": "حوالي",
+   "rate": "-12%"
   },
   {
    "n": 23,
@@ -225,11 +236,12 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "C · O · M · P · U · T · E · R … Computer.",
+   "text": "Zeh, Oh, Em, Peh, Uh, Teh, Eh, Er. Computer. Computer.",
    "onscreen": "C · O · M · P · U · T · E · R — Computer",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "حاسوب"
+   "bar": "حاسوب",
+   "rate": "-12%"
   },
   {
    "n": 25,
@@ -246,7 +258,7 @@
    "onscreen": "Danke = شكراً",
    "card": "letter",
    "big": "D d",
-   "heading": "صوت الحرف: د",
+   "heading": "اسم الحرف: ديه · D",
    "bar": "شكراً"
   },
   {
@@ -263,29 +275,32 @@
   {
    "n": 28,
    "speaker": "target",
-   "text": "Danke.",
+   "text": "Danke … Danke.",
    "onscreen": "Danke",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 29,
    "speaker": "target",
-   "text": "du … أنت.",
+   "text": "du … du.",
    "onscreen": "du = أنت",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "أنت"
+   "bar": "أنت",
+   "rate": "-12%"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "dir … لك.",
+   "text": "dir … dir.",
    "onscreen": "dir = لك",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "لك"
+   "bar": "لك",
+   "rate": "-12%"
   },
   {
    "n": 31,
@@ -298,11 +313,12 @@
   {
    "n": 32,
    "speaker": "target",
-   "text": "D · A · N · K · E … Danke.",
+   "text": "Deh, Ah, En, Kah, Eh. Danke. Danke.",
    "onscreen": "D · A · N · K · E — Danke",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "شكراً"
+   "bar": "شكراً",
+   "rate": "-12%"
   },
   {
    "n": 33,
@@ -319,7 +335,7 @@
    "onscreen": "Elefant = فيل",
    "card": "letter",
    "big": "E e",
-   "heading": "صوت الحرف: إ مفتوحة",
+   "heading": "اسم الحرف: إيه · E",
    "bar": "فيل"
   },
   {
@@ -336,29 +352,32 @@
   {
    "n": 36,
    "speaker": "target",
-   "text": "Elefant.",
+   "text": "Elefant … Elefant.",
    "onscreen": "Elefant",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "Bett … سرير.",
+   "text": "Bett … Bett.",
    "onscreen": "Bett = سرير",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "سرير"
+   "bar": "سرير",
+   "rate": "-12%"
   },
   {
    "n": 38,
    "speaker": "target",
-   "text": "Beet … حوض نباتات.",
+   "text": "Beet … Beet.",
    "onscreen": "Beet = حوض نباتات",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "حوض نباتات"
+   "bar": "حوض نباتات",
+   "rate": "-12%"
   },
   {
    "n": 39,
@@ -371,11 +390,12 @@
   {
    "n": 40,
    "speaker": "target",
-   "text": "E · L · E · F · A · N · T … Elefant.",
+   "text": "Eh, El, Eh, Ef, Ah, En, Teh. Elefant. Elefant.",
    "onscreen": "E · L · E · F · A · N · T — Elefant",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "فيل"
+   "bar": "فيل",
+   "rate": "-12%"
   },
   {
    "n": 41,
@@ -460,7 +480,7 @@
   {
    "n": 45,
    "speaker": "target",
-   "text": "Apfel: آه · بيه · إف · إيه · إل. Apfel.",
+   "text": "Apfel: Ah, Peh, Ef, Eh, El. Apfel. Apfel.",
    "onscreen": "Apfel — آه · بيه · إف · إيه · إل",
    "card": "board",
    "extra_pause": 2.5,
@@ -469,7 +489,7 @@
   {
    "n": 46,
    "speaker": "target",
-   "text": "Buch: بيه · أو · تسيه · ها. Buch.",
+   "text": "Buch: Beh, Uh, Zeh, Ha. Buch. Buch.",
    "onscreen": "Buch — بيه · أو · تسيه · ها",
    "card": "board",
    "extra_pause": 2.5,
@@ -478,7 +498,7 @@
   {
    "n": 47,
    "speaker": "target",
-   "text": "Computer: تسيه · أو · إم · بيه · أو · تيه · إيه · إر. Computer.",
+   "text": "Computer: Zeh, Oh, Em, Peh, Uh, Teh, Eh, Er. Computer. Computer.",
    "onscreen": "Computer — تسيه · أو · إم · بيه · أو · تيه · إيه · إر",
    "card": "board",
    "extra_pause": 2.5,

@@ -27,7 +27,7 @@
    "onscreen": "Rot = أحمر",
    "card": "letter",
    "big": "R r",
-   "heading": "صوت الحرف: ر",
+   "heading": "اسم الحرف: إر · R",
    "bar": "أحمر"
   },
   {
@@ -44,29 +44,32 @@
   {
    "n": 4,
    "speaker": "target",
-   "text": "Rot.",
+   "text": "Rot … Rot.",
    "onscreen": "Rot",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 5,
    "speaker": "target",
-   "text": "Rad … عجلة.",
+   "text": "Rad … Rad.",
    "onscreen": "Rad = عجلة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "عجلة"
+   "bar": "عجلة",
+   "rate": "-12%"
   },
   {
    "n": 6,
    "speaker": "target",
-   "text": "Reise … رحلة.",
+   "text": "Reise … Reise.",
    "onscreen": "Reise = رحلة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "رحلة"
+   "bar": "رحلة",
+   "rate": "-12%"
   },
   {
    "n": 7,
@@ -79,11 +82,12 @@
   {
    "n": 8,
    "speaker": "target",
-   "text": "R · O · T … Rot.",
+   "text": "Er, Oh, Teh. Rot. Rot.",
    "onscreen": "R · O · T — Rot",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "أحمر"
+   "bar": "أحمر",
+   "rate": "-12%"
   },
   {
    "n": 9,
@@ -100,7 +104,7 @@
    "onscreen": "Sonne = شمس",
    "card": "letter",
    "big": "S s",
-   "heading": "صوت الحرف: ز في الأول، س في الآخر",
+   "heading": "اسم الحرف: إس · S",
    "bar": "شمس"
   },
   {
@@ -117,29 +121,32 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "Sonne … شمس.",
+   "text": "Sonne … Sonne.",
    "onscreen": "Sonne = شمس",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "شمس"
+   "bar": "شمس",
+   "rate": "-12%"
   },
   {
    "n": 13,
    "speaker": "target",
-   "text": "Haus … بيت.",
+   "text": "Haus … Haus.",
    "onscreen": "Haus = بيت",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "بيت"
+   "bar": "بيت",
+   "rate": "-12%"
   },
   {
    "n": 14,
    "speaker": "target",
-   "text": "sagen … يقول.",
+   "text": "sagen … sagen.",
    "onscreen": "sagen = يقول",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "يقول"
+   "bar": "يقول",
+   "rate": "-12%"
   },
   {
    "n": 15,
@@ -152,11 +159,12 @@
   {
    "n": 16,
    "speaker": "target",
-   "text": "S · O · N · N · E … Sonne.",
+   "text": "Es, Oh, En, En, Eh. Sonne. Sonne.",
    "onscreen": "S · O · N · N · E — Sonne",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "شمس"
+   "bar": "شمس",
+   "rate": "-12%"
   },
   {
    "n": 17,
@@ -173,7 +181,7 @@
    "onscreen": "Tag = يوم",
    "card": "letter",
    "big": "T t",
-   "heading": "صوت الحرف: ت",
+   "heading": "اسم الحرف: تيه · T",
    "bar": "يوم"
   },
   {
@@ -190,29 +198,32 @@
   {
    "n": 20,
    "speaker": "target",
-   "text": "Tag.",
+   "text": "Tag … Tag.",
    "onscreen": "Tag",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "Tisch … طاولة.",
+   "text": "Tisch … Tisch.",
    "onscreen": "Tisch = طاولة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "طاولة"
+   "bar": "طاولة",
+   "rate": "-12%"
   },
   {
    "n": 22,
    "speaker": "target",
-   "text": "Tante … خالة.",
+   "text": "Tante … Tante.",
    "onscreen": "Tante = خالة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "خالة"
+   "bar": "خالة",
+   "rate": "-12%"
   },
   {
    "n": 23,
@@ -225,11 +236,12 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "T · A · G … Tag.",
+   "text": "Teh, Ah, Geh. Tag. Tag.",
    "onscreen": "T · A · G — Tag",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "يوم"
+   "bar": "يوم",
+   "rate": "-12%"
   },
   {
    "n": 25,
@@ -246,7 +258,7 @@
    "onscreen": "Uhr = ساعة",
    "card": "letter",
    "big": "U u",
-   "heading": "صوت الحرف: أو مضمومة",
+   "heading": "اسم الحرف: أو · U",
    "bar": "ساعة"
   },
   {
@@ -263,29 +275,32 @@
   {
    "n": 28,
    "speaker": "target",
-   "text": "Uhr … ساعة.",
+   "text": "Uhr … Uhr.",
    "onscreen": "Uhr = ساعة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "ساعة"
+   "bar": "ساعة",
+   "rate": "-12%"
   },
   {
    "n": 29,
    "speaker": "target",
-   "text": "Mutter … أم.",
+   "text": "Mutter … Mutter.",
    "onscreen": "Mutter = أم",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "أم"
+   "bar": "أم",
+   "rate": "-12%"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "gut … جيد.",
+   "text": "gut … gut.",
    "onscreen": "gut = جيد",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "جيد"
+   "bar": "جيد",
+   "rate": "-12%"
   },
   {
    "n": 31,
@@ -298,11 +313,12 @@
   {
    "n": 32,
    "speaker": "target",
-   "text": "U · H · R … Uhr.",
+   "text": "Uh, Ha, Er. Uhr. Uhr.",
    "onscreen": "U · H · R — Uhr",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "ساعة"
+   "bar": "ساعة",
+   "rate": "-12%"
   },
   {
    "n": 33,
@@ -319,7 +335,7 @@
    "onscreen": "Vater = أب",
    "card": "letter",
    "big": "V v",
-   "heading": "صوت الحرف: ف",
+   "heading": "اسم الحرف: فاو · V",
    "bar": "أب"
   },
   {
@@ -336,29 +352,32 @@
   {
    "n": 36,
    "speaker": "target",
-   "text": "Vater.",
+   "text": "Vater … Vater.",
    "onscreen": "Vater",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "vier … أربعة.",
+   "text": "vier … vier.",
    "onscreen": "vier = أربعة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "أربعة"
+   "bar": "أربعة",
+   "rate": "-12%"
   },
   {
    "n": 38,
    "speaker": "target",
-   "text": "Vogel … طائر.",
+   "text": "Vogel … Vogel.",
    "onscreen": "Vogel = طائر",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "طائر"
+   "bar": "طائر",
+   "rate": "-12%"
   },
   {
    "n": 39,
@@ -371,11 +390,12 @@
   {
    "n": 40,
    "speaker": "target",
-   "text": "V · A · T · E · R … Vater.",
+   "text": "Vau, Ah, Teh, Eh, Er. Vater. Vater.",
    "onscreen": "V · A · T · E · R — Vater",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "أب"
+   "bar": "أب",
+   "rate": "-12%"
   },
   {
    "n": 41,
@@ -392,7 +412,7 @@
    "onscreen": "Wasser = ماء",
    "card": "letter",
    "big": "W w",
-   "heading": "صوت الحرف: ڤ",
+   "heading": "اسم الحرف: فيه · W",
    "bar": "ماء"
   },
   {
@@ -409,29 +429,32 @@
   {
    "n": 44,
    "speaker": "target",
-   "text": "Wasser.",
+   "text": "Wasser … Wasser.",
    "onscreen": "Wasser",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 45,
    "speaker": "target",
-   "text": "Wein … نبيذ.",
+   "text": "Wein … Wein.",
    "onscreen": "Wein = نبيذ",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "نبيذ"
+   "bar": "نبيذ",
+   "rate": "-12%"
   },
   {
    "n": 46,
    "speaker": "target",
-   "text": "warm … دافئ.",
+   "text": "warm … warm.",
    "onscreen": "warm = دافئ",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "دافئ"
+   "bar": "دافئ",
+   "rate": "-12%"
   },
   {
    "n": 47,
@@ -444,11 +467,12 @@
   {
    "n": 48,
    "speaker": "target",
-   "text": "W · A · S · S · E · R … Wasser.",
+   "text": "Weh, Ah, Es, Es, Eh, Er. Wasser. Wasser.",
    "onscreen": "W · A · S · S · E · R — Wasser",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "ماء"
+   "bar": "ماء",
+   "rate": "-12%"
   },
   {
    "n": 49,
@@ -541,7 +565,7 @@
   {
    "n": 53,
    "speaker": "target",
-   "text": "Rot: إر · أو · تيه. Rot.",
+   "text": "Rot: Er, Oh, Teh. Rot. Rot.",
    "onscreen": "Rot — إر · أو · تيه",
    "card": "board",
    "extra_pause": 2.5,
@@ -550,7 +574,7 @@
   {
    "n": 54,
    "speaker": "target",
-   "text": "Sonne: إس · أو · إن · إن · إيه. Sonne.",
+   "text": "Sonne: Es, Oh, En, En, Eh. Sonne. Sonne.",
    "onscreen": "Sonne — إس · أو · إن · إن · إيه",
    "card": "board",
    "extra_pause": 2.5,
@@ -559,7 +583,7 @@
   {
    "n": 55,
    "speaker": "target",
-   "text": "Tag: تيه · آه · جيه. Tag.",
+   "text": "Tag: Teh, Ah, Geh. Tag. Tag.",
    "onscreen": "Tag — تيه · آه · جيه",
    "card": "board",
    "extra_pause": 2.5,

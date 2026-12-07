@@ -27,7 +27,7 @@
    "onscreen": "Taxi = سيارة أجرة",
    "card": "letter",
    "big": "X x",
-   "heading": "صوت الحرف: كس",
+   "heading": "اسم الحرف: إكس · X",
    "bar": "سيارة أجرة"
   },
   {
@@ -44,29 +44,32 @@
   {
    "n": 4,
    "speaker": "target",
-   "text": "Taxi.",
+   "text": "Taxi … Taxi.",
    "onscreen": "Taxi",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 5,
    "speaker": "target",
-   "text": "Text … نص.",
+   "text": "Text … Text.",
    "onscreen": "Text = نص",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "نص"
+   "bar": "نص",
+   "rate": "-12%"
   },
   {
    "n": 6,
    "speaker": "target",
-   "text": "Box … صندوق.",
+   "text": "Box … Box.",
    "onscreen": "Box = صندوق",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "صندوق"
+   "bar": "صندوق",
+   "rate": "-12%"
   },
   {
    "n": 7,
@@ -79,11 +82,12 @@
   {
    "n": 8,
    "speaker": "target",
-   "text": "T · A · X · I … Taxi.",
+   "text": "Teh, Ah, Iks, Ih. Taxi. Taxi.",
    "onscreen": "T · A · X · I — Taxi",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "سيارة أجرة"
+   "bar": "سيارة أجرة",
+   "rate": "-12%"
   },
   {
    "n": 9,
@@ -100,7 +104,7 @@
    "onscreen": "Yoga = يوغا",
    "card": "letter",
    "big": "Y y",
-   "heading": "صوت الحرف: إبسيلون",
+   "heading": "اسم الحرف: إبسيلون · Y",
    "bar": "يوغا"
   },
   {
@@ -117,29 +121,32 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "Yoga.",
+   "text": "Yoga … Yoga.",
    "onscreen": "Yoga",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 13,
    "speaker": "target",
-   "text": "Typ … نوع.",
+   "text": "Typ … Typ.",
    "onscreen": "Typ = نوع",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "نوع"
+   "bar": "نوع",
+   "rate": "-12%"
   },
   {
    "n": 14,
    "speaker": "target",
-   "text": "System … نظام.",
+   "text": "System … System.",
    "onscreen": "System = نظام",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "نظام"
+   "bar": "نظام",
+   "rate": "-12%"
   },
   {
    "n": 15,
@@ -152,11 +159,12 @@
   {
    "n": 16,
    "speaker": "target",
-   "text": "Y · O · G · A … Yoga.",
+   "text": "Ypsilon, Oh, Geh, Ah. Yoga. Yoga.",
    "onscreen": "Y · O · G · A — Yoga",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "يوغا"
+   "bar": "يوغا",
+   "rate": "-12%"
   },
   {
    "n": 17,
@@ -173,7 +181,7 @@
    "onscreen": "Zahl = رقم",
    "card": "letter",
    "big": "Z z",
-   "heading": "صوت الحرف: تس",
+   "heading": "اسم الحرف: تسيت · Z",
    "bar": "رقم"
   },
   {
@@ -190,29 +198,32 @@
   {
    "n": 20,
    "speaker": "target",
-   "text": "Zahl.",
+   "text": "Zahl … Zahl.",
    "onscreen": "Zahl",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "Zeit … وقت.",
+   "text": "Zeit … Zeit.",
    "onscreen": "Zeit = وقت",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "وقت"
+   "bar": "وقت",
+   "rate": "-12%"
   },
   {
    "n": 22,
    "speaker": "target",
-   "text": "Zug … قطار.",
+   "text": "Zug … Zug.",
    "onscreen": "Zug = قطار",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "قطار"
+   "bar": "قطار",
+   "rate": "-12%"
   },
   {
    "n": 23,
@@ -225,11 +236,12 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "Z · A · H · L … Zahl.",
+   "text": "Zett, Ah, Ha, El. Zahl. Zahl.",
    "onscreen": "Z · A · H · L — Zahl",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "رقم"
+   "bar": "رقم",
+   "rate": "-12%"
   },
   {
    "n": 25,
@@ -246,7 +258,7 @@
    "onscreen": "Äpfel = تفاح",
    "card": "letter",
    "big": "Ä ä",
-   "heading": "صوت الحرف: إيه مفتوحة",
+   "heading": "اسم الحرف: آه أوملاوت · Ä",
    "bar": "تفاح"
   },
   {
@@ -263,29 +275,32 @@
   {
    "n": 28,
    "speaker": "target",
-   "text": "Äpfel.",
+   "text": "Äpfel … Äpfel.",
    "onscreen": "Äpfel",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 29,
    "speaker": "target",
-   "text": "Bär … دب.",
+   "text": "Bär … Bär.",
    "onscreen": "Bär = دب",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "دب"
+   "bar": "دب",
+   "rate": "-12%"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "spät … متأخر.",
+   "text": "spät … spät.",
    "onscreen": "spät = متأخر",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "متأخر"
+   "bar": "متأخر",
+   "rate": "-12%"
   },
   {
    "n": 31,
@@ -298,11 +313,12 @@
   {
    "n": 32,
    "speaker": "target",
-   "text": "Ä · P · F · E · L … Äpfel.",
+   "text": "Äh, Peh, Ef, Eh, El. Äpfel. Äpfel.",
    "onscreen": "Ä · P · F · E · L — Äpfel",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "تفاح"
+   "bar": "تفاح",
+   "rate": "-12%"
   },
   {
    "n": 33,
@@ -319,7 +335,7 @@
    "onscreen": "Öl = زيت",
    "card": "letter",
    "big": "Ö ö",
-   "heading": "صوت الحرف: أو بشفتين مستديرتين",
+   "heading": "اسم الحرف: أو أوملاوت · Ö",
    "bar": "زيت"
   },
   {
@@ -336,29 +352,32 @@
   {
    "n": 36,
    "speaker": "target",
-   "text": "Öl.",
+   "text": "Öl … Öl.",
    "onscreen": "Öl",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "schön … جميل.",
+   "text": "schön … schön.",
    "onscreen": "schön = جميل",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "جميل"
+   "bar": "جميل",
+   "rate": "-12%"
   },
   {
    "n": 38,
    "speaker": "target",
-   "text": "König … ملك.",
+   "text": "König … König.",
    "onscreen": "König = ملك",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "ملك"
+   "bar": "ملك",
+   "rate": "-12%"
   },
   {
    "n": 39,
@@ -371,11 +390,12 @@
   {
    "n": 40,
    "speaker": "target",
-   "text": "Ö · L … Öl.",
+   "text": "Öh, El. Öl. Öl.",
    "onscreen": "Ö · L — Öl",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "زيت"
+   "bar": "زيت",
+   "rate": "-12%"
   },
   {
    "n": 41,
@@ -392,7 +412,7 @@
    "onscreen": "Übung = تمرين",
    "card": "letter",
    "big": "Ü ü",
-   "heading": "صوت الحرف: إي بشفتين مستديرتين",
+   "heading": "اسم الحرف: أو أوملاوت · Ü",
    "bar": "تمرين"
   },
   {
@@ -409,29 +429,32 @@
   {
    "n": 44,
    "speaker": "target",
-   "text": "Übung.",
+   "text": "Übung … Übung.",
    "onscreen": "Übung",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 45,
    "speaker": "target",
-   "text": "für … من أجل.",
+   "text": "für … für.",
    "onscreen": "für = من أجل",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "من أجل"
+   "bar": "من أجل",
+   "rate": "-12%"
   },
   {
    "n": 46,
    "speaker": "target",
-   "text": "müde … متعب.",
+   "text": "müde … müde.",
    "onscreen": "müde = متعب",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "متعب"
+   "bar": "متعب",
+   "rate": "-12%"
   },
   {
    "n": 47,
@@ -444,11 +467,12 @@
   {
    "n": 48,
    "speaker": "target",
-   "text": "Ü · B · U · N · G … Übung.",
+   "text": "Üh, Beh, Uh, En, Geh. Übung. Übung.",
    "onscreen": "Ü · B · U · N · G — Übung",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "تمرين"
+   "bar": "تمرين",
+   "rate": "-12%"
   },
   {
    "n": 49,
@@ -465,7 +489,7 @@
    "onscreen": "Straße = شارع",
    "card": "letter",
    "big": "ß ß",
-   "heading": "صوت الحرف: س",
+   "heading": "اسم الحرف: إس تسيت · ß",
    "bar": "شارع"
   },
   {
@@ -482,29 +506,32 @@
   {
    "n": 52,
    "speaker": "target",
-   "text": "Straße … شارع.",
+   "text": "Straße … Straße.",
    "onscreen": "Straße = شارع",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "شارع"
+   "bar": "شارع",
+   "rate": "-12%"
   },
   {
    "n": 53,
    "speaker": "target",
-   "text": "heißen … يُسمى.",
+   "text": "heißen … heißen.",
    "onscreen": "heißen = يُسمى",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "يُسمى"
+   "bar": "يُسمى",
+   "rate": "-12%"
   },
   {
    "n": 54,
    "speaker": "target",
-   "text": "groß … كبير.",
+   "text": "groß … groß.",
    "onscreen": "groß = كبير",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "كبير"
+   "bar": "كبير",
+   "rate": "-12%"
   },
   {
    "n": 55,
@@ -517,11 +544,12 @@
   {
    "n": 56,
    "speaker": "target",
-   "text": "S · T · R · A · SS · E … Straße.",
+   "text": "Es, Teh, Er, Ah, SS, Eh. Straße. Straße.",
    "onscreen": "S · T · R · A · SS · E — Straße",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "شارع"
+   "bar": "شارع",
+   "rate": "-12%"
   },
   {
    "n": 57,
@@ -614,7 +642,7 @@
   {
    "n": 61,
    "speaker": "target",
-   "text": "Taxi: تيه · آه · إكس · إي. Taxi.",
+   "text": "Taxi: Teh, Ah, Iks, Ih. Taxi. Taxi.",
    "onscreen": "Taxi — تيه · آه · إكس · إي",
    "card": "board",
    "extra_pause": 2.5,
@@ -623,7 +651,7 @@
   {
    "n": 62,
    "speaker": "target",
-   "text": "Yoga: إبسيلون · أو · جيه · آه. Yoga.",
+   "text": "Yoga: Ypsilon, Oh, Geh, Ah. Yoga. Yoga.",
    "onscreen": "Yoga — إبسيلون · أو · جيه · آه",
    "card": "board",
    "extra_pause": 2.5,
@@ -632,7 +660,7 @@
   {
    "n": 63,
    "speaker": "target",
-   "text": "Zahl: تسيت · آه · ها · إل. Zahl.",
+   "text": "Zahl: Zett, Ah, Ha, El. Zahl. Zahl.",
    "onscreen": "Zahl — تسيت · آه · ها · إل",
    "card": "board",
    "extra_pause": 2.5,

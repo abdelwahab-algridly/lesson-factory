@@ -27,7 +27,7 @@
    "onscreen": "Stadt = مدينة",
    "card": "letter",
    "big": "ST",
-   "heading": "صوت الحرف: شت في أول الكلمة",
+   "heading": "اسم الحرف: إس تيه · ST",
    "bar": "مدينة"
   },
   {
@@ -44,29 +44,32 @@
   {
    "n": 4,
    "speaker": "target",
-   "text": "Stadt.",
+   "text": "Stadt … Stadt.",
    "onscreen": "Stadt",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 5,
    "speaker": "target",
-   "text": "Straße … شارع.",
+   "text": "Straße … Straße.",
    "onscreen": "Straße = شارع",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "شارع"
+   "bar": "شارع",
+   "rate": "-12%"
   },
   {
    "n": 6,
    "speaker": "target",
-   "text": "Sport … رياضة.",
+   "text": "Sport … Sport.",
    "onscreen": "Sport = رياضة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "رياضة"
+   "bar": "رياضة",
+   "rate": "-12%"
   },
   {
    "n": 7,
@@ -79,11 +82,12 @@
   {
    "n": 8,
    "speaker": "target",
-   "text": "S · T · A · D · T … Stadt.",
+   "text": "Es, Teh, Ah, Deh, Teh. Stadt. Stadt.",
    "onscreen": "S · T · A · D · T — Stadt",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "مدينة"
+   "bar": "مدينة",
+   "rate": "-12%"
   },
   {
    "n": 9,
@@ -100,7 +104,7 @@
    "onscreen": "Sport = رياضة",
    "card": "letter",
    "big": "SP",
-   "heading": "صوت الحرف: شب في أول الكلمة",
+   "heading": "اسم الحرف: إس بيه · SP",
    "bar": "رياضة"
   },
   {
@@ -117,29 +121,32 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "Sport … رياضة.",
+   "text": "Sport … Sport.",
    "onscreen": "Sport = رياضة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "رياضة"
+   "bar": "رياضة",
+   "rate": "-12%"
   },
   {
    "n": 13,
    "speaker": "target",
-   "text": "Spiel … لعبة.",
+   "text": "Spiel … Spiel.",
    "onscreen": "Spiel = لعبة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "لعبة"
+   "bar": "لعبة",
+   "rate": "-12%"
   },
   {
    "n": 14,
    "speaker": "target",
-   "text": "spät … متأخر.",
+   "text": "spät … spät.",
    "onscreen": "spät = متأخر",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "متأخر"
+   "bar": "متأخر",
+   "rate": "-12%"
   },
   {
    "n": 15,
@@ -152,11 +159,12 @@
   {
    "n": 16,
    "speaker": "target",
-   "text": "S · P · O · R · T … Sport.",
+   "text": "Es, Peh, Oh, Er, Teh. Sport. Sport.",
    "onscreen": "S · P · O · R · T — Sport",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "رياضة"
+   "bar": "رياضة",
+   "rate": "-12%"
   },
   {
    "n": 17,
@@ -173,7 +181,7 @@
    "onscreen": "Zucker = سكر",
    "card": "letter",
    "big": "CK",
-   "heading": "صوت الحرف: ك",
+   "heading": "اسم الحرف: تسيه كا · CK",
    "bar": "سكر"
   },
   {
@@ -190,29 +198,32 @@
   {
    "n": 20,
    "speaker": "target",
-   "text": "Zucker.",
+   "text": "Zucker … Zucker.",
    "onscreen": "Zucker",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "packen … يحزم.",
+   "text": "packen … packen.",
    "onscreen": "packen = يحزم",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "يحزم"
+   "bar": "يحزم",
+   "rate": "-12%"
   },
   {
    "n": 22,
    "speaker": "target",
-   "text": "Brücke … جسر.",
+   "text": "Brücke … Brücke.",
    "onscreen": "Brücke = جسر",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "جسر"
+   "bar": "جسر",
+   "rate": "-12%"
   },
   {
    "n": 23,
@@ -225,11 +236,12 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "Z · U · C · K · E · R … Zucker.",
+   "text": "Zett, Uh, Zeh, Kah, Eh, Er. Zucker. Zucker.",
    "onscreen": "Z · U · C · K · E · R — Zucker",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "سكر"
+   "bar": "سكر",
+   "rate": "-12%"
   },
   {
    "n": 25,
@@ -246,7 +258,7 @@
    "onscreen": "Pferd = حصان",
    "card": "letter",
    "big": "PF",
-   "heading": "صوت الحرف: پف",
+   "heading": "اسم الحرف: بيه إف · PF",
    "bar": "حصان"
   },
   {
@@ -263,29 +275,32 @@
   {
    "n": 28,
    "speaker": "target",
-   "text": "Pferd.",
+   "text": "Pferd … Pferd.",
    "onscreen": "Pferd",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 29,
    "speaker": "target",
-   "text": "Kopf … رأس.",
+   "text": "Kopf … Kopf.",
    "onscreen": "Kopf = رأس",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "رأس"
+   "bar": "رأس",
+   "rate": "-12%"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "Pflanze … نبات.",
+   "text": "Pflanze … Pflanze.",
    "onscreen": "Pflanze = نبات",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "نبات"
+   "bar": "نبات",
+   "rate": "-12%"
   },
   {
    "n": 31,
@@ -298,11 +313,12 @@
   {
    "n": 32,
    "speaker": "target",
-   "text": "P · F · E · R · D … Pferd.",
+   "text": "Peh, Ef, Eh, Er, Deh. Pferd. Pferd.",
    "onscreen": "P · F · E · R · D — Pferd",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "حصان"
+   "bar": "حصان",
+   "rate": "-12%"
   },
   {
    "n": 33,
@@ -319,7 +335,7 @@
    "onscreen": "Tschüss = سلام",
    "card": "letter",
    "big": "TSCH",
-   "heading": "صوت الحرف: تش",
+   "heading": "اسم الحرف: تيه إس تسيه ها · TSCH",
    "bar": "سلام"
   },
   {
@@ -336,29 +352,32 @@
   {
    "n": 36,
    "speaker": "target",
-   "text": "Tschüss.",
+   "text": "Tschüss … Tschüss.",
    "onscreen": "Tschüss",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "Deutsch … الألمانية.",
+   "text": "Deutsch … Deutsch.",
    "onscreen": "Deutsch = الألمانية",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "الألمانية"
+   "bar": "الألمانية",
+   "rate": "-12%"
   },
   {
    "n": 38,
    "speaker": "target",
-   "text": "Matsch … طين.",
+   "text": "Matsch … Matsch.",
    "onscreen": "Matsch = طين",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "طين"
+   "bar": "طين",
+   "rate": "-12%"
   },
   {
    "n": 39,
@@ -371,11 +390,12 @@
   {
    "n": 40,
    "speaker": "target",
-   "text": "T · S · C · H · Ü · S · S … Tschüss.",
+   "text": "Teh, Es, Zeh, Ha, Üh, Es, Es. Tschüss. Tschüss.",
    "onscreen": "T · S · C · H · Ü · S · S — Tschüss",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "سلام"
+   "bar": "سلام",
+   "rate": "-12%"
   },
   {
    "n": 41,
@@ -392,7 +412,7 @@
    "onscreen": "Junge = ولد",
    "card": "letter",
    "big": "NG",
-   "heading": "صوت الحرف: نغ خفيفة",
+   "heading": "اسم الحرف: إن جيه · NG",
    "bar": "ولد"
   },
   {
@@ -409,29 +429,32 @@
   {
    "n": 44,
    "speaker": "target",
-   "text": "Junge.",
+   "text": "Junge … Junge.",
    "onscreen": "Junge",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 45,
    "speaker": "target",
-   "text": "singen … يغني.",
+   "text": "singen … singen.",
    "onscreen": "singen = يغني",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "يغني"
+   "bar": "يغني",
+   "rate": "-12%"
   },
   {
    "n": 46,
    "speaker": "target",
-   "text": "lange … طويلاً.",
+   "text": "lange … lange.",
    "onscreen": "lange = طويلاً",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "طويلاً"
+   "bar": "طويلاً",
+   "rate": "-12%"
   },
   {
    "n": 47,
@@ -444,11 +467,12 @@
   {
    "n": 48,
    "speaker": "target",
-   "text": "J · U · N · G · E … Junge.",
+   "text": "Jott, Uh, En, Geh, Eh. Junge. Junge.",
    "onscreen": "J · U · N · G · E — Junge",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "ولد"
+   "bar": "ولد",
+   "rate": "-12%"
   },
   {
    "n": 49,
@@ -541,7 +565,7 @@
   {
    "n": 53,
    "speaker": "target",
-   "text": "Stadt: إس · تيه · آه · ديه · تيه. Stadt.",
+   "text": "Stadt: Es, Teh, Ah, Deh, Teh. Stadt. Stadt.",
    "onscreen": "Stadt — إس · تيه · آه · ديه · تيه",
    "card": "board",
    "extra_pause": 2.5,
@@ -550,7 +574,7 @@
   {
    "n": 54,
    "speaker": "target",
-   "text": "Sport: إس · بيه · أو · إر · تيه. Sport.",
+   "text": "Sport: Es, Peh, Oh, Er, Teh. Sport. Sport.",
    "onscreen": "Sport — إس · بيه · أو · إر · تيه",
    "card": "board",
    "extra_pause": 2.5,
@@ -559,7 +583,7 @@
   {
    "n": 55,
    "speaker": "target",
-   "text": "Zucker: تسيت · أو · تسيه · كا · إيه · إر. Zucker.",
+   "text": "Zucker: Zett, Uh, Zeh, Kah, Eh, Er. Zucker. Zucker.",
    "onscreen": "Zucker — تسيت · أو · تسيه · كا · إيه · إر",
    "card": "board",
    "extra_pause": 2.5,

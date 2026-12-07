@@ -27,7 +27,7 @@
    "onscreen": "Schule = مدرسة",
    "card": "letter",
    "big": "SCH",
-   "heading": "صوت الحرف: ش",
+   "heading": "اسم الحرف: إس تسيه ها · SCH",
    "bar": "مدرسة"
   },
   {
@@ -44,29 +44,32 @@
   {
    "n": 4,
    "speaker": "target",
-   "text": "Schule.",
+   "text": "Schule … Schule.",
    "onscreen": "Schule",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 5,
    "speaker": "target",
-   "text": "schön … جميل.",
+   "text": "schön … schön.",
    "onscreen": "schön = جميل",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "جميل"
+   "bar": "جميل",
+   "rate": "-12%"
   },
   {
    "n": 6,
    "speaker": "target",
-   "text": "Fisch … سمكة.",
+   "text": "Fisch … Fisch.",
    "onscreen": "Fisch = سمكة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "سمكة"
+   "bar": "سمكة",
+   "rate": "-12%"
   },
   {
    "n": 7,
@@ -79,11 +82,12 @@
   {
    "n": 8,
    "speaker": "target",
-   "text": "S · C · H · U · L · E … Schule.",
+   "text": "Es, Zeh, Ha, Uh, El, Eh. Schule. Schule.",
    "onscreen": "S · C · H · U · L · E — Schule",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "مدرسة"
+   "bar": "مدرسة",
+   "rate": "-12%"
   },
   {
    "n": 9,
@@ -100,7 +104,7 @@
    "onscreen": "Buch = كتاب",
    "card": "letter",
    "big": "CH",
-   "heading": "صوت الحرف: خ أو ش خفيفة",
+   "heading": "اسم الحرف: تسيه ها · CH",
    "bar": "كتاب"
   },
   {
@@ -117,29 +121,32 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "Buch.",
+   "text": "Buch … Buch.",
    "onscreen": "Buch",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 13,
    "speaker": "target",
-   "text": "ich … أنا.",
+   "text": "ich … ich.",
    "onscreen": "ich = أنا",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "أنا"
+   "bar": "أنا",
+   "rate": "-12%"
   },
   {
    "n": 14,
    "speaker": "target",
-   "text": "Nacht … ليل.",
+   "text": "Nacht … Nacht.",
    "onscreen": "Nacht = ليل",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "ليل"
+   "bar": "ليل",
+   "rate": "-12%"
   },
   {
    "n": 15,
@@ -152,11 +159,12 @@
   {
    "n": 16,
    "speaker": "target",
-   "text": "B · U · C · H … Buch.",
+   "text": "Beh, Uh, Zeh, Ha. Buch. Buch.",
    "onscreen": "B · U · C · H — Buch",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "كتاب"
+   "bar": "كتاب",
+   "rate": "-12%"
   },
   {
    "n": 17,
@@ -173,7 +181,7 @@
    "onscreen": "ein = واحد",
    "card": "letter",
    "big": "EI",
-   "heading": "صوت الحرف: آي",
+   "heading": "اسم الحرف: إيه إي · EI",
    "bar": "واحد"
   },
   {
@@ -190,29 +198,32 @@
   {
    "n": 20,
    "speaker": "target",
-   "text": "ein.",
+   "text": "ein … ein.",
    "onscreen": "ein",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "Wein … نبيذ.",
+   "text": "Wein … Wein.",
    "onscreen": "Wein = نبيذ",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "نبيذ"
+   "bar": "نبيذ",
+   "rate": "-12%"
   },
   {
    "n": 22,
    "speaker": "target",
-   "text": "mein … خاصتي.",
+   "text": "mein … mein.",
    "onscreen": "mein = خاصتي",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "خاصتي"
+   "bar": "خاصتي",
+   "rate": "-12%"
   },
   {
    "n": 23,
@@ -225,11 +236,12 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "E · I · N … ein.",
+   "text": "Eh, Ih, En. ein. ein.",
    "onscreen": "E · I · N — ein",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "واحد"
+   "bar": "واحد",
+   "rate": "-12%"
   },
   {
    "n": 25,
@@ -246,7 +258,7 @@
    "onscreen": "Liebe = حب",
    "card": "letter",
    "big": "IE",
-   "heading": "صوت الحرف: إي طويلة",
+   "heading": "اسم الحرف: إي إي · IE",
    "bar": "حب"
   },
   {
@@ -263,29 +275,32 @@
   {
    "n": 28,
    "speaker": "target",
-   "text": "Liebe … حب.",
+   "text": "Liebe … Liebe.",
    "onscreen": "Liebe = حب",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "حب"
+   "bar": "حب",
+   "rate": "-12%"
   },
   {
    "n": 29,
    "speaker": "target",
-   "text": "vier … أربعة.",
+   "text": "vier … vier.",
    "onscreen": "vier = أربعة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "أربعة"
+   "bar": "أربعة",
+   "rate": "-12%"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "Bier … بيرة.",
+   "text": "Bier … Bier.",
    "onscreen": "Bier = بيرة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "بيرة"
+   "bar": "بيرة",
+   "rate": "-12%"
   },
   {
    "n": 31,
@@ -298,11 +313,12 @@
   {
    "n": 32,
    "speaker": "target",
-   "text": "L · I · E · B · E … Liebe.",
+   "text": "El, Ih, Eh, Beh, Eh. Liebe. Liebe.",
    "onscreen": "L · I · E · B · E — Liebe",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "حب"
+   "bar": "حب",
+   "rate": "-12%"
   },
   {
    "n": 33,
@@ -319,7 +335,7 @@
    "onscreen": "Haus = بيت",
    "card": "letter",
    "big": "AU",
-   "heading": "صوت الحرف: آو",
+   "heading": "اسم الحرف: آه أو · AU",
    "bar": "بيت"
   },
   {
@@ -336,29 +352,32 @@
   {
    "n": 36,
    "speaker": "target",
-   "text": "Haus … بيت.",
+   "text": "Haus … Haus.",
    "onscreen": "Haus = بيت",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "بيت"
+   "bar": "بيت",
+   "rate": "-12%"
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "Baum … شجرة.",
+   "text": "Baum … Baum.",
    "onscreen": "Baum = شجرة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "شجرة"
+   "bar": "شجرة",
+   "rate": "-12%"
   },
   {
    "n": 38,
    "speaker": "target",
-   "text": "Frau … امرأة.",
+   "text": "Frau … Frau.",
    "onscreen": "Frau = امرأة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "امرأة"
+   "bar": "امرأة",
+   "rate": "-12%"
   },
   {
    "n": 39,
@@ -371,11 +390,12 @@
   {
    "n": 40,
    "speaker": "target",
-   "text": "H · A · U · S … Haus.",
+   "text": "Ha, Ah, Uh, Es. Haus. Haus.",
    "onscreen": "H · A · U · S — Haus",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "بيت"
+   "bar": "بيت",
+   "rate": "-12%"
   },
   {
    "n": 41,
@@ -392,7 +412,7 @@
    "onscreen": "neu = جديد",
    "card": "letter",
    "big": "EU",
-   "heading": "صوت الحرف: أوي",
+   "heading": "اسم الحرف: إيه أو · EU",
    "bar": "جديد"
   },
   {
@@ -409,29 +429,32 @@
   {
    "n": 44,
    "speaker": "target",
-   "text": "neu.",
+   "text": "neu … neu.",
    "onscreen": "neu",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 45,
    "speaker": "target",
-   "text": "neun … تسعة.",
+   "text": "neun … neun.",
    "onscreen": "neun = تسعة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "تسعة"
+   "bar": "تسعة",
+   "rate": "-12%"
   },
   {
    "n": 46,
    "speaker": "target",
-   "text": "Häuser … بيوت.",
+   "text": "Häuser … Häuser.",
    "onscreen": "Häuser = بيوت",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "بيوت"
+   "bar": "بيوت",
+   "rate": "-12%"
   },
   {
    "n": 47,
@@ -444,11 +467,12 @@
   {
    "n": 48,
    "speaker": "target",
-   "text": "N · E · U … neu.",
+   "text": "En, Eh, Uh. neu. neu.",
    "onscreen": "N · E · U — neu",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "جديد"
+   "bar": "جديد",
+   "rate": "-12%"
   },
   {
    "n": 49,
@@ -541,7 +565,7 @@
   {
    "n": 53,
    "speaker": "target",
-   "text": "Schule: إس · تسيه · ها · أو · إل · إيه. Schule.",
+   "text": "Schule: Es, Zeh, Ha, Uh, El, Eh. Schule. Schule.",
    "onscreen": "Schule — إس · تسيه · ها · أو · إل · إيه",
    "card": "board",
    "extra_pause": 2.5,
@@ -550,7 +574,7 @@
   {
    "n": 54,
    "speaker": "target",
-   "text": "Buch: بيه · أو · تسيه · ها. Buch.",
+   "text": "Buch: Beh, Uh, Zeh, Ha. Buch. Buch.",
    "onscreen": "Buch — بيه · أو · تسيه · ها",
    "card": "board",
    "extra_pause": 2.5,
@@ -559,7 +583,7 @@
   {
    "n": 55,
    "speaker": "target",
-   "text": "ein: إيه · إي · إن. ein.",
+   "text": "ein: Eh, Ih, En. ein. ein.",
    "onscreen": "ein — إيه · إي · إن",
    "card": "board",
    "extra_pause": 2.5,

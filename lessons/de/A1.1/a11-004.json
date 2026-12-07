@@ -27,7 +27,7 @@
    "onscreen": "Lampe = مصباح",
    "card": "letter",
    "big": "L l",
-   "heading": "صوت الحرف: ل",
+   "heading": "اسم الحرف: إل · L",
    "bar": "مصباح"
   },
   {
@@ -44,29 +44,32 @@
   {
    "n": 4,
    "speaker": "target",
-   "text": "Lampe.",
+   "text": "Lampe … Lampe.",
    "onscreen": "Lampe",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 5,
    "speaker": "target",
-   "text": "Liebe … حب.",
+   "text": "Liebe … Liebe.",
    "onscreen": "Liebe = حب",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "حب"
+   "bar": "حب",
+   "rate": "-12%"
   },
   {
    "n": 6,
    "speaker": "target",
-   "text": "lila … بنفسجي.",
+   "text": "lila … lila.",
    "onscreen": "lila = بنفسجي",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "بنفسجي"
+   "bar": "بنفسجي",
+   "rate": "-12%"
   },
   {
    "n": 7,
@@ -79,11 +82,12 @@
   {
    "n": 8,
    "speaker": "target",
-   "text": "L · A · M · P · E … Lampe.",
+   "text": "El, Ah, Em, Peh, Eh. Lampe. Lampe.",
    "onscreen": "L · A · M · P · E — Lampe",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "مصباح"
+   "bar": "مصباح",
+   "rate": "-12%"
   },
   {
    "n": 9,
@@ -100,7 +104,7 @@
    "onscreen": "Mann = رجل",
    "card": "letter",
    "big": "M m",
-   "heading": "صوت الحرف: م",
+   "heading": "اسم الحرف: إم · M",
    "bar": "رجل"
   },
   {
@@ -117,29 +121,32 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "Mann … رجل.",
+   "text": "Mann … Mann.",
    "onscreen": "Mann = رجل",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "رجل"
+   "bar": "رجل",
+   "rate": "-12%"
   },
   {
    "n": 13,
    "speaker": "target",
-   "text": "Milch … حليب.",
+   "text": "Milch … Milch.",
    "onscreen": "Milch = حليب",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "حليب"
+   "bar": "حليب",
+   "rate": "-12%"
   },
   {
    "n": 14,
    "speaker": "target",
-   "text": "Mutter … أم.",
+   "text": "Mutter … Mutter.",
    "onscreen": "Mutter = أم",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "أم"
+   "bar": "أم",
+   "rate": "-12%"
   },
   {
    "n": 15,
@@ -152,11 +159,12 @@
   {
    "n": 16,
    "speaker": "target",
-   "text": "M · A · N · N … Mann.",
+   "text": "Em, Ah, En, En. Mann. Mann.",
    "onscreen": "M · A · N · N — Mann",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "رجل"
+   "bar": "رجل",
+   "rate": "-12%"
   },
   {
    "n": 17,
@@ -173,7 +181,7 @@
    "onscreen": "Name = اسم",
    "card": "letter",
    "big": "N n",
-   "heading": "صوت الحرف: ن",
+   "heading": "اسم الحرف: إن · N",
    "bar": "اسم"
   },
   {
@@ -190,29 +198,32 @@
   {
    "n": 20,
    "speaker": "target",
-   "text": "Name … اسم.",
+   "text": "Name … Name.",
    "onscreen": "Name = اسم",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "اسم"
+   "bar": "اسم",
+   "rate": "-12%"
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "neun … تسعة.",
+   "text": "neun … neun.",
    "onscreen": "neun = تسعة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "تسعة"
+   "bar": "تسعة",
+   "rate": "-12%"
   },
   {
    "n": 22,
    "speaker": "target",
-   "text": "nicht … ليس.",
+   "text": "nicht … nicht.",
    "onscreen": "nicht = ليس",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "ليس"
+   "bar": "ليس",
+   "rate": "-12%"
   },
   {
    "n": 23,
@@ -225,11 +236,12 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "N · A · M · E … Name.",
+   "text": "En, Ah, Em, Eh. Name. Name.",
    "onscreen": "N · A · M · E — Name",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "اسم"
+   "bar": "اسم",
+   "rate": "-12%"
   },
   {
    "n": 25,
@@ -246,7 +258,7 @@
    "onscreen": "Obst = فاكهة",
    "card": "letter",
    "big": "O o",
-   "heading": "صوت الحرف: أو",
+   "heading": "اسم الحرف: أو · O",
    "bar": "فاكهة"
   },
   {
@@ -263,29 +275,32 @@
   {
    "n": 28,
    "speaker": "target",
-   "text": "Obst.",
+   "text": "Obst … Obst.",
    "onscreen": "Obst",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 29,
    "speaker": "target",
-   "text": "Sohn … ابن.",
+   "text": "Sohn … Sohn.",
    "onscreen": "Sohn = ابن",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "ابن"
+   "bar": "ابن",
+   "rate": "-12%"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "Sonne … شمس.",
+   "text": "Sonne … Sonne.",
    "onscreen": "Sonne = شمس",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "شمس"
+   "bar": "شمس",
+   "rate": "-12%"
   },
   {
    "n": 31,
@@ -298,11 +313,12 @@
   {
    "n": 32,
    "speaker": "target",
-   "text": "O · B · S · T … Obst.",
+   "text": "Oh, Beh, Es, Teh. Obst. Obst.",
    "onscreen": "O · B · S · T — Obst",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "فاكهة"
+   "bar": "فاكهة",
+   "rate": "-12%"
   },
   {
    "n": 33,
@@ -319,7 +335,7 @@
    "onscreen": "Papier = ورق",
    "card": "letter",
    "big": "P p",
-   "heading": "صوت الحرف: پ",
+   "heading": "اسم الحرف: بيه · P",
    "bar": "ورق"
   },
   {
@@ -336,29 +352,32 @@
   {
    "n": 36,
    "speaker": "target",
-   "text": "Papier.",
+   "text": "Papier … Papier.",
    "onscreen": "Papier",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "Pilz … فطر.",
+   "text": "Pilz … Pilz.",
    "onscreen": "Pilz = فطر",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "فطر"
+   "bar": "فطر",
+   "rate": "-12%"
   },
   {
    "n": 38,
    "speaker": "target",
-   "text": "Plan … خطة.",
+   "text": "Plan … Plan.",
    "onscreen": "Plan = خطة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "خطة"
+   "bar": "خطة",
+   "rate": "-12%"
   },
   {
    "n": 39,
@@ -371,11 +390,12 @@
   {
    "n": 40,
    "speaker": "target",
-   "text": "P · A · P · I · E · R … Papier.",
+   "text": "Peh, Ah, Peh, Ih, Eh, Er. Papier. Papier.",
    "onscreen": "P · A · P · I · E · R — Papier",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "ورق"
+   "bar": "ورق",
+   "rate": "-12%"
   },
   {
    "n": 41,
@@ -392,7 +412,7 @@
    "onscreen": "Quelle = مصدر",
    "card": "letter",
    "big": "Q q",
-   "heading": "صوت الحرف: كڤ",
+   "heading": "اسم الحرف: كو · Q",
    "bar": "مصدر"
   },
   {
@@ -409,29 +429,32 @@
   {
    "n": 44,
    "speaker": "target",
-   "text": "Quelle.",
+   "text": "Quelle … Quelle.",
    "onscreen": "Quelle",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 45,
    "speaker": "target",
-   "text": "Quark … جبن طازج.",
+   "text": "Quark … Quark.",
    "onscreen": "Quark = جبن طازج",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "جبن طازج"
+   "bar": "جبن طازج",
+   "rate": "-12%"
   },
   {
    "n": 46,
    "speaker": "target",
-   "text": "Qualität … جودة.",
+   "text": "Qualität … Qualität.",
    "onscreen": "Qualität = جودة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "جودة"
+   "bar": "جودة",
+   "rate": "-12%"
   },
   {
    "n": 47,
@@ -444,11 +467,12 @@
   {
    "n": 48,
    "speaker": "target",
-   "text": "Q · U · E · L · L · E … Quelle.",
+   "text": "Kuh, Uh, Eh, El, El, Eh. Quelle. Quelle.",
    "onscreen": "Q · U · E · L · L · E — Quelle",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "مصدر"
+   "bar": "مصدر",
+   "rate": "-12%"
   },
   {
    "n": 49,
@@ -541,7 +565,7 @@
   {
    "n": 53,
    "speaker": "target",
-   "text": "Lampe: إل · آه · إم · بيه · إيه. Lampe.",
+   "text": "Lampe: El, Ah, Em, Peh, Eh. Lampe. Lampe.",
    "onscreen": "Lampe — إل · آه · إم · بيه · إيه",
    "card": "board",
    "extra_pause": 2.5,
@@ -550,7 +574,7 @@
   {
    "n": 54,
    "speaker": "target",
-   "text": "Mann: إم · آه · إن · إن. Mann.",
+   "text": "Mann: Em, Ah, En, En. Mann. Mann.",
    "onscreen": "Mann — إم · آه · إن · إن",
    "card": "board",
    "extra_pause": 2.5,
@@ -559,7 +583,7 @@
   {
    "n": 55,
    "speaker": "target",
-   "text": "Name: إن · آه · إم · إيه. Name.",
+   "text": "Name: En, Ah, Em, Eh. Name. Name.",
    "onscreen": "Name — إن · آه · إم · إيه",
    "card": "board",
    "extra_pause": 2.5,

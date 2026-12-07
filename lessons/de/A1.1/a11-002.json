@@ -27,7 +27,7 @@
    "onscreen": "Fisch = سمكة",
    "card": "letter",
    "big": "F f",
-   "heading": "صوت الحرف: ف",
+   "heading": "اسم الحرف: إف · F",
    "bar": "سمكة"
   },
   {
@@ -44,29 +44,32 @@
   {
    "n": 4,
    "speaker": "target",
-   "text": "Fisch … سمكة.",
+   "text": "Fisch … Fisch.",
    "onscreen": "Fisch = سمكة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "سمكة"
+   "bar": "سمكة",
+   "rate": "-12%"
   },
   {
    "n": 5,
    "speaker": "target",
-   "text": "Frau … امرأة.",
+   "text": "Frau … Frau.",
    "onscreen": "Frau = امرأة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "امرأة"
+   "bar": "امرأة",
+   "rate": "-12%"
   },
   {
    "n": 6,
    "speaker": "target",
-   "text": "frei … حر.",
+   "text": "frei … frei.",
    "onscreen": "frei = حر",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "حر"
+   "bar": "حر",
+   "rate": "-12%"
   },
   {
    "n": 7,
@@ -79,11 +82,12 @@
   {
    "n": 8,
    "speaker": "target",
-   "text": "F · I · S · C · H … Fisch.",
+   "text": "Ef, Ih, Es, Zeh, Ha. Fisch. Fisch.",
    "onscreen": "F · I · S · C · H — Fisch",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "سمكة"
+   "bar": "سمكة",
+   "rate": "-12%"
   },
   {
    "n": 9,
@@ -100,7 +104,7 @@
    "onscreen": "Garten = حديقة",
    "card": "letter",
    "big": "G g",
-   "heading": "صوت الحرف: ج",
+   "heading": "اسم الحرف: جيه · G",
    "bar": "حديقة"
   },
   {
@@ -117,29 +121,32 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "Garten.",
+   "text": "Garten … Garten.",
    "onscreen": "Garten",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 13,
    "speaker": "target",
-   "text": "gut … جيد.",
+   "text": "gut … gut.",
    "onscreen": "gut = جيد",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "جيد"
+   "bar": "جيد",
+   "rate": "-12%"
   },
   {
    "n": 14,
    "speaker": "target",
-   "text": "gehen … يمشي.",
+   "text": "gehen … gehen.",
    "onscreen": "gehen = يمشي",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "يمشي"
+   "bar": "يمشي",
+   "rate": "-12%"
   },
   {
    "n": 15,
@@ -152,11 +159,12 @@
   {
    "n": 16,
    "speaker": "target",
-   "text": "G · A · R · T · E · N … Garten.",
+   "text": "Geh, Ah, Er, Teh, Eh, En. Garten. Garten.",
    "onscreen": "G · A · R · T · E · N — Garten",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "حديقة"
+   "bar": "حديقة",
+   "rate": "-12%"
   },
   {
    "n": 17,
@@ -173,7 +181,7 @@
    "onscreen": "Haus = بيت",
    "card": "letter",
    "big": "H h",
-   "heading": "صوت الحرف: ه",
+   "heading": "اسم الحرف: ها · H",
    "bar": "بيت"
   },
   {
@@ -190,29 +198,32 @@
   {
    "n": 20,
    "speaker": "target",
-   "text": "Haus … بيت.",
+   "text": "Haus … Haus.",
    "onscreen": "Haus = بيت",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "بيت"
+   "bar": "بيت",
+   "rate": "-12%"
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "Hund … كلب.",
+   "text": "Hund … Hund.",
    "onscreen": "Hund = كلب",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "كلب"
+   "bar": "كلب",
+   "rate": "-12%"
   },
   {
    "n": 22,
    "speaker": "target",
-   "text": "haben … يملك.",
+   "text": "haben … haben.",
    "onscreen": "haben = يملك",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "يملك"
+   "bar": "يملك",
+   "rate": "-12%"
   },
   {
    "n": 23,
@@ -225,11 +236,12 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "H · A · U · S … Haus.",
+   "text": "Ha, Ah, Uh, Es. Haus. Haus.",
    "onscreen": "H · A · U · S — Haus",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "بيت"
+   "bar": "بيت",
+   "rate": "-12%"
   },
   {
    "n": 25,
@@ -246,7 +258,7 @@
    "onscreen": "ist = هو",
    "card": "letter",
    "big": "I i",
-   "heading": "صوت الحرف: إ",
+   "heading": "اسم الحرف: إي · I",
    "bar": "هو"
   },
   {
@@ -263,29 +275,32 @@
   {
    "n": 28,
    "speaker": "target",
-   "text": "ist.",
+   "text": "ist … ist.",
    "onscreen": "ist",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 29,
    "speaker": "target",
-   "text": "Kino … سينما.",
+   "text": "Kino … Kino.",
    "onscreen": "Kino = سينما",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "سينما"
+   "bar": "سينما",
+   "rate": "-12%"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "Fisch … سمكة.",
+   "text": "Fisch … Fisch.",
    "onscreen": "Fisch = سمكة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "سمكة"
+   "bar": "سمكة",
+   "rate": "-12%"
   },
   {
    "n": 31,
@@ -298,11 +313,12 @@
   {
    "n": 32,
    "speaker": "target",
-   "text": "I · S · T … ist.",
+   "text": "Ih, Es, Teh. ist. ist.",
    "onscreen": "I · S · T — ist",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "هو"
+   "bar": "هو",
+   "rate": "-12%"
   },
   {
    "n": 33,
@@ -319,7 +335,7 @@
    "onscreen": "Ja = نعم",
    "card": "letter",
    "big": "J j",
-   "heading": "صوت الحرف: ي",
+   "heading": "اسم الحرف: يوت · J",
    "bar": "نعم"
   },
   {
@@ -336,29 +352,32 @@
   {
    "n": 36,
    "speaker": "target",
-   "text": "Ja.",
+   "text": "Ja … Ja.",
    "onscreen": "Ja",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "Jahr … سنة.",
+   "text": "Jahr … Jahr.",
    "onscreen": "Jahr = سنة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "سنة"
+   "bar": "سنة",
+   "rate": "-12%"
   },
   {
    "n": 38,
    "speaker": "target",
-   "text": "jung … شاب.",
+   "text": "jung … jung.",
    "onscreen": "jung = شاب",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "شاب"
+   "bar": "شاب",
+   "rate": "-12%"
   },
   {
    "n": 39,
@@ -371,11 +390,12 @@
   {
    "n": 40,
    "speaker": "target",
-   "text": "J · A … Ja.",
+   "text": "Jott, Ah. Ja. Ja.",
    "onscreen": "J · A — Ja",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "نعم"
+   "bar": "نعم",
+   "rate": "-12%"
   },
   {
    "n": 41,
@@ -392,7 +412,7 @@
    "onscreen": "Katze = قطة",
    "card": "letter",
    "big": "K k",
-   "heading": "صوت الحرف: ك",
+   "heading": "اسم الحرف: كا · K",
    "bar": "قطة"
   },
   {
@@ -409,29 +429,32 @@
   {
    "n": 44,
    "speaker": "target",
-   "text": "Katze.",
+   "text": "Katze … Katze.",
    "onscreen": "Katze",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": ""
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 45,
    "speaker": "target",
-   "text": "Kind … طفل.",
+   "text": "Kind … Kind.",
    "onscreen": "Kind = طفل",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "طفل"
+   "bar": "طفل",
+   "rate": "-12%"
   },
   {
    "n": 46,
    "speaker": "target",
-   "text": "Kaffee … قهوة.",
+   "text": "Kaffee … Kaffee.",
    "onscreen": "Kaffee = قهوة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "قهوة"
+   "bar": "قهوة",
+   "rate": "-12%"
   },
   {
    "n": 47,
@@ -444,11 +467,12 @@
   {
    "n": 48,
    "speaker": "target",
-   "text": "K · A · T · Z · E … Katze.",
+   "text": "Kah, Ah, Teh, Zett, Eh. Katze. Katze.",
    "onscreen": "K · A · T · Z · E — Katze",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "قطة"
+   "bar": "قطة",
+   "rate": "-12%"
   },
   {
    "n": 49,
@@ -541,7 +565,7 @@
   {
    "n": 53,
    "speaker": "target",
-   "text": "Fisch: إف · إي · إس · تسيه · ها. Fisch.",
+   "text": "Fisch: Ef, Ih, Es, Zeh, Ha. Fisch. Fisch.",
    "onscreen": "Fisch — إف · إي · إس · تسيه · ها",
    "card": "board",
    "extra_pause": 2.5,
@@ -550,7 +574,7 @@
   {
    "n": 54,
    "speaker": "target",
-   "text": "Garten: جيه · آه · إر · تيه · إيه · إن. Garten.",
+   "text": "Garten: Geh, Ah, Er, Teh, Eh, En. Garten. Garten.",
    "onscreen": "Garten — جيه · آه · إر · تيه · إيه · إن",
    "card": "board",
    "extra_pause": 2.5,
@@ -559,7 +583,7 @@
   {
    "n": 55,
    "speaker": "target",
-   "text": "Haus: ها · آه · أو · إس. Haus.",
+   "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
    "onscreen": "Haus — ها · آه · أو · إس",
    "card": "board",
    "extra_pause": 2.5,
