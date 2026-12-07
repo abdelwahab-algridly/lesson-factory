@@ -340,10 +340,12 @@ def render_card(block, lesson, lang, index, total):
         top = 150
         if heading:
             top = _heading(d, heading, top, 40) + 8
-        avail = BY1 - top
+        # keep a margin off the board's bottom edge: the last row used to sit
+        # exactly on it and got clipped
+        avail = BY1 - top - 26
         n = max(1, len(rows))
-        row_h = min(120, avail / n)
-        size = int(min(60, row_h * 0.5))
+        row_h = min(96, avail / n)
+        size = int(min(56, row_h * 0.48))
         f_w = font(size, True)
         f_t = font(int(size * 0.86))
         y = top + (avail - row_h * n) / 2

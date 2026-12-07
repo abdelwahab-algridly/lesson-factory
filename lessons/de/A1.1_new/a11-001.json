@@ -1,0 +1,592 @@
+{
+ "id": "a11-001",
+ "title": "الحرف Ah: كل حالاته",
+ "lang": "de",
+ "level": "A1.1",
+ "footer": "الدرس 1 · A1.1",
+ "duration_window_sec": [
+  300,
+  420
+ ],
+ "duration_target_sec": 360,
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "نأخذ اليوم حرفاً واحداً بكل حالاته: أصواته، وما يجعله طويلاً أو قصيراً، وما يفعله به الحرف المجاور، ثم مواضعه في الكلمة، ومثال لكل حالة.",
+   "onscreen": "الحرف آه A",
+   "card": "title",
+   "sub": "الدرس 1 · A1.1",
+   "bar": ""
+  },
+  {
+   "n": 2,
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 3,
+   "speaker": "target",
+   "text": "Ah. Ah.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": "Ah",
+   "rate": "-12%"
+  },
+  {
+   "n": 4,
+   "speaker": "narration",
+   "text": "هذا الحرف صوت متحرك، ويعطي أكثر من صوت، وسنأخذ كل حالة.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 5,
+   "speaker": "target",
+   "text": "Vokal. Vokal.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "ar_line": "صوت متحرك",
+   "bar": "Vokal",
+   "rate": "-12%"
+  },
+  {
+   "n": 6,
+   "speaker": "narration",
+   "text": "كم صوتاً يعطيه؟ يعطي صوتين. نأخذها واحدة واحدة.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 7,
+   "speaker": "narration",
+   "text": "طويل: صوت طويل، نسمعه في كلمة مثل الاسم.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a:/ · Vokal",
+   "ar_line": "طويل",
+   "bar": ""
+  },
+  {
+   "n": 8,
+   "speaker": "narration",
+   "text": "قصير: صوت قصير، نسمعه في كلمة مثل الرجل.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "ar_line": "قصير",
+   "bar": ""
+  },
+  {
+   "n": 9,
+   "speaker": "narration",
+   "text": "ما الذي يجعل الصوت طويلاً وما الذي يجعله قصيراً؟ كل قاعدة مع مثالها بصوت ألماني.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 10,
+   "speaker": "narration",
+   "text": "الحرف يتضاعف فيطول الصوت.",
+   "onscreen": "das Haar",
+   "card": "board",
+   "ar_line": "الحرف يتضاعف فيطول الصوت",
+   "bar": "الشعر"
+  },
+  {
+   "n": 11,
+   "speaker": "target",
+   "text": "das Haar. das Haar.",
+   "onscreen": "das Haar",
+   "card": "board",
+   "ar_line": "الحرف يتضاعف فيطول الصوت",
+   "bar": "الشعر",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 12,
+   "speaker": "narration",
+   "text": "حرف الهاء بعده لا يُنطق فيطول الصوت.",
+   "onscreen": "die Zahl",
+   "card": "board",
+   "ar_line": "حرف الهاء بعده لا يُنطق فيطول الصوت",
+   "bar": "الرقم"
+  },
+  {
+   "n": 13,
+   "speaker": "target",
+   "text": "die Zahl. die Zahl.",
+   "onscreen": "die Zahl",
+   "card": "board",
+   "ar_line": "حرف الهاء بعده لا يُنطق فيطول الصوت",
+   "bar": "الرقم",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 14,
+   "speaker": "narration",
+   "text": "حرف ساكن واحد بين حركتين يترك الحركة طويلة.",
+   "onscreen": "der Name",
+   "card": "board",
+   "ar_line": "حرف ساكن واحد بين حركتين يترك الحركة طويلة",
+   "bar": "الاسم"
+  },
+  {
+   "n": 15,
+   "speaker": "target",
+   "text": "der Name. der Name.",
+   "onscreen": "der Name",
+   "card": "board",
+   "ar_line": "حرف ساكن واحد بين حركتين يترك الحركة طويلة",
+   "bar": "الاسم",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 16,
+   "speaker": "narration",
+   "text": "الحركة في آخر الكلمة تُنطق طويلة.",
+   "onscreen": "die Oma",
+   "card": "board",
+   "ar_line": "الحركة في آخر الكلمة تُنطق طويلة",
+   "bar": "الجدة"
+  },
+  {
+   "n": 17,
+   "speaker": "target",
+   "text": "die Oma. die Oma.",
+   "onscreen": "die Oma",
+   "card": "board",
+   "ar_line": "الحركة في آخر الكلمة تُنطق طويلة",
+   "bar": "الجدة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 18,
+   "speaker": "narration",
+   "text": "حرفان ساكنان يقصّران الحركة.",
+   "onscreen": "der Mann",
+   "card": "board",
+   "ar_line": "حرفان ساكنان يقصّران الحركة",
+   "bar": "الرجل"
+  },
+  {
+   "n": 19,
+   "speaker": "target",
+   "text": "der Mann. der Mann.",
+   "onscreen": "der Mann",
+   "card": "board",
+   "ar_line": "حرفان ساكنان يقصّران الحركة",
+   "bar": "الرجل",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 20,
+   "speaker": "narration",
+   "text": "المقطع غير المشدد يقصّر الحركة.",
+   "onscreen": "die Matratze",
+   "card": "board",
+   "ar_line": "المقطع غير المشدد يقصّر الحركة",
+   "bar": "المرتبة"
+  },
+  {
+   "n": 21,
+   "speaker": "target",
+   "text": "die Matratze. die Matratze.",
+   "onscreen": "die Matratze",
+   "card": "board",
+   "ar_line": "المقطع غير المشدد يقصّر الحركة",
+   "bar": "المرتبة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 22,
+   "speaker": "narration",
+   "text": "وماذا يفعل الحرف الذي قبله أو بعده؟",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "إذا جاء بعده صوت الضمة صارا صوتاً واحداً.",
+   "onscreen": "das Haus",
+   "card": "board",
+   "heading": "au /au/",
+   "ar_line": "إذا جاء بعده صوت الضمة صارا صوتاً واحداً",
+   "bar": "البيت"
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "das Haus. das Haus.",
+   "onscreen": "das Haus",
+   "card": "board",
+   "heading": "au /au/",
+   "ar_line": "إذا جاء بعده صوت الضمة صارا صوتاً واحداً",
+   "bar": "البيت",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "إذا جاء بعده صوت الياء صارا صوتاً واحداً.",
+   "onscreen": "der Mai",
+   "card": "board",
+   "heading": "ai · ei /ai/",
+   "ar_line": "إذا جاء بعده صوت الياء صارا صوتاً واحداً",
+   "bar": "شهر مايو"
+  },
+  {
+   "n": 26,
+   "speaker": "target",
+   "text": "der Mai. der Mai.",
+   "onscreen": "der Mai",
+   "card": "board",
+   "heading": "ai · ei /ai/",
+   "ar_line": "إذا جاء بعده صوت الياء صارا صوتاً واحداً",
+   "bar": "شهر مايو",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 27,
+   "speaker": "narration",
+   "text": "الراء بعده تمنع الطول.",
+   "onscreen": "hart",
+   "card": "board",
+   "heading": "r + a /a/",
+   "ar_line": "الراء بعده تمنع الطول",
+   "bar": "قاسٍ"
+  },
+  {
+   "n": 28,
+   "speaker": "target",
+   "text": "hart. hart.",
+   "onscreen": "hart",
+   "card": "board",
+   "heading": "r + a /a/",
+   "ar_line": "الراء بعده تمنع الطول",
+   "bar": "قاسٍ",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 29,
+   "speaker": "narration",
+   "text": "والموضع في الكلمة يغيّر النطق أيضاً. البداية، ثم الوسط، ثم النهاية.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 30,
+   "speaker": "narration",
+   "text": "في البداية:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 31,
+   "speaker": "target",
+   "text": "der Abend. der Abend.",
+   "onscreen": "der Abend",
+   "card": "board",
+   "ar_line": "المساء",
+   "bar": "المساء",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 32,
+   "speaker": "narration",
+   "text": "في الوسط:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 33,
+   "speaker": "target",
+   "text": "der Name. der Name.",
+   "onscreen": "der Name",
+   "card": "board",
+   "ar_line": "الاسم",
+   "bar": "الاسم",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 34,
+   "speaker": "narration",
+   "text": "في النهاية:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 35,
+   "speaker": "target",
+   "text": "die Oma. die Oma.",
+   "onscreen": "die Oma",
+   "card": "board",
+   "ar_line": "الجدة",
+   "bar": "الجدة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 36,
+   "speaker": "narration",
+   "text": "الآن مثال واحد لكل حالة أخذناها. استمع وكرر.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "طويل، حرف مضعف:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 38,
+   "speaker": "target",
+   "text": "das Haar. das Haar.",
+   "onscreen": "das Haar",
+   "card": "board",
+   "ar_line": "الشعر",
+   "bar": "الشعر",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 39,
+   "speaker": "narration",
+   "text": "طويل، هاء بعده:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 40,
+   "speaker": "target",
+   "text": "die Zahl. die Zahl.",
+   "onscreen": "die Zahl",
+   "card": "board",
+   "ar_line": "الرقم",
+   "bar": "الرقم",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 41,
+   "speaker": "narration",
+   "text": "طويل في الوسط:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 42,
+   "speaker": "target",
+   "text": "der Name. der Name.",
+   "onscreen": "der Name",
+   "card": "board",
+   "ar_line": "الاسم",
+   "bar": "الاسم",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 43,
+   "speaker": "narration",
+   "text": "قصير:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 44,
+   "speaker": "target",
+   "text": "der Mann. der Mann.",
+   "onscreen": "der Mann",
+   "card": "board",
+   "ar_line": "الرجل",
+   "bar": "الرجل",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 45,
+   "speaker": "narration",
+   "text": "مع صوت الضمة بعده:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 46,
+   "speaker": "target",
+   "text": "das Haus. das Haus.",
+   "onscreen": "das Haus",
+   "card": "board",
+   "ar_line": "البيت",
+   "bar": "البيت",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 47,
+   "speaker": "narration",
+   "text": "نكرر الآن كل الأمثلة مرة أخيرة. بعد كل كلمة لك وقت تكرر فيه بصوت عالٍ.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 48,
+   "speaker": "target",
+   "text": "das Haar.",
+   "onscreen": "das Haar",
+   "card": "board",
+   "ar_line": "الشعر",
+   "bar": "الشعر",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "die Zahl.",
+   "onscreen": "die Zahl",
+   "card": "board",
+   "ar_line": "الرقم",
+   "bar": "الرقم",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 50,
+   "speaker": "target",
+   "text": "der Name.",
+   "onscreen": "der Name",
+   "card": "board",
+   "ar_line": "الاسم",
+   "bar": "الاسم",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "der Mann.",
+   "onscreen": "der Mann",
+   "card": "board",
+   "ar_line": "الرجل",
+   "bar": "الرجل",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 52,
+   "speaker": "target",
+   "text": "das Haus.",
+   "onscreen": "das Haus",
+   "card": "board",
+   "ar_line": "البيت",
+   "bar": "البيت",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 53,
+   "speaker": "narration",
+   "text": "هذه كلمات الدرس في قائمة واحدة. اقرأها بعدي.",
+   "onscreen": "كلمات الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "das Haar",
+     "tr": "الشعر"
+    },
+    {
+     "word": "die Zahl",
+     "tr": "الرقم"
+    },
+    {
+     "word": "der Name",
+     "tr": "الاسم"
+    },
+    {
+     "word": "der Mann",
+     "tr": "الرجل"
+    },
+    {
+     "word": "das Haus",
+     "tr": "البيت"
+    }
+   ],
+   "bar": "كلمات الدرس"
+  },
+  {
+   "n": 54,
+   "speaker": "narration",
+   "text": "انتهى هذا الحرف. في الدرس القادم نأخذ حرفاً آخر بكل حالاته.",
+   "onscreen": "الدرس القادم",
+   "card": "title",
+   "sub": "إلى اللقاء",
+   "bar": ""
+  }
+ ],
+ "voice": {
+  "narration": "ar-SA-ZariyahNeural",
+  "target": "de-DE-TanjaNeural"
+ }
+}
