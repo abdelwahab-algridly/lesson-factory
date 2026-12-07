@@ -203,8 +203,16 @@ def main():
 
     final = probe_duration(args.out)
     total = time.time() - t_start
+    timeline, acc = [], 0.0
+    for b in blocks:
+        d = float(b["_total"])
+        timeline.append({"start": round(acc, 3), "end": round(acc + d, 3),
+                         "speaker": b.get("speaker"), "text": b.get("text"),
+                         "bar": b.get("bar") or "", "card": b.get("card")})
+        acc += d
     meta = {
         "lesson": lesson["id"],
+        "timeline": timeline,
         "title": lesson.get("title"),
         "blocks": n,
         "speech_sec": round(speech, 1),

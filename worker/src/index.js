@@ -137,6 +137,109 @@ async function serveVideo(name, req, env) {
   return new Response(r.body, { status: r.status, headers: h });
 }
 
+
+const SUB_BASE = "https://raw.githubusercontent.com/abdelwahab-algridly/lesson-factory/main/subs";
+const SUB_LANGS = [
+  ["ar", "العربية"], ["en", "English"], ["fr", "Français"], ["it", "Italiano"],
+  ["es", "Español"], ["tr", "Türkçe"], ["ru", "Русский"],
+];
+
+async function subTrack(lesson, lang) {
+  const r = await fetch(`${SUB_BASE}/${lang}/${lesson}.vtt`, {
+    headers: { "user-agent": "lesson-factory" },
+    cf: { cacheTtl: 300, cacheEverything: true },
+  });
+  if (!r.ok) return "";
+  return await r.text();
+}
+
+function watchPage(env, lesson) {
+  const opts = SUB_LANGS.map(([c, n]) => `<option value="${c}">${n}</option>`).join("");
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${lesson} · ${env.SITE_NAME || "مصنع الدروس"}</title>
+<style>
+:root{--g:#0c3e2f;--gold:#e2a83e;--ink:#1a201e;--muted:#6c7672}
+*{box-sizing:border-box}
+body{margin:0;background:#0b0f0d;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+header{background:var(--g);padding:10px 14px;display:flex;align-items:center;gap:10px;border-bottom:3px solid var(--gold)}
+header b{font-size:15px;font-weight:600}
+header select{margin-left:auto;background:#0a2e23;color:#fff;border:1px solid #2d5a49;border-radius:10px;padding:7px 9px;font-size:14px}
+video{width:100%;display:block;background:#000}
+.strip{padding:10px 14px 14px;background:#0b0f0d;min-height:86px}
+.de{color:#9fb3aa;font-size:14px;line-height:1.35;direction:ltr;text-align:left}
+.tr{font-size:20px;line-height:1.4;margin-top:6px;font-weight:600}
+.hint{color:var(--muted);font-size:12px;margin-top:8px}
+</style></head><body>
+<header><b>${lesson}</b><select id="lang" aria-label="subtitle language">${opts}</select></header>
+<video id="v" controls playsinline preload="metadata" src="/v/${lesson}.mp4"></video>
+<div class="strip"><div class="de" id="de"></div><div class="tr" id="tr" dir="auto"></div></div>
+<div class="hint">German stays on the board; the line below follows your language. <span id="cur"></span></div>
+<script>
+const LANGS = ${JSON.stringify(SUB_LANGS)};
+const LESSON = ${JSON.stringify(lesson)};
+const sel = document.getElementById("lang");
+const elDe = document.getElementById("de"), elTr = document.getElementById("tr");
+const v = document.getElementById("v");
+
+function detect(){
+  const saved = localStorage.getItem("lf_lang");
+  if (saved && LANGS.some(([c]) => c === saved)) return saved;
+  const list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
+  for (const tag of list) {
+    const two = String(tag).toLowerCase().slice(0, 2);
+    const hit = LANGS.find(([c]) => c === two);
+    if (hit) return hit[0];
+  }
+  return "en";
+}
+function parse(vtt){
+  const out = [];
+  if (!vtt) return out;
+  for (const block of vtt.replace(/\r/g, "").split("\n\n")) {
+    const lines = block.split("\n").filter(Boolean);
+    const i = lines.findIndex((l) => l.includes("-->"));
+    if (i < 0) continue;
+    const [a, b] = lines[i].split("-->").map((x) => x.trim());
+    const toSec = (t) => { const p = t.split(":").map(Number); return p.length === 3 ? p[0]*3600 + p[1]*60 + p[2] : p[0]*60 + p[1]; };
+    out.push({ s: toSec(a), e: toSec(b), text: lines.slice(i + 1).join(" ") });
+  }
+  return out;
+}
+async function load(lang){
+  const [de, tr] = await Promise.all([
+    fetch("/s/de/" + LESSON + ".vtt").then((r) => r.text()).catch(() => ""),
+    fetch("/s/" + lang + "/" + LESSON + ".vtt").then((r) => r.text()).catch(() => ""),
+  ]);
+  return { de: parse(de), tr: parse(tr) };
+}
+let tracks = { de: [], tr: [] };
+function pick(list, t){
+  let lo = 0, hi = list.length - 1, hit = null;
+  while (lo <= hi) { const m = (lo + hi) >> 1; const c = list[m];
+    if (t < c.s) hi = m - 1; else if (t > c.e) lo = m + 1; else { hit = c; break; } }
+  return hit;
+}
+function tick(){
+  const t = v.currentTime;
+  const d = pick(tracks.de, t), x = pick(tracks.tr, t);
+  elDe.textContent = d ? d.text : "";
+  elTr.textContent = x ? x.text : "";
+}
+async function apply(lang){
+  sel.value = lang;
+  localStorage.setItem("lf_lang", lang);
+  document.getElementById("cur").textContent = lang.toUpperCase();
+  tracks = await load(lang);
+  tick();
+}
+sel.addEventListener("change", () => apply(sel.value));
+v.addEventListener("timeupdate", tick);
+v.addEventListener("seeked", tick);
+apply(detect());
+</script></body></html>`;
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -159,6 +262,20 @@ export default {
       return json({ assets: s.assets });
     }
     if (p.startsWith("/v/")) return serveVideo(p.slice(3), req, env);
+    if (p.startsWith("/s/")) {
+      const parts = p.slice(3).split("/");
+      if (parts.length === 2) {
+        const txt = await subTrack(parts[1].replace(/\.vtt$/, ""), parts[0]);
+        return new Response(txt, { headers: { "content-type": "text/vtt; charset=utf-8", "access-control-allow-origin": "*", "cache-control": "public, max-age=300" } });
+      }
+      return json({ error: "bad subtitle path" }, 404);
+    }
+    if (p.startsWith("/w/")) {
+      const lesson = p.slice(3).replace(/[^a-z0-9-]/gi, "");
+      return new Response(watchPage(env, lesson), {
+        headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" },
+      });
+    }
     return json({ error: "not found" }, 404);
   },
 };
