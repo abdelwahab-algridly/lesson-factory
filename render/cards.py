@@ -129,25 +129,25 @@ def _board(d):
 
 def _bar(d, text):
     """Bottom bar: the Arabic meaning of the German being spoken right now."""
-    d.rectangle([22, 600, 1258, 690], fill=GREEN)
-    d.rectangle([22, 596, 1258, 600], fill=GOLD)
     t = (text or "").strip()
     if not t:
         return
+    d.rectangle([22, 584, 1258, 670], fill=GREEN)
+    d.rectangle([22, 580, 1258, 584], fill=GOLD)
     f = font(40, True)
     lines = wrap(t, f, BX1 - BX0 - 40)
     if len(lines) > 2:
         f = font(32, True)
         lines = wrap(t, f, BX1 - BX0 - 40)[:2]
     lh = f.size * 1.3
-    y = 610 + (90 - len(lines) * lh) / 2 + 2
+    y = 586 + (84 - len(lines) * lh) / 2
     for ln in lines:
         d.text((BCX - wlen(f, ln) / 2, y), ln, font=f, fill=WHITE)
         y += lh
 
 
 def _footer(d, text):
-    d.text((26, 696), ar(text), font=font(16), fill=MUTED)
+    d.text((30, 676), ar(text), font=font(24, True), fill=MUTED)
 
 
 def teacher_layers():
@@ -299,9 +299,9 @@ def render_card(block, lesson, lang, index, total):
 
     elif kind == "letter":
         big = block.get("big") or onscreen
-        f_b, bl, blh = _fit([big], 1100, 300, 280, bold=True, ratio=1.15)
-        f_h, hl, hlh = _fit([heading], 1100, 80, 58, bold=True) if heading else (None, [], 0)
-        f_w, wl, wlh = _fit([onscreen], 1100, 100, 48) if onscreen else (None, [], 0)
+        f_b, bl, blh = _fit([big], 1100, 240, 230, bold=True, ratio=1.12)
+        f_h, hl, hlh = _fit([heading], 1100, 70, 50, bold=True) if heading else (None, [], 0)
+        f_w, wl, wlh = _fit([onscreen], 1100, 90, 40) if onscreen else (None, [], 0)
         total = len(bl) * blh + (len(hl) * hlh + 16 if hl else 0) + (len(wl) * wlh if wl else 0)
         y = BCY - total / 2
         for ln in bl:

@@ -17,6 +17,9 @@ LANG = {"lang": "de", "level": "A1.1", "teacher": "teacher_f1",
         "voice": {"narration": "ar-SY-AmanyNeural", "target": "de-DE-TanjaNeural"},
         "duration_target_sec": 600}
 
+MORE_TR = {'name': 'اسم', 'mann': 'رجل', 'bitte': 'من فضلك', 'ball': 'كرة', 'celsius': 'مئوية', 'circa': 'حوالي', 'du': 'أنت', 'dir': 'لك', 'bett': 'سرير', 'beet': 'حوض نباتات', 'frau': 'امرأة', 'frei': 'حر', 'gut': 'جيد', 'gehen': 'يمشي', 'hund': 'كلب', 'haben': 'يملك', 'kino': 'سينما', 'fisch': 'سمكة', 'jahr': 'سنة', 'jung': 'شاب', 'kind': 'طفل', 'kaffee': 'قهوة', 'liebe': 'حب', 'lila': 'بنفسجي', 'milch': 'حليب', 'mutter': 'أم', 'neun': 'تسعة', 'nicht': 'ليس', 'sohn': 'ابن', 'sonne': 'شمس', 'pilz': 'فطر', 'plan': 'خطة', 'quark': 'جبن طازج', 'qualität': 'جودة', 'rad': 'عجلة', 'reise': 'رحلة', 'haus': 'بيت', 'sagen': 'يقول', 'tisch': 'طاولة', 'tante': 'خالة', 'uhr': 'ساعة', 'vier': 'أربعة', 'vogel': 'طائر', 'wein': 'نبيذ', 'warm': 'دافئ', 'text': 'نص', 'box': 'صندوق', 'typ': 'نوع', 'system': 'نظام', 'zeit': 'وقت', 'zug': 'قطار', 'bär': 'دب', 'spät': 'متأخر', 'schön': 'جميل', 'könig': 'ملك', 'für': 'من أجل', 'müde': 'متعب', 'heißen': 'يُسمى', 'groß': 'كبير', 'ich': 'أنا', 'nacht': 'ليل', 'mein': 'خاصتي', 'bier': 'بيرة', 'baum': 'شجرة', 'häuser': 'بيوت', 'straße': 'شارع', 'sport': 'رياضة', 'spiel': 'لعبة', 'packen': 'يحزم', 'brücke': 'جسر', 'kopf': 'رأس', 'pflanze': 'نبات', 'deutsch': 'الألمانية', 'matsch': 'طين', 'singen': 'يغني', 'lange': 'طويلاً', 'apfel': 'تفاحة'}
+
+
 LETTERS = {
     "A": dict(name="آه", sound="آه مفتوحة", word="Apfel", tr="تفاحة", more=["Name", "Mann"],
               note="للحرف A مدتان، طويلة كما في Name وقصيرة كما في Mann، والمدة تغيّر المعنى"),
@@ -201,34 +204,32 @@ def seg_letter(key, item, first, last):
         "ننتقل إلى %s %s. يُسمى %s، وصوته %s. وكلمة %s معناها %s." % (noun, key, item["name"], item["sound"], item["word"], item["tr"]),
     ][0 if first else (1 if last else 2)]
     big = "%s %s" % (key, key.lower()) if len(key) == 1 else key
+    more_blocks = []
+    for w in [item["word"]] + list(item["more"]):
+        tr = MORE_TR.get(w.lower(), "")
+        more_blocks.append(("target", "%s … %s." % (w, tr) if tr else "%s." % w,
+                            "%s = %s" % (w, tr) if tr else w, "board",
+                            {"extra_pause": 1.5, "bar": tr}))
     out = [
         ("letter", lead, "%s — %s" % (key, item["sound"]), "letter",
-         {"big": big, "heading": "صوت الحرف: " + item["sound"], "onscreen": "%s = %s" % (item["word"], item["tr"])}),
+         {"big": big, "heading": "صوت الحرف: " + item["sound"],
+          "onscreen": "%s = %s" % (item["word"], item["tr"]), "bar": ""}),
         ("target", de_sentence(item["word"]), item["word"], "letter",
-         {"big": big, "heading": "أعد بعدي", "onscreen": "%s — %s" % (item["word"], item["tr"]), "extra_pause": 1.5}),
-        ("target", "%s … %s." % (item["word"], " · ".join(item["more"])),
-         " · ".join([item["word"]] + item["more"]), "board", {"extra_pause": 2.0}),
-        ("narration", "انتبه هنا: %s." % item["note"], "انتبه", "board"),
+         {"big": big, "heading": "أعد بعدي", "onscreen": "%s — %s" % (item["word"], item["tr"]),
+          "extra_pause": 1.5, "bar": item["tr"]}),
+    ] + more_blocks + [
+        ("narration", "انتبه هنا: %s." % item["note"], "انتبه", "board", {"bar": ""}),
         ("target", " · ".join(c.upper() for c in item["word"] if c.isalpha()) + " … " + item["word"] + ".",
          "%s — %s" % (" · ".join(c.upper() for c in item["word"] if c.isalpha()), item["word"]),
-         "board", {"extra_pause": 2.0}),
+         "board", {"extra_pause": 2.0, "bar": item["tr"]}),
         ("narration",
          "%s فيها %s أحرف. أول حرف %s، وبعده %s. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ." % (
              item["word"], COUNT.get(len(item["word"]), str(len(item["word"]))),
              NAMES.get(item["word"][0].upper(), item["word"][0]),
              " و".join(NAMES.get(c.upper(), c.upper()) for c in item["word"][1:] if c.isalpha())),
-         "هجِّ بنفسك", "board"),
+         "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ", "board", {"bar": ""}),
     ]
-    # bar = Arabic meaning of the German spoken in that block; empty when only Arabic is spoken
-    bars = ["", item["tr"], item["tr"], "", item["tr"], ""]
-    fixed = []
-    for blk, bar in zip(out, bars):
-        if len(blk) > 4 and isinstance(blk[4], dict):
-            blk[4]["bar"] = bar
-            fixed.append(blk)
-        else:
-            fixed.append(tuple(blk) + ({"bar": bar},))
-    return fixed
+    return out
 
 
 def tail_blocks(items_txt, rule, words_txt):

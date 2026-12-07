@@ -44,14 +44,32 @@
   {
    "n": 4,
    "speaker": "target",
-   "text": "Stadt … Straße · Sport.",
-   "onscreen": "Stadt · Straße · Sport",
+   "text": "Stadt.",
+   "onscreen": "Stadt",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مدينة"
+   "extra_pause": 1.5,
+   "bar": ""
   },
   {
    "n": 5,
+   "speaker": "target",
+   "text": "Straße … شارع.",
+   "onscreen": "Straße = شارع",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "شارع"
+  },
+  {
+   "n": 6,
+   "speaker": "target",
+   "text": "Sport … رياضة.",
+   "onscreen": "Sport = رياضة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "رياضة"
+  },
+  {
+   "n": 7,
    "speaker": "narration",
    "text": "انتبه هنا: في أول الكلمة يُنطق شت، وفي الوسط ست كما في Fenster.",
    "onscreen": "انتبه",
@@ -59,7 +77,7 @@
    "bar": ""
   },
   {
-   "n": 6,
+   "n": 8,
    "speaker": "target",
    "text": "S · T · A · D · T … Stadt.",
    "onscreen": "S · T · A · D · T — Stadt",
@@ -68,15 +86,15 @@
    "bar": "مدينة"
   },
   {
-   "n": 7,
+   "n": 9,
    "speaker": "narration",
    "text": "Stadt فيها خمسة أحرف. أول حرف إس، وبعده تيه وآه وديه وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 8,
+   "n": 10,
    "speaker": "letter",
    "text": "ننتقل إلى الصوت المركب SP. يُسمى إس بيه، وصوته شب في أول الكلمة. وكلمة Sport معناها رياضة.",
    "onscreen": "Sport = رياضة",
@@ -86,7 +104,7 @@
    "bar": "رياضة"
   },
   {
-   "n": 9,
+   "n": 11,
    "speaker": "target",
    "text": "Sport.",
    "onscreen": "Sport — رياضة",
@@ -97,16 +115,34 @@
    "bar": "رياضة"
   },
   {
-   "n": 10,
+   "n": 12,
    "speaker": "target",
-   "text": "Sport … Spiel · spät.",
-   "onscreen": "Sport · Spiel · spät",
+   "text": "Sport … رياضة.",
+   "onscreen": "Sport = رياضة",
    "card": "board",
-   "extra_pause": 2.0,
+   "extra_pause": 1.5,
    "bar": "رياضة"
   },
   {
-   "n": 11,
+   "n": 13,
+   "speaker": "target",
+   "text": "Spiel … لعبة.",
+   "onscreen": "Spiel = لعبة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "لعبة"
+  },
+  {
+   "n": 14,
+   "speaker": "target",
+   "text": "spät … متأخر.",
+   "onscreen": "spät = متأخر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "متأخر"
+  },
+  {
+   "n": 15,
    "speaker": "narration",
    "text": "انتبه هنا: في أول الكلمة يُنطق شب، وفي الوسط سب كما في Wespe.",
    "onscreen": "انتبه",
@@ -114,7 +150,7 @@
    "bar": ""
   },
   {
-   "n": 12,
+   "n": 16,
    "speaker": "target",
    "text": "S · P · O · R · T … Sport.",
    "onscreen": "S · P · O · R · T — Sport",
@@ -123,15 +159,15 @@
    "bar": "رياضة"
   },
   {
-   "n": 13,
+   "n": 17,
    "speaker": "narration",
    "text": "Sport فيها خمسة أحرف. أول حرف إس، وبعده بيه وأو وإر وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 14,
+   "n": 18,
    "speaker": "letter",
    "text": "ننتقل إلى الصوت المركب CK. يُسمى تسيه كا، وصوته ك. وكلمة Zucker معناها سكر.",
    "onscreen": "Zucker = سكر",
@@ -141,7 +177,7 @@
    "bar": "سكر"
   },
   {
-   "n": 15,
+   "n": 19,
    "speaker": "target",
    "text": "Zucker.",
    "onscreen": "Zucker — سكر",
@@ -152,16 +188,34 @@
    "bar": "سكر"
   },
   {
-   "n": 16,
+   "n": 20,
    "speaker": "target",
-   "text": "Zucker … packen · Brücke.",
-   "onscreen": "Zucker · packen · Brücke",
+   "text": "Zucker.",
+   "onscreen": "Zucker",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "سكر"
+   "extra_pause": 1.5,
+   "bar": ""
   },
   {
-   "n": 17,
+   "n": 21,
+   "speaker": "target",
+   "text": "packen … يحزم.",
+   "onscreen": "packen = يحزم",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "يحزم"
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "Brücke … جسر.",
+   "onscreen": "Brücke = جسر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "جسر"
+  },
+  {
+   "n": 23,
    "speaker": "narration",
    "text": "انتبه هنا: الحرفان CK يُنطقان ك، ويقصران الحركة قبلهما.",
    "onscreen": "انتبه",
@@ -169,7 +223,7 @@
    "bar": ""
   },
   {
-   "n": 18,
+   "n": 24,
    "speaker": "target",
    "text": "Z · U · C · K · E · R … Zucker.",
    "onscreen": "Z · U · C · K · E · R — Zucker",
@@ -178,15 +232,15 @@
    "bar": "سكر"
   },
   {
-   "n": 19,
+   "n": 25,
    "speaker": "narration",
    "text": "Zucker فيها ستة أحرف. أول حرف تسيت، وبعده أو وتسيه وكا وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 20,
+   "n": 26,
    "speaker": "letter",
    "text": "ننتقل إلى الصوت المركب PF. يُسمى بيه إف، وصوته پف. وكلمة Pferd معناها حصان.",
    "onscreen": "Pferd = حصان",
@@ -196,7 +250,7 @@
    "bar": "حصان"
   },
   {
-   "n": 21,
+   "n": 27,
    "speaker": "target",
    "text": "Pferd.",
    "onscreen": "Pferd — حصان",
@@ -207,16 +261,34 @@
    "bar": "حصان"
   },
   {
-   "n": 22,
+   "n": 28,
    "speaker": "target",
-   "text": "Pferd … Kopf · Pflanze.",
-   "onscreen": "Pferd · Kopf · Pflanze",
+   "text": "Pferd.",
+   "onscreen": "Pferd",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "حصان"
+   "extra_pause": 1.5,
+   "bar": ""
   },
   {
-   "n": 23,
+   "n": 29,
+   "speaker": "target",
+   "text": "Kopf … رأس.",
+   "onscreen": "Kopf = رأس",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "رأس"
+  },
+  {
+   "n": 30,
+   "speaker": "target",
+   "text": "Pflanze … نبات.",
+   "onscreen": "Pflanze = نبات",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "نبات"
+  },
+  {
+   "n": 31,
    "speaker": "narration",
    "text": "انتبه هنا: PF صوت واحد، پ ثم ف من دون فاصل.",
    "onscreen": "انتبه",
@@ -224,7 +296,7 @@
    "bar": ""
   },
   {
-   "n": 24,
+   "n": 32,
    "speaker": "target",
    "text": "P · F · E · R · D … Pferd.",
    "onscreen": "P · F · E · R · D — Pferd",
@@ -233,15 +305,15 @@
    "bar": "حصان"
   },
   {
-   "n": 25,
+   "n": 33,
    "speaker": "narration",
    "text": "Pferd فيها خمسة أحرف. أول حرف بيه، وبعده إف وإيه وإر وديه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 26,
+   "n": 34,
    "speaker": "letter",
    "text": "ننتقل إلى الصوت المركب TSCH. يُسمى تيه إس تسيه ها، وصوته تش. وكلمة Tschüss معناها سلام.",
    "onscreen": "Tschüss = سلام",
@@ -251,7 +323,7 @@
    "bar": "سلام"
   },
   {
-   "n": 27,
+   "n": 35,
    "speaker": "target",
    "text": "Tschüss.",
    "onscreen": "Tschüss — سلام",
@@ -262,16 +334,34 @@
    "bar": "سلام"
   },
   {
-   "n": 28,
+   "n": 36,
    "speaker": "target",
-   "text": "Tschüss … Deutsch · Matsch.",
-   "onscreen": "Tschüss · Deutsch · Matsch",
+   "text": "Tschüss.",
+   "onscreen": "Tschüss",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "سلام"
+   "extra_pause": 1.5,
+   "bar": ""
   },
   {
-   "n": 29,
+   "n": 37,
+   "speaker": "target",
+   "text": "Deutsch … الألمانية.",
+   "onscreen": "Deutsch = الألمانية",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "الألمانية"
+  },
+  {
+   "n": 38,
+   "speaker": "target",
+   "text": "Matsch … طين.",
+   "onscreen": "Matsch = طين",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "طين"
+  },
+  {
+   "n": 39,
    "speaker": "narration",
    "text": "انتبه هنا: TSCH يُنطق تش كما في العربية.",
    "onscreen": "انتبه",
@@ -279,7 +369,7 @@
    "bar": ""
   },
   {
-   "n": 30,
+   "n": 40,
    "speaker": "target",
    "text": "T · S · C · H · Ü · S · S … Tschüss.",
    "onscreen": "T · S · C · H · Ü · S · S — Tschüss",
@@ -288,15 +378,15 @@
    "bar": "سلام"
   },
   {
-   "n": 31,
+   "n": 41,
    "speaker": "narration",
    "text": "Tschüss فيها سبعة أحرف. أول حرف تيه، وبعده إس وتسيه وها وأو أوملاوت وإس وإس. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 32,
+   "n": 42,
    "speaker": "letter",
    "text": "الصوت المركب التالي NG. يُسمى إن جيه، وصوته نغ خفيفة. ومثال عليه: Junge، ومعناها ولد.",
    "onscreen": "Junge = ولد",
@@ -306,7 +396,7 @@
    "bar": "ولد"
   },
   {
-   "n": 33,
+   "n": 43,
    "speaker": "target",
    "text": "Junge.",
    "onscreen": "Junge — ولد",
@@ -317,16 +407,34 @@
    "bar": "ولد"
   },
   {
-   "n": 34,
+   "n": 44,
    "speaker": "target",
-   "text": "Junge … singen · lange.",
-   "onscreen": "Junge · singen · lange",
+   "text": "Junge.",
+   "onscreen": "Junge",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "ولد"
+   "extra_pause": 1.5,
+   "bar": ""
   },
   {
-   "n": 35,
+   "n": 45,
+   "speaker": "target",
+   "text": "singen … يغني.",
+   "onscreen": "singen = يغني",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "يغني"
+  },
+  {
+   "n": 46,
+   "speaker": "target",
+   "text": "lange … طويلاً.",
+   "onscreen": "lange = طويلاً",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "طويلاً"
+  },
+  {
+   "n": 47,
    "speaker": "narration",
    "text": "انتبه هنا: NG صوت واحد يخرج من الأنف، ولا تنطق الجيم بعده.",
    "onscreen": "انتبه",
@@ -334,7 +442,7 @@
    "bar": ""
   },
   {
-   "n": 36,
+   "n": 48,
    "speaker": "target",
    "text": "J · U · N · G · E … Junge.",
    "onscreen": "J · U · N · G · E — Junge",
@@ -343,15 +451,15 @@
    "bar": "ولد"
   },
   {
-   "n": 37,
+   "n": 49,
    "speaker": "narration",
    "text": "Junge فيها خمسة أحرف. أول حرف يوت، وبعده أو وإن وجيه وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 38,
+   "n": 50,
    "speaker": "wordlist",
    "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
    "onscreen": "كلمات الدرس",
@@ -385,7 +493,7 @@
    "bar": "كلمات الدرس"
   },
   {
-   "n": 39,
+   "n": 51,
    "speaker": "target",
    "text": "Stadt · Sport · Zucker.",
    "onscreen": "Stadt · Sport · Zucker",
@@ -408,7 +516,7 @@
    "bar": "كلمات الدرس"
   },
   {
-   "n": 40,
+   "n": 52,
    "speaker": "target",
    "text": "Pferd · Tschüss · Junge.",
    "onscreen": "Pferd · Tschüss · Junge",
@@ -431,7 +539,7 @@
    "bar": "كلمات الدرس"
   },
   {
-   "n": 41,
+   "n": 53,
    "speaker": "target",
    "text": "Stadt: إس · تيه · آه · ديه · تيه. Stadt.",
    "onscreen": "Stadt — إس · تيه · آه · ديه · تيه",
@@ -440,7 +548,7 @@
    "bar": "مدينة"
   },
   {
-   "n": 42,
+   "n": 54,
    "speaker": "target",
    "text": "Sport: إس · بيه · أو · إر · تيه. Sport.",
    "onscreen": "Sport — إس · بيه · أو · إر · تيه",
@@ -449,7 +557,7 @@
    "bar": "رياضة"
   },
   {
-   "n": 43,
+   "n": 55,
    "speaker": "target",
    "text": "Zucker: تسيت · أو · تسيه · كا · إيه · إر. Zucker.",
    "onscreen": "Zucker — تسيت · أو · تسيه · كا · إيه · إر",
@@ -458,7 +566,7 @@
    "bar": "سكر"
   },
   {
-   "n": 44,
+   "n": 56,
    "speaker": "narration",
    "text": "جملة تدريب: Stadt beginnt mit ST. ومعناها أن كلمة Stadt تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Stadt beginnt mit ST.",
@@ -466,7 +574,7 @@
    "bar": "كلمة Stadt تبدأ بحرف ST"
   },
   {
-   "n": 45,
+   "n": 57,
    "speaker": "target",
    "text": "Stadt beginnt mit ST.",
    "onscreen": "Stadt beginnt mit ST.",
@@ -475,7 +583,7 @@
    "bar": "كلمة Stadt تبدأ بحرف ST"
   },
   {
-   "n": 46,
+   "n": 58,
    "speaker": "narration",
    "text": "جملة تدريب: Sport beginnt mit SP. ومعناها أن كلمة Sport تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Sport beginnt mit SP.",
@@ -483,7 +591,7 @@
    "bar": "كلمة Sport تبدأ بحرف SP"
   },
   {
-   "n": 47,
+   "n": 59,
    "speaker": "target",
    "text": "Sport beginnt mit SP.",
    "onscreen": "Sport beginnt mit SP.",
@@ -492,7 +600,7 @@
    "bar": "كلمة Sport تبدأ بحرف SP"
   },
   {
-   "n": 48,
+   "n": 60,
    "speaker": "narration",
    "text": "جملة تدريب: Zucker beginnt mit CK. ومعناها أن كلمة Zucker تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Zucker beginnt mit CK.",
@@ -500,7 +608,7 @@
    "bar": "كلمة Zucker تبدأ بحرف CK"
   },
   {
-   "n": 49,
+   "n": 61,
    "speaker": "target",
    "text": "Zucker beginnt mit CK.",
    "onscreen": "Zucker beginnt mit CK.",
@@ -509,7 +617,7 @@
    "bar": "كلمة Zucker تبدأ بحرف CK"
   },
   {
-   "n": 50,
+   "n": 62,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Pferd hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Pferd هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Pferd hat fünf Buchstaben.",
@@ -517,7 +625,7 @@
    "bar": "كلمة Pferd تبدأ بحرف PF"
   },
   {
-   "n": 51,
+   "n": 63,
    "speaker": "target",
    "text": "Das Wort Pferd hat fünf Buchstaben.",
    "onscreen": "Das Wort Pferd hat fünf Buchstaben.",
@@ -526,7 +634,7 @@
    "bar": "كلمة Pferd تبدأ بحرف PF"
   },
   {
-   "n": 52,
+   "n": 64,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Tschüss hat sieben Buchstaben. ومعناها أن عدد أحرف كلمة Tschüss هو سبعة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Tschüss hat sieben Buchstaben.",
@@ -534,7 +642,7 @@
    "bar": "كلمة Tschüss تبدأ بحرف TSCH"
   },
   {
-   "n": 53,
+   "n": 65,
    "speaker": "target",
    "text": "Das Wort Tschüss hat sieben Buchstaben.",
    "onscreen": "Das Wort Tschüss hat sieben Buchstaben.",
@@ -543,7 +651,7 @@
    "bar": "كلمة Tschüss تبدأ بحرف TSCH"
   },
   {
-   "n": 54,
+   "n": 66,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Junge hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Junge هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Junge hat fünf Buchstaben.",
@@ -551,7 +659,7 @@
    "bar": "كلمة Junge تبدأ بحرف NG"
   },
   {
-   "n": 55,
+   "n": 67,
    "speaker": "target",
    "text": "Das Wort Junge hat fünf Buchstaben.",
    "onscreen": "Das Wort Junge hat fünf Buchstaben.",
@@ -560,7 +668,7 @@
    "bar": "كلمة Junge تبدأ بحرف NG"
   },
   {
-   "n": 56,
+   "n": 68,
    "speaker": "narration",
    "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
    "onscreen": "مراجعة",
@@ -568,7 +676,7 @@
    "bar": "الكلمات الست"
   },
   {
-   "n": 57,
+   "n": 69,
    "speaker": "target",
    "text": "Stadt.",
    "onscreen": "Stadt — مدينة",
@@ -583,7 +691,7 @@
    "bar": "مدينة"
   },
   {
-   "n": 58,
+   "n": 70,
    "speaker": "target",
    "text": "Sport.",
    "onscreen": "Sport — رياضة",
@@ -598,7 +706,7 @@
    "bar": "رياضة"
   },
   {
-   "n": 59,
+   "n": 71,
    "speaker": "target",
    "text": "Zucker.",
    "onscreen": "Zucker — سكر",
@@ -613,7 +721,7 @@
    "bar": "سكر"
   },
   {
-   "n": 60,
+   "n": 72,
    "speaker": "target",
    "text": "Pferd.",
    "onscreen": "Pferd — حصان",
@@ -628,7 +736,7 @@
    "bar": "حصان"
   },
   {
-   "n": 61,
+   "n": 73,
    "speaker": "target",
    "text": "Tschüss.",
    "onscreen": "Tschüss — سلام",
@@ -643,7 +751,7 @@
    "bar": "سلام"
   },
   {
-   "n": 62,
+   "n": 74,
    "speaker": "target",
    "text": "Junge.",
    "onscreen": "Junge — ولد",
@@ -658,7 +766,7 @@
    "bar": "ولد"
   },
   {
-   "n": 63,
+   "n": 75,
    "speaker": "quiz",
    "text": "السؤال رقم 1: ما معنى كلمة Stadt؟",
    "onscreen": "Stadt = ؟",
@@ -671,7 +779,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 64,
+   "n": 76,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: مدينة. وفيها الصوت ST الذي أخذناه.",
    "onscreen": "الإجابة: مدينة",
@@ -679,7 +787,7 @@
    "bar": "Stadt = مدينة"
   },
   {
-   "n": 65,
+   "n": 77,
    "speaker": "quiz",
    "text": "السؤال رقم 2: ما معنى كلمة Sport؟",
    "onscreen": "Sport = ؟",
@@ -692,7 +800,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 66,
+   "n": 78,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: رياضة. وفيها الصوت SP الذي أخذناه.",
    "onscreen": "الإجابة: رياضة",
@@ -700,7 +808,7 @@
    "bar": "Sport = رياضة"
   },
   {
-   "n": 67,
+   "n": 79,
    "speaker": "quiz",
    "text": "السؤال رقم 3: ما معنى كلمة Zucker؟",
    "onscreen": "Zucker = ؟",
@@ -713,7 +821,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 68,
+   "n": 80,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: سكر. وفيها الصوت CK الذي أخذناه.",
    "onscreen": "الإجابة: سكر",
@@ -721,7 +829,7 @@
    "bar": "Zucker = سكر"
   },
   {
-   "n": 69,
+   "n": 81,
    "speaker": "quiz",
    "text": "السؤال رقم 4: ما معنى كلمة Pferd؟",
    "onscreen": "Pferd = ؟",
@@ -734,7 +842,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 70,
+   "n": 82,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: حصان. وفيها الصوت PF الذي أخذناه.",
    "onscreen": "الإجابة: حصان",
@@ -742,7 +850,7 @@
    "bar": "Pferd = حصان"
   },
   {
-   "n": 71,
+   "n": 83,
    "speaker": "quiz",
    "text": "السؤال رقم 5: ما معنى كلمة Tschüss؟",
    "onscreen": "Tschüss = ؟",
@@ -755,7 +863,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 72,
+   "n": 84,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: سلام. وفيها الصوت TSCH الذي أخذناه.",
    "onscreen": "الإجابة: سلام",
@@ -763,7 +871,7 @@
    "bar": "Tschüss = سلام"
   },
   {
-   "n": 73,
+   "n": 85,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم ST وSP وCK وPF وTSCH وNG. القاعدة التي يجب أن تتذكرها: في أول الكلمة يُنطق شت، وفي الوسط ست كما في Fenster. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
@@ -771,7 +879,7 @@
    "bar": "خلاصة الدرس"
   },
   {
-   "n": 74,
+   "n": 86,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
@@ -779,7 +887,7 @@
    "bar": "الواجب"
   },
   {
-   "n": 75,
+   "n": 87,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",

@@ -44,14 +44,32 @@
   {
    "n": 4,
    "speaker": "target",
-   "text": "Apfel … Name · Mann.",
-   "onscreen": "Apfel · Name · Mann",
+   "text": "Apfel … تفاحة.",
+   "onscreen": "Apfel = تفاحة",
    "card": "board",
-   "extra_pause": 2.0,
+   "extra_pause": 1.5,
    "bar": "تفاحة"
   },
   {
    "n": 5,
+   "speaker": "target",
+   "text": "Name … اسم.",
+   "onscreen": "Name = اسم",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "اسم"
+  },
+  {
+   "n": 6,
+   "speaker": "target",
+   "text": "Mann … رجل.",
+   "onscreen": "Mann = رجل",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "رجل"
+  },
+  {
+   "n": 7,
    "speaker": "narration",
    "text": "انتبه هنا: للحرف A مدتان، طويلة كما في Name وقصيرة كما في Mann، والمدة تغيّر المعنى.",
    "onscreen": "انتبه",
@@ -59,7 +77,7 @@
    "bar": ""
   },
   {
-   "n": 6,
+   "n": 8,
    "speaker": "target",
    "text": "A · P · F · E · L … Apfel.",
    "onscreen": "A · P · F · E · L — Apfel",
@@ -68,15 +86,15 @@
    "bar": "تفاحة"
   },
   {
-   "n": 7,
+   "n": 9,
    "speaker": "narration",
    "text": "Apfel فيها خمسة أحرف. أول حرف آه، وبعده بيه وإف وإيه وإل. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 8,
+   "n": 10,
    "speaker": "letter",
    "text": "ننتقل إلى الحرف E. يُسمى إيه، وصوته إ مفتوحة. وكلمة Elefant معناها فيل.",
    "onscreen": "Elefant = فيل",
@@ -86,7 +104,7 @@
    "bar": "فيل"
   },
   {
-   "n": 9,
+   "n": 11,
    "speaker": "target",
    "text": "Elefant.",
    "onscreen": "Elefant — فيل",
@@ -97,16 +115,34 @@
    "bar": "فيل"
   },
   {
-   "n": 10,
+   "n": 12,
    "speaker": "target",
-   "text": "Elefant … Bett · Beet.",
-   "onscreen": "Elefant · Bett · Beet",
+   "text": "Elefant.",
+   "onscreen": "Elefant",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "فيل"
+   "extra_pause": 1.5,
+   "bar": ""
   },
   {
-   "n": 11,
+   "n": 13,
+   "speaker": "target",
+   "text": "Bett … سرير.",
+   "onscreen": "Bett = سرير",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "سرير"
+  },
+  {
+   "n": 14,
+   "speaker": "target",
+   "text": "Beet … حوض نباتات.",
+   "onscreen": "Beet = حوض نباتات",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "حوض نباتات"
+  },
+  {
+   "n": 15,
    "speaker": "narration",
    "text": "انتبه هنا: للحرف E ثلاث حالات: طويلة كما في Beet، وقصيرة كما في Bett، وخفيفة في الآخر كما في bitte.",
    "onscreen": "انتبه",
@@ -114,7 +150,7 @@
    "bar": ""
   },
   {
-   "n": 12,
+   "n": 16,
    "speaker": "target",
    "text": "E · L · E · F · A · N · T … Elefant.",
    "onscreen": "E · L · E · F · A · N · T — Elefant",
@@ -123,15 +159,15 @@
    "bar": "فيل"
   },
   {
-   "n": 13,
+   "n": 17,
    "speaker": "narration",
    "text": "Elefant فيها سبعة أحرف. أول حرف إيه، وبعده إل وإيه وإف وآه وإن وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 14,
+   "n": 18,
    "speaker": "letter",
    "text": "ننتقل إلى الحرف I. يُسمى إي، وصوته إ. وكلمة ist معناها هو.",
    "onscreen": "ist = هو",
@@ -141,7 +177,7 @@
    "bar": "هو"
   },
   {
-   "n": 15,
+   "n": 19,
    "speaker": "target",
    "text": "ist.",
    "onscreen": "ist — هو",
@@ -152,16 +188,34 @@
    "bar": "هو"
   },
   {
-   "n": 16,
+   "n": 20,
    "speaker": "target",
-   "text": "ist … Kino · Fisch.",
-   "onscreen": "ist · Kino · Fisch",
+   "text": "ist.",
+   "onscreen": "ist",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "هو"
+   "extra_pause": 1.5,
+   "bar": ""
   },
   {
-   "n": 17,
+   "n": 21,
+   "speaker": "target",
+   "text": "Kino … سينما.",
+   "onscreen": "Kino = سينما",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "سينما"
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "Fisch … سمكة.",
+   "onscreen": "Fisch = سمكة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "سمكة"
+  },
+  {
+   "n": 23,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف I ليس آي كما في الإنجليزية، بل إ قصيرة أو طويلة.",
    "onscreen": "انتبه",
@@ -169,7 +223,7 @@
    "bar": ""
   },
   {
-   "n": 18,
+   "n": 24,
    "speaker": "target",
    "text": "I · S · T … ist.",
    "onscreen": "I · S · T — ist",
@@ -178,15 +232,15 @@
    "bar": "هو"
   },
   {
-   "n": 19,
+   "n": 25,
    "speaker": "narration",
    "text": "ist فيها ثلاثة أحرف. أول حرف إي، وبعده إس وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 20,
+   "n": 26,
    "speaker": "letter",
    "text": "ننتقل إلى الحرف O. يُسمى أو، وصوته أو. وكلمة Obst معناها فاكهة.",
    "onscreen": "Obst = فاكهة",
@@ -196,7 +250,7 @@
    "bar": "فاكهة"
   },
   {
-   "n": 21,
+   "n": 27,
    "speaker": "target",
    "text": "Obst.",
    "onscreen": "Obst — فاكهة",
@@ -207,16 +261,34 @@
    "bar": "فاكهة"
   },
   {
-   "n": 22,
+   "n": 28,
    "speaker": "target",
-   "text": "Obst … Sohn · Sonne.",
-   "onscreen": "Obst · Sohn · Sonne",
+   "text": "Obst.",
+   "onscreen": "Obst",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "فاكهة"
+   "extra_pause": 1.5,
+   "bar": ""
   },
   {
-   "n": 23,
+   "n": 29,
+   "speaker": "target",
+   "text": "Sohn … ابن.",
+   "onscreen": "Sohn = ابن",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "ابن"
+  },
+  {
+   "n": 30,
+   "speaker": "target",
+   "text": "Sonne … شمس.",
+   "onscreen": "Sonne = شمس",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "شمس"
+  },
+  {
+   "n": 31,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف O طويل كما في Sohn وقصير كما في Sonne، والفم مستدير.",
    "onscreen": "انتبه",
@@ -224,7 +296,7 @@
    "bar": ""
   },
   {
-   "n": 24,
+   "n": 32,
    "speaker": "target",
    "text": "O · B · S · T … Obst.",
    "onscreen": "O · B · S · T — Obst",
@@ -233,15 +305,15 @@
    "bar": "فاكهة"
   },
   {
-   "n": 25,
+   "n": 33,
    "speaker": "narration",
    "text": "Obst فيها أربعة أحرف. أول حرف أو، وبعده بيه وإس وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 26,
+   "n": 34,
    "speaker": "letter",
    "text": "الحرف التالي U. يُسمى أو، وصوته أو مضمومة. ومثال عليه: Uhr، ومعناها ساعة.",
    "onscreen": "Uhr = ساعة",
@@ -251,7 +323,7 @@
    "bar": "ساعة"
   },
   {
-   "n": 27,
+   "n": 35,
    "speaker": "target",
    "text": "Uhr.",
    "onscreen": "Uhr — ساعة",
@@ -262,16 +334,34 @@
    "bar": "ساعة"
   },
   {
-   "n": 28,
+   "n": 36,
    "speaker": "target",
-   "text": "Uhr … Mutter · gut.",
-   "onscreen": "Uhr · Mutter · gut",
+   "text": "Uhr … ساعة.",
+   "onscreen": "Uhr = ساعة",
    "card": "board",
-   "extra_pause": 2.0,
+   "extra_pause": 1.5,
    "bar": "ساعة"
   },
   {
-   "n": 29,
+   "n": 37,
+   "speaker": "target",
+   "text": "Mutter … أم.",
+   "onscreen": "Mutter = أم",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أم"
+  },
+  {
+   "n": 38,
+   "speaker": "target",
+   "text": "gut … جيد.",
+   "onscreen": "gut = جيد",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "جيد"
+  },
+  {
+   "n": 39,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف U طويل كما في Uhr وقصير كما في Mutter، والشفتان مستديرتان.",
    "onscreen": "انتبه",
@@ -279,7 +369,7 @@
    "bar": ""
   },
   {
-   "n": 30,
+   "n": 40,
    "speaker": "target",
    "text": "U · H · R … Uhr.",
    "onscreen": "U · H · R — Uhr",
@@ -288,15 +378,15 @@
    "bar": "ساعة"
   },
   {
-   "n": 31,
+   "n": 41,
    "speaker": "narration",
    "text": "Uhr فيها ثلاثة أحرف. أول حرف أو، وبعده ها وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 32,
+   "n": 42,
    "speaker": "wordlist",
    "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
    "onscreen": "كلمات الدرس",
@@ -326,7 +416,7 @@
    "bar": "كلمات الدرس"
   },
   {
-   "n": 33,
+   "n": 43,
    "speaker": "target",
    "text": "Apfel · Elefant.",
    "onscreen": "Apfel · Elefant",
@@ -345,7 +435,7 @@
    "bar": "كلمات الدرس"
   },
   {
-   "n": 34,
+   "n": 44,
    "speaker": "target",
    "text": "ist · Obst · Uhr.",
    "onscreen": "ist · Obst · Uhr",
@@ -368,7 +458,7 @@
    "bar": "كلمات الدرس"
   },
   {
-   "n": 35,
+   "n": 45,
    "speaker": "target",
    "text": "Apfel: آه · بيه · إف · إيه · إل. Apfel.",
    "onscreen": "Apfel — آه · بيه · إف · إيه · إل",
@@ -377,7 +467,7 @@
    "bar": "تفاحة"
   },
   {
-   "n": 36,
+   "n": 46,
    "speaker": "target",
    "text": "Elefant: إيه · إل · إيه · إف · آه · إن · تيه. Elefant.",
    "onscreen": "Elefant — إيه · إل · إيه · إف · آه · إن · تيه",
@@ -386,7 +476,7 @@
    "bar": "فيل"
   },
   {
-   "n": 37,
+   "n": 47,
    "speaker": "target",
    "text": "ist: إي · إس · تيه. ist.",
    "onscreen": "ist — إي · إس · تيه",
@@ -395,7 +485,7 @@
    "bar": "هو"
   },
   {
-   "n": 38,
+   "n": 48,
    "speaker": "target",
    "text": "Staat … Stadt … Staat.",
    "onscreen": "Staat · Stadt · Staat",
@@ -404,7 +494,7 @@
    "bar": ""
   },
   {
-   "n": 39,
+   "n": 49,
    "speaker": "narration",
    "text": "استمع إلى الفرق: Staat، آه طويلة طويلة، ومعناها دولة. وStadt، آه قصيرة قصيرة، ومعناها مدينة. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
    "onscreen": "فرق المدة",
@@ -412,7 +502,7 @@
    "bar": ""
   },
   {
-   "n": 40,
+   "n": 50,
    "speaker": "target",
    "text": "Beet … Bett … Beet.",
    "onscreen": "Beet · Bett · Beet",
@@ -421,7 +511,7 @@
    "bar": ""
   },
   {
-   "n": 41,
+   "n": 51,
    "speaker": "narration",
    "text": "استمع إلى الفرق: Beet، إيه طويلة طويلة، ومعناها حوض زرع. وBett، إيه قصيرة قصيرة، ومعناها سرير. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
    "onscreen": "فرق المدة",
@@ -429,7 +519,7 @@
    "bar": ""
   },
   {
-   "n": 42,
+   "n": 52,
    "speaker": "target",
    "text": "Miete … Mitte … Miete.",
    "onscreen": "Miete · Mitte · Miete",
@@ -438,7 +528,7 @@
    "bar": ""
   },
   {
-   "n": 43,
+   "n": 53,
    "speaker": "narration",
    "text": "استمع إلى الفرق: Miete، إي طويلة طويلة، ومعناها إيجار. وMitte، إ قصيرة قصيرة، ومعناها وسط. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
    "onscreen": "فرق المدة",
@@ -446,7 +536,7 @@
    "bar": ""
   },
   {
-   "n": 44,
+   "n": 54,
    "speaker": "target",
    "text": "Sohn … Sonne … Sohn.",
    "onscreen": "Sohn · Sonne · Sohn",
@@ -455,7 +545,7 @@
    "bar": ""
   },
   {
-   "n": 45,
+   "n": 55,
    "speaker": "narration",
    "text": "استمع إلى الفرق: Sohn، أو طويلة طويلة، ومعناها ابن. وSonne، أو قصيرة قصيرة، ومعناها شمس. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
    "onscreen": "فرق المدة",
@@ -463,7 +553,7 @@
    "bar": ""
   },
   {
-   "n": 46,
+   "n": 56,
    "speaker": "target",
    "text": "Uhr … Mutter … Uhr.",
    "onscreen": "Uhr · Mutter · Uhr",
@@ -472,7 +562,7 @@
    "bar": ""
   },
   {
-   "n": 47,
+   "n": 57,
    "speaker": "narration",
    "text": "استمع إلى الفرق: Uhr، أو طويلة طويلة، ومعناها ساعة. وMutter، أو قصيرة قصيرة، ومعناها أم. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
    "onscreen": "فرق المدة",
@@ -480,7 +570,7 @@
    "bar": ""
   },
   {
-   "n": 48,
+   "n": 58,
    "speaker": "narration",
    "text": "جملة تدريب: Apfel beginnt mit A. ومعناها أن كلمة Apfel تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Apfel beginnt mit A.",
@@ -488,7 +578,7 @@
    "bar": "كلمة Apfel تبدأ بحرف A"
   },
   {
-   "n": 49,
+   "n": 59,
    "speaker": "target",
    "text": "Apfel beginnt mit A.",
    "onscreen": "Apfel beginnt mit A.",
@@ -497,7 +587,7 @@
    "bar": "كلمة Apfel تبدأ بحرف A"
   },
   {
-   "n": 50,
+   "n": 60,
    "speaker": "narration",
    "text": "جملة تدريب: Elefant beginnt mit E. ومعناها أن كلمة Elefant تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Elefant beginnt mit E.",
@@ -505,7 +595,7 @@
    "bar": "كلمة Elefant تبدأ بحرف E"
   },
   {
-   "n": 51,
+   "n": 61,
    "speaker": "target",
    "text": "Elefant beginnt mit E.",
    "onscreen": "Elefant beginnt mit E.",
@@ -514,7 +604,7 @@
    "bar": "كلمة Elefant تبدأ بحرف E"
   },
   {
-   "n": 52,
+   "n": 62,
    "speaker": "narration",
    "text": "جملة تدريب: ist beginnt mit I. ومعناها أن كلمة ist تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "ist beginnt mit I.",
@@ -522,7 +612,7 @@
    "bar": "كلمة ist تبدأ بحرف I"
   },
   {
-   "n": 53,
+   "n": 63,
    "speaker": "target",
    "text": "ist beginnt mit I.",
    "onscreen": "ist beginnt mit I.",
@@ -531,7 +621,7 @@
    "bar": "كلمة ist تبدأ بحرف I"
   },
   {
-   "n": 54,
+   "n": 64,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Obst hat vier Buchstaben. ومعناها أن عدد أحرف كلمة Obst هو أربعة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Obst hat vier Buchstaben.",
@@ -539,7 +629,7 @@
    "bar": "كلمة Obst تبدأ بحرف O"
   },
   {
-   "n": 55,
+   "n": 65,
    "speaker": "target",
    "text": "Das Wort Obst hat vier Buchstaben.",
    "onscreen": "Das Wort Obst hat vier Buchstaben.",
@@ -548,7 +638,7 @@
    "bar": "كلمة Obst تبدأ بحرف O"
   },
   {
-   "n": 56,
+   "n": 66,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Uhr hat 3 Buchstaben. ومعناها أن عدد أحرف كلمة Uhr هو ثلاثة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Uhr hat 3 Buchstaben.",
@@ -556,7 +646,7 @@
    "bar": "كلمة Uhr تبدأ بحرف U"
   },
   {
-   "n": 57,
+   "n": 67,
    "speaker": "target",
    "text": "Das Wort Uhr hat 3 Buchstaben.",
    "onscreen": "Das Wort Uhr hat 3 Buchstaben.",
@@ -565,7 +655,7 @@
    "bar": "كلمة Uhr تبدأ بحرف U"
   },
   {
-   "n": 58,
+   "n": 68,
    "speaker": "narration",
    "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
    "onscreen": "مراجعة",
@@ -573,7 +663,7 @@
    "bar": "الكلمات الست"
   },
   {
-   "n": 59,
+   "n": 69,
    "speaker": "target",
    "text": "Apfel.",
    "onscreen": "Apfel — تفاحة",
@@ -588,7 +678,7 @@
    "bar": "تفاحة"
   },
   {
-   "n": 60,
+   "n": 70,
    "speaker": "target",
    "text": "Elefant.",
    "onscreen": "Elefant — فيل",
@@ -603,7 +693,7 @@
    "bar": "فيل"
   },
   {
-   "n": 61,
+   "n": 71,
    "speaker": "target",
    "text": "ist.",
    "onscreen": "ist — هو",
@@ -618,7 +708,7 @@
    "bar": "هو"
   },
   {
-   "n": 62,
+   "n": 72,
    "speaker": "target",
    "text": "Obst.",
    "onscreen": "Obst — فاكهة",
@@ -633,7 +723,7 @@
    "bar": "فاكهة"
   },
   {
-   "n": 63,
+   "n": 73,
    "speaker": "target",
    "text": "Uhr.",
    "onscreen": "Uhr — ساعة",
@@ -648,7 +738,7 @@
    "bar": "ساعة"
   },
   {
-   "n": 64,
+   "n": 74,
    "speaker": "quiz",
    "text": "السؤال رقم 1: ما معنى كلمة Apfel؟",
    "onscreen": "Apfel = ؟",
@@ -661,7 +751,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 65,
+   "n": 75,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: تفاحة. وفيها الحرف A الذي أخذناه.",
    "onscreen": "الإجابة: تفاحة",
@@ -669,7 +759,7 @@
    "bar": "Apfel = تفاحة"
   },
   {
-   "n": 66,
+   "n": 76,
    "speaker": "quiz",
    "text": "السؤال رقم 2: ما معنى كلمة Elefant؟",
    "onscreen": "Elefant = ؟",
@@ -682,7 +772,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 67,
+   "n": 77,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: فيل. وفيها الحرف E الذي أخذناه.",
    "onscreen": "الإجابة: فيل",
@@ -690,7 +780,7 @@
    "bar": "Elefant = فيل"
   },
   {
-   "n": 68,
+   "n": 78,
    "speaker": "quiz",
    "text": "السؤال رقم 3: ما معنى كلمة ist؟",
    "onscreen": "ist = ؟",
@@ -703,7 +793,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 69,
+   "n": 79,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: هو. وفيها الحرف I الذي أخذناه.",
    "onscreen": "الإجابة: هو",
@@ -711,7 +801,7 @@
    "bar": "ist = هو"
   },
   {
-   "n": 70,
+   "n": 80,
    "speaker": "quiz",
    "text": "السؤال رقم 4: ما معنى كلمة Obst؟",
    "onscreen": "Obst = ؟",
@@ -724,7 +814,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 71,
+   "n": 81,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: فاكهة. وفيها الحرف O الذي أخذناه.",
    "onscreen": "الإجابة: فاكهة",
@@ -732,7 +822,7 @@
    "bar": "Obst = فاكهة"
   },
   {
-   "n": 72,
+   "n": 82,
    "speaker": "quiz",
    "text": "السؤال رقم 5: ما معنى كلمة Uhr؟",
    "onscreen": "Uhr = ؟",
@@ -745,7 +835,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 73,
+   "n": 83,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: ساعة. وفيها الحرف U الذي أخذناه.",
    "onscreen": "الإجابة: ساعة",
@@ -753,7 +843,7 @@
    "bar": "Uhr = ساعة"
   },
   {
-   "n": 74,
+   "n": 84,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم A وE وI وO وU. القاعدة التي يجب أن تتذكرها: للحرف A مدتان، طويلة كما في Name وقصيرة كما في Mann، والمدة تغيّر المعنى. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
@@ -761,7 +851,7 @@
    "bar": "خلاصة الدرس"
   },
   {
-   "n": 75,
+   "n": 85,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
@@ -769,7 +859,7 @@
    "bar": "الواجب"
   },
   {
-   "n": 76,
+   "n": 86,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",

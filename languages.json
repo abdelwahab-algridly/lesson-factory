@@ -4,7 +4,7 @@
     "level": "A1.1",
     "name_ar": "الألمانية",
     "name_native": "Deutsch",
-    "narration_voice": "ar-SY-AmanyNeural",
+    "narration_voice": "ar-SA-ZariyahNeural",
     "target_voice": "de-DE-TanjaNeural",
     "teacher": "teacher_f1",
     "video_prefix": "a11",
@@ -14,6 +14,6 @@
       "A1.1": "ar-fusha",
       "A1.2+": "none"
     },
-    "voice_policy": "female voices only: ar-SY-AmanyNeural for the Fusha Arabic narration, de-DE-TanjaNeural for the German"
+    "voice_policy": "female voices only: ar-SA-ZariyahNeural for the Fusha Arabic narration, de-DE-TanjaNeural for the German"
   }
 }

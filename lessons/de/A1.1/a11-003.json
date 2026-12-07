@@ -44,14 +44,32 @@
   {
    "n": 4,
    "speaker": "target",
-   "text": "Schule … schön · Fisch.",
-   "onscreen": "Schule · schön · Fisch",
+   "text": "Schule.",
+   "onscreen": "Schule",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مدرسة"
+   "extra_pause": 1.5,
+   "bar": ""
   },
   {
    "n": 5,
+   "speaker": "target",
+   "text": "schön … جميل.",
+   "onscreen": "schön = جميل",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "جميل"
+  },
+  {
+   "n": 6,
+   "speaker": "target",
+   "text": "Fisch … سمكة.",
+   "onscreen": "Fisch = سمكة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "سمكة"
+  },
+  {
+   "n": 7,
    "speaker": "narration",
    "text": "انتبه هنا: ثلاثة حروف وصوت واحد هو ش.",
    "onscreen": "انتبه",
@@ -59,7 +77,7 @@
    "bar": ""
   },
   {
-   "n": 6,
+   "n": 8,
    "speaker": "target",
    "text": "S · C · H · U · L · E … Schule.",
    "onscreen": "S · C · H · U · L · E — Schule",
@@ -68,15 +86,15 @@
    "bar": "مدرسة"
   },
   {
-   "n": 7,
+   "n": 9,
    "speaker": "narration",
    "text": "Schule فيها ستة أحرف. أول حرف إس، وبعده تسيه وها وأو وإل وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 8,
+   "n": 10,
    "speaker": "letter",
    "text": "ننتقل إلى الصوت المركب CH. يُسمى تسيه ها، وصوته خ أو ش خفيفة. وكلمة Buch معناها كتاب.",
    "onscreen": "Buch = كتاب",
@@ -86,7 +104,7 @@
    "bar": "كتاب"
   },
   {
-   "n": 9,
+   "n": 11,
    "speaker": "target",
    "text": "Buch.",
    "onscreen": "Buch — كتاب",
@@ -97,16 +115,34 @@
    "bar": "كتاب"
   },
   {
-   "n": 10,
+   "n": 12,
    "speaker": "target",
-   "text": "Buch … ich · Nacht.",
-   "onscreen": "Buch · ich · Nacht",
+   "text": "Buch.",
+   "onscreen": "Buch",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كتاب"
+   "extra_pause": 1.5,
+   "bar": ""
   },
   {
-   "n": 11,
+   "n": 13,
+   "speaker": "target",
+   "text": "ich … أنا.",
+   "onscreen": "ich = أنا",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أنا"
+  },
+  {
+   "n": 14,
+   "speaker": "target",
+   "text": "Nacht … ليل.",
+   "onscreen": "Nacht = ليل",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "ليل"
+  },
+  {
+   "n": 15,
    "speaker": "narration",
    "text": "انتبه هنا: بعد A وO وU يُنطق خ، وبعد I وE يُنطق ش خفيفة.",
    "onscreen": "انتبه",
@@ -114,7 +150,7 @@
    "bar": ""
   },
   {
-   "n": 12,
+   "n": 16,
    "speaker": "target",
    "text": "B · U · C · H … Buch.",
    "onscreen": "B · U · C · H — Buch",
@@ -123,15 +159,15 @@
    "bar": "كتاب"
   },
   {
-   "n": 13,
+   "n": 17,
    "speaker": "narration",
    "text": "Buch فيها أربعة أحرف. أول حرف بيه، وبعده أو وتسيه وها. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 14,
+   "n": 18,
    "speaker": "letter",
    "text": "ننتقل إلى الصوت المركب EI. يُسمى إيه إي، وصوته آي. وكلمة ein معناها واحد.",
    "onscreen": "ein = واحد",
@@ -141,7 +177,7 @@
    "bar": "واحد"
   },
   {
-   "n": 15,
+   "n": 19,
    "speaker": "target",
    "text": "ein.",
    "onscreen": "ein — واحد",
@@ -152,16 +188,34 @@
    "bar": "واحد"
   },
   {
-   "n": 16,
+   "n": 20,
    "speaker": "target",
-   "text": "ein … Wein · mein.",
-   "onscreen": "ein · Wein · mein",
+   "text": "ein.",
+   "onscreen": "ein",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "واحد"
+   "extra_pause": 1.5,
+   "bar": ""
   },
   {
-   "n": 17,
+   "n": 21,
+   "speaker": "target",
+   "text": "Wein … نبيذ.",
+   "onscreen": "Wein = نبيذ",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "نبيذ"
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "mein … خاصتي.",
+   "onscreen": "mein = خاصتي",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "خاصتي"
+  },
+  {
+   "n": 23,
    "speaker": "narration",
    "text": "انتبه هنا: الحرفان EI يُنطقان آي، عكس IE الذي يُنطق إي طويلة.",
    "onscreen": "انتبه",
@@ -169,7 +223,7 @@
    "bar": ""
   },
   {
-   "n": 18,
+   "n": 24,
    "speaker": "target",
    "text": "E · I · N … ein.",
    "onscreen": "E · I · N — ein",
@@ -178,15 +232,15 @@
    "bar": "واحد"
   },
   {
-   "n": 19,
+   "n": 25,
    "speaker": "narration",
    "text": "ein فيها ثلاثة أحرف. أول حرف إيه، وبعده إي وإن. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 20,
+   "n": 26,
    "speaker": "letter",
    "text": "ننتقل إلى الصوت المركب IE. يُسمى إي إي، وصوته إي طويلة. وكلمة Liebe معناها حب.",
    "onscreen": "Liebe = حب",
@@ -196,7 +250,7 @@
    "bar": "حب"
   },
   {
-   "n": 21,
+   "n": 27,
    "speaker": "target",
    "text": "Liebe.",
    "onscreen": "Liebe — حب",
@@ -207,16 +261,34 @@
    "bar": "حب"
   },
   {
-   "n": 22,
+   "n": 28,
    "speaker": "target",
-   "text": "Liebe … vier · Bier.",
-   "onscreen": "Liebe · vier · Bier",
+   "text": "Liebe … حب.",
+   "onscreen": "Liebe = حب",
    "card": "board",
-   "extra_pause": 2.0,
+   "extra_pause": 1.5,
    "bar": "حب"
   },
   {
-   "n": 23,
+   "n": 29,
+   "speaker": "target",
+   "text": "vier … أربعة.",
+   "onscreen": "vier = أربعة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أربعة"
+  },
+  {
+   "n": 30,
+   "speaker": "target",
+   "text": "Bier … بيرة.",
+   "onscreen": "Bier = بيرة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيرة"
+  },
+  {
+   "n": 31,
    "speaker": "narration",
    "text": "انتبه هنا: الحرفان IE يُنطقان إي طويلة، وهذا أشهر خطأ للمبتدئ.",
    "onscreen": "انتبه",
@@ -224,7 +296,7 @@
    "bar": ""
   },
   {
-   "n": 24,
+   "n": 32,
    "speaker": "target",
    "text": "L · I · E · B · E … Liebe.",
    "onscreen": "L · I · E · B · E — Liebe",
@@ -233,15 +305,15 @@
    "bar": "حب"
   },
   {
-   "n": 25,
+   "n": 33,
    "speaker": "narration",
    "text": "Liebe فيها خمسة أحرف. أول حرف إل، وبعده إي وإيه وبيه وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 26,
+   "n": 34,
    "speaker": "letter",
    "text": "ننتقل إلى الصوت المركب AU. يُسمى آه أو، وصوته آو. وكلمة Haus معناها بيت.",
    "onscreen": "Haus = بيت",
@@ -251,7 +323,7 @@
    "bar": "بيت"
   },
   {
-   "n": 27,
+   "n": 35,
    "speaker": "target",
    "text": "Haus.",
    "onscreen": "Haus — بيت",
@@ -262,16 +334,34 @@
    "bar": "بيت"
   },
   {
-   "n": 28,
+   "n": 36,
    "speaker": "target",
-   "text": "Haus … Baum · Frau.",
-   "onscreen": "Haus · Baum · Frau",
+   "text": "Haus … بيت.",
+   "onscreen": "Haus = بيت",
    "card": "board",
-   "extra_pause": 2.0,
+   "extra_pause": 1.5,
    "bar": "بيت"
   },
   {
-   "n": 29,
+   "n": 37,
+   "speaker": "target",
+   "text": "Baum … شجرة.",
+   "onscreen": "Baum = شجرة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "شجرة"
+  },
+  {
+   "n": 38,
+   "speaker": "target",
+   "text": "Frau … امرأة.",
+   "onscreen": "Frau = امرأة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "امرأة"
+  },
+  {
+   "n": 39,
    "speaker": "narration",
    "text": "انتبه هنا: الحرفان AU يُنطقان آو، صوت واحد لا حرفان.",
    "onscreen": "انتبه",
@@ -279,7 +369,7 @@
    "bar": ""
   },
   {
-   "n": 30,
+   "n": 40,
    "speaker": "target",
    "text": "H · A · U · S … Haus.",
    "onscreen": "H · A · U · S — Haus",
@@ -288,15 +378,15 @@
    "bar": "بيت"
   },
   {
-   "n": 31,
+   "n": 41,
    "speaker": "narration",
    "text": "Haus فيها أربعة أحرف. أول حرف ها، وبعده آه وأو وإس. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 32,
+   "n": 42,
    "speaker": "letter",
    "text": "الصوت المركب التالي EU. يُسمى إيه أو، وصوته أوي. ومثال عليه: neu، ومعناها جديد.",
    "onscreen": "neu = جديد",
@@ -306,7 +396,7 @@
    "bar": "جديد"
   },
   {
-   "n": 33,
+   "n": 43,
    "speaker": "target",
    "text": "neu.",
    "onscreen": "neu — جديد",
@@ -317,16 +407,34 @@
    "bar": "جديد"
   },
   {
-   "n": 34,
+   "n": 44,
    "speaker": "target",
-   "text": "neu … neun · Häuser.",
-   "onscreen": "neu · neun · Häuser",
+   "text": "neu.",
+   "onscreen": "neu",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "جديد"
+   "extra_pause": 1.5,
+   "bar": ""
   },
   {
-   "n": 35,
+   "n": 45,
+   "speaker": "target",
+   "text": "neun … تسعة.",
+   "onscreen": "neun = تسعة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "تسعة"
+  },
+  {
+   "n": 46,
+   "speaker": "target",
+   "text": "Häuser … بيوت.",
+   "onscreen": "Häuser = بيوت",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيوت"
+  },
+  {
+   "n": 47,
    "speaker": "narration",
    "text": "انتبه هنا: EU وÄU كلاهما يُنطق أوي.",
    "onscreen": "انتبه",
@@ -334,7 +442,7 @@
    "bar": ""
   },
   {
-   "n": 36,
+   "n": 48,
    "speaker": "target",
    "text": "N · E · U … neu.",
    "onscreen": "N · E · U — neu",
@@ -343,15 +451,15 @@
    "bar": "جديد"
   },
   {
-   "n": 37,
+   "n": 49,
    "speaker": "narration",
    "text": "neu فيها ثلاثة أحرف. أول حرف إن، وبعده إيه وأو. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "هجِّ بنفسك",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 38,
+   "n": 50,
    "speaker": "wordlist",
    "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
    "onscreen": "كلمات الدرس",
@@ -385,7 +493,7 @@
    "bar": "كلمات الدرس"
   },
   {
-   "n": 39,
+   "n": 51,
    "speaker": "target",
    "text": "Schule · Buch · ein.",
    "onscreen": "Schule · Buch · ein",
@@ -408,7 +516,7 @@
    "bar": "كلمات الدرس"
   },
   {
-   "n": 40,
+   "n": 52,
    "speaker": "target",
    "text": "Liebe · Haus · neu.",
    "onscreen": "Liebe · Haus · neu",
@@ -431,7 +539,7 @@
    "bar": "كلمات الدرس"
   },
   {
-   "n": 41,
+   "n": 53,
    "speaker": "target",
    "text": "Schule: إس · تسيه · ها · أو · إل · إيه. Schule.",
    "onscreen": "Schule — إس · تسيه · ها · أو · إل · إيه",
@@ -440,7 +548,7 @@
    "bar": "مدرسة"
   },
   {
-   "n": 42,
+   "n": 54,
    "speaker": "target",
    "text": "Buch: بيه · أو · تسيه · ها. Buch.",
    "onscreen": "Buch — بيه · أو · تسيه · ها",
@@ -449,7 +557,7 @@
    "bar": "كتاب"
   },
   {
-   "n": 43,
+   "n": 55,
    "speaker": "target",
    "text": "ein: إيه · إي · إن. ein.",
    "onscreen": "ein — إيه · إي · إن",
@@ -458,7 +566,7 @@
    "bar": "واحد"
   },
   {
-   "n": 44,
+   "n": 56,
    "speaker": "narration",
    "text": "جملة تدريب: Schule beginnt mit SCH. ومعناها أن كلمة Schule تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Schule beginnt mit SCH.",
@@ -466,7 +574,7 @@
    "bar": "كلمة Schule تبدأ بحرف SCH"
   },
   {
-   "n": 45,
+   "n": 57,
    "speaker": "target",
    "text": "Schule beginnt mit SCH.",
    "onscreen": "Schule beginnt mit SCH.",
@@ -475,7 +583,7 @@
    "bar": "كلمة Schule تبدأ بحرف SCH"
   },
   {
-   "n": 46,
+   "n": 58,
    "speaker": "narration",
    "text": "جملة تدريب: Buch beginnt mit CH. ومعناها أن كلمة Buch تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Buch beginnt mit CH.",
@@ -483,7 +591,7 @@
    "bar": "كلمة Buch تبدأ بحرف CH"
   },
   {
-   "n": 47,
+   "n": 59,
    "speaker": "target",
    "text": "Buch beginnt mit CH.",
    "onscreen": "Buch beginnt mit CH.",
@@ -492,7 +600,7 @@
    "bar": "كلمة Buch تبدأ بحرف CH"
   },
   {
-   "n": 48,
+   "n": 60,
    "speaker": "narration",
    "text": "جملة تدريب: ein beginnt mit EI. ومعناها أن كلمة ein تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "ein beginnt mit EI.",
@@ -500,7 +608,7 @@
    "bar": "كلمة ein تبدأ بحرف EI"
   },
   {
-   "n": 49,
+   "n": 61,
    "speaker": "target",
    "text": "ein beginnt mit EI.",
    "onscreen": "ein beginnt mit EI.",
@@ -509,7 +617,7 @@
    "bar": "كلمة ein تبدأ بحرف EI"
   },
   {
-   "n": 50,
+   "n": 62,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Liebe hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Liebe هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Liebe hat fünf Buchstaben.",
@@ -517,7 +625,7 @@
    "bar": "كلمة Liebe تبدأ بحرف IE"
   },
   {
-   "n": 51,
+   "n": 63,
    "speaker": "target",
    "text": "Das Wort Liebe hat fünf Buchstaben.",
    "onscreen": "Das Wort Liebe hat fünf Buchstaben.",
@@ -526,7 +634,7 @@
    "bar": "كلمة Liebe تبدأ بحرف IE"
   },
   {
-   "n": 52,
+   "n": 64,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Haus hat vier Buchstaben. ومعناها أن عدد أحرف كلمة Haus هو أربعة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Haus hat vier Buchstaben.",
@@ -534,7 +642,7 @@
    "bar": "كلمة Haus تبدأ بحرف AU"
   },
   {
-   "n": 53,
+   "n": 65,
    "speaker": "target",
    "text": "Das Wort Haus hat vier Buchstaben.",
    "onscreen": "Das Wort Haus hat vier Buchstaben.",
@@ -543,7 +651,7 @@
    "bar": "كلمة Haus تبدأ بحرف AU"
   },
   {
-   "n": 54,
+   "n": 66,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort neu hat 3 Buchstaben. ومعناها أن عدد أحرف كلمة neu هو ثلاثة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort neu hat 3 Buchstaben.",
@@ -551,7 +659,7 @@
    "bar": "كلمة neu تبدأ بحرف EU"
   },
   {
-   "n": 55,
+   "n": 67,
    "speaker": "target",
    "text": "Das Wort neu hat 3 Buchstaben.",
    "onscreen": "Das Wort neu hat 3 Buchstaben.",
@@ -560,7 +668,7 @@
    "bar": "كلمة neu تبدأ بحرف EU"
   },
   {
-   "n": 56,
+   "n": 68,
    "speaker": "narration",
    "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
    "onscreen": "مراجعة",
@@ -568,7 +676,7 @@
    "bar": "الكلمات الست"
   },
   {
-   "n": 57,
+   "n": 69,
    "speaker": "target",
    "text": "Schule.",
    "onscreen": "Schule — مدرسة",
@@ -583,7 +691,7 @@
    "bar": "مدرسة"
   },
   {
-   "n": 58,
+   "n": 70,
    "speaker": "target",
    "text": "Buch.",
    "onscreen": "Buch — كتاب",
@@ -598,7 +706,7 @@
    "bar": "كتاب"
   },
   {
-   "n": 59,
+   "n": 71,
    "speaker": "target",
    "text": "ein.",
    "onscreen": "ein — واحد",
@@ -613,7 +721,7 @@
    "bar": "واحد"
   },
   {
-   "n": 60,
+   "n": 72,
    "speaker": "target",
    "text": "Liebe.",
    "onscreen": "Liebe — حب",
@@ -628,7 +736,7 @@
    "bar": "حب"
   },
   {
-   "n": 61,
+   "n": 73,
    "speaker": "target",
    "text": "Haus.",
    "onscreen": "Haus — بيت",
@@ -643,7 +751,7 @@
    "bar": "بيت"
   },
   {
-   "n": 62,
+   "n": 74,
    "speaker": "target",
    "text": "neu.",
    "onscreen": "neu — جديد",
@@ -658,7 +766,7 @@
    "bar": "جديد"
   },
   {
-   "n": 63,
+   "n": 75,
    "speaker": "quiz",
    "text": "السؤال رقم 1: ما معنى كلمة Schule؟",
    "onscreen": "Schule = ؟",
@@ -671,7 +779,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 64,
+   "n": 76,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: مدرسة. وفيها الصوت SCH الذي أخذناه.",
    "onscreen": "الإجابة: مدرسة",
@@ -679,7 +787,7 @@
    "bar": "Schule = مدرسة"
   },
   {
-   "n": 65,
+   "n": 77,
    "speaker": "quiz",
    "text": "السؤال رقم 2: ما معنى كلمة Buch؟",
    "onscreen": "Buch = ؟",
@@ -692,7 +800,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 66,
+   "n": 78,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: كتاب. وفيها الصوت CH الذي أخذناه.",
    "onscreen": "الإجابة: كتاب",
@@ -700,7 +808,7 @@
    "bar": "Buch = كتاب"
   },
   {
-   "n": 67,
+   "n": 79,
    "speaker": "quiz",
    "text": "السؤال رقم 3: ما معنى كلمة ein؟",
    "onscreen": "ein = ؟",
@@ -713,7 +821,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 68,
+   "n": 80,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: واحد. وفيها الصوت EI الذي أخذناه.",
    "onscreen": "الإجابة: واحد",
@@ -721,7 +829,7 @@
    "bar": "ein = واحد"
   },
   {
-   "n": 69,
+   "n": 81,
    "speaker": "quiz",
    "text": "السؤال رقم 4: ما معنى كلمة Liebe؟",
    "onscreen": "Liebe = ؟",
@@ -734,7 +842,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 70,
+   "n": 82,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: حب. وفيها الصوت IE الذي أخذناه.",
    "onscreen": "الإجابة: حب",
@@ -742,7 +850,7 @@
    "bar": "Liebe = حب"
   },
   {
-   "n": 71,
+   "n": 83,
    "speaker": "quiz",
    "text": "السؤال رقم 5: ما معنى كلمة Haus؟",
    "onscreen": "Haus = ؟",
@@ -755,7 +863,7 @@
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 72,
+   "n": 84,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: بيت. وفيها الصوت AU الذي أخذناه.",
    "onscreen": "الإجابة: بيت",
@@ -763,7 +871,7 @@
    "bar": "Haus = بيت"
   },
   {
-   "n": 73,
+   "n": 85,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم SCH وCH وEI وIE وAU وEU. القاعدة التي يجب أن تتذكرها: ثلاثة حروف وصوت واحد هو ش. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
@@ -771,7 +879,7 @@
    "bar": "خلاصة الدرس"
   },
   {
-   "n": 74,
+   "n": 86,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
@@ -779,7 +887,7 @@
    "bar": "الواجب"
   },
   {
-   "n": 75,
+   "n": 87,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",
