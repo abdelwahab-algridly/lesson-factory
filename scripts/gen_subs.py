@@ -8,6 +8,10 @@ import os
 import sys
 
 LANGS = ["de", "ar", "en", "fr", "it", "es", "tr", "ru"]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gen_scripts as G  # noqa: E402
+
+NAME_TO_LATIN = {v["name"]: G.LATIN_NAMES.get(k, k) for k, v in G.LETTERS.items()}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -40,7 +44,9 @@ def vtt(rows, lang, lexicon):
             text = r["bar"]
         else:
             text = lexicon.get(r["bar"], {}).get(lang)
-        if not text:
+        if not text and lang != "ar":
+            text = NAME_TO_LATIN.get(r["bar"], "")
+        if not text and lang != "de":
             text = lexicon.get(r["bar"], {}).get("en") or ""
         if not text:
             continue

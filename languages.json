@@ -1,19 +1,37 @@
 {
-  "de": {
-    "code": "de",
-    "level": "A1.1",
-    "name_ar": "الألمانية",
-    "name_native": "Deutsch",
+ "de": {
+  "code": "de",
+  "level": "A1.1",
+  "name_ar": "الألمانية",
+  "name_native": "Deutsch",
+  "narration_voice": "ar-SA-ZariyahNeural",
+  "target_voice": "de-DE-TanjaNeural",
+  "teacher": "teacher_f1",
+  "video_prefix": "a11",
+  "lesson_count": 220,
+  "footer": "المعلمة أماني · A1.1",
+  "explanation": {
+   "A1.1": "ar-fusha",
+   "A1.2+": "none"
+  },
+  "voice_policy": "female voices only: ar-SA-ZariyahNeural for the Fusha Arabic narration, de-DE-TanjaNeural for the German",
+  "levels": {
+   "A1.1": {
+    "narration_lang": "ar",
     "narration_voice": "ar-SA-ZariyahNeural",
-    "target_voice": "de-DE-TanjaNeural",
-    "teacher": "teacher_f1",
-    "video_prefix": "a11",
-    "lesson_count": 220,
-    "footer": "المعلمة أماني · A1.1",
-    "explanation": {
-      "A1.1": "ar-fusha",
-      "A1.2+": "none"
-    },
-    "voice_policy": "female voices only: ar-SA-ZariyahNeural for the Fusha Arabic narration, de-DE-TanjaNeural for the German"
+    "video_seconds": [
+     300,
+     420
+    ]
+   },
+   "A1.2+": {
+    "narration_lang": "de",
+    "narration_voice": "de-DE-TanjaNeural",
+    "video_seconds": [
+     300,
+     420
+    ]
+   }
   }
+ }
 }

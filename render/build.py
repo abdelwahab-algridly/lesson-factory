@@ -144,7 +144,8 @@ def main():
     for b in blocks:
         b["_dur"] = max(0.4, b["_dur"])
     speech = sum(b["_dur"] for b in blocks)
-    target = float(lesson.get("duration_target_sec") or 600)
+    target = float(lesson.get("duration_target_sec") or 360)
+    win = lesson.get("duration_window_sec") or [300, 420]
     n = len(blocks)
     # extra_pause is fixed per block, so it has to come out of the budget before
     # the gap is shared out; otherwise a lesson lands past the window
@@ -218,7 +219,7 @@ def main():
         "speech_sec": round(speech, 1),
         "gap_sec": round(gap, 2),
         "duration_sec": round(final, 1),
-        "in_window": 540 <= final <= 660,
+        "in_window": win[0] <= final <= win[1],
         "size_mb": round(os.path.getsize(args.out) / 1e6, 1),
         "tts_sec": round(tts_sec, 1),
         "cards_sec": round(cards_sec, 1),
@@ -232,7 +233,7 @@ def main():
         json.dump(meta, fh, ensure_ascii=False, indent=2)
     print(json.dumps(meta, ensure_ascii=False))
     if not meta["in_window"]:
-        print("WARNING: duration %ss outside 540-660s" % meta["duration_sec"], file=sys.stderr)
+        print("WARNING: duration %ss outside %s-%ss" % (meta["duration_sec"], win[0], win[1]), file=sys.stderr)
 
 
 if __name__ == "__main__":

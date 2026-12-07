@@ -17,7 +17,7 @@ LANG = {"lang": "de", "level": "A1.1", "teacher": "teacher_f1",
         "voice": {"narration": "ar-SY-AmanyNeural", "target": "de-DE-TanjaNeural"},
         "duration_target_sec": 600}
 
-LATIN_NAMES = {'A': 'Ah', 'B': 'Beh', 'C': 'Zeh', 'D': 'Deh', 'E': 'Eh', 'F': 'Ef', 'G': 'Geh', 'H': 'Ha', 'I': 'Ih', 'J': 'Jott', 'K': 'Kah', 'L': 'El', 'M': 'Em', 'N': 'En', 'O': 'Oh', 'P': 'Peh', 'Q': 'Kuh', 'R': 'Er', 'S': 'Es', 'T': 'Teh', 'U': 'Uh', 'V': 'Vau', 'W': 'Weh', 'X': 'Iks', 'Y': 'Ypsilon', 'Z': 'Zett', 'Ä': 'Äh', 'Ö': 'Öh', 'Ü': 'Üh'}
+LATIN_NAMES = {'A': 'Ah', 'B': 'Beh', 'C': 'Zeh', 'D': 'Deh', 'E': 'Eh', 'F': 'Ef', 'G': 'Geh', 'H': 'Ha', 'I': 'Ih', 'J': 'Jott', 'K': 'Kah', 'L': 'El', 'M': 'Em', 'N': 'En', 'O': 'Oh', 'P': 'Peh', 'Q': 'Kuh', 'R': 'Er', 'S': 'Es', 'T': 'Teh', 'U': 'Uh', 'V': 'Vau', 'W': 'Weh', 'X': 'Iks', 'Y': 'Ypsilon', 'Z': 'Zett', 'Ä': 'Äh', 'Ö': 'Öh', 'Ü': 'Üh', 'ß': 'Es-zett'}
 
 MORE_TR = {'name': 'اسم', 'mann': 'رجل', 'bitte': 'من فضلك', 'ball': 'كرة', 'celsius': 'مئوية', 'circa': 'حوالي', 'du': 'أنت', 'dir': 'لك', 'bett': 'سرير', 'beet': 'حوض نباتات', 'frau': 'امرأة', 'frei': 'حر', 'gut': 'جيد', 'gehen': 'يمشي', 'hund': 'كلب', 'haben': 'يملك', 'kino': 'سينما', 'fisch': 'سمكة', 'jahr': 'سنة', 'jung': 'شاب', 'kind': 'طفل', 'kaffee': 'قهوة', 'liebe': 'حب', 'lila': 'بنفسجي', 'milch': 'حليب', 'mutter': 'أم', 'neun': 'تسعة', 'nicht': 'ليس', 'sohn': 'ابن', 'sonne': 'شمس', 'pilz': 'فطر', 'plan': 'خطة', 'quark': 'جبن طازج', 'qualität': 'جودة', 'rad': 'عجلة', 'reise': 'رحلة', 'haus': 'بيت', 'sagen': 'يقول', 'tisch': 'طاولة', 'tante': 'خالة', 'uhr': 'ساعة', 'vier': 'أربعة', 'vogel': 'طائر', 'wein': 'نبيذ', 'warm': 'دافئ', 'text': 'نص', 'box': 'صندوق', 'typ': 'نوع', 'system': 'نظام', 'zeit': 'وقت', 'zug': 'قطار', 'bär': 'دب', 'spät': 'متأخر', 'schön': 'جميل', 'könig': 'ملك', 'für': 'من أجل', 'müde': 'متعب', 'heißen': 'يُسمى', 'groß': 'كبير', 'ich': 'أنا', 'nacht': 'ليل', 'mein': 'خاصتي', 'bier': 'بيرة', 'baum': 'شجرة', 'häuser': 'بيوت', 'straße': 'شارع', 'sport': 'رياضة', 'spiel': 'لعبة', 'packen': 'يحزم', 'brücke': 'جسر', 'kopf': 'رأس', 'pflanze': 'نبات', 'deutsch': 'الألمانية', 'matsch': 'طين', 'singen': 'يغني', 'lange': 'طويلاً', 'apfel': 'تفاحة'}
 
@@ -172,18 +172,18 @@ NAMES = {
 }
 
 LESSONS = [
-    (1, "نطق الحروف الألمانية: A · B · C · D · E", ["A", "B", "C", "D", "E"]),
-    (2, "الحروف الألمانية: F · G · H · I · J · K", ["F", "G", "H", "I", "J", "K"]),
-    (3, "الحروف الألمانية: L · M · N · O · P · Q", ["L", "M", "N", "O", "P", "Q"]),
-    (4, "الحروف الألمانية: R · S · T · U · V · W", ["R", "S", "T", "U", "V", "W"]),
-    (5, "آخر الحروف: X · Y · Z", ["X", "Y", "Z"]),
-    (6, "الأوملاوت وß: Ä · Ö · Ü · ß", ["Ä", "Ö", "Ü", "ß"]),
-    (7, "الأصوات المركبة: SCH · CH", ["SCH", "CH"]),
-    (8, "الأصوات المركبة: EI · IE · AU · EU", ["EI", "IE", "AU", "EU"]),
-    (9, "أصوات مركبة أخرى: ST · SP · CK · PF · TSCH · NG", ["ST", "SP", "CK", "PF", "TSCH", "NG"]),
-    (10, "الحركة القصيرة والطويلة: a · e · i · o · u", ["A", "E", "I", "O", "U"]),
-    (11, "نقرأ كلمات كاملة مقطعاً مقطعاً", []),
-    (12, "قراءة مراجعة: كلمات تعلمناها فقط", []),
+    (1, "الحروف الألمانية وأسماؤها: من A إلى Z", [k for k in ["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z","Ä","Ö","Ü","ß"]]),
+    (2, "الحركات القصيرة: a e i o u ä ö ü", ["A", "E", "I", "O", "U", "Ä", "Ö", "Ü"]),
+    (3, "الحركات الطويلة: aa ee ie oo uh", ["A", "E", "I", "O", "U"]),
+    (4, "الحركات المركبة: ei ai eu äu au", ["EI", "IE", "AU", "EU"]),
+    (5, "الأصوات: sch s z ß", ["SCH", "S", "Z"]),
+    (6, "الصوتان ch و h", ["CH", "H"]),
+    (7, "المجموعات الساكنة: sp st pf ts qu ng nk", ["ST", "SP", "CK", "PF", "TSCH", "NG"]),
+    (8, "الحروف: p v w j", ["P", "V", "W", "J"]),
+    (9, "الحرفان r و l", ["R", "L"]),
+    (10, "السكون في آخر الكلمة", ["B", "D", "G"]),
+    (11, "النبر وطول الصوت", []),
+    (12, "مراجعة وامتحان", []),
 ]
 
 
@@ -479,7 +479,36 @@ def build_sentences(num, title, _items):
     return blocks, title
 
 
+def build_alphabet(spec_num, title, items):
+    """Lesson 1: the whole alphabet, the German name of every letter, one example word each."""
+    keys = list(LETTERS.keys())
+    blocks = [("title", "في هذا الدرس نأخذ الحروف الألمانية كلها، اسم كل حرف كما يُنطق في الألمانية، ومعه كلمة واحدة نسمع فيها الحرف.",
+               title, "title", {"sub": "الدرس %d · A1.1" % spec_num, "bar": ""})]
+    for k in keys:
+        it = LETTERS[k]
+        low = k.lower()
+        latin = LATIN_NAMES.get(k, k)
+        blocks.append(("narration", "الحرف %s. اسمه %s. مثال: %s." % (k, it["name"], it["word"]),
+                       "%s %s" % (k, low), "letter",
+                       {"big": "%s %s" % (k, low),
+                        "heading": "اسم الحرف: %s · %s" % (it["name"], latin),
+                        "onscreen": "%s = %s" % (it["word"], it["tr"]), "bar": ""}))
+        blocks.append(("target", "%s … %s." % (latin, latin),
+                       "%s %s · %s" % (k, low, it["name"]), "letter",
+                       {"big": "%s %s" % (k, low),
+                        "heading": "اسم الحرف: %s · %s" % (it["name"], latin),
+                        "onscreen": "", "bar": it["name"], "rate": "-12%"}))
+        blocks.append(("target", "%s … %s." % (it["word"], it["word"]),
+                       "%s = %s" % (it["word"], it["tr"]), "board",
+                       {"bar": it["tr"], "rate": "-12%", "extra_pause": 1.0}))
+    blocks.append(("narration", "هذه الحروف كلها. في الدرس القادم نبدأ بأصوات الحركات القصيرة.",
+                   "الدرس القادم", "title", {"sub": "إلى اللقاء", "bar": ""}))
+    return blocks, title
+
+
 def build(spec_num, title, items):
+    if spec_num == 1:
+        return build_alphabet(spec_num, title, items)
     if items:
         blocks, t = build_letters(spec_num, title, items)
         passes = {2: 6, 3: 2}.get(len(items), 0)
@@ -537,11 +566,37 @@ def build_reading(spec_num, title, items):
     return blocks, title
 
 
+def narration_lang():
+    """Per-level setting: A1.1 explains in Arabic, A1.2 upward in German only."""
+    lv = (LANG.get("levels") or {}).get(LANG.get("level") or "A1.1") or {}
+    return lv.get("narration_lang", "ar")
+
+
+def check_narration_lang(blocks):
+    """Refuse to write a lesson whose narration language is not the level's language.
+
+    The German-narration text for A1.2 upward is not authored yet, so this guard
+    fails loudly instead of silently shipping Arabic into a German-only level.
+    """
+    want = narration_lang()
+    if want == "ar":
+        return
+    arabic = sum(1 for b in blocks if b[0] == "narration" and any("\u0600" <= ch <= "\u06ff" for ch in str(b[1])))
+    if arabic:
+        raise SystemExit("level %s must narrate in %s, but %d narration blocks are still Arabic; "
+                         "write the %s narration text first" % (LANG.get("level"), want, arabic, want))
+
+
 def to_lesson(num, title, blocks):
+    check_narration_lang(blocks)
     lid = "a11-%03d" % num
     out = {"id": lid, "title": title}
     out.update(LANG)
     out["footer"] = "الدرس %d · A1.1" % num
+    lv = (LANG.get("levels") or {}).get(LANG.get("level") or "A1.1") or {}
+    win = lv.get("video_seconds") or [300, 420]
+    out["duration_window_sec"] = win
+    out["duration_target_sec"] = int((win[0] + win[1]) / 2)
     out["blocks"] = []
     for i, b in enumerate(blocks, 1):
         txt = str(b[1]).replace("?.", "?").replace("….", "…").replace("..", ".")
