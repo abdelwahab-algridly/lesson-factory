@@ -443,7 +443,7 @@ SOURCE_URLS = {
     "grammis § 8": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
     "grammis § 9": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
     "grammis § 11": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
-    "grammis § 2": None,
+    "grammis § 2": "https://grammis.ids-mannheim.de/rechtschreibung/6150",
     "grammis § 25": None,
 }
 

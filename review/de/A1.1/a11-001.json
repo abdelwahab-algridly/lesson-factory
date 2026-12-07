@@ -37,7 +37,7 @@
    "group": "short",
    "rule_ar": "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة.",
    "source": "grammis § 2 Konsonanten · Duden Konsonantenverdopplung",
-   "source_url": null,
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6150",
    "example": {
     "word": "der Mann",
     "plural": "die Männer",
@@ -60,7 +60,7 @@
    "group": "short",
    "rule_ar": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß.",
    "source": "grammis § 25 ß nach langem Vokal",
-   "source_url": null,
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6150",
    "example": {
     "word": "das Wasser",
     "plural": "—",
@@ -221,7 +221,7 @@
    "group": "long",
    "rule_ar": "ß بعد حركة طويلة أو مركبة.",
    "source": "grammis § 25 ß nach langem Vokal",
-   "source_url": null,
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6150",
    "example": {
     "word": "die Straße",
     "plural": "die Straßen",
@@ -872,12 +872,11 @@
   }
  ],
  "ipa_missing": [
-  "die Straße",
-  "die Liebe",
   "das Kino",
+  "die Häuser",
+  "die Liebe",
   "die Straße",
-  "sagen",
-  "die Häuser"
+  "sagen"
  ],
  "plural_rule": "A noun with no used plural shows a dash. Adjectives and verbs have no plural field.",
  "duration_sec": null,

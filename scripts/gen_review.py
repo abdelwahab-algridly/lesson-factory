@@ -101,7 +101,7 @@ def build(key, lesson_path):
         "rules": rules,
         "examples": recap,
         "audio_check": audio,
-        "ipa_missing": [a["word"] for a in audio if not a["ipa"]],
+        "ipa_missing": sorted({a["word"] for a in audio if not a["ipa"]}),
         "plural_rule": "A noun with no used plural shows a dash. Adjectives and verbs have no plural field.",
         "duration_sec": None, "duration_window_sec": lesson.get("duration_window_sec"),
         "blocks": len(lesson["blocks"]), "video_url": None,
