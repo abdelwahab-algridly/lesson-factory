@@ -57,7 +57,7 @@ BLOCKS = {n: "sounds" for n in range(1, 13)}
 def main():
     lang_code, level = sys.argv[1], sys.argv[2]
     outdir = sys.argv[3] if len(sys.argv) > 3 else os.path.join(ROOT, "publish", level)
-    ldir = os.path.join(ROOT, "lessons", lang_code, level)
+    ldir = os.environ.get("LESSONS_DIR") or os.path.join(ROOT, "lessons", lang_code, level)
     videos = []
     for fn in sorted(os.listdir(ldir)):
         if not fn.endswith(".json"):
