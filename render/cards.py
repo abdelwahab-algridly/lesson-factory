@@ -302,21 +302,20 @@ def render_card(block, lesson, lang, index, total):
         f_b, bl, blh = _fit([big], 1100, 240, 230, bold=True, ratio=1.12)
         f_h, hl, hlh = _fit([heading], 1100, 70, 50, bold=True) if heading else (None, [], 0)
         f_w, wl, wlh = _fit([onscreen], 1100, 90, 40) if onscreen else (None, [], 0)
-        total = len(bl) * blh + (len(hl) * hlh + 16 if hl else 0) + (len(wl) * wlh if wl else 0)
+        # measure the real ink box: g j p q y and ß hang below the baseline and
+        # used to land on top of the name line
+        ink = f_b.getbbox(big)
+        ink_h = ink[3] - ink[1]
+        gap_after = 34
+        total = ink_h + gap_after + (len(hl) * hlh if hl else 0) + (len(wl) * wlh if wl else 0)
         y = BCY - total / 2
-        for ln in bl:
-            t = ln
-            d.text((BCX - wlen(f_b, ln) / 2, y), t, font=f_b, fill=GREEN)
-            y += blh
-        if hl:
-            y += 26
-            for ln in hl:
-                t = ar(ln)
-                d.text((BCX - wlen(f_h, ln) / 2, y), t, font=f_h, fill=INK)
-                y += hlh
+        d.text((BCX - wlen(f_b, big) / 2, y - ink[1]), big, font=f_b, fill=GREEN)
+        y += ink_h + gap_after
+        for ln in hl:
+            d.text((BCX - wlen(f_h, ln) / 2, y), ar(ln), font=f_h, fill=INK)
+            y += hlh
         for ln in wl:
-            t = ar(ln)
-            d.text((BCX - wlen(f_w, ln) / 2, y), t, font=f_w, fill=MUTED)
+            d.text((BCX - wlen(f_w, ln) / 2, y), ar(ln), font=f_w, fill=MUTED)
             y += wlh
 
     elif kind == "wordlist":

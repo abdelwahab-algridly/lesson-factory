@@ -153,7 +153,7 @@ def main():
     gap = (target - speech - extras) / n if speech + extras < target else 0.15
     gap = max(0.10, min(gap, 2.5))
     for b in blocks:
-        b["_total"] = b["_dur"] + gap + float(b.get("extra_pause") or 0)
+        b["_total"] = max(3.6, b["_dur"] + gap + float(b.get("extra_pause") or 0))
 
     # ---------- 3. cards ----------
     t = time.time()

@@ -492,7 +492,7 @@ def build_alphabet(spec_num, title, items):
                        "%s %s" % (k, low), "letter",
                        {"big": "%s %s" % (k, low),
                         "heading": "اسم الحرف: %s · %s" % (it["name"], latin),
-                        "onscreen": "%s = %s" % (it["word"], it["tr"]), "bar": ""}))
+                        "onscreen": "%s = %s" % (it["word"], it["tr"]), "bar": it["name"]}))
         blocks.append(("target", "%s … %s." % (latin, latin),
                        "%s %s · %s" % (k, low, it["name"]), "letter",
                        {"big": "%s %s" % (k, low),
