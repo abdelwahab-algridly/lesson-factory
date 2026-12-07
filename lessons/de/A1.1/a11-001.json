@@ -333,18 +333,18 @@
    "onscreen": "",
    "card": "letter",
    "big": "C c",
-   "heading": "Zeh · /ts/ · /k/ · Konsonant",
+   "heading": "Tseh · /ts/ · /k/ · Konsonant",
    "bar": ""
   },
   {
    "n": 35,
    "speaker": "target",
-   "text": "Zeh. Zeh.",
+   "text": "Tseh. Tseh.",
    "onscreen": "",
    "card": "letter",
    "big": "C c",
-   "heading": "Zeh · /ts/ · /k/ · Konsonant",
-   "bar": "Zeh",
+   "heading": "Tseh · /ts/ · /k/ · Konsonant",
+   "bar": "Tseh",
    "rate": "-12%"
   },
   {
@@ -354,7 +354,7 @@
    "onscreen": "",
    "card": "letter",
    "big": "C c",
-   "heading": "Zeh · /ts/ · /k/ · Konsonant",
+   "heading": "Tseh · /ts/ · /k/ · Konsonant",
    "bar": ""
   },
   {
@@ -364,7 +364,7 @@
    "onscreen": "Konsonant · صوت ساكن",
    "card": "letter",
    "big": "C c",
-   "heading": "Zeh · /ts/ · /k/ · Konsonant",
+   "heading": "Tseh · /ts/ · /k/ · Konsonant",
    "bar": "Konsonant",
    "rate": "-12%"
   },
@@ -375,7 +375,7 @@
    "onscreen": "",
    "card": "letter",
    "big": "C c",
-   "heading": "Zeh · /ts/ · /k/ · Konsonant",
+   "heading": "Tseh · /ts/ · /k/ · Konsonant",
    "bar": ""
   },
   {
@@ -463,17 +463,17 @@
    "onscreen": "",
    "card": "letter",
    "big": "C c",
-   "heading": "Zeh · /ts/ · /k/ · Konsonant",
+   "heading": "Tseh · /ts/ · /k/ · Konsonant",
    "bar": ""
   },
   {
    "n": 49,
    "speaker": "target",
-   "text": "Zeh. Computer.",
-   "onscreen": "Zeh · Computer = حاسوب",
+   "text": "Tseh. Computer.",
+   "onscreen": "Tseh · Computer = حاسوب",
    "card": "letter",
    "big": "C c",
-   "heading": "Zeh · /ts/ · /k/ · Konsonant",
+   "heading": "Tseh · /ts/ · /k/ · Konsonant",
    "bar": "حاسوب",
    "rate": "-12%"
   },
@@ -811,8 +811,8 @@
   {
    "n": 85,
    "speaker": "target",
-   "text": "Zeh. Computer.",
-   "onscreen": "Zeh · Computer = حاسوب",
+   "text": "Tseh. Computer.",
+   "onscreen": "Tseh · Computer = حاسوب",
    "card": "board",
    "bar": "حاسوب",
    "rate": "-12%",
