@@ -33,6 +33,16 @@ HAIR = (44, 34, 32)
 MOUTH = (140, 52, 58)
 WHITE = (255, 255, 255)
 
+# One type scale for every card type. German and Arabic never share a line: the
+# bidi algorithm reorders a mixed line and the "=" or "·" lands in the wrong place.
+S_LETTER = 200   # the big letter pair "A a"
+S_GERMAN = 88    # a German word or name on its own line
+S_GERMAN_L = 64  # a German line under a big letter
+S_ARABIC = 64    # the Arabic line under it, right-aligned
+S_HEAD = 44      # the Latin heading (name · IPA · Vokal)
+S_SUB = 34
+S_STRIP = 34     # the bottom strip
+
 _fonts = {}
 
 
@@ -134,10 +144,10 @@ def _bar(d, text):
         return
     d.rectangle([22, 584, 1258, 670], fill=GREEN)
     d.rectangle([22, 580, 1258, 584], fill=GOLD)
-    f = font(40, True)
+    f = font(S_STRIP, True)
     lines = wrap(t, f, BX1 - BX0 - 40)
     if len(lines) > 2:
-        f = font(32, True)
+        f = font(S_STRIP - 6, True)
         lines = wrap(t, f, BX1 - BX0 - 40)[:2]
     lh = f.size * 1.3
     y = 586 + (84 - len(lines) * lh) / 2
@@ -299,24 +309,31 @@ def render_card(block, lesson, lang, index, total):
 
     elif kind == "letter":
         big = block.get("big") or onscreen
-        f_b, bl, blh = _fit([big], 1100, 240, 230, bold=True, ratio=1.12)
-        f_h, hl, hlh = _fit([heading], 1100, 70, 50, bold=True) if heading else (None, [], 0)
-        f_w, wl, wlh = _fit([onscreen], 1100, 90, 40) if onscreen else (None, [], 0)
+        german = onscreen
+        arabic = block.get("ar_line") or ""
+        f_b, _, _ = _fit([big], 1100, 250, S_LETTER, bold=True, ratio=1.12)
+        f_h, hl, hlh = _fit([heading], 1100, 70, S_HEAD, bold=True) if heading else (None, [], 0)
+        f_g, gl, glh = _fit([german], 1100, 90, S_GERMAN_L) if german else (None, [], 0)
+        f_a, al, alh = _fit([arabic], 1100, 90, S_ARABIC) if arabic else (None, [], 0)
         # measure the real ink box: g j p q y and ß hang below the baseline and
         # used to land on top of the name line
         ink = f_b.getbbox(big)
         ink_h = ink[3] - ink[1]
         gap_after = 34
-        total = ink_h + gap_after + (len(hl) * hlh if hl else 0) + (len(wl) * wlh if wl else 0)
+        total = (ink_h + gap_after + (len(hl) * hlh if hl else 0)
+                 + (len(gl) * glh if gl else 0) + (len(al) * alh if al else 0))
         y = BCY - total / 2
         d.text((BCX - wlen(f_b, big) / 2, y - ink[1]), big, font=f_b, fill=GREEN)
         y += ink_h + gap_after
         for ln in hl:
             d.text((BCX - wlen(f_h, ln) / 2, y), ar(ln), font=f_h, fill=INK)
             y += hlh
-        for ln in wl:
-            d.text((BCX - wlen(f_w, ln) / 2, y), ar(ln), font=f_w, fill=MUTED)
-            y += wlh
+        for ln in gl:
+            d.text((BCX - wlen(f_g, ln) / 2, y), ln, font=f_g, fill=INK)
+            y += glh
+        for ln in al:
+            d.text((BX1 - 24 - wlen(f_a, ln), y), ar(ln), font=f_a, fill=MUTED)
+            y += alh
 
     elif kind == "wordlist":
         rows = block.get("rows") or []
@@ -369,25 +386,29 @@ def render_card(block, lesson, lang, index, total):
             y += opt_h
 
     else:  # board
-        f_b, bl, blh = _fit([onscreen], maxw, maxh, 150, ratio=1.42)
-        while len(bl) * blh > 380 and f_b.size > 40:
-            f_b = font(f_b.size - 6, True)
-            bl = wrap(onscreen, f_b, maxw)
-            blh = f_b.size * 1.42
+        german = onscreen
+        arabic = block.get("ar_line") or ""
+        f_g, gl, glh = (_fit([german], maxw, 220, S_GERMAN, bold=True, ratio=1.3)
+                        if german else (None, [], 0))
+        f_a, al, alh = (_fit([arabic], maxw, 160, S_ARABIC)
+                        if arabic else (None, [], 0))
         head_h = 0
         if heading:
-            f_h = font(44, True)
-            head_h = 66
-        total = len(bl) * blh + head_h
+            f_h = font(S_HEAD, True)
+            head_h = int(S_HEAD * 1.5)
+        gap = 18 if (gl and al) else 0
+        total = len(gl) * glh + len(al) * alh + head_h + gap
         y = BCY - total / 2
         if heading:
-            t = ar(heading)
-            d.text((BCX - wlen(f_h, heading) / 2, y), t, font=f_h, fill=GREEN)
+            d.text((BCX - wlen(f_h, heading) / 2, y), ar(heading), font=f_h, fill=GREEN)
             y += head_h
-        for ln in bl:
-            t = ar(ln)
-            d.text((BCX - wlen(f_b, ln) / 2, y), t, font=f_b, fill=INK)
-            y += blh
+        for ln in gl:
+            d.text((BCX - wlen(f_g, ln) / 2, y), ln, font=f_g, fill=INK)
+            y += glh
+        y += gap
+        for ln in al:
+            d.text((BX1 - 24 - wlen(f_a, ln), y), ar(ln), font=f_a, fill=MUTED)
+            y += alh
 
     _bar(d, block.get("bar") or "")
     _footer(d, (lesson.get("footer") or ""))

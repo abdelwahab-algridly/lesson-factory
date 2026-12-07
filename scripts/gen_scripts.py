@@ -520,27 +520,28 @@ def build_alphabet(spec_num, title, items):
         term = "Vokal" if is_v else "Konsonant"
         blocks.append(("narration", "هذا الحرف %s. بالألماني:" % ("صوت متحرك" if is_v else "صوت ساكن"),
                        "%s %s" % (k, low), "letter", dict(head, onscreen="", bar="")))
-        blocks.append(("target", "%s. %s." % (term, term),
-                       "%s · %s" % (term, "صوت متحرك" if is_v else "صوت ساكن"), "letter",
-                       dict(head, onscreen="%s · %s" % (term, "صوت متحرك" if is_v else "صوت ساكن"),
+        blocks.append(("target", "%s. %s." % (term, term), "", "letter",
+                       dict(head, onscreen="",
+                            ar_line="صوت متحرك" if is_v else "صوت ساكن",
                             bar=term, rate="-12%")))
         # 3. the sound through three words
         blocks.append(("narration", "صوته في هذه الكلمات:", "%s %s" % (k, low), "letter",
                        dict(head, onscreen="", bar="")))
         for w in [it["word"]] + list(it["more"]):
             tr = MORE_TR.get(w.lower(), "")
-            blocks.append(("narration", "كلمة:", "%s = %s" % (w, tr), "board", {"bar": ""}))
-            blocks.append(("target", "%s. %s." % (w, w), "%s = %s" % (w, tr), "board",
-                           {"bar": tr, "rate": "-12%", "extra_pause": 0.8}))
-            blocks.append(("narration", "%s." % tr if tr else "اسمع فقط.", "%s = %s" % (w, tr), "board",
-                           {"bar": tr}))
+            blocks.append(("narration", "كلمة:", w, "board",
+                           {"bar": "", "ar_line": tr}))
+            blocks.append(("target", "%s. %s." % (w, w), w, "board",
+                           {"bar": tr, "ar_line": tr, "rate": "-12%", "extra_pause": 0.8}))
+            blocks.append(("narration", "%s." % tr if tr else "اسمع فقط.", w, "board",
+                           {"bar": tr, "ar_line": tr}))
         # 4. name and sound joined
         blocks.append(("narration", "الاسم والصوت معاً:", "%s %s" % (k, low), "letter",
                        dict(head, onscreen="", bar="")))
         blocks.append(("target", "%s. %s." % (latin, it["word"]),
-                       "%s · %s = %s" % (latin, it["word"], it["tr"]), "letter",
-                       dict(head, onscreen="%s · %s = %s" % (latin, it["word"], it["tr"]),
-                            bar=it["tr"], rate="-12%")))
+                       "%s · %s" % (latin, it["word"]), "letter",
+                       dict(head, onscreen="%s · %s" % (latin, it["word"]),
+                            ar_line=it["tr"], bar=it["tr"], rate="-12%")))
     # practice pass over the whole video
     blocks.append(("narration", "نراجع الآن الحروف الخمسة: الاسم، ثم كلمة واحدة من كل حرف.",
                    "مراجعة", "title", {"sub": "مراجعة", "bar": ""}))
@@ -548,8 +549,8 @@ def build_alphabet(spec_num, title, items):
         it = LETTERS[k]
         latin = LATIN_NAMES.get(k, k)
         blocks.append(("target", "%s. %s." % (latin, it["word"]),
-                       "%s · %s = %s" % (latin, it["word"], it["tr"]), "board",
-                       {"bar": it["tr"], "rate": "-12%", "extra_pause": 0.8}))
+                       "%s · %s" % (latin, it["word"]), "board",
+                       {"bar": it["tr"], "ar_line": it["tr"], "rate": "-12%", "extra_pause": 0.8}))
     blocks.append(("narration", "انتهى هذا الجزء. في الجزء القادم نكمل الحروف التالية.",
                    "الدرس القادم", "title", {"sub": "إلى اللقاء", "bar": ""}))
     return blocks, title

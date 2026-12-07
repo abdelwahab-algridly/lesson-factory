@@ -59,10 +59,11 @@
    "n": 5,
    "speaker": "target",
    "text": "Vokal. Vokal.",
-   "onscreen": "Vokal · صوت متحرك",
+   "onscreen": "",
    "card": "letter",
    "big": "A a",
    "heading": "Ah · /a/ · Vokal",
+   "ar_line": "صوت متحرك",
    "bar": "Vokal",
    "rate": "-12%"
   },
@@ -80,17 +81,19 @@
    "n": 7,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Apfel = تفاحة",
+   "onscreen": "Apfel",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "تفاحة"
   },
   {
    "n": 8,
    "speaker": "target",
    "text": "Apfel. Apfel.",
-   "onscreen": "Apfel = تفاحة",
+   "onscreen": "Apfel",
    "card": "board",
    "bar": "تفاحة",
+   "ar_line": "تفاحة",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -98,25 +101,28 @@
    "n": 9,
    "speaker": "narration",
    "text": "تفاحة.",
-   "onscreen": "Apfel = تفاحة",
+   "onscreen": "Apfel",
    "card": "board",
-   "bar": "تفاحة"
+   "bar": "تفاحة",
+   "ar_line": "تفاحة"
   },
   {
    "n": 10,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Name = اسم",
+   "onscreen": "Name",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "اسم"
   },
   {
    "n": 11,
    "speaker": "target",
    "text": "Name. Name.",
-   "onscreen": "Name = اسم",
+   "onscreen": "Name",
    "card": "board",
    "bar": "اسم",
+   "ar_line": "اسم",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -124,25 +130,28 @@
    "n": 12,
    "speaker": "narration",
    "text": "اسم.",
-   "onscreen": "Name = اسم",
+   "onscreen": "Name",
    "card": "board",
-   "bar": "اسم"
+   "bar": "اسم",
+   "ar_line": "اسم"
   },
   {
    "n": 13,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Mann = رجل",
+   "onscreen": "Mann",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "رجل"
   },
   {
    "n": 14,
    "speaker": "target",
    "text": "Mann. Mann.",
-   "onscreen": "Mann = رجل",
+   "onscreen": "Mann",
    "card": "board",
    "bar": "رجل",
+   "ar_line": "رجل",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -150,9 +159,10 @@
    "n": 15,
    "speaker": "narration",
    "text": "رجل.",
-   "onscreen": "Mann = رجل",
+   "onscreen": "Mann",
    "card": "board",
-   "bar": "رجل"
+   "bar": "رجل",
+   "ar_line": "رجل"
   },
   {
    "n": 16,
@@ -168,10 +178,11 @@
    "n": 17,
    "speaker": "target",
    "text": "Ah. Apfel.",
-   "onscreen": "Ah · Apfel = تفاحة",
+   "onscreen": "Ah · Apfel",
    "card": "letter",
    "big": "A a",
    "heading": "Ah · /a/ · Vokal",
+   "ar_line": "تفاحة",
    "bar": "تفاحة",
    "rate": "-12%"
   },
@@ -210,10 +221,11 @@
    "n": 21,
    "speaker": "target",
    "text": "Konsonant. Konsonant.",
-   "onscreen": "Konsonant · صوت ساكن",
+   "onscreen": "",
    "card": "letter",
    "big": "B b",
    "heading": "Beh · /b/ · Konsonant",
+   "ar_line": "صوت ساكن",
    "bar": "Konsonant",
    "rate": "-12%"
   },
@@ -231,17 +243,19 @@
    "n": 23,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Buch = ",
+   "onscreen": "Buch",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 24,
    "speaker": "target",
    "text": "Buch. Buch.",
-   "onscreen": "Buch = ",
+   "onscreen": "Buch",
    "card": "board",
    "bar": "",
+   "ar_line": "",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -249,25 +263,28 @@
    "n": 25,
    "speaker": "narration",
    "text": "اسمع فقط.",
-   "onscreen": "Buch = ",
+   "onscreen": "Buch",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 26,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "bitte = من فضلك",
+   "onscreen": "bitte",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "من فضلك"
   },
   {
    "n": 27,
    "speaker": "target",
    "text": "bitte. bitte.",
-   "onscreen": "bitte = من فضلك",
+   "onscreen": "bitte",
    "card": "board",
    "bar": "من فضلك",
+   "ar_line": "من فضلك",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -275,25 +292,28 @@
    "n": 28,
    "speaker": "narration",
    "text": "من فضلك.",
-   "onscreen": "bitte = من فضلك",
+   "onscreen": "bitte",
    "card": "board",
-   "bar": "من فضلك"
+   "bar": "من فضلك",
+   "ar_line": "من فضلك"
   },
   {
    "n": 29,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Ball = كرة",
+   "onscreen": "Ball",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "كرة"
   },
   {
    "n": 30,
    "speaker": "target",
    "text": "Ball. Ball.",
-   "onscreen": "Ball = كرة",
+   "onscreen": "Ball",
    "card": "board",
    "bar": "كرة",
+   "ar_line": "كرة",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -301,9 +321,10 @@
    "n": 31,
    "speaker": "narration",
    "text": "كرة.",
-   "onscreen": "Ball = كرة",
+   "onscreen": "Ball",
    "card": "board",
-   "bar": "كرة"
+   "bar": "كرة",
+   "ar_line": "كرة"
   },
   {
    "n": 32,
@@ -319,10 +340,11 @@
    "n": 33,
    "speaker": "target",
    "text": "Beh. Buch.",
-   "onscreen": "Beh · Buch = كتاب",
+   "onscreen": "Beh · Buch",
    "card": "letter",
    "big": "B b",
    "heading": "Beh · /b/ · Konsonant",
+   "ar_line": "كتاب",
    "bar": "كتاب",
    "rate": "-12%"
   },
@@ -361,10 +383,11 @@
    "n": 37,
    "speaker": "target",
    "text": "Konsonant. Konsonant.",
-   "onscreen": "Konsonant · صوت ساكن",
+   "onscreen": "",
    "card": "letter",
    "big": "C c",
    "heading": "Tseh · /ts/ · /k/ · Konsonant",
+   "ar_line": "صوت ساكن",
    "bar": "Konsonant",
    "rate": "-12%"
   },
@@ -382,17 +405,19 @@
    "n": 39,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Computer = ",
+   "onscreen": "Computer",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 40,
    "speaker": "target",
    "text": "Computer. Computer.",
-   "onscreen": "Computer = ",
+   "onscreen": "Computer",
    "card": "board",
    "bar": "",
+   "ar_line": "",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -400,25 +425,28 @@
    "n": 41,
    "speaker": "narration",
    "text": "اسمع فقط.",
-   "onscreen": "Computer = ",
+   "onscreen": "Computer",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 42,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Celsius = مئوية",
+   "onscreen": "Celsius",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "مئوية"
   },
   {
    "n": 43,
    "speaker": "target",
    "text": "Celsius. Celsius.",
-   "onscreen": "Celsius = مئوية",
+   "onscreen": "Celsius",
    "card": "board",
    "bar": "مئوية",
+   "ar_line": "مئوية",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -426,25 +454,28 @@
    "n": 44,
    "speaker": "narration",
    "text": "مئوية.",
-   "onscreen": "Celsius = مئوية",
+   "onscreen": "Celsius",
    "card": "board",
-   "bar": "مئوية"
+   "bar": "مئوية",
+   "ar_line": "مئوية"
   },
   {
    "n": 45,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "circa = حوالي",
+   "onscreen": "circa",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "حوالي"
   },
   {
    "n": 46,
    "speaker": "target",
    "text": "circa. circa.",
-   "onscreen": "circa = حوالي",
+   "onscreen": "circa",
    "card": "board",
    "bar": "حوالي",
+   "ar_line": "حوالي",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -452,9 +483,10 @@
    "n": 47,
    "speaker": "narration",
    "text": "حوالي.",
-   "onscreen": "circa = حوالي",
+   "onscreen": "circa",
    "card": "board",
-   "bar": "حوالي"
+   "bar": "حوالي",
+   "ar_line": "حوالي"
   },
   {
    "n": 48,
@@ -470,10 +502,11 @@
    "n": 49,
    "speaker": "target",
    "text": "Tseh. Computer.",
-   "onscreen": "Tseh · Computer = حاسوب",
+   "onscreen": "Tseh · Computer",
    "card": "letter",
    "big": "C c",
    "heading": "Tseh · /ts/ · /k/ · Konsonant",
+   "ar_line": "حاسوب",
    "bar": "حاسوب",
    "rate": "-12%"
   },
@@ -512,10 +545,11 @@
    "n": 53,
    "speaker": "target",
    "text": "Konsonant. Konsonant.",
-   "onscreen": "Konsonant · صوت ساكن",
+   "onscreen": "",
    "card": "letter",
    "big": "D d",
    "heading": "Deh · /d/ · Konsonant",
+   "ar_line": "صوت ساكن",
    "bar": "Konsonant",
    "rate": "-12%"
   },
@@ -533,17 +567,19 @@
    "n": 55,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Danke = ",
+   "onscreen": "Danke",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 56,
    "speaker": "target",
    "text": "Danke. Danke.",
-   "onscreen": "Danke = ",
+   "onscreen": "Danke",
    "card": "board",
    "bar": "",
+   "ar_line": "",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -551,25 +587,28 @@
    "n": 57,
    "speaker": "narration",
    "text": "اسمع فقط.",
-   "onscreen": "Danke = ",
+   "onscreen": "Danke",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 58,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "du = أنت",
+   "onscreen": "du",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "أنت"
   },
   {
    "n": 59,
    "speaker": "target",
    "text": "du. du.",
-   "onscreen": "du = أنت",
+   "onscreen": "du",
    "card": "board",
    "bar": "أنت",
+   "ar_line": "أنت",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -577,25 +616,28 @@
    "n": 60,
    "speaker": "narration",
    "text": "أنت.",
-   "onscreen": "du = أنت",
+   "onscreen": "du",
    "card": "board",
-   "bar": "أنت"
+   "bar": "أنت",
+   "ar_line": "أنت"
   },
   {
    "n": 61,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "dir = لك",
+   "onscreen": "dir",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "لك"
   },
   {
    "n": 62,
    "speaker": "target",
    "text": "dir. dir.",
-   "onscreen": "dir = لك",
+   "onscreen": "dir",
    "card": "board",
    "bar": "لك",
+   "ar_line": "لك",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -603,9 +645,10 @@
    "n": 63,
    "speaker": "narration",
    "text": "لك.",
-   "onscreen": "dir = لك",
+   "onscreen": "dir",
    "card": "board",
-   "bar": "لك"
+   "bar": "لك",
+   "ar_line": "لك"
   },
   {
    "n": 64,
@@ -621,10 +664,11 @@
    "n": 65,
    "speaker": "target",
    "text": "Deh. Danke.",
-   "onscreen": "Deh · Danke = شكراً",
+   "onscreen": "Deh · Danke",
    "card": "letter",
    "big": "D d",
    "heading": "Deh · /d/ · Konsonant",
+   "ar_line": "شكراً",
    "bar": "شكراً",
    "rate": "-12%"
   },
@@ -663,10 +707,11 @@
    "n": 69,
    "speaker": "target",
    "text": "Vokal. Vokal.",
-   "onscreen": "Vokal · صوت متحرك",
+   "onscreen": "",
    "card": "letter",
    "big": "E e",
    "heading": "Eh · /e/ · Vokal",
+   "ar_line": "صوت متحرك",
    "bar": "Vokal",
    "rate": "-12%"
   },
@@ -684,17 +729,19 @@
    "n": 71,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Elefant = ",
+   "onscreen": "Elefant",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 72,
    "speaker": "target",
    "text": "Elefant. Elefant.",
-   "onscreen": "Elefant = ",
+   "onscreen": "Elefant",
    "card": "board",
    "bar": "",
+   "ar_line": "",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -702,25 +749,28 @@
    "n": 73,
    "speaker": "narration",
    "text": "اسمع فقط.",
-   "onscreen": "Elefant = ",
+   "onscreen": "Elefant",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": ""
   },
   {
    "n": 74,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Bett = سرير",
+   "onscreen": "Bett",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "سرير"
   },
   {
    "n": 75,
    "speaker": "target",
    "text": "Bett. Bett.",
-   "onscreen": "Bett = سرير",
+   "onscreen": "Bett",
    "card": "board",
    "bar": "سرير",
+   "ar_line": "سرير",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -728,25 +778,28 @@
    "n": 76,
    "speaker": "narration",
    "text": "سرير.",
-   "onscreen": "Bett = سرير",
+   "onscreen": "Bett",
    "card": "board",
-   "bar": "سرير"
+   "bar": "سرير",
+   "ar_line": "سرير"
   },
   {
    "n": 77,
    "speaker": "narration",
    "text": "كلمة:",
-   "onscreen": "Beet = حوض نباتات",
+   "onscreen": "Beet",
    "card": "board",
-   "bar": ""
+   "bar": "",
+   "ar_line": "حوض نباتات"
   },
   {
    "n": 78,
    "speaker": "target",
    "text": "Beet. Beet.",
-   "onscreen": "Beet = حوض نباتات",
+   "onscreen": "Beet",
    "card": "board",
    "bar": "حوض نباتات",
+   "ar_line": "حوض نباتات",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -754,9 +807,10 @@
    "n": 79,
    "speaker": "narration",
    "text": "حوض نباتات.",
-   "onscreen": "Beet = حوض نباتات",
+   "onscreen": "Beet",
    "card": "board",
-   "bar": "حوض نباتات"
+   "bar": "حوض نباتات",
+   "ar_line": "حوض نباتات"
   },
   {
    "n": 80,
@@ -772,10 +826,11 @@
    "n": 81,
    "speaker": "target",
    "text": "Eh. Elefant.",
-   "onscreen": "Eh · Elefant = فيل",
+   "onscreen": "Eh · Elefant",
    "card": "letter",
    "big": "E e",
    "heading": "Eh · /e/ · Vokal",
+   "ar_line": "فيل",
    "bar": "فيل",
    "rate": "-12%"
   },
@@ -792,9 +847,10 @@
    "n": 83,
    "speaker": "target",
    "text": "Ah. Apfel.",
-   "onscreen": "Ah · Apfel = تفاحة",
+   "onscreen": "Ah · Apfel",
    "card": "board",
    "bar": "تفاحة",
+   "ar_line": "تفاحة",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -802,9 +858,10 @@
    "n": 84,
    "speaker": "target",
    "text": "Beh. Buch.",
-   "onscreen": "Beh · Buch = كتاب",
+   "onscreen": "Beh · Buch",
    "card": "board",
    "bar": "كتاب",
+   "ar_line": "كتاب",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -812,9 +869,10 @@
    "n": 85,
    "speaker": "target",
    "text": "Tseh. Computer.",
-   "onscreen": "Tseh · Computer = حاسوب",
+   "onscreen": "Tseh · Computer",
    "card": "board",
    "bar": "حاسوب",
+   "ar_line": "حاسوب",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -822,9 +880,10 @@
    "n": 86,
    "speaker": "target",
    "text": "Deh. Danke.",
-   "onscreen": "Deh · Danke = شكراً",
+   "onscreen": "Deh · Danke",
    "card": "board",
    "bar": "شكراً",
+   "ar_line": "شكراً",
    "rate": "-12%",
    "extra_pause": 0.8
   },
@@ -832,9 +891,10 @@
    "n": 87,
    "speaker": "target",
    "text": "Eh. Elefant.",
-   "onscreen": "Eh · Elefant = فيل",
+   "onscreen": "Eh · Elefant",
    "card": "board",
    "bar": "فيل",
+   "ar_line": "فيل",
    "rate": "-12%",
    "extra_pause": 0.8
   },
