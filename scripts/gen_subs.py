@@ -12,6 +12,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gen_scripts as G  # noqa: E402
 
 NAME_TO_LATIN = {v["name"]: G.LATIN_NAMES.get(k, k) for k, v in G.LETTERS.items()}
+LATIN_NAME_SET = set(G.LATIN_NAMES.values())
+# a Latin letter name back to Arabic letters: the AR track never carries a
+# transliteration, only Arabic script (German words being taught stay Latin)
+AR_NAME = {G.LATIN_NAMES.get(k, k): v["name"] for k, v in G.LETTERS.items()}
+TERMS = {
+    "Vokal": {"en": "vowel", "fr": "voyelle", "it": "vocale", "es": "vocal",
+              "tr": "ünlü", "ru": "гласный"},
+    "Konsonant": {"en": "consonant", "fr": "consonne", "it": "consonante",
+                  "es": "consonante", "tr": "ünsüz", "ru": "согласный"},
+}
+AR_TERMS = {"Vokal": "صوت متحرك", "Konsonant": "صوت ساكن"}
+import re as _re
+AR_LATIN = _re.compile(r"[A-Za-zÄÖÜäöüß]")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -38,16 +51,23 @@ def cues(timeline, lexicon):
 def vtt(rows, lang, lexicon):
     lines = ["WEBVTT", ""]
     for r in rows:
+        bar = r["bar"]
         if lang == "de":
             text = r["de"]
         elif lang == "ar":
-            text = r["bar"]
+            text = AR_TERMS.get(bar) or AR_NAME.get(bar) or bar
+            if AR_LATIN.search(text):
+                raise SystemExit(
+                    "AR track would carry Latin text: %r - letter names go to Arabic "
+                    "letters, the sound type to صوت متحرك / صوت ساكن" % text)
         else:
-            text = lexicon.get(r["bar"], {}).get(lang)
-        if not text and lang != "ar":
-            text = NAME_TO_LATIN.get(r["bar"], "")
-        if not text and lang != "de":
-            text = lexicon.get(r["bar"], {}).get("en") or ""
+            text = (TERMS.get(bar) or {}).get(lang)
+            if not text and bar in LATIN_NAME_SET:
+                text = bar
+            if not text:
+                text = lexicon.get(bar, {}).get(lang)
+            if not text:
+                text = lexicon.get(bar, {}).get("en") or ""
         if not text:
             continue
         lines.append("%s --> %s" % (stamp(r["start"]), stamp(r["end"])))
