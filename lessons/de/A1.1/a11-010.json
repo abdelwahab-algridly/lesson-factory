@@ -27,7 +27,7 @@
    "onscreen": "Apfel = تفاحة",
    "card": "letter",
    "big": "A a",
-   "heading": "اسم الحرف: آه · A",
+   "heading": "اسم الحرف: آه · Ah",
    "bar": "تفاحة"
   },
   {
@@ -83,7 +83,7 @@
    "n": 8,
    "speaker": "target",
    "text": "Ah, Peh, Ef, Eh, El. Apfel. Apfel.",
-   "onscreen": "A · P · F · E · L — Apfel",
+   "onscreen": "Ah · Peh · Ef · Eh · El — Apfel",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "تفاحة",
@@ -104,7 +104,7 @@
    "onscreen": "Elefant = فيل",
    "card": "letter",
    "big": "E e",
-   "heading": "اسم الحرف: إيه · E",
+   "heading": "اسم الحرف: إيه · Eh",
    "bar": "فيل"
   },
   {
@@ -160,7 +160,7 @@
    "n": 16,
    "speaker": "target",
    "text": "Eh, El, Eh, Ef, Ah, En, Teh. Elefant. Elefant.",
-   "onscreen": "E · L · E · F · A · N · T — Elefant",
+   "onscreen": "Eh · El · Eh · Ef · Ah · En · Teh — Elefant",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "فيل",
@@ -181,7 +181,7 @@
    "onscreen": "ist = هو",
    "card": "letter",
    "big": "I i",
-   "heading": "اسم الحرف: إي · I",
+   "heading": "اسم الحرف: إي · Ih",
    "bar": "هو"
   },
   {
@@ -237,7 +237,7 @@
    "n": 24,
    "speaker": "target",
    "text": "Ih, Es, Teh. ist. ist.",
-   "onscreen": "I · S · T — ist",
+   "onscreen": "Ih · Es · Teh — ist",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "هو",
@@ -258,7 +258,7 @@
    "onscreen": "Obst = فاكهة",
    "card": "letter",
    "big": "O o",
-   "heading": "اسم الحرف: أو · O",
+   "heading": "اسم الحرف: أو · Oh",
    "bar": "فاكهة"
   },
   {
@@ -314,7 +314,7 @@
    "n": 32,
    "speaker": "target",
    "text": "Oh, Beh, Es, Teh. Obst. Obst.",
-   "onscreen": "O · B · S · T — Obst",
+   "onscreen": "Oh · Beh · Es · Teh — Obst",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "فاكهة",
@@ -335,7 +335,7 @@
    "onscreen": "Uhr = ساعة",
    "card": "letter",
    "big": "U u",
-   "heading": "اسم الحرف: أو · U",
+   "heading": "اسم الحرف: أو · Uh",
    "bar": "ساعة"
   },
   {
@@ -391,7 +391,7 @@
    "n": 40,
    "speaker": "target",
    "text": "Uh, Ha, Er. Uhr. Uhr.",
-   "onscreen": "U · H · R — Uhr",
+   "onscreen": "Uh · Ha · Er — Uhr",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "ساعة",
@@ -481,7 +481,7 @@
    "n": 45,
    "speaker": "target",
    "text": "Apfel: Ah, Peh, Ef, Eh, El. Apfel. Apfel.",
-   "onscreen": "Apfel — آه · بيه · إف · إيه · إل",
+   "onscreen": "Apfel — Ah, Peh, Ef, Eh, El",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "تفاحة"
@@ -490,7 +490,7 @@
    "n": 46,
    "speaker": "target",
    "text": "Elefant: Eh, El, Eh, Ef, Ah, En, Teh. Elefant. Elefant.",
-   "onscreen": "Elefant — إيه · إل · إيه · إف · آه · إن · تيه",
+   "onscreen": "Elefant — Eh, El, Eh, Ef, Ah, En, Teh",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "فيل"
@@ -499,7 +499,7 @@
    "n": 47,
    "speaker": "target",
    "text": "ist: Ih, Es, Teh. ist. ist.",
-   "onscreen": "ist — إي · إس · تيه",
+   "onscreen": "ist — Ih, Es, Teh",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "هو"

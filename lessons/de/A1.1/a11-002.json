@@ -27,7 +27,7 @@
    "onscreen": "Fisch = سمكة",
    "card": "letter",
    "big": "F f",
-   "heading": "اسم الحرف: إف · F",
+   "heading": "اسم الحرف: إف · Ef",
    "bar": "سمكة"
   },
   {
@@ -83,7 +83,7 @@
    "n": 8,
    "speaker": "target",
    "text": "Ef, Ih, Es, Zeh, Ha. Fisch. Fisch.",
-   "onscreen": "F · I · S · C · H — Fisch",
+   "onscreen": "Ef · Ih · Es · Zeh · Ha — Fisch",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "سمكة",
@@ -104,7 +104,7 @@
    "onscreen": "Garten = حديقة",
    "card": "letter",
    "big": "G g",
-   "heading": "اسم الحرف: جيه · G",
+   "heading": "اسم الحرف: جيه · Geh",
    "bar": "حديقة"
   },
   {
@@ -160,7 +160,7 @@
    "n": 16,
    "speaker": "target",
    "text": "Geh, Ah, Er, Teh, Eh, En. Garten. Garten.",
-   "onscreen": "G · A · R · T · E · N — Garten",
+   "onscreen": "Geh · Ah · Er · Teh · Eh · En — Garten",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "حديقة",
@@ -181,7 +181,7 @@
    "onscreen": "Haus = بيت",
    "card": "letter",
    "big": "H h",
-   "heading": "اسم الحرف: ها · H",
+   "heading": "اسم الحرف: ها · Ha",
    "bar": "بيت"
   },
   {
@@ -237,7 +237,7 @@
    "n": 24,
    "speaker": "target",
    "text": "Ha, Ah, Uh, Es. Haus. Haus.",
-   "onscreen": "H · A · U · S — Haus",
+   "onscreen": "Ha · Ah · Uh · Es — Haus",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "بيت",
@@ -258,7 +258,7 @@
    "onscreen": "ist = هو",
    "card": "letter",
    "big": "I i",
-   "heading": "اسم الحرف: إي · I",
+   "heading": "اسم الحرف: إي · Ih",
    "bar": "هو"
   },
   {
@@ -314,7 +314,7 @@
    "n": 32,
    "speaker": "target",
    "text": "Ih, Es, Teh. ist. ist.",
-   "onscreen": "I · S · T — ist",
+   "onscreen": "Ih · Es · Teh — ist",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "هو",
@@ -335,7 +335,7 @@
    "onscreen": "Ja = نعم",
    "card": "letter",
    "big": "J j",
-   "heading": "اسم الحرف: يوت · J",
+   "heading": "اسم الحرف: يوت · Jott",
    "bar": "نعم"
   },
   {
@@ -391,7 +391,7 @@
    "n": 40,
    "speaker": "target",
    "text": "Jott, Ah. Ja. Ja.",
-   "onscreen": "J · A — Ja",
+   "onscreen": "Jott · Ah — Ja",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "نعم",
@@ -412,7 +412,7 @@
    "onscreen": "Katze = قطة",
    "card": "letter",
    "big": "K k",
-   "heading": "اسم الحرف: كا · K",
+   "heading": "اسم الحرف: كا · Kah",
    "bar": "قطة"
   },
   {
@@ -468,7 +468,7 @@
    "n": 48,
    "speaker": "target",
    "text": "Kah, Ah, Teh, Zett, Eh. Katze. Katze.",
-   "onscreen": "K · A · T · Z · E — Katze",
+   "onscreen": "Kah · Ah · Teh · Zett · Eh — Katze",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "قطة",
@@ -566,7 +566,7 @@
    "n": 53,
    "speaker": "target",
    "text": "Fisch: Ef, Ih, Es, Zeh, Ha. Fisch. Fisch.",
-   "onscreen": "Fisch — إف · إي · إس · تسيه · ها",
+   "onscreen": "Fisch — Ef, Ih, Es, Zeh, Ha",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "سمكة"
@@ -575,7 +575,7 @@
    "n": 54,
    "speaker": "target",
    "text": "Garten: Geh, Ah, Er, Teh, Eh, En. Garten. Garten.",
-   "onscreen": "Garten — جيه · آه · إر · تيه · إيه · إن",
+   "onscreen": "Garten — Geh, Ah, Er, Teh, Eh, En",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "حديقة"
@@ -584,7 +584,7 @@
    "n": 55,
    "speaker": "target",
    "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
-   "onscreen": "Haus — ها · آه · أو · إس",
+   "onscreen": "Haus — Ha, Ah, Uh, Es",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "بيت"

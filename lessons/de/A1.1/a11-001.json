@@ -27,7 +27,7 @@
    "onscreen": "Apfel = تفاحة",
    "card": "letter",
    "big": "A a",
-   "heading": "اسم الحرف: آه · A",
+   "heading": "اسم الحرف: آه · Ah",
    "bar": "تفاحة"
   },
   {
@@ -83,7 +83,7 @@
    "n": 8,
    "speaker": "target",
    "text": "Ah, Peh, Ef, Eh, El. Apfel. Apfel.",
-   "onscreen": "A · P · F · E · L — Apfel",
+   "onscreen": "Ah · Peh · Ef · Eh · El — Apfel",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "تفاحة",
@@ -104,7 +104,7 @@
    "onscreen": "Buch = كتاب",
    "card": "letter",
    "big": "B b",
-   "heading": "اسم الحرف: بيه · B",
+   "heading": "اسم الحرف: بيه · Beh",
    "bar": "كتاب"
   },
   {
@@ -160,7 +160,7 @@
    "n": 16,
    "speaker": "target",
    "text": "Beh, Uh, Zeh, Ha. Buch. Buch.",
-   "onscreen": "B · U · C · H — Buch",
+   "onscreen": "Beh · Uh · Zeh · Ha — Buch",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "كتاب",
@@ -181,7 +181,7 @@
    "onscreen": "Computer = حاسوب",
    "card": "letter",
    "big": "C c",
-   "heading": "اسم الحرف: تسيه · C",
+   "heading": "اسم الحرف: تسيه · Zeh",
    "bar": "حاسوب"
   },
   {
@@ -237,7 +237,7 @@
    "n": 24,
    "speaker": "target",
    "text": "Zeh, Oh, Em, Peh, Uh, Teh, Eh, Er. Computer. Computer.",
-   "onscreen": "C · O · M · P · U · T · E · R — Computer",
+   "onscreen": "Zeh · Oh · Em · Peh · Uh · Teh · Eh · Er — Computer",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "حاسوب",
@@ -258,7 +258,7 @@
    "onscreen": "Danke = شكراً",
    "card": "letter",
    "big": "D d",
-   "heading": "اسم الحرف: ديه · D",
+   "heading": "اسم الحرف: ديه · Deh",
    "bar": "شكراً"
   },
   {
@@ -314,7 +314,7 @@
    "n": 32,
    "speaker": "target",
    "text": "Deh, Ah, En, Kah, Eh. Danke. Danke.",
-   "onscreen": "D · A · N · K · E — Danke",
+   "onscreen": "Deh · Ah · En · Kah · Eh — Danke",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "شكراً",
@@ -335,7 +335,7 @@
    "onscreen": "Elefant = فيل",
    "card": "letter",
    "big": "E e",
-   "heading": "اسم الحرف: إيه · E",
+   "heading": "اسم الحرف: إيه · Eh",
    "bar": "فيل"
   },
   {
@@ -391,7 +391,7 @@
    "n": 40,
    "speaker": "target",
    "text": "Eh, El, Eh, Ef, Ah, En, Teh. Elefant. Elefant.",
-   "onscreen": "E · L · E · F · A · N · T — Elefant",
+   "onscreen": "Eh · El · Eh · Ef · Ah · En · Teh — Elefant",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "فيل",
@@ -481,7 +481,7 @@
    "n": 45,
    "speaker": "target",
    "text": "Apfel: Ah, Peh, Ef, Eh, El. Apfel. Apfel.",
-   "onscreen": "Apfel — آه · بيه · إف · إيه · إل",
+   "onscreen": "Apfel — Ah, Peh, Ef, Eh, El",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "تفاحة"
@@ -490,7 +490,7 @@
    "n": 46,
    "speaker": "target",
    "text": "Buch: Beh, Uh, Zeh, Ha. Buch. Buch.",
-   "onscreen": "Buch — بيه · أو · تسيه · ها",
+   "onscreen": "Buch — Beh, Uh, Zeh, Ha",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "كتاب"
@@ -499,7 +499,7 @@
    "n": 47,
    "speaker": "target",
    "text": "Computer: Zeh, Oh, Em, Peh, Uh, Teh, Eh, Er. Computer. Computer.",
-   "onscreen": "Computer — تسيه · أو · إم · بيه · أو · تيه · إيه · إر",
+   "onscreen": "Computer — Zeh, Oh, Em, Peh, Uh, Teh, Eh, Er",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "حاسوب"

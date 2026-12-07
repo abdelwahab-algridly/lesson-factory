@@ -27,7 +27,7 @@
    "onscreen": "Rot = أحمر",
    "card": "letter",
    "big": "R r",
-   "heading": "اسم الحرف: إر · R",
+   "heading": "اسم الحرف: إر · Er",
    "bar": "أحمر"
   },
   {
@@ -83,7 +83,7 @@
    "n": 8,
    "speaker": "target",
    "text": "Er, Oh, Teh. Rot. Rot.",
-   "onscreen": "R · O · T — Rot",
+   "onscreen": "Er · Oh · Teh — Rot",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "أحمر",
@@ -104,7 +104,7 @@
    "onscreen": "Sonne = شمس",
    "card": "letter",
    "big": "S s",
-   "heading": "اسم الحرف: إس · S",
+   "heading": "اسم الحرف: إس · Es",
    "bar": "شمس"
   },
   {
@@ -160,7 +160,7 @@
    "n": 16,
    "speaker": "target",
    "text": "Es, Oh, En, En, Eh. Sonne. Sonne.",
-   "onscreen": "S · O · N · N · E — Sonne",
+   "onscreen": "Es · Oh · En · En · Eh — Sonne",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "شمس",
@@ -181,7 +181,7 @@
    "onscreen": "Tag = يوم",
    "card": "letter",
    "big": "T t",
-   "heading": "اسم الحرف: تيه · T",
+   "heading": "اسم الحرف: تيه · Teh",
    "bar": "يوم"
   },
   {
@@ -237,7 +237,7 @@
    "n": 24,
    "speaker": "target",
    "text": "Teh, Ah, Geh. Tag. Tag.",
-   "onscreen": "T · A · G — Tag",
+   "onscreen": "Teh · Ah · Geh — Tag",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "يوم",
@@ -258,7 +258,7 @@
    "onscreen": "Uhr = ساعة",
    "card": "letter",
    "big": "U u",
-   "heading": "اسم الحرف: أو · U",
+   "heading": "اسم الحرف: أو · Uh",
    "bar": "ساعة"
   },
   {
@@ -314,7 +314,7 @@
    "n": 32,
    "speaker": "target",
    "text": "Uh, Ha, Er. Uhr. Uhr.",
-   "onscreen": "U · H · R — Uhr",
+   "onscreen": "Uh · Ha · Er — Uhr",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "ساعة",
@@ -335,7 +335,7 @@
    "onscreen": "Vater = أب",
    "card": "letter",
    "big": "V v",
-   "heading": "اسم الحرف: فاو · V",
+   "heading": "اسم الحرف: فاو · Vau",
    "bar": "أب"
   },
   {
@@ -391,7 +391,7 @@
    "n": 40,
    "speaker": "target",
    "text": "Vau, Ah, Teh, Eh, Er. Vater. Vater.",
-   "onscreen": "V · A · T · E · R — Vater",
+   "onscreen": "Vau · Ah · Teh · Eh · Er — Vater",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "أب",
@@ -412,7 +412,7 @@
    "onscreen": "Wasser = ماء",
    "card": "letter",
    "big": "W w",
-   "heading": "اسم الحرف: فيه · W",
+   "heading": "اسم الحرف: فيه · Weh",
    "bar": "ماء"
   },
   {
@@ -468,7 +468,7 @@
    "n": 48,
    "speaker": "target",
    "text": "Weh, Ah, Es, Es, Eh, Er. Wasser. Wasser.",
-   "onscreen": "W · A · S · S · E · R — Wasser",
+   "onscreen": "Weh · Ah · Es · Es · Eh · Er — Wasser",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "ماء",
@@ -566,7 +566,7 @@
    "n": 53,
    "speaker": "target",
    "text": "Rot: Er, Oh, Teh. Rot. Rot.",
-   "onscreen": "Rot — إر · أو · تيه",
+   "onscreen": "Rot — Er, Oh, Teh",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "أحمر"
@@ -575,7 +575,7 @@
    "n": 54,
    "speaker": "target",
    "text": "Sonne: Es, Oh, En, En, Eh. Sonne. Sonne.",
-   "onscreen": "Sonne — إس · أو · إن · إن · إيه",
+   "onscreen": "Sonne — Es, Oh, En, En, Eh",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "شمس"
@@ -584,7 +584,7 @@
    "n": 55,
    "speaker": "target",
    "text": "Tag: Teh, Ah, Geh. Tag. Tag.",
-   "onscreen": "Tag — تيه · آه · جيه",
+   "onscreen": "Tag — Teh, Ah, Geh",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "يوم"

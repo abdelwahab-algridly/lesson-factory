@@ -371,6 +371,10 @@ def render_card(block, lesson, lang, index, total):
 
     else:  # board
         f_b, bl, blh = _fit([onscreen], maxw, maxh, 150, ratio=1.42)
+        while len(bl) * blh > 380 and f_b.size > 40:
+            f_b = font(f_b.size - 6, True)
+            bl = wrap(onscreen, f_b, maxw)
+            blh = f_b.size * 1.42
         head_h = 0
         if heading:
             f_h = font(44, True)

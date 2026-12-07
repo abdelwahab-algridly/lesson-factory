@@ -221,7 +221,7 @@ def seg_letter(key, item, first, last):
                             {"extra_pause": 1.5, "bar": tr, "rate": "-12%"}))
     out = [
         ("letter", lead, "%s — %s" % (key, item["sound"]), "letter",
-         {"big": big, "heading": "اسم الحرف: %s · %s" % (item["name"], key),
+         {"big": big, "heading": "اسم الحرف: %s · %s" % (item["name"], LATIN_NAMES.get(key, key)),
           "onscreen": "%s = %s" % (item["word"], item["tr"]), "bar": ""}),
         ("target", de_sentence(item["word"]), item["word"], "letter",
          {"big": big, "heading": "أعد بعدي", "onscreen": "%s — %s" % (item["word"], item["tr"]),
@@ -230,7 +230,7 @@ def seg_letter(key, item, first, last):
         ("narration", "انتبه هنا: %s." % item["note"], "انتبه", "board", {"bar": ""}),
         ("target", ", ".join(LATIN_NAMES.get(c.upper(), c.upper()) for c in item["word"] if c.isalpha())
                    + ". " + item["word"] + ". " + item["word"] + ".",
-         "%s — %s" % (" · ".join(c.upper() for c in item["word"] if c.isalpha()), item["word"]),
+         "%s — %s" % (" · ".join(LATIN_NAMES.get(c.upper(), c.upper()) for c in item["word"] if c.isalpha()), item["word"]),
          "board", {"extra_pause": 2.0, "bar": item["tr"], "rate": "-12%"}),
         ("narration",
          "%s فيها %s أحرف. أول حرف %s، وبعده %s. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ." % (
@@ -326,7 +326,7 @@ def build_letters(num, title, items):
                        {"rows": part, "extra_pause": 2.5}))
     for w in words[:3]:
         blocks.append(("target", "%s: %s. %s. %s." % (w["word"], spell_latin(w["word"]), w["word"], w["word"]),
-                       "%s — %s" % (w["word"], spell(w["word"])), "board",
+                       "%s — %s" % (w["word"], spell_latin(w["word"])), "board",
                        {"extra_pause": 2.5, "bar": w["tr"]}))
     for k in items:
         if k in VOWELS:
@@ -494,7 +494,7 @@ def build(spec_num, title, items):
                 blocks.append(("target", "%s … %s." % (w, w), "%s = %s" % (w, tr), "board",
                                {"extra_pause": 1.5, "bar": tr, "rate": "-12%"}))
                 blocks.append(("target", "%s: %s. %s. %s." % (w, spell_latin(w), w, w),
-                               "%s — %s" % (w, spell(w)), "board",
+                               "%s — %s" % (w, spell_latin(w)), "board",
                                {"extra_pause": 1.5, "bar": tr, "rate": "-12%"}))
         return blocks, t
     if spec_num == 11:
@@ -522,7 +522,7 @@ def build_reading(spec_num, title, items):
         blocks.append(("target", "%s … %s." % (w, w), "%s = %s" % (w, tr), "board",
                        {"extra_pause": 1.5, "bar": tr, "rate": "-12%"}))
         blocks.append(("target", "%s: %s. %s. %s." % (w, spell_latin(w), w, w),
-                       "%s — %s" % (w, spell(w)), "board",
+                       "%s — %s" % (w, spell_latin(w)), "board",
                        {"extra_pause": 1.5, "bar": tr, "rate": "-12%"}))
     blocks.append(("narration", "الآن نقرأ الكلمات مرة أخرى، واحدة واحدة، ببطء. استمع وكرر بعد كل كلمة.",
                    "مراجعة", "board", {"bar": ""}))

@@ -27,7 +27,7 @@
    "onscreen": "Äpfel = تفاح",
    "card": "letter",
    "big": "Ä ä",
-   "heading": "اسم الحرف: آه أوملاوت · Ä",
+   "heading": "اسم الحرف: آه أوملاوت · Äh",
    "bar": "تفاح"
   },
   {
@@ -83,7 +83,7 @@
    "n": 8,
    "speaker": "target",
    "text": "Äh, Peh, Ef, Eh, El. Äpfel. Äpfel.",
-   "onscreen": "Ä · P · F · E · L — Äpfel",
+   "onscreen": "Äh · Peh · Ef · Eh · El — Äpfel",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "تفاح",
@@ -104,7 +104,7 @@
    "onscreen": "Öl = زيت",
    "card": "letter",
    "big": "Ö ö",
-   "heading": "اسم الحرف: أو أوملاوت · Ö",
+   "heading": "اسم الحرف: أو أوملاوت · Öh",
    "bar": "زيت"
   },
   {
@@ -160,7 +160,7 @@
    "n": 16,
    "speaker": "target",
    "text": "Öh, El. Öl. Öl.",
-   "onscreen": "Ö · L — Öl",
+   "onscreen": "Öh · El — Öl",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "زيت",
@@ -181,7 +181,7 @@
    "onscreen": "Übung = تمرين",
    "card": "letter",
    "big": "Ü ü",
-   "heading": "اسم الحرف: أو أوملاوت · Ü",
+   "heading": "اسم الحرف: أو أوملاوت · Üh",
    "bar": "تمرين"
   },
   {
@@ -237,7 +237,7 @@
    "n": 24,
    "speaker": "target",
    "text": "Üh, Beh, Uh, En, Geh. Übung. Übung.",
-   "onscreen": "Ü · B · U · N · G — Übung",
+   "onscreen": "Üh · Beh · Uh · En · Geh — Übung",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "تمرين",
@@ -314,7 +314,7 @@
    "n": 32,
    "speaker": "target",
    "text": "Es, Teh, Er, Ah, SS, Eh. Straße. Straße.",
-   "onscreen": "S · T · R · A · SS · E — Straße",
+   "onscreen": "Es · Teh · Er · Ah · SS · Eh — Straße",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "شارع",
@@ -396,7 +396,7 @@
    "n": 37,
    "speaker": "target",
    "text": "Äpfel: Äh, Peh, Ef, Eh, El. Äpfel. Äpfel.",
-   "onscreen": "Äpfel — آه أوملاوت · بيه · إف · إيه · إل",
+   "onscreen": "Äpfel — Äh, Peh, Ef, Eh, El",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "تفاح"
@@ -405,7 +405,7 @@
    "n": 38,
    "speaker": "target",
    "text": "Öl: Öh, El. Öl. Öl.",
-   "onscreen": "Öl — أو أوملاوت · إل",
+   "onscreen": "Öl — Öh, El",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "زيت"
@@ -414,7 +414,7 @@
    "n": 39,
    "speaker": "target",
    "text": "Übung: Üh, Beh, Uh, En, Geh. Übung. Übung.",
-   "onscreen": "Übung — أو أوملاوت · بيه · أو · إن · جيه",
+   "onscreen": "Übung — Üh, Beh, Uh, En, Geh",
    "card": "board",
    "extra_pause": 2.5,
    "bar": "تمرين"
