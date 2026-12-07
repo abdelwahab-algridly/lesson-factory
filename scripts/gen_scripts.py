@@ -375,6 +375,20 @@ def build_words(num, title, _items):
                    "كلمات الدرس", "wordlist", {"rows": words}))
     blocks.append(("target", " · ".join(w["word"] for w in words) + ".",
                    " · ".join(w["word"] for w in words), "wordlist", {"extra_pause": 3.0}))
+    for w, t, sy, _ in WORDS9[:4]:
+        sil = len(sy.split(" · "))
+        sent = "Das Wort %s hat %s Silben." % (w, GER_NUM.get(sil, str(sil)))
+        blocks.append(("narration",
+                       "جملة تدريب: %s ومعناها أن كلمة %s فيها %s مقاطع. استمع ثم كرر." % (
+                           sent, w, COUNT.get(sil, str(sil))),
+                       sent, "board"))
+        blocks.append(("target", sent, sent, "board", {"extra_pause": 2.0}))
+    blocks.append(("narration",
+                   "مراجعة أخيرة قبل الأسئلة: سأقرأ كلمات الدرس مرة أخرى واحدة واحدة، وتكرر بعد كل كلمة.",
+                   "مراجعة", "board"))
+    for w in words:
+        blocks.append(("target", de_sentence(w["word"]), "%s — %s" % (w["word"], w["tr"]),
+                       "wordlist", {"rows": [w], "extra_pause": 2.0}))
     blocks.extend(quiz_blocks([(w, t, "مقاطعها %s." % sy.replace(" · ", " و"))
                                for w, t, sy, _ in WORDS9]))
     blocks.extend(tail_blocks("كلمات كاملة وقاعدة التقطيع", WORDS9[0][3], "كلمات الدرس"))
@@ -412,6 +426,24 @@ def build_sentences(num, title, _items):
                    "Guten Tag. Wie heißt du? Ich heiße Ahmed. Ich komme aus Ägypten. Auf Wiedersehen.",
                    "Guten Tag · Wie heißt du? · Ich heiße … · Ich komme aus … · Auf Wiedersehen",
                    "board", {"extra_pause": 3.0}))
+    blocks.append(("narration",
+                   "والآن المحادثة الرسمية نفسها، بالصيغة التي تسمعها في العمل والمصرف. لاحظ الفرق: Sie بدل du.",
+                   "المحادثة الرسمية", "board"))
+    blocks.append(("target",
+                   "Guten Tag. Wie heißen Sie? Ich heiße Ahmed. Woher kommen Sie? Ich komme aus Ägypten. Auf Wiedersehen.",
+                   "Guten Tag · Wie heißen Sie? · Ich heiße … · Woher kommen Sie? · Auf Wiedersehen",
+                   "board", {"extra_pause": 3.0}))
+    blocks.append(("narration",
+                   "دورك الآن. قف أمام المرآة وقل: اسمك، ومن أين أنت، ثم ودّع. "
+                   "استعمل Ich heiße ثم اسمك، وIch komme aus ثم بلدك. أعدها ثلاث مرات.",
+                   "دورك", "board"))
+    blocks.append(("target", "Ich heiße Ahmed. Ich komme aus Ägypten.",
+                   "Ich heiße … · Ich komme aus …", "board", {"extra_pause": 3.0}))
+    blocks.append(("narration",
+                   "مراجعة أخيرة: سأقرأ الجمل العشر مرة أخرى بسرعة طبيعية، وأنت تكرر بعد كل جملة.",
+                   "مراجعة", "board"))
+    for de, ar, _n in SENT10[:6]:
+        blocks.append(("target", de_sentence(de), "%s — %s" % (de, ar), "board", {"extra_pause": 2.0}))
     blocks.extend(quiz_reverse([(de, ar, note) for de, ar, note in SENT10]))
     blocks.extend(tail_blocks("%s جمل للتحية والتعريف بالنفس" % COUNT.get(len(SENT10), str(len(SENT10))),
                               "التحية الرسمية Guten Tag تصلح في أي وقت من النهار، وبين الأصدقاء Tschüss",

@@ -146,7 +146,10 @@ def main():
     speech = sum(b["_dur"] for b in blocks)
     target = float(lesson.get("duration_target_sec") or 600)
     n = len(blocks)
-    gap = (target - speech) / n if speech < target else 0.15
+    # extra_pause is fixed per block, so it has to come out of the budget before
+    # the gap is shared out; otherwise a lesson lands past the window
+    extras = sum(float(b.get("extra_pause") or 0) for b in blocks)
+    gap = (target - speech - extras) / n if speech + extras < target else 0.15
     gap = max(0.10, min(gap, 2.5))
     for b in blocks:
         b["_total"] = b["_dur"] + gap + float(b.get("extra_pause") or 0)

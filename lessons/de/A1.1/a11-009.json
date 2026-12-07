@@ -362,6 +362,157 @@
   },
   {
    "n": 44,
+   "speaker": "narration",
+   "text": "جملة تدريب: Das Wort Schule hat 2 Silben. ومعناها أن كلمة Schule فيها 2 مقاطع. استمع ثم كرر.",
+   "onscreen": "Das Wort Schule hat 2 Silben.",
+   "card": "board"
+  },
+  {
+   "n": 45,
+   "speaker": "target",
+   "text": "Das Wort Schule hat 2 Silben.",
+   "onscreen": "Das Wort Schule hat 2 Silben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 46,
+   "speaker": "narration",
+   "text": "جملة تدريب: Das Wort Wasser hat 2 Silben. ومعناها أن كلمة Wasser فيها 2 مقاطع. استمع ثم كرر.",
+   "onscreen": "Das Wort Wasser hat 2 Silben.",
+   "card": "board"
+  },
+  {
+   "n": 47,
+   "speaker": "target",
+   "text": "Das Wort Wasser hat 2 Silben.",
+   "onscreen": "Das Wort Wasser hat 2 Silben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 48,
+   "speaker": "narration",
+   "text": "جملة تدريب: Das Wort Brötchen hat 2 Silben. ومعناها أن كلمة Brötchen فيها 2 مقاطع. استمع ثم كرر.",
+   "onscreen": "Das Wort Brötchen hat 2 Silben.",
+   "card": "board"
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "Das Wort Brötchen hat 2 Silben.",
+   "onscreen": "Das Wort Brötchen hat 2 Silben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 50,
+   "speaker": "narration",
+   "text": "جملة تدريب: Das Wort Krankenhaus hat 3 Silben. ومعناها أن كلمة Krankenhaus فيها ثلاثة مقاطع. استمع ثم كرر.",
+   "onscreen": "Das Wort Krankenhaus hat 3 Silben.",
+   "card": "board"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Das Wort Krankenhaus hat 3 Silben.",
+   "onscreen": "Das Wort Krankenhaus hat 3 Silben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "مراجعة أخيرة قبل الأسئلة: سأقرأ كلمات الدرس مرة أخرى واحدة واحدة، وتكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board"
+  },
+  {
+   "n": 53,
+   "speaker": "target",
+   "text": "Schule.",
+   "onscreen": "Schule — مدرسة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Schule",
+     "tr": "مدرسة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 54,
+   "speaker": "target",
+   "text": "Wasser.",
+   "onscreen": "Wasser — ماء",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Wasser",
+     "tr": "ماء"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 55,
+   "speaker": "target",
+   "text": "Brötchen.",
+   "onscreen": "Brötchen — خبز صغير",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Brötchen",
+     "tr": "خبز صغير"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 56,
+   "speaker": "target",
+   "text": "Krankenhaus.",
+   "onscreen": "Krankenhaus — مستشفى",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Krankenhaus",
+     "tr": "مستشفى"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 57,
+   "speaker": "target",
+   "text": "Flughafen.",
+   "onscreen": "Flughafen — مطار",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Flughafen",
+     "tr": "مطار"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 58,
+   "speaker": "target",
+   "text": "Straßenbahn.",
+   "onscreen": "Straßenbahn — ترام",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Straßenbahn",
+     "tr": "ترام"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 59,
    "speaker": "quiz",
    "text": "السؤال رقم 1: ما معنى كلمة Schule؟",
    "onscreen": "Schule = ؟",
@@ -373,14 +524,14 @@
    ]
   },
   {
-   "n": 45,
+   "n": 60,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: مدرسة. مقاطعها شو وله.",
    "onscreen": "الإجابة: مدرسة",
    "card": "board"
   },
   {
-   "n": 46,
+   "n": 61,
    "speaker": "quiz",
    "text": "السؤال رقم 2: ما معنى كلمة Wasser؟",
    "onscreen": "Wasser = ؟",
@@ -392,14 +543,14 @@
    ]
   },
   {
-   "n": 47,
+   "n": 62,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: ماء. مقاطعها ڤا وسر.",
    "onscreen": "الإجابة: ماء",
    "card": "board"
   },
   {
-   "n": 48,
+   "n": 63,
    "speaker": "quiz",
    "text": "السؤال رقم 3: ما معنى كلمة Brötchen؟",
    "onscreen": "Brötchen = ؟",
@@ -411,14 +562,14 @@
    ]
   },
   {
-   "n": 49,
+   "n": 64,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: خبز صغير. مقاطعها بروت وخن.",
    "onscreen": "الإجابة: خبز صغير",
    "card": "board"
   },
   {
-   "n": 50,
+   "n": 65,
    "speaker": "quiz",
    "text": "السؤال رقم 4: ما معنى كلمة Krankenhaus؟",
    "onscreen": "Krankenhaus = ؟",
@@ -430,14 +581,14 @@
    ]
   },
   {
-   "n": 51,
+   "n": 66,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: مستشفى. مقاطعها كران وكن وهاوس.",
    "onscreen": "الإجابة: مستشفى",
    "card": "board"
   },
   {
-   "n": 52,
+   "n": 67,
    "speaker": "quiz",
    "text": "السؤال رقم 5: ما معنى كلمة Flughafen؟",
    "onscreen": "Flughafen = ؟",
@@ -449,28 +600,28 @@
    ]
   },
   {
-   "n": 53,
+   "n": 68,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: مطار. مقاطعها فلوغ وها وفن.",
    "onscreen": "الإجابة: مطار",
    "card": "board"
   },
   {
-   "n": 54,
+   "n": 69,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم كلمات كاملة وقاعدة التقطيع. القاعدة التي يجب أن تتذكرها: الحرفان SCH في أول الكلمة يُنطقان ش، والمقطع LE في الآخر خفيف. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board"
   },
   {
-   "n": 55,
+   "n": 70,
    "speaker": "narration",
    "text": "واجبك: اكتب كلمات الدرس في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board"
   },
   {
-   "n": 56,
+   "n": 71,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",
