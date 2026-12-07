@@ -122,25 +122,25 @@ COUNT = {3: "ثلاثة", 4: "أربعة", 5: "خمسة", 6: "ستة", 7: "سب�
          9: "تسعة", 10: "عشرة", 11: "أحد عشر", 12: "اثنا عشر"}
 
 WORDS9 = [
-    ("Schule", "مدرسة", "شو · له",
+    ("Schule", "مدرسة", "Schu · le", "شو · له",
      "الحرفان SCH في أول الكلمة يُنطقان ش، والمقطع LE في الآخر خفيف"),
-    ("Wasser", "ماء", "ڤا · سر",
+    ("Wasser", "ماء", "Was · ser", "ڤا · سر",
      "الحرف W يُنطق ڤ، والحرفان SS في الوسط يقصران الحركة قبلهما"),
-    ("Brötchen", "خبز صغير", "بروت · خن",
+    ("Brötchen", "خبز صغير", "Bröt · chen", "بروت · خن",
      "الحرف Ö بشفتين مستديرتين، والحروف CHEN في الآخر تُنطق خن خفيفة"),
-    ("Krankenhaus", "مستشفى", "كران · كن · هاوس",
+    ("Krankenhaus", "مستشفى", "Kran · ken · haus", "كران · كن · هاوس",
      "كلمة مركبة من Kranken بمعنى مرضى وHaus بمعنى بيت، فمعناها بيت المرضى"),
-    ("Flughafen", "مطار", "فلوغ · ها · فن",
+    ("Flughafen", "مطار", "Flug · ha · fen", "فلوغ · ها · فن",
      "الحرف H في الوسط يفصل المقطعين، فلا تصلهما"),
-    ("Straßenbahn", "ترام", "شترا · سن · بان",
+    ("Straßenbahn", "ترام", "Stra · ßen · bahn", "شترا · سن · بان",
      "الحرف ß يُنطق س قوية، والكلمة مركبة من Straße أي شارع وBahn أي خط"),
-    ("Bahnhof", "محطة القطار", "بان · هوف",
+    ("Bahnhof", "محطة القطار", "Bahn · hof", "بان · هوف",
      "كلمة مركبة من Bahn قطار وHof ساحة، والحرف H في الوسط يفصل المقطعين"),
-    ("Apotheke", "صيدلية", "آ · بو · تيه · كه",
+    ("Apotheke", "صيدلية", "Apo · the · ke", "آ · بو · تيه · كه",
      "الحرفان PH في الوسط يُنطقان ف، والحرف E في الآخر خفيف"),
-    ("Entschuldigung", "عذراً / من فضلك", "إنت · شول · دي · غونغ",
+    ("Entschuldigung", "عذراً / من فضلك", "Ent · schul · di · gung", "إنت · شول · دي · غونغ",
      "أطول كلمة في الدرس. الحروف SCH في الوسط تُنطق ش، والحرف G في الآخر خفيف"),
-    ("Freund", "صديق", "فرويند",
+    ("Freund", "صديق", "Freund", "فرويند",
      "الحرفان EU يُنطقان أوي، والحرف D في الآخر يتحول إلى ت: فروينت"),
 ]
 
@@ -209,7 +209,7 @@ def seg_letter(key, item, first, last):
         ("target", "%s … %s." % (item["word"], " · ".join(item["more"])),
          " · ".join([item["word"]] + item["more"]), "board", {"extra_pause": 2.0}),
         ("narration", "انتبه هنا: %s." % item["note"], "انتبه", "board"),
-        ("target", spell(item["word"]) + " … " + item["word"] + ".",
+        ("target", " · ".join(c.upper() for c in item["word"] if c.isalpha()) + " … " + item["word"] + ".",
          "%s — %s" % (" · ".join(c.upper() for c in item["word"] if c.isalpha()), item["word"]),
          "board", {"extra_pause": 2.0}),
         ("narration",
@@ -360,22 +360,22 @@ def build_words(num, title, _items):
                "اليوم نعمل شيئاً مختلفاً: نأخذ كلمات ألمانية حقيقية ونقرأها مقطعاً مقطعاً، "
                "كما يتعلم الطفل القراءة. تقسم الكلمة الطويلة إلى أجزاء صغيرة، وتقرأ كل جزء، ثم تجمعها." % num,
                title, "title", {"sub": "الدرس %d · A1.1" % num})]
-    for i, (word, tr, syl, note) in enumerate(WORDS9):
+    for i, (word, tr, syl, syl_ar, note) in enumerate(WORDS9):
         blocks.append(("narration",
                        "الكلمة رقم %d: %s، ومعناها %s. مقاطعها %s. "
-                       "سأقرأها مقطعاً مقطعاً، وكرر بعدي." % (i + 1, word, tr, syl.replace(" · ", "، ")),
+                       "سأقرأها مقطعاً مقطعاً، وكرر بعدي." % (i + 1, word, tr, syl_ar.replace(" · ", "، ")),
                        "%s = %s" % (word, tr), "board"))
         blocks.append(("target", de_sentence(syl.replace(" · ", " … ")),
                        syl, "board", {"extra_pause": 2.0}))
         blocks.append(("target", de_sentence(word), word, "board", {"extra_pause": 1.5}))
         blocks.append(("narration", "انتبه: %s." % note, "انتبه", "board"))
-    words = [{"word": w, "tr": t} for w, t, _, _ in WORDS9[:6]]
+    words = [{"word": w, "tr": t} for w, t, _, _, _ in WORDS9[:6]]
     blocks.append(("wordlist",
                    "قائمة كلمات الدرس. سأقرؤها كلها مرة واحدة بسرعة طبيعية، ثم نعود إلى الصعب.",
                    "كلمات الدرس", "wordlist", {"rows": words}))
     blocks.append(("target", " · ".join(w["word"] for w in words) + ".",
                    " · ".join(w["word"] for w in words), "wordlist", {"extra_pause": 3.0}))
-    for w, t, sy, _ in WORDS9[:4]:
+    for w, t, sy, _sy_ar, _n in WORDS9[:4]:
         sil = len(sy.split(" · "))
         sent = "Das Wort %s hat %s Silben." % (w, GER_NUM.get(sil, str(sil)))
         blocks.append(("narration",
@@ -389,9 +389,9 @@ def build_words(num, title, _items):
     for w in words:
         blocks.append(("target", de_sentence(w["word"]), "%s — %s" % (w["word"], w["tr"]),
                        "wordlist", {"rows": [w], "extra_pause": 2.0}))
-    blocks.extend(quiz_blocks([(w, t, "مقاطعها %s." % sy.replace(" · ", " و"))
-                               for w, t, sy, _ in WORDS9]))
-    blocks.extend(tail_blocks("كلمات كاملة وقاعدة التقطيع", WORDS9[0][3], "كلمات الدرس"))
+    blocks.extend(quiz_blocks([(w, t, "مقاطعها %s." % sy_ar.replace(" · ", " و"))
+                               for w, t, _sy, sy_ar, _n in WORDS9]))
+    blocks.extend(tail_blocks("كلمات كاملة وقاعدة التقطيع", WORDS9[0][4], "كلمات الدرس"))
     return blocks, title
 
 

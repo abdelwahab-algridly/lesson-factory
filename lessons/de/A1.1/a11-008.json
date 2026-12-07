@@ -56,7 +56,7 @@
   {
    "n": 6,
    "speaker": "target",
-   "text": "إس · تيه · آه · ديه · تيه … Stadt.",
+   "text": "S · T · A · D · T … Stadt.",
    "onscreen": "S · T · A · D · T — Stadt",
    "card": "board",
    "extra_pause": 2.0
@@ -105,7 +105,7 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "إس · بيه · أو · إر · تيه … Sport.",
+   "text": "S · P · O · R · T … Sport.",
    "onscreen": "S · P · O · R · T — Sport",
    "card": "board",
    "extra_pause": 2.0
@@ -154,7 +154,7 @@
   {
    "n": 18,
    "speaker": "target",
-   "text": "تسيت · أو · تسيه · كا · إيه · إر … Zucker.",
+   "text": "Z · U · C · K · E · R … Zucker.",
    "onscreen": "Z · U · C · K · E · R — Zucker",
    "card": "board",
    "extra_pause": 2.0
@@ -203,7 +203,7 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "بيه · إف · إيه · إر · ديه … Pferd.",
+   "text": "P · F · E · R · D … Pferd.",
    "onscreen": "P · F · E · R · D — Pferd",
    "card": "board",
    "extra_pause": 2.0
@@ -252,7 +252,7 @@
   {
    "n": 30,
    "speaker": "target",
-   "text": "تيه · إس · تسيه · ها · أو أوملاوت · إس · إس … Tschüss.",
+   "text": "T · S · C · H · Ü · S · S … Tschüss.",
    "onscreen": "T · S · C · H · Ü · S · S — Tschüss",
    "card": "board",
    "extra_pause": 2.0
@@ -301,7 +301,7 @@
   {
    "n": 36,
    "speaker": "target",
-   "text": "يوت · أو · إن · جيه · إيه … Junge.",
+   "text": "J · U · N · G · E … Junge.",
    "onscreen": "J · U · N · G · E — Junge",
    "card": "board",
    "extra_pause": 2.0

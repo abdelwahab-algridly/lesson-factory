@@ -56,7 +56,7 @@
   {
    "n": 6,
    "speaker": "target",
-   "text": "آه · بيه · إف · إيه · إل … Apfel.",
+   "text": "A · P · F · E · L … Apfel.",
    "onscreen": "A · P · F · E · L — Apfel",
    "card": "board",
    "extra_pause": 2.0
@@ -105,7 +105,7 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "بيه · أو · تسيه · ها … Buch.",
+   "text": "B · U · C · H … Buch.",
    "onscreen": "B · U · C · H — Buch",
    "card": "board",
    "extra_pause": 2.0
@@ -154,7 +154,7 @@
   {
    "n": 18,
    "speaker": "target",
-   "text": "تسيه · أو · إم · بيه · أو · تيه · إيه · إر … Computer.",
+   "text": "C · O · M · P · U · T · E · R … Computer.",
    "onscreen": "C · O · M · P · U · T · E · R — Computer",
    "card": "board",
    "extra_pause": 2.0
@@ -203,7 +203,7 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "ديه · آه · إن · كا · إيه … Danke.",
+   "text": "D · A · N · K · E … Danke.",
    "onscreen": "D · A · N · K · E — Danke",
    "card": "board",
    "extra_pause": 2.0
@@ -252,7 +252,7 @@
   {
    "n": 30,
    "speaker": "target",
-   "text": "إيه · إل · إيه · إف · آه · إن · تيه … Elefant.",
+   "text": "E · L · E · F · A · N · T … Elefant.",
    "onscreen": "E · L · E · F · A · N · T — Elefant",
    "card": "board",
    "extra_pause": 2.0

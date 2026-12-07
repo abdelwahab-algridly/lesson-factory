@@ -56,7 +56,7 @@
   {
    "n": 6,
    "speaker": "target",
-   "text": "آه · بيه · إف · إيه · إل … Apfel.",
+   "text": "A · P · F · E · L … Apfel.",
    "onscreen": "A · P · F · E · L — Apfel",
    "card": "board",
    "extra_pause": 2.0
@@ -105,7 +105,7 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "إيه · إل · إيه · إف · آه · إن · تيه … Elefant.",
+   "text": "E · L · E · F · A · N · T … Elefant.",
    "onscreen": "E · L · E · F · A · N · T — Elefant",
    "card": "board",
    "extra_pause": 2.0
@@ -154,7 +154,7 @@
   {
    "n": 18,
    "speaker": "target",
-   "text": "إي · إس · تيه … ist.",
+   "text": "I · S · T … ist.",
    "onscreen": "I · S · T — ist",
    "card": "board",
    "extra_pause": 2.0
@@ -203,7 +203,7 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "أو · بيه · إس · تيه … Obst.",
+   "text": "O · B · S · T … Obst.",
    "onscreen": "O · B · S · T — Obst",
    "card": "board",
    "extra_pause": 2.0
@@ -252,7 +252,7 @@
   {
    "n": 30,
    "speaker": "target",
-   "text": "أو · ها · إر … Uhr.",
+   "text": "U · H · R … Uhr.",
    "onscreen": "U · H · R — Uhr",
    "card": "board",
    "extra_pause": 2.0

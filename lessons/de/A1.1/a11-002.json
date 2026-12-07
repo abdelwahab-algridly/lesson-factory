@@ -56,7 +56,7 @@
   {
    "n": 6,
    "speaker": "target",
-   "text": "إف · إي · إس · تسيه · ها … Fisch.",
+   "text": "F · I · S · C · H … Fisch.",
    "onscreen": "F · I · S · C · H — Fisch",
    "card": "board",
    "extra_pause": 2.0
@@ -105,7 +105,7 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "جيه · آه · إر · تيه · إيه · إن … Garten.",
+   "text": "G · A · R · T · E · N … Garten.",
    "onscreen": "G · A · R · T · E · N — Garten",
    "card": "board",
    "extra_pause": 2.0
@@ -154,7 +154,7 @@
   {
    "n": 18,
    "speaker": "target",
-   "text": "ها · آه · أو · إس … Haus.",
+   "text": "H · A · U · S … Haus.",
    "onscreen": "H · A · U · S — Haus",
    "card": "board",
    "extra_pause": 2.0
@@ -203,7 +203,7 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "إي · إس · تيه … ist.",
+   "text": "I · S · T … ist.",
    "onscreen": "I · S · T — ist",
    "card": "board",
    "extra_pause": 2.0
@@ -252,7 +252,7 @@
   {
    "n": 30,
    "speaker": "target",
-   "text": "يوت · آه … Ja.",
+   "text": "J · A … Ja.",
    "onscreen": "J · A — Ja",
    "card": "board",
    "extra_pause": 2.0
@@ -301,7 +301,7 @@
   {
    "n": 36,
    "speaker": "target",
-   "text": "كا · آه · تيه · تسيت · إيه … Katze.",
+   "text": "K · A · T · Z · E … Katze.",
    "onscreen": "K · A · T · Z · E — Katze",
    "card": "board",
    "extra_pause": 2.0

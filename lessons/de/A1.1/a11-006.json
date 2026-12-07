@@ -56,7 +56,7 @@
   {
    "n": 6,
    "speaker": "target",
-   "text": "تيه · آه · إكس · إي … Taxi.",
+   "text": "T · A · X · I … Taxi.",
    "onscreen": "T · A · X · I — Taxi",
    "card": "board",
    "extra_pause": 2.0
@@ -105,7 +105,7 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "إبسيلون · أو · جيه · آه … Yoga.",
+   "text": "Y · O · G · A … Yoga.",
    "onscreen": "Y · O · G · A — Yoga",
    "card": "board",
    "extra_pause": 2.0
@@ -154,7 +154,7 @@
   {
    "n": 18,
    "speaker": "target",
-   "text": "تسيت · آه · ها · إل … Zahl.",
+   "text": "Z · A · H · L … Zahl.",
    "onscreen": "Z · A · H · L — Zahl",
    "card": "board",
    "extra_pause": 2.0
@@ -203,7 +203,7 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "آه أوملاوت · بيه · إف · إيه · إل … Äpfel.",
+   "text": "Ä · P · F · E · L … Äpfel.",
    "onscreen": "Ä · P · F · E · L — Äpfel",
    "card": "board",
    "extra_pause": 2.0
@@ -252,7 +252,7 @@
   {
    "n": 30,
    "speaker": "target",
-   "text": "أو أوملاوت · إل … Öl.",
+   "text": "Ö · L … Öl.",
    "onscreen": "Ö · L — Öl",
    "card": "board",
    "extra_pause": 2.0
@@ -301,7 +301,7 @@
   {
    "n": 36,
    "speaker": "target",
-   "text": "أو أوملاوت · بيه · أو · إن · جيه … Übung.",
+   "text": "Ü · B · U · N · G … Übung.",
    "onscreen": "Ü · B · U · N · G — Übung",
    "card": "board",
    "extra_pause": 2.0
@@ -350,7 +350,7 @@
   {
    "n": 42,
    "speaker": "target",
-   "text": "إس · تيه · إر · آه · SS · إيه … Straße.",
+   "text": "S · T · R · A · SS · E … Straße.",
    "onscreen": "S · T · R · A · SS · E — Straße",
    "card": "board",
    "extra_pause": 2.0

@@ -29,8 +29,8 @@
   {
    "n": 3,
    "speaker": "target",
-   "text": "شو … له.",
-   "onscreen": "شو · له",
+   "text": "Schu … le.",
+   "onscreen": "Schu · le",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -59,8 +59,8 @@
   {
    "n": 7,
    "speaker": "target",
-   "text": "ڤا … سر.",
-   "onscreen": "ڤا · سر",
+   "text": "Was … ser.",
+   "onscreen": "Was · ser",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -89,8 +89,8 @@
   {
    "n": 11,
    "speaker": "target",
-   "text": "بروت … خن.",
-   "onscreen": "بروت · خن",
+   "text": "Bröt … chen.",
+   "onscreen": "Bröt · chen",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -119,8 +119,8 @@
   {
    "n": 15,
    "speaker": "target",
-   "text": "كران … كن … هاوس.",
-   "onscreen": "كران · كن · هاوس",
+   "text": "Kran … ken … haus.",
+   "onscreen": "Kran · ken · haus",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -149,8 +149,8 @@
   {
    "n": 19,
    "speaker": "target",
-   "text": "فلوغ … ها … فن.",
-   "onscreen": "فلوغ · ها · فن",
+   "text": "Flug … ha … fen.",
+   "onscreen": "Flug · ha · fen",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -179,8 +179,8 @@
   {
    "n": 23,
    "speaker": "target",
-   "text": "شترا … سن … بان.",
-   "onscreen": "شترا · سن · بان",
+   "text": "Stra … ßen … bahn.",
+   "onscreen": "Stra · ßen · bahn",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -209,8 +209,8 @@
   {
    "n": 27,
    "speaker": "target",
-   "text": "بان … هوف.",
-   "onscreen": "بان · هوف",
+   "text": "Bahn … hof.",
+   "onscreen": "Bahn · hof",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -239,8 +239,8 @@
   {
    "n": 31,
    "speaker": "target",
-   "text": "آ … بو … تيه … كه.",
-   "onscreen": "آ · بو · تيه · كه",
+   "text": "Apo … the … ke.",
+   "onscreen": "Apo · the · ke",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -269,8 +269,8 @@
   {
    "n": 35,
    "speaker": "target",
-   "text": "إنت … شول … دي … غونغ.",
-   "onscreen": "إنت · شول · دي · غونغ",
+   "text": "Ent … schul … di … gung.",
+   "onscreen": "Ent · schul · di · gung",
    "card": "board",
    "extra_pause": 2.0
   },
@@ -299,8 +299,8 @@
   {
    "n": 39,
    "speaker": "target",
-   "text": "فرويند.",
-   "onscreen": "فرويند",
+   "text": "Freund.",
+   "onscreen": "Freund",
    "card": "board",
    "extra_pause": 2.0
   },

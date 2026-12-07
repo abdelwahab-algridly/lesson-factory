@@ -56,7 +56,7 @@
   {
    "n": 6,
    "speaker": "target",
-   "text": "إس · تسيه · ها · أو · إل · إيه … Schule.",
+   "text": "S · C · H · U · L · E … Schule.",
    "onscreen": "S · C · H · U · L · E — Schule",
    "card": "board",
    "extra_pause": 2.0
@@ -105,7 +105,7 @@
   {
    "n": 12,
    "speaker": "target",
-   "text": "بيه · أو · تسيه · ها … Buch.",
+   "text": "B · U · C · H … Buch.",
    "onscreen": "B · U · C · H — Buch",
    "card": "board",
    "extra_pause": 2.0
@@ -154,7 +154,7 @@
   {
    "n": 18,
    "speaker": "target",
-   "text": "إيه · إي · إن … ein.",
+   "text": "E · I · N … ein.",
    "onscreen": "E · I · N — ein",
    "card": "board",
    "extra_pause": 2.0
@@ -203,7 +203,7 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "إل · إي · إيه · بيه · إيه … Liebe.",
+   "text": "L · I · E · B · E … Liebe.",
    "onscreen": "L · I · E · B · E — Liebe",
    "card": "board",
    "extra_pause": 2.0
@@ -252,7 +252,7 @@
   {
    "n": 30,
    "speaker": "target",
-   "text": "ها · آه · أو · إس … Haus.",
+   "text": "H · A · U · S … Haus.",
    "onscreen": "H · A · U · S — Haus",
    "card": "board",
    "extra_pause": 2.0
@@ -301,7 +301,7 @@
   {
    "n": 36,
    "speaker": "target",
-   "text": "إن · إيه · أو … neu.",
+   "text": "N · E · U … neu.",
    "onscreen": "N · E · U — neu",
    "card": "board",
    "extra_pause": 2.0
