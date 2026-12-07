@@ -721,5 +721,6 @@
  ],
  "blocks": 60,
  "video_url": null,
- "status": "data for review; video not published"
+ "status": "data for review; video not published",
+ "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@cdb663102687f4ca2d9bbe4c059c6eec4b31183c/review/de/A1.1/a11-006.json"
 }

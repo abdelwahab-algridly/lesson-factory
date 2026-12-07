@@ -10,7 +10,7 @@
    "rules": 14,
    "words": 17,
    "ipa_missing": [],
-   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-001.json"
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@cdb663102687f4ca2d9bbe4c059c6eec4b31183c/review/de/A1.1/a11-001.json"
   },
   {
    "id": "a11-002",
@@ -21,7 +21,7 @@
    "ipa_missing": [
     "das Meer"
    ],
-   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-002.json"
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@cdb663102687f4ca2d9bbe4c059c6eec4b31183c/review/de/A1.1/a11-002.json"
   },
   {
    "id": "a11-003",
@@ -30,7 +30,7 @@
    "rules": 14,
    "words": 21,
    "ipa_missing": [],
-   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-003.json"
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@cdb663102687f4ca2d9bbe4c059c6eec4b31183c/review/de/A1.1/a11-003.json"
   },
   {
    "id": "a11-004",
@@ -42,7 +42,7 @@
     "der Kopf",
     "der Sohn"
    ],
-   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-004.json"
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@cdb663102687f4ca2d9bbe4c059c6eec4b31183c/review/de/A1.1/a11-004.json"
   },
   {
    "id": "a11-005",
@@ -55,7 +55,7 @@
     "die Kuh",
     "die Quelle"
    ],
-   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-005.json"
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@cdb663102687f4ca2d9bbe4c059c6eec4b31183c/review/de/A1.1/a11-005.json"
   },
   {
    "id": "a11-006",
@@ -67,7 +67,7 @@
     "der Käse",
     "die Zähne"
    ],
-   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-006.json"
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@cdb663102687f4ca2d9bbe4c059c6eec4b31183c/review/de/A1.1/a11-006.json"
   },
   {
    "id": "a11-007",
@@ -80,7 +80,7 @@
     "die Söhne",
     "die Töchter"
    ],
-   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-007.json"
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@cdb663102687f4ca2d9bbe4c059c6eec4b31183c/review/de/A1.1/a11-007.json"
   },
   {
    "id": "a11-008",
@@ -89,7 +89,7 @@
    "rules": 14,
    "words": 21,
    "ipa_missing": [],
-   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-008.json"
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@cdb663102687f4ca2d9bbe4c059c6eec4b31183c/review/de/A1.1/a11-008.json"
   },
   {
    "id": "a11-009",
@@ -100,7 +100,7 @@
    "ipa_missing": [
     "muss"
    ],
-   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-009.json"
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@cdb663102687f4ca2d9bbe4c059c6eec4b31183c/review/de/A1.1/a11-009.json"
   },
   {
    "id": "a11-010",
@@ -112,7 +112,7 @@
     "die Ebbe",
     "halb"
    ],
-   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-010.json"
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@cdb663102687f4ca2d9bbe4c059c6eec4b31183c/review/de/A1.1/a11-010.json"
   },
   {
    "id": "a11-011",
@@ -121,7 +121,8 @@
    "rules": 3,
    "words": 8,
    "ipa_missing": [],
-   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-011.json"
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@cdb663102687f4ca2d9bbe4c059c6eec4b31183c/review/de/A1.1/a11-011.json"
   }
- ]
+ ],
+ "sha": "cdb663102687f4ca2d9bbe4c059c6eec4b31183c"
 }
