@@ -9,6 +9,14 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Absolute URLs are required: the platform page and the media live on two
+# different Pages projects, so a relative path in the manifest points at the
+# wrong host. Set ZIEL_BASE to the media project's origin.
+BASE = os.environ.get("ZIEL_BASE", "").rstrip("/")
+
+
+def U(path):
+    return BASE + path if BASE else path
 LANGS = ["de", "ar", "en", "fr", "it", "es", "tr", "ru"]
 
 # German titles for the twelve sound lessons of A1.1
@@ -43,7 +51,7 @@ def main():
         vtt = {}
         for lg in LANGS:
             if os.path.exists(os.path.join(ROOT, "subs", lg, lid + ".vtt")):
-                vtt[lg] = "/%s.%s.vtt" % (lid, lg)
+                vtt[lg] = U("/%s.%s.vtt" % (lid, lg))
         meta = os.path.join(outdir, lid + ".meta.json")
         dur = None
         if os.path.exists(meta):
@@ -56,10 +64,10 @@ def main():
             "title_ar": lesson.get("title"),
             "duration_s": dur or lesson.get("duration_target_sec"),
             "status": "published" if os.path.exists(os.path.join(outdir, lid + ".mp4")) else "planned",
-            "video": "/%s.mp4" % lid,
-            "poster": "/%s.jpg" % lid,
+            "video": U("/%s.mp4" % lid),
+            "poster": U("/%s.jpg" % lid),
             "vtt": vtt,
-            "pdf": "/%s.pdf" % lid,
+            "pdf": U("/%s.pdf" % lid),
         })
     os.makedirs(outdir, exist_ok=True)
     doc = {"schema": 1, "level": level, "videos": videos}
