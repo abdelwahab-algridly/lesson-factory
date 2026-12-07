@@ -1,0 +1,251 @@
+{
+ "id": "a11-001",
+ "level": "A1.1",
+ "title_ar": "الحروف الألمانية وأسماؤها: من A إلى Z",
+ "teaches": [
+  "آه · Ah",
+  "آه أوملاوت · Äh",
+  "أو · Oh",
+  "أو · Uh",
+  "أو أوملاوت · Öh",
+  "أو أوملاوت · Üh",
+  "إبسيلون · Ypsilon",
+  "إر · Er",
+  "إس · Es",
+  "إس تسيت · Es-zett",
+  "إف · Ef",
+  "إكس · Iks",
+  "إل · El",
+  "إم · Em",
+  "إن · En",
+  "إي · Ih",
+  "إيه · Eh",
+  "بيه · Beh",
+  "بيه · Peh",
+  "تسيت · Zett",
+  "تسيه · Zeh",
+  "تيه · Teh",
+  "جيه · Geh",
+  "ديه · Deh",
+  "فاو · Vau",
+  "فيه · Weh",
+  "كا · Kah",
+  "كو · Kuh",
+  "ها · Ha",
+  "يوت · Jott"
+ ],
+ "words": [
+  {
+   "de": "Apfel",
+   "meaning_ar": "تفاحة"
+  },
+  {
+   "de": "Buch",
+   "meaning_ar": "كتاب"
+  },
+  {
+   "de": "Computer",
+   "meaning_ar": "حاسوب"
+  },
+  {
+   "de": "Danke",
+   "meaning_ar": "شكراً"
+  },
+  {
+   "de": "Elefant",
+   "meaning_ar": "فيل"
+  },
+  {
+   "de": "Fisch",
+   "meaning_ar": "سمكة"
+  },
+  {
+   "de": "Garten",
+   "meaning_ar": "حديقة"
+  },
+  {
+   "de": "Haus",
+   "meaning_ar": "بيت"
+  },
+  {
+   "de": "ist",
+   "meaning_ar": "هو"
+  },
+  {
+   "de": "Ja",
+   "meaning_ar": "نعم"
+  },
+  {
+   "de": "Katze",
+   "meaning_ar": "قطة"
+  },
+  {
+   "de": "Lampe",
+   "meaning_ar": "مصباح"
+  },
+  {
+   "de": "Mann",
+   "meaning_ar": "رجل"
+  },
+  {
+   "de": "Name",
+   "meaning_ar": "اسم"
+  },
+  {
+   "de": "Obst",
+   "meaning_ar": "فاكهة"
+  },
+  {
+   "de": "Papier",
+   "meaning_ar": "ورق"
+  },
+  {
+   "de": "Quelle",
+   "meaning_ar": "مصدر"
+  },
+  {
+   "de": "Rot",
+   "meaning_ar": "أحمر"
+  },
+  {
+   "de": "Sonne",
+   "meaning_ar": "شمس"
+  },
+  {
+   "de": "Tag",
+   "meaning_ar": "يوم"
+  },
+  {
+   "de": "Uhr",
+   "meaning_ar": "ساعة"
+  },
+  {
+   "de": "Vater",
+   "meaning_ar": "أب"
+  },
+  {
+   "de": "Wasser",
+   "meaning_ar": "ماء"
+  },
+  {
+   "de": "Taxi",
+   "meaning_ar": "سيارة أجرة"
+  },
+  {
+   "de": "Yoga",
+   "meaning_ar": "يوغا"
+  },
+  {
+   "de": "Zahl",
+   "meaning_ar": "رقم"
+  },
+  {
+   "de": "Äpfel",
+   "meaning_ar": "تفاح"
+  },
+  {
+   "de": "Öl",
+   "meaning_ar": "زيت"
+  },
+  {
+   "de": "Übung",
+   "meaning_ar": "تمرين"
+  },
+  {
+   "de": "Straße",
+   "meaning_ar": "شارع"
+  }
+ ],
+ "sentences": [
+  {
+   "de": "Ah … Ah."
+  },
+  {
+   "de": "Beh … Beh."
+  },
+  {
+   "de": "Zeh … Zeh."
+  },
+  {
+   "de": "Deh … Deh."
+  },
+  {
+   "de": "Eh … Eh."
+  },
+  {
+   "de": "Ef … Ef."
+  },
+  {
+   "de": "Geh … Geh."
+  },
+  {
+   "de": "Ha … Ha."
+  },
+  {
+   "de": "Ih … Ih."
+  },
+  {
+   "de": "Jott … Jott."
+  },
+  {
+   "de": "Kah … Kah."
+  },
+  {
+   "de": "El … El."
+  },
+  {
+   "de": "Em … Em."
+  },
+  {
+   "de": "En … En."
+  },
+  {
+   "de": "Oh … Oh."
+  },
+  {
+   "de": "Peh … Peh."
+  },
+  {
+   "de": "Kuh … Kuh."
+  },
+  {
+   "de": "Er … Er."
+  },
+  {
+   "de": "Es … Es."
+  },
+  {
+   "de": "Teh … Teh."
+  },
+  {
+   "de": "Uh … Uh."
+  },
+  {
+   "de": "Vau … Vau."
+  },
+  {
+   "de": "Weh … Weh."
+  },
+  {
+   "de": "Iks … Iks."
+  },
+  {
+   "de": "Ypsilon … Ypsilon."
+  },
+  {
+   "de": "Zett … Zett."
+  },
+  {
+   "de": "Äh … Äh."
+  },
+  {
+   "de": "Öh … Öh."
+  },
+  {
+   "de": "Üh … Üh."
+  },
+  {
+   "de": "Es-zett … Es-zett."
+  }
+ ]
+}

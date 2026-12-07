@@ -1,0 +1,755 @@
+{
+  "lesson": "a11-001",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 8.742,
+      "speaker": "title",
+      "text": "في هذا الدرس نأخذ الحروف الألمانية كلها، اسم كل حرف كما يُنطق في الألمانية، ومعه كلمة واحدة نسمع فيها الحرف.",
+      "bar": "",
+      "card": "title"
+    },
+    {
+      "start": 8.742,
+      "end": 14.268,
+      "speaker": "narration",
+      "text": "الحرف A. اسمه آه. مثال: Apfel.",
+      "bar": "آه",
+      "card": "letter"
+    },
+    {
+      "start": 14.268,
+      "end": 17.868,
+      "speaker": "target",
+      "text": "Ah … Ah.",
+      "bar": "آه",
+      "card": "letter"
+    },
+    {
+      "start": 17.868,
+      "end": 22.162,
+      "speaker": "target",
+      "text": "Apfel … Apfel.",
+      "bar": "تفاحة",
+      "card": "board"
+    },
+    {
+      "start": 22.162,
+      "end": 27.328,
+      "speaker": "narration",
+      "text": "الحرف B. اسمه بيه. مثال: Buch.",
+      "bar": "بيه",
+      "card": "letter"
+    },
+    {
+      "start": 27.328,
+      "end": 30.928,
+      "speaker": "target",
+      "text": "Beh … Beh.",
+      "bar": "بيه",
+      "card": "letter"
+    },
+    {
+      "start": 30.928,
+      "end": 35.222,
+      "speaker": "target",
+      "text": "Buch … Buch.",
+      "bar": "كتاب",
+      "card": "board"
+    },
+    {
+      "start": 35.222,
+      "end": 40.82,
+      "speaker": "narration",
+      "text": "الحرف C. اسمه تسيه. مثال: Computer.",
+      "bar": "تسيه",
+      "card": "letter"
+    },
+    {
+      "start": 40.82,
+      "end": 44.42,
+      "speaker": "target",
+      "text": "Zeh … Zeh.",
+      "bar": "تسيه",
+      "card": "letter"
+    },
+    {
+      "start": 44.42,
+      "end": 49.434,
+      "speaker": "target",
+      "text": "Computer … Computer.",
+      "bar": "حاسوب",
+      "card": "board"
+    },
+    {
+      "start": 49.434,
+      "end": 54.864,
+      "speaker": "narration",
+      "text": "الحرف D. اسمه ديه. مثال: Danke.",
+      "bar": "ديه",
+      "card": "letter"
+    },
+    {
+      "start": 54.864,
+      "end": 58.464,
+      "speaker": "target",
+      "text": "Deh … Deh.",
+      "bar": "ديه",
+      "card": "letter"
+    },
+    {
+      "start": 58.464,
+      "end": 62.902,
+      "speaker": "target",
+      "text": "Danke … Danke.",
+      "bar": "شكراً",
+      "card": "board"
+    },
+    {
+      "start": 62.902,
+      "end": 68.236,
+      "speaker": "narration",
+      "text": "الحرف E. اسمه إيه. مثال: Elefant.",
+      "bar": "إيه",
+      "card": "letter"
+    },
+    {
+      "start": 68.236,
+      "end": 71.836,
+      "speaker": "target",
+      "text": "Eh … Eh.",
+      "bar": "إيه",
+      "card": "letter"
+    },
+    {
+      "start": 71.836,
+      "end": 76.682,
+      "speaker": "target",
+      "text": "Elefant … Elefant.",
+      "bar": "فيل",
+      "card": "board"
+    },
+    {
+      "start": 76.682,
+      "end": 81.584,
+      "speaker": "narration",
+      "text": "الحرف F. اسمه إف. مثال: Fisch.",
+      "bar": "إف",
+      "card": "letter"
+    },
+    {
+      "start": 81.584,
+      "end": 85.184,
+      "speaker": "target",
+      "text": "Ef … Ef.",
+      "bar": "إف",
+      "card": "letter"
+    },
+    {
+      "start": 85.184,
+      "end": 89.43,
+      "speaker": "target",
+      "text": "Fisch … Fisch.",
+      "bar": "سمكة",
+      "card": "board"
+    },
+    {
+      "start": 89.43,
+      "end": 94.764,
+      "speaker": "narration",
+      "text": "الحرف G. اسمه جيه. مثال: Garten.",
+      "bar": "جيه",
+      "card": "letter"
+    },
+    {
+      "start": 94.764,
+      "end": 98.364,
+      "speaker": "target",
+      "text": "Geh … Geh.",
+      "bar": "جيه",
+      "card": "letter"
+    },
+    {
+      "start": 98.364,
+      "end": 103.042,
+      "speaker": "target",
+      "text": "Garten … Garten.",
+      "bar": "حديقة",
+      "card": "board"
+    },
+    {
+      "start": 103.042,
+      "end": 108.112,
+      "speaker": "narration",
+      "text": "الحرف H. اسمه ها. مثال: Haus.",
+      "bar": "ها",
+      "card": "letter"
+    },
+    {
+      "start": 108.112,
+      "end": 111.712,
+      "speaker": "target",
+      "text": "Ha … Ha.",
+      "bar": "ها",
+      "card": "letter"
+    },
+    {
+      "start": 111.712,
+      "end": 116.174,
+      "speaker": "target",
+      "text": "Haus … Haus.",
+      "bar": "بيت",
+      "card": "board"
+    },
+    {
+      "start": 116.174,
+      "end": 121.46,
+      "speaker": "narration",
+      "text": "الحرف I. اسمه إي. مثال: ist.",
+      "bar": "إي",
+      "card": "letter"
+    },
+    {
+      "start": 121.46,
+      "end": 125.06,
+      "speaker": "target",
+      "text": "Ih … Ih.",
+      "bar": "إي",
+      "card": "letter"
+    },
+    {
+      "start": 125.06,
+      "end": 128.66,
+      "speaker": "target",
+      "text": "ist … ist.",
+      "bar": "هو",
+      "card": "board"
+    },
+    {
+      "start": 128.66,
+      "end": 134.09,
+      "speaker": "narration",
+      "text": "الحرف J. اسمه يوت. مثال: Ja.",
+      "bar": "يوت",
+      "card": "letter"
+    },
+    {
+      "start": 134.09,
+      "end": 137.69,
+      "speaker": "target",
+      "text": "Jott … Jott.",
+      "bar": "يوت",
+      "card": "letter"
+    },
+    {
+      "start": 137.69,
+      "end": 141.84,
+      "speaker": "target",
+      "text": "Ja … Ja.",
+      "bar": "نعم",
+      "card": "board"
+    },
+    {
+      "start": 141.84,
+      "end": 147.006,
+      "speaker": "narration",
+      "text": "الحرف K. اسمه كا. مثال: Katze.",
+      "bar": "كا",
+      "card": "letter"
+    },
+    {
+      "start": 147.006,
+      "end": 150.606,
+      "speaker": "target",
+      "text": "Kah … Kah.",
+      "bar": "كا",
+      "card": "letter"
+    },
+    {
+      "start": 150.606,
+      "end": 155.02,
+      "speaker": "target",
+      "text": "Katze … Katze.",
+      "bar": "قطة",
+      "card": "board"
+    },
+    {
+      "start": 155.02,
+      "end": 160.09,
+      "speaker": "narration",
+      "text": "الحرف L. اسمه إل. مثال: Lampe.",
+      "bar": "إل",
+      "card": "letter"
+    },
+    {
+      "start": 160.09,
+      "end": 163.69,
+      "speaker": "target",
+      "text": "El … El.",
+      "bar": "إل",
+      "card": "letter"
+    },
+    {
+      "start": 163.69,
+      "end": 168.176,
+      "speaker": "target",
+      "text": "Lampe … Lampe.",
+      "bar": "مصباح",
+      "card": "board"
+    },
+    {
+      "start": 168.176,
+      "end": 173.222,
+      "speaker": "narration",
+      "text": "الحرف M. اسمه إم. مثال: Mann.",
+      "bar": "إم",
+      "card": "letter"
+    },
+    {
+      "start": 173.222,
+      "end": 176.822,
+      "speaker": "target",
+      "text": "Em … Em.",
+      "bar": "إم",
+      "card": "letter"
+    },
+    {
+      "start": 176.822,
+      "end": 180.972,
+      "speaker": "target",
+      "text": "Mann … Mann.",
+      "bar": "رجل",
+      "card": "board"
+    },
+    {
+      "start": 180.972,
+      "end": 185.946,
+      "speaker": "narration",
+      "text": "الحرف N. اسمه إن. مثال: Name.",
+      "bar": "إن",
+      "card": "letter"
+    },
+    {
+      "start": 185.946,
+      "end": 189.546,
+      "speaker": "target",
+      "text": "En … En.",
+      "bar": "إن",
+      "card": "letter"
+    },
+    {
+      "start": 189.546,
+      "end": 193.96,
+      "speaker": "target",
+      "text": "Name … Name.",
+      "bar": "اسم",
+      "card": "board"
+    },
+    {
+      "start": 193.96,
+      "end": 199.102,
+      "speaker": "narration",
+      "text": "الحرف O. اسمه أو. مثال: Obst.",
+      "bar": "أو",
+      "card": "letter"
+    },
+    {
+      "start": 199.102,
+      "end": 202.702,
+      "speaker": "target",
+      "text": "Oh … Oh.",
+      "bar": "أو",
+      "card": "letter"
+    },
+    {
+      "start": 202.702,
+      "end": 207.188,
+      "speaker": "target",
+      "text": "Obst … Obst.",
+      "bar": "فاكهة",
+      "card": "board"
+    },
+    {
+      "start": 207.188,
+      "end": 212.522,
+      "speaker": "narration",
+      "text": "الحرف P. اسمه بيه. مثال: Papier.",
+      "bar": "بيه",
+      "card": "letter"
+    },
+    {
+      "start": 212.522,
+      "end": 216.122,
+      "speaker": "target",
+      "text": "Peh … Peh.",
+      "bar": "بيه",
+      "card": "letter"
+    },
+    {
+      "start": 216.122,
+      "end": 220.752,
+      "speaker": "target",
+      "text": "Papier … Papier.",
+      "bar": "ورق",
+      "card": "board"
+    },
+    {
+      "start": 220.752,
+      "end": 225.894,
+      "speaker": "narration",
+      "text": "الحرف Q. اسمه كو. مثال: Quelle.",
+      "bar": "كو",
+      "card": "letter"
+    },
+    {
+      "start": 225.894,
+      "end": 229.494,
+      "speaker": "target",
+      "text": "Kuh … Kuh.",
+      "bar": "كو",
+      "card": "letter"
+    },
+    {
+      "start": 229.494,
+      "end": 233.908,
+      "speaker": "target",
+      "text": "Quelle … Quelle.",
+      "bar": "مصدر",
+      "card": "board"
+    },
+    {
+      "start": 233.908,
+      "end": 239.026,
+      "speaker": "narration",
+      "text": "الحرف R. اسمه إر. مثال: Rot.",
+      "bar": "إر",
+      "card": "letter"
+    },
+    {
+      "start": 239.026,
+      "end": 242.626,
+      "speaker": "target",
+      "text": "Er … Er.",
+      "bar": "إر",
+      "card": "letter"
+    },
+    {
+      "start": 242.626,
+      "end": 247.04,
+      "speaker": "target",
+      "text": "Rot … Rot.",
+      "bar": "أحمر",
+      "card": "board"
+    },
+    {
+      "start": 247.04,
+      "end": 252.158,
+      "speaker": "narration",
+      "text": "الحرف S. اسمه إس. مثال: Sonne.",
+      "bar": "إس",
+      "card": "letter"
+    },
+    {
+      "start": 252.158,
+      "end": 255.758,
+      "speaker": "target",
+      "text": "Es … Es.",
+      "bar": "إس",
+      "card": "letter"
+    },
+    {
+      "start": 255.758,
+      "end": 260.172,
+      "speaker": "target",
+      "text": "Sonne … Sonne.",
+      "bar": "شمس",
+      "card": "board"
+    },
+    {
+      "start": 260.172,
+      "end": 265.242,
+      "speaker": "narration",
+      "text": "الحرف T. اسمه تيه. مثال: Tag.",
+      "bar": "تيه",
+      "card": "letter"
+    },
+    {
+      "start": 265.242,
+      "end": 268.842,
+      "speaker": "target",
+      "text": "Teh … Teh.",
+      "bar": "تيه",
+      "card": "letter"
+    },
+    {
+      "start": 268.842,
+      "end": 273.088,
+      "speaker": "target",
+      "text": "Tag … Tag.",
+      "bar": "يوم",
+      "card": "board"
+    },
+    {
+      "start": 273.088,
+      "end": 278.134,
+      "speaker": "narration",
+      "text": "الحرف U. اسمه أو. مثال: Uhr.",
+      "bar": "أو",
+      "card": "letter"
+    },
+    {
+      "start": 278.134,
+      "end": 281.734,
+      "speaker": "target",
+      "text": "Uh … Uh.",
+      "bar": "أو",
+      "card": "letter"
+    },
+    {
+      "start": 281.734,
+      "end": 285.788,
+      "speaker": "target",
+      "text": "Uhr … Uhr.",
+      "bar": "ساعة",
+      "card": "board"
+    },
+    {
+      "start": 285.788,
+      "end": 291.026,
+      "speaker": "narration",
+      "text": "الحرف V. اسمه فاو. مثال: Vater.",
+      "bar": "فاو",
+      "card": "letter"
+    },
+    {
+      "start": 291.026,
+      "end": 294.626,
+      "speaker": "target",
+      "text": "Vau … Vau.",
+      "bar": "فاو",
+      "card": "letter"
+    },
+    {
+      "start": 294.626,
+      "end": 299.184,
+      "speaker": "target",
+      "text": "Vater … Vater.",
+      "bar": "أب",
+      "card": "board"
+    },
+    {
+      "start": 299.184,
+      "end": 304.734,
+      "speaker": "narration",
+      "text": "الحرف W. اسمه فيه. مثال: Wasser.",
+      "bar": "فيه",
+      "card": "letter"
+    },
+    {
+      "start": 304.734,
+      "end": 308.334,
+      "speaker": "target",
+      "text": "Weh … Weh.",
+      "bar": "فيه",
+      "card": "letter"
+    },
+    {
+      "start": 308.334,
+      "end": 312.724,
+      "speaker": "target",
+      "text": "Wasser … Wasser.",
+      "bar": "ماء",
+      "card": "board"
+    },
+    {
+      "start": 312.724,
+      "end": 317.914,
+      "speaker": "narration",
+      "text": "الحرف X. اسمه إكس. مثال: Taxi.",
+      "bar": "إكس",
+      "card": "letter"
+    },
+    {
+      "start": 317.914,
+      "end": 321.514,
+      "speaker": "target",
+      "text": "Iks … Iks.",
+      "bar": "إكس",
+      "card": "letter"
+    },
+    {
+      "start": 321.514,
+      "end": 326.144,
+      "speaker": "target",
+      "text": "Taxi … Taxi.",
+      "bar": "سيارة أجرة",
+      "card": "board"
+    },
+    {
+      "start": 326.144,
+      "end": 331.742,
+      "speaker": "narration",
+      "text": "الحرف Y. اسمه إبسيلون. مثال: Yoga.",
+      "bar": "إبسيلون",
+      "card": "letter"
+    },
+    {
+      "start": 331.742,
+      "end": 335.684,
+      "speaker": "target",
+      "text": "Ypsilon … Ypsilon.",
+      "bar": "إبسيلون",
+      "card": "letter"
+    },
+    {
+      "start": 335.684,
+      "end": 340.17,
+      "speaker": "target",
+      "text": "Yoga … Yoga.",
+      "bar": "يوغا",
+      "card": "board"
+    },
+    {
+      "start": 340.17,
+      "end": 345.552,
+      "speaker": "narration",
+      "text": "الحرف Z. اسمه تسيت. مثال: Zahl.",
+      "bar": "تسيت",
+      "card": "letter"
+    },
+    {
+      "start": 345.552,
+      "end": 349.152,
+      "speaker": "target",
+      "text": "Zett … Zett.",
+      "bar": "تسيت",
+      "card": "letter"
+    },
+    {
+      "start": 349.152,
+      "end": 353.494,
+      "speaker": "target",
+      "text": "Zahl … Zahl.",
+      "bar": "رقم",
+      "card": "board"
+    },
+    {
+      "start": 353.494,
+      "end": 359.236,
+      "speaker": "narration",
+      "text": "الحرف Ä. اسمه آه أوملاوت. مثال: Äpfel.",
+      "bar": "آه أوملاوت",
+      "card": "letter"
+    },
+    {
+      "start": 359.236,
+      "end": 362.836,
+      "speaker": "target",
+      "text": "Äh … Äh.",
+      "bar": "آه أوملاوت",
+      "card": "letter"
+    },
+    {
+      "start": 362.836,
+      "end": 367.106,
+      "speaker": "target",
+      "text": "Äpfel … Äpfel.",
+      "bar": "تفاح",
+      "card": "board"
+    },
+    {
+      "start": 367.106,
+      "end": 372.632,
+      "speaker": "narration",
+      "text": "الحرف Ö. اسمه أو أوملاوت. مثال: Öl.",
+      "bar": "أو أوملاوت",
+      "card": "letter"
+    },
+    {
+      "start": 372.632,
+      "end": 376.232,
+      "speaker": "target",
+      "text": "Öh … Öh.",
+      "bar": "أو أوملاوت",
+      "card": "letter"
+    },
+    {
+      "start": 376.232,
+      "end": 380.262,
+      "speaker": "target",
+      "text": "Öl … Öl.",
+      "bar": "زيت",
+      "card": "board"
+    },
+    {
+      "start": 380.262,
+      "end": 385.836,
+      "speaker": "narration",
+      "text": "الحرف Ü. اسمه أو أوملاوت. مثال: Übung.",
+      "bar": "أو أوملاوت",
+      "card": "letter"
+    },
+    {
+      "start": 385.836,
+      "end": 389.436,
+      "speaker": "target",
+      "text": "Üh … Üh.",
+      "bar": "أو أوملاوت",
+      "card": "letter"
+    },
+    {
+      "start": 389.436,
+      "end": 393.85,
+      "speaker": "target",
+      "text": "Übung … Übung.",
+      "bar": "تمرين",
+      "card": "board"
+    },
+    {
+      "start": 393.85,
+      "end": 399.64,
+      "speaker": "narration",
+      "text": "الحرف ß. اسمه إس تسيت. مثال: Straße.",
+      "bar": "إس تسيت",
+      "card": "letter"
+    },
+    {
+      "start": 399.64,
+      "end": 403.39,
+      "speaker": "target",
+      "text": "Es-zett … Es-zett.",
+      "bar": "إس تسيت",
+      "card": "letter"
+    },
+    {
+      "start": 403.39,
+      "end": 408.212,
+      "speaker": "target",
+      "text": "Straße … Straße.",
+      "bar": "شارع",
+      "card": "board"
+    },
+    {
+      "start": 408.212,
+      "end": 414.722,
+      "speaker": "narration",
+      "text": "هذه الحروف كلها. في الدرس القادم نبدأ بأصوات الحركات القصيرة.",
+      "bar": "",
+      "card": "title"
+    }
+  ],
+  "title": "الحروف الألمانية وأسماؤها: من A إلى Z",
+  "blocks": 92,
+  "speech_sec": 352.6,
+  "gap_sec": 0.15,
+  "duration_sec": 415.4,
+  "in_window": true,
+  "size_mb": 7.5,
+  "tts_sec": 0.0,
+  "cards_sec": 1.9,
+  "encode_sec": 52.0,
+  "concat_sec": 0.3,
+  "total_sec": 54.2,
+  "workers": 4,
+  "fps": 12
+}

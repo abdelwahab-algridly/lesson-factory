@@ -1,57 +1,71 @@
-"""Write the per-level manifest the platform reads.
+"""Write /manifest.json for one level, in the schema the platform consumes.
 
-One JSON per level: the lesson list with the exact URLs of the video and of every
-subtitle track, plus the player contract. Nothing else is needed to build a page.
+Shape: {"schema":1,"level":"A1.1","videos":[{id, slot, block, title_de, title_ar,
+duration_s, status, video, poster, vtt{...}, pdf}]}
+Paths are relative to the Pages project root; the platform serves one project per level.
 """
 import json
 import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ["ar", "en", "fr", "it", "es", "tr", "ru"]
+LANGS = ["de", "ar", "en", "fr", "it", "es", "tr", "ru"]
+
+# German titles for the twelve sound lessons of A1.1
+TITLE_DE = {
+    1: "Das Alphabet und die Namen der Buchstaben",
+    2: "Kurze Vokale: a e i o u ä ö ü",
+    3: "Lange Vokale: aa ee ie oo uh",
+    4: "Diphthonge: ei ai eu äu au",
+    5: "Die Laute sch s z ß",
+    6: "Die beiden ch-Laute und h",
+    7: "Konsonantenverbindungen: sp st pf ts qu ng nk",
+    8: "Die Buchstaben p v w j",
+    9: "Die Buchstaben r und l",
+    10: "Auslautverhärtung: b p, d t, g k",
+    11: "Wortbetonung und Vokallänge",
+    12: "Wiederholung und Test",
+}
+BLOCKS = {n: "sounds" for n in range(1, 13)}
 
 
 def main():
     lang_code, level = sys.argv[1], sys.argv[2]
-    repo = "abdelwahab-algridly/lesson-factory"
-    tag = "videos-de"
-    raw = "https://raw.githubusercontent.com/%s/main" % repo
-    rel = "https://github.com/%s/releases/download/%s" % (repo, tag)
+    outdir = sys.argv[3] if len(sys.argv) > 3 else os.path.join(ROOT, "publish", level)
     ldir = os.path.join(ROOT, "lessons", lang_code, level)
-    out = []
+    videos = []
     for fn in sorted(os.listdir(ldir)):
         if not fn.endswith(".json"):
             continue
         lesson = json.load(open(os.path.join(ldir, fn), encoding="utf-8"))
         lid = lesson["id"]
+        num = int(lid.split("-")[1])
         vtt = {}
-        for lg in ["de"] + LANGS:
-            p = os.path.join(ROOT, "subs", lg, lid + ".vtt")
-            if os.path.exists(p):
-                vtt[lg] = "%s/subs/%s/%s.vtt" % (raw, lg, lid)
-        out.append({
+        for lg in LANGS:
+            if os.path.exists(os.path.join(ROOT, "subs", lg, lid + ".vtt")):
+                vtt[lg] = "/%s.%s.vtt" % (lid, lg)
+        meta = os.path.join(outdir, lid + ".meta.json")
+        dur = None
+        if os.path.exists(meta):
+            dur = round(json.load(open(meta, encoding="utf-8"))["duration_sec"])
+        videos.append({
             "id": lid,
-            "number": int(lid.split("-")[1]),
-            "title": lesson.get("title"),
-            "duration_sec": lesson.get("duration_target_sec"),
-            "video": "%s/%s.mp4" % (rel, lid),
-            "subtitles": vtt,
-            "status": "ready" if "de" in vtt else "planned",
+            "slot": num,
+            "block": BLOCKS.get(num, "sounds"),
+            "title_de": TITLE_DE.get(num, ""),
+            "title_ar": lesson.get("title"),
+            "duration_s": dur or lesson.get("duration_target_sec"),
+            "status": "published" if os.path.exists(os.path.join(outdir, lid + ".mp4")) else "planned",
+            "video": "/%s.mp4" % lid,
+            "poster": "/%s.jpg" % lid,
+            "vtt": vtt,
+            "pdf": "/%s.pdf" % lid,
         })
-    doc = {
-        "level": level,
-        "language": lang_code,
-        "count": len(out),
-        "default_subtitle": "auto",
-        "fallback_subtitle": "en",
-        "german_always_visible": True,
-        "storage_key": "lf_lang",
-        "lessons": out,
-    }
-    os.makedirs(os.path.join(ROOT, "manifest", lang_code), exist_ok=True)
-    p = os.path.join(ROOT, "manifest", lang_code, level + ".json")
+    os.makedirs(outdir, exist_ok=True)
+    doc = {"schema": 1, "level": level, "videos": videos}
+    p = os.path.join(outdir, "manifest.json")
     json.dump(doc, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(p, len(out), "lessons")
+    print(p, len(videos), "videos")
 
 
 if __name__ == "__main__":

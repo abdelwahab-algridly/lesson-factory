@@ -1,0 +1,194 @@
+{
+ "تفاحة": {
+  "en": "apple",
+  "fr": "pomme",
+  "it": "mela",
+  "es": "manzana",
+  "tr": "elma",
+  "ru": "яблоко"
+ },
+ "اسم": {
+  "en": "name",
+  "fr": "nom",
+  "it": "nome",
+  "es": "nombre",
+  "tr": "isim",
+  "ru": "имя"
+ },
+ "رجل": {
+  "en": "man",
+  "fr": "homme",
+  "it": "uomo",
+  "es": "hombre",
+  "tr": "adam",
+  "ru": "мужчина"
+ },
+ "كتاب": {
+  "en": "book",
+  "fr": "livre",
+  "it": "libro",
+  "es": "libro",
+  "tr": "kitap",
+  "ru": "книга"
+ },
+ "من فضلك": {
+  "en": "please",
+  "fr": "s'il vous plaît",
+  "it": "per favore",
+  "es": "por favor",
+  "tr": "lütfen",
+  "ru": "пожалуйста"
+ },
+ "كرة": {
+  "en": "ball",
+  "fr": "ballon",
+  "it": "palla",
+  "es": "pelota",
+  "tr": "top",
+  "ru": "мяч"
+ },
+ "حاسوب": {
+  "en": "computer",
+  "fr": "ordinateur",
+  "it": "computer",
+  "es": "ordenador",
+  "tr": "bilgisayar",
+  "ru": "компьютер"
+ },
+ "مئوية": {
+  "en": "Celsius",
+  "fr": "Celsius",
+  "it": "Celsius",
+  "es": "Celsius",
+  "tr": "Celsius",
+  "ru": "Цельсий"
+ },
+ "حوالي": {
+  "en": "about",
+  "fr": "environ",
+  "it": "circa",
+  "es": "aproximadamente",
+  "tr": "yaklaşık",
+  "ru": "примерно"
+ },
+ "شكراً": {
+  "en": "thanks",
+  "fr": "merci",
+  "it": "grazie",
+  "es": "gracias",
+  "tr": "teşekkürler",
+  "ru": "спасибо"
+ },
+ "أنت": {
+  "en": "you (informal)",
+  "fr": "tu",
+  "it": "tu",
+  "es": "tú",
+  "tr": "sen",
+  "ru": "ты"
+ },
+ "لك": {
+  "en": "to you",
+  "fr": "à toi",
+  "it": "a te",
+  "es": "a ti",
+  "tr": "sana",
+  "ru": "тебе"
+ },
+ "فيل": {
+  "en": "elephant",
+  "fr": "éléphant",
+  "it": "elefante",
+  "es": "elefante",
+  "tr": "fil",
+  "ru": "слон"
+ },
+ "سرير": {
+  "en": "bed",
+  "fr": "lit",
+  "it": "letto",
+  "es": "cama",
+  "tr": "yatak",
+  "ru": "кровать"
+ },
+ "حوض نباتات": {
+  "en": "flower bed",
+  "fr": "parterre",
+  "it": "aiuola",
+  "es": "macizo de flores",
+  "tr": "çiçek tarhı",
+  "ru": "клумба"
+ },
+ "سمكة": {
+  "en": "fish",
+  "fr": "poisson",
+  "it": "pesce",
+  "es": "pez",
+  "tr": "balık",
+  "ru": "рыба"
+ },
+ "امرأة": {
+  "en": "woman",
+  "fr": "femme",
+  "it": "donna",
+  "es": "mujer",
+  "tr": "kadın",
+  "ru": "женщина"
+ },
+ "حر": {
+  "en": "free",
+  "fr": "libre",
+  "it": "libero",
+  "es": "libre",
+  "tr": "özgür",
+  "ru": "свободный"
+ },
+ "كلمات الدرس": {
+  "en": "lesson words",
+  "fr": "mots de la leçon",
+  "it": "parole della lezione",
+  "es": "palabras de la lección",
+  "tr": "dersin kelimeleri",
+  "ru": "слова урока"
+ },
+ "كلمة Apfel تبدأ بحرف A": {
+  "en": "Apfel starts with A",
+  "fr": "Apfel commence par A",
+  "it": "Apfel inizia con A",
+  "es": "Apfel empieza con A",
+  "tr": "Apfel A ile başlar",
+  "ru": "Apfel начинается с A"
+ },
+ "كلمة Buch تبدأ بحرف B": {
+  "en": "Buch starts with B",
+  "fr": "Buch commence par B",
+  "it": "Buch inizia con B",
+  "es": "Buch empieza con B",
+  "tr": "Buch B ile başlar",
+  "ru": "Buch начинается с B"
+ },
+ "كلمة Computer تبدأ بحرف C": {
+  "en": "Computer starts with C",
+  "fr": "Computer commence par C",
+  "it": "Computer inizia con C",
+  "es": "Computer empieza con C",
+  "tr": "Computer C ile başlar",
+  "ru": "Computer начинается с C"
+ },
+ "كلمة Danke تبدأ بحرف D": {
+  "en": "Danke starts with D",
+  "fr": "Danke commence par D",
+  "it": "Danke inizia con D",
+  "es": "Danke empieza con D",
+  "tr": "Danke D ile başlar",
+  "ru": "Danke начинается с D"
+ },
+ "كلمة Elefant تبدأ بحرف E": {
+  "en": "Elefant starts with E",
+  "fr": "Elefant commence par E",
+  "it": "Elefant inizia con E",
+  "es": "Elefant empieza con E",
+  "tr": "Elefant E ile başlar",
+  "ru": "Elefant начинается с E"
+ }
+}
