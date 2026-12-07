@@ -1,0 +1,572 @@
+{
+ "id": "a11-002",
+ "title": "الحرف Eh: كل حالاته",
+ "lang": "de",
+ "level": "A1.1",
+ "footer": "الدرس 2 · A1.1",
+ "duration_window_sec": [
+  300,
+  420
+ ],
+ "duration_target_sec": 360,
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "نأخذ اليوم حرفاً واحداً بكل حالاته: أصواته، وما يجعله طويلاً أو قصيراً، وما يفعله به الحرف المجاور، ثم مواضعه في الكلمة، ومثال لكل حالة.",
+   "onscreen": "الحرف إيه E",
+   "card": "title",
+   "sub": "الدرس 2 · A1.1",
+   "bar": ""
+  },
+  {
+   "n": 2,
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 3,
+   "speaker": "target",
+   "text": "Eh. Eh.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": "Eh",
+   "rate": "-12%"
+  },
+  {
+   "n": 4,
+   "speaker": "narration",
+   "text": "هذا الحرف صوت متحرك، ويعطي أكثر من صوت، وسنأخذ كل حالة.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 5,
+   "speaker": "target",
+   "text": "Vokal. Vokal.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "ar_line": "صوت متحرك",
+   "bar": "Vokal",
+   "rate": "-12%"
+  },
+  {
+   "n": 6,
+   "speaker": "narration",
+   "text": "كم صوتاً يعطيه؟ يعطي صوتين. نأخذها واحدة واحدة.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 7,
+   "speaker": "narration",
+   "text": "طويل: صوت طويل، نسمعه في كلمة مثل البحر.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e:/ · Vokal",
+   "ar_line": "طويل",
+   "bar": ""
+  },
+  {
+   "n": 8,
+   "speaker": "narration",
+   "text": "قصير: صوت قصير، نسمعه في كلمة مثل السرير.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "ar_line": "قصير",
+   "bar": ""
+  },
+  {
+   "n": 9,
+   "speaker": "narration",
+   "text": "ما الذي يجعل الصوت طويلاً وما الذي يجعله قصيراً؟ كل قاعدة مع مثالها بصوت ألماني.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 10,
+   "speaker": "narration",
+   "text": "الحرف يتضاعف فيطول الصوت.",
+   "onscreen": "das Meer",
+   "card": "board",
+   "ar_line": "الحرف يتضاعف فيطول الصوت",
+   "bar": "البحر"
+  },
+  {
+   "n": 11,
+   "speaker": "target",
+   "text": "das Meer. das Meer.",
+   "onscreen": "das Meer",
+   "card": "board",
+   "ar_line": "الحرف يتضاعف فيطول الصوت",
+   "bar": "البحر",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 12,
+   "speaker": "narration",
+   "text": "حرف الهاء بعده لا يُنطق فيطول الصوت.",
+   "onscreen": "das Reh",
+   "card": "board",
+   "ar_line": "حرف الهاء بعده لا يُنطق فيطول الصوت",
+   "bar": "الغزال"
+  },
+  {
+   "n": 13,
+   "speaker": "target",
+   "text": "das Reh. das Reh.",
+   "onscreen": "das Reh",
+   "card": "board",
+   "ar_line": "حرف الهاء بعده لا يُنطق فيطول الصوت",
+   "bar": "الغزال",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 14,
+   "speaker": "narration",
+   "text": "حرف ساكن واحد بين حركتين يترك الحركة طويلة.",
+   "onscreen": "der Weg",
+   "card": "board",
+   "ar_line": "حرف ساكن واحد بين حركتين يترك الحركة طويلة",
+   "bar": "الطريق"
+  },
+  {
+   "n": 15,
+   "speaker": "target",
+   "text": "der Weg. der Weg.",
+   "onscreen": "der Weg",
+   "card": "board",
+   "ar_line": "حرف ساكن واحد بين حركتين يترك الحركة طويلة",
+   "bar": "الطريق",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 16,
+   "speaker": "narration",
+   "text": "حرفان ساكنان يقصّران الحركة.",
+   "onscreen": "das Bett",
+   "card": "board",
+   "ar_line": "حرفان ساكنان يقصّران الحركة",
+   "bar": "السرير"
+  },
+  {
+   "n": 17,
+   "speaker": "target",
+   "text": "das Bett. das Bett.",
+   "onscreen": "das Bett",
+   "card": "board",
+   "ar_line": "حرفان ساكنان يقصّران الحركة",
+   "bar": "السرير",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 18,
+   "speaker": "narration",
+   "text": "المقطع غير المشدد يقصّر الحركة.",
+   "onscreen": "das Geschenk",
+   "card": "board",
+   "ar_line": "المقطع غير المشدد يقصّر الحركة",
+   "bar": "الهدية"
+  },
+  {
+   "n": 19,
+   "speaker": "target",
+   "text": "das Geschenk. das Geschenk.",
+   "onscreen": "das Geschenk",
+   "card": "board",
+   "ar_line": "المقطع غير المشدد يقصّر الحركة",
+   "bar": "الهدية",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 20,
+   "speaker": "narration",
+   "text": "وماذا يفعل الحرف الذي قبله أو بعده؟",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 21,
+   "speaker": "narration",
+   "text": "إذا جاء بعده صوت الياء صارا صوتاً واحداً.",
+   "onscreen": "die Zeit",
+   "card": "board",
+   "heading": "ei /ai/",
+   "ar_line": "إذا جاء بعده صوت الياء صارا صوتاً واحداً",
+   "bar": "الوقت"
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "die Zeit. die Zeit.",
+   "onscreen": "die Zeit",
+   "card": "board",
+   "heading": "ei /ai/",
+   "ar_line": "إذا جاء بعده صوت الياء صارا صوتاً واحداً",
+   "bar": "الوقت",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "إذا جاء بعده صوت الضمة صارا صوتاً واحداً.",
+   "onscreen": "die Leute",
+   "card": "board",
+   "heading": "eu /oi/",
+   "ar_line": "إذا جاء بعده صوت الضمة صارا صوتاً واحداً",
+   "bar": "الناس"
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "die Leute. die Leute.",
+   "onscreen": "die Leute",
+   "card": "board",
+   "heading": "eu /oi/",
+   "ar_line": "إذا جاء بعده صوت الضمة صارا صوتاً واحداً",
+   "bar": "الناس",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "الراء في آخر الكلمة تخفّ ولا تُنطق راءً واضحة.",
+   "onscreen": "der Vater",
+   "card": "board",
+   "heading": "er /a/",
+   "ar_line": "الراء في آخر الكلمة تخفّ ولا تُنطق راءً واضحة",
+   "bar": "الأب"
+  },
+  {
+   "n": 26,
+   "speaker": "target",
+   "text": "der Vater. der Vater.",
+   "onscreen": "der Vater",
+   "card": "board",
+   "heading": "er /a/",
+   "ar_line": "الراء في آخر الكلمة تخفّ ولا تُنطق راءً واضحة",
+   "bar": "الأب",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 27,
+   "speaker": "narration",
+   "text": "والموضع في الكلمة يغيّر النطق أيضاً. البداية، ثم الوسط، ثم النهاية.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 28,
+   "speaker": "narration",
+   "text": "في البداية:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 29,
+   "speaker": "target",
+   "text": "der Esel. der Esel.",
+   "onscreen": "der Esel",
+   "card": "board",
+   "ar_line": "الحمار",
+   "bar": "الحمار",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 30,
+   "speaker": "narration",
+   "text": "في الوسط:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 31,
+   "speaker": "target",
+   "text": "der Weg. der Weg.",
+   "onscreen": "der Weg",
+   "card": "board",
+   "ar_line": "الطريق",
+   "bar": "الطريق",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 32,
+   "speaker": "narration",
+   "text": "في النهاية:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 33,
+   "speaker": "target",
+   "text": "die Liebe. die Liebe.",
+   "onscreen": "die Liebe",
+   "card": "board",
+   "ar_line": "الحب",
+   "bar": "الحب",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 34,
+   "speaker": "narration",
+   "text": "الآن مثال واحد لكل حالة أخذناها. استمع وكرر.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 35,
+   "speaker": "narration",
+   "text": "طويل، حرف مضعف:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 36,
+   "speaker": "target",
+   "text": "das Meer. das Meer.",
+   "onscreen": "das Meer",
+   "card": "board",
+   "ar_line": "البحر",
+   "bar": "البحر",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "طويل، هاء بعده:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 38,
+   "speaker": "target",
+   "text": "das Reh. das Reh.",
+   "onscreen": "das Reh",
+   "card": "board",
+   "ar_line": "الغزال",
+   "bar": "الغزال",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 39,
+   "speaker": "narration",
+   "text": "طويل في الوسط:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 40,
+   "speaker": "target",
+   "text": "der Weg. der Weg.",
+   "onscreen": "der Weg",
+   "card": "board",
+   "ar_line": "الطريق",
+   "bar": "الطريق",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 41,
+   "speaker": "narration",
+   "text": "قصير:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 42,
+   "speaker": "target",
+   "text": "das Bett. das Bett.",
+   "onscreen": "das Bett",
+   "card": "board",
+   "ar_line": "السرير",
+   "bar": "السرير",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 43,
+   "speaker": "narration",
+   "text": "مع الياء بعده:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 44,
+   "speaker": "target",
+   "text": "die Zeit. die Zeit.",
+   "onscreen": "die Zeit",
+   "card": "board",
+   "ar_line": "الوقت",
+   "bar": "الوقت",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 45,
+   "speaker": "narration",
+   "text": "نكرر الآن كل الأمثلة مرة أخيرة. بعد كل كلمة لك وقت تكرر فيه بصوت عالٍ.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 46,
+   "speaker": "target",
+   "text": "das Meer.",
+   "onscreen": "das Meer",
+   "card": "board",
+   "ar_line": "البحر",
+   "bar": "البحر",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 47,
+   "speaker": "target",
+   "text": "das Reh.",
+   "onscreen": "das Reh",
+   "card": "board",
+   "ar_line": "الغزال",
+   "bar": "الغزال",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 48,
+   "speaker": "target",
+   "text": "der Weg.",
+   "onscreen": "der Weg",
+   "card": "board",
+   "ar_line": "الطريق",
+   "bar": "الطريق",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "das Bett.",
+   "onscreen": "das Bett",
+   "card": "board",
+   "ar_line": "السرير",
+   "bar": "السرير",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 50,
+   "speaker": "target",
+   "text": "die Zeit.",
+   "onscreen": "die Zeit",
+   "card": "board",
+   "ar_line": "الوقت",
+   "bar": "الوقت",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 51,
+   "speaker": "narration",
+   "text": "هذه كلمات الدرس في قائمة واحدة. اقرأها بعدي.",
+   "onscreen": "كلمات الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "das Meer",
+     "tr": "البحر"
+    },
+    {
+     "word": "das Reh",
+     "tr": "الغزال"
+    },
+    {
+     "word": "der Weg",
+     "tr": "الطريق"
+    },
+    {
+     "word": "das Bett",
+     "tr": "السرير"
+    },
+    {
+     "word": "die Zeit",
+     "tr": "الوقت"
+    }
+   ],
+   "bar": "كلمات الدرس"
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "انتهى هذا الحرف. في الدرس القادم نأخذ حرفاً آخر بكل حالاته.",
+   "onscreen": "الدرس القادم",
+   "card": "title",
+   "sub": "إلى اللقاء",
+   "bar": ""
+  }
+ ],
+ "voice": {
+  "narration": "ar-SA-ZariyahNeural",
+  "target": "de-DE-TanjaNeural"
+ }
+}

@@ -1,0 +1,572 @@
+{
+ "id": "a11-003",
+ "title": "الحرف Ih: كل حالاته",
+ "lang": "de",
+ "level": "A1.1",
+ "footer": "الدرس 3 · A1.1",
+ "duration_window_sec": [
+  300,
+  420
+ ],
+ "duration_target_sec": 360,
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "نأخذ اليوم حرفاً واحداً بكل حالاته: أصواته، وما يجعله طويلاً أو قصيراً، وما يفعله به الحرف المجاور، ثم مواضعه في الكلمة، ومثال لكل حالة.",
+   "onscreen": "الحرف إي I",
+   "card": "title",
+   "sub": "الدرس 3 · A1.1",
+   "bar": ""
+  },
+  {
+   "n": 2,
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 3,
+   "speaker": "target",
+   "text": "Ih. Ih.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": "Ih",
+   "rate": "-12%"
+  },
+  {
+   "n": 4,
+   "speaker": "narration",
+   "text": "هذا الحرف صوت متحرك، ويعطي أكثر من صوت، وسنأخذ كل حالة.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 5,
+   "speaker": "target",
+   "text": "Vokal. Vokal.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "ar_line": "صوت متحرك",
+   "bar": "Vokal",
+   "rate": "-12%"
+  },
+  {
+   "n": 6,
+   "speaker": "narration",
+   "text": "كم صوتاً يعطيه؟ يعطي صوتين. نأخذها واحدة واحدة.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 7,
+   "speaker": "narration",
+   "text": "طويل: صوت طويل، نسمعه في كلمة مثل القنفذ.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i:/ · Vokal",
+   "ar_line": "طويل",
+   "bar": ""
+  },
+  {
+   "n": 8,
+   "speaker": "narration",
+   "text": "قصير: صوت قصير، نسمعه في كلمة مثل الطاولة.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "ar_line": "قصير",
+   "bar": ""
+  },
+  {
+   "n": 9,
+   "speaker": "narration",
+   "text": "ما الذي يجعل الصوت طويلاً وما الذي يجعله قصيراً؟ كل قاعدة مع مثالها بصوت ألماني.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 10,
+   "speaker": "narration",
+   "text": "الحرف مع الهاء بعده يطول الصوت.",
+   "onscreen": "die Liebe",
+   "card": "board",
+   "ar_line": "الحرف مع الهاء بعده يطول الصوت",
+   "bar": "الحب"
+  },
+  {
+   "n": 11,
+   "speaker": "target",
+   "text": "die Liebe. die Liebe.",
+   "onscreen": "die Liebe",
+   "card": "board",
+   "ar_line": "الحرف مع الهاء بعده يطول الصوت",
+   "bar": "الحب",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 12,
+   "speaker": "narration",
+   "text": "حرف الهاء بعده لا يُنطق فيطول الصوت.",
+   "onscreen": "ihn",
+   "card": "board",
+   "ar_line": "حرف الهاء بعده لا يُنطق فيطول الصوت",
+   "bar": "إياه"
+  },
+  {
+   "n": 13,
+   "speaker": "target",
+   "text": "ihn. ihn.",
+   "onscreen": "ihn",
+   "card": "board",
+   "ar_line": "حرف الهاء بعده لا يُنطق فيطول الصوت",
+   "bar": "إياه",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 14,
+   "speaker": "narration",
+   "text": "حرف ساكن واحد بين حركتين يترك الحركة طويلة.",
+   "onscreen": "der Tiger",
+   "card": "board",
+   "ar_line": "حرف ساكن واحد بين حركتين يترك الحركة طويلة",
+   "bar": "النمر"
+  },
+  {
+   "n": 15,
+   "speaker": "target",
+   "text": "der Tiger. der Tiger.",
+   "onscreen": "der Tiger",
+   "card": "board",
+   "ar_line": "حرف ساكن واحد بين حركتين يترك الحركة طويلة",
+   "bar": "النمر",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 16,
+   "speaker": "narration",
+   "text": "حرفان ساكنان يقصّران الحركة.",
+   "onscreen": "der Tisch",
+   "card": "board",
+   "ar_line": "حرفان ساكنان يقصّران الحركة",
+   "bar": "الطاولة"
+  },
+  {
+   "n": 17,
+   "speaker": "target",
+   "text": "der Tisch. der Tisch.",
+   "onscreen": "der Tisch",
+   "card": "board",
+   "ar_line": "حرفان ساكنان يقصّران الحركة",
+   "bar": "الطاولة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 18,
+   "speaker": "narration",
+   "text": "حرفان ساكنان في الوسط يقصّران الحركة.",
+   "onscreen": "die Mitte",
+   "card": "board",
+   "ar_line": "حرفان ساكنان في الوسط يقصّران الحركة",
+   "bar": "الوسط"
+  },
+  {
+   "n": 19,
+   "speaker": "target",
+   "text": "die Mitte. die Mitte.",
+   "onscreen": "die Mitte",
+   "card": "board",
+   "ar_line": "حرفان ساكنان في الوسط يقصّران الحركة",
+   "bar": "الوسط",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 20,
+   "speaker": "narration",
+   "text": "وماذا يفعل الحرف الذي قبله أو بعده؟",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 21,
+   "speaker": "narration",
+   "text": "إذا جاءت الهاء بعده طال الصوت.",
+   "onscreen": "das Kino",
+   "card": "board",
+   "heading": "ie /i:/",
+   "ar_line": "إذا جاءت الهاء بعده طال الصوت",
+   "bar": "السينما"
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "das Kino. das Kino.",
+   "onscreen": "das Kino",
+   "card": "board",
+   "heading": "ie /i:/",
+   "ar_line": "إذا جاءت الهاء بعده طال الصوت",
+   "bar": "السينما",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "آخر الكلمة يصير صوتاً رقيقاً كالهمس.",
+   "onscreen": "der König",
+   "card": "board",
+   "heading": "ig /ich/",
+   "ar_line": "آخر الكلمة يصير صوتاً رقيقاً كالهمس",
+   "bar": "الملك"
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "der König. der König.",
+   "onscreen": "der König",
+   "card": "board",
+   "heading": "ig /ich/",
+   "ar_line": "آخر الكلمة يصير صوتاً رقيقاً كالهمس",
+   "bar": "الملك",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "السين والشين بعده تصيران صوتاً واحداً.",
+   "onscreen": "der Fisch",
+   "card": "board",
+   "heading": "isch /isch/",
+   "ar_line": "السين والشين بعده تصيران صوتاً واحداً",
+   "bar": "السمكة"
+  },
+  {
+   "n": 26,
+   "speaker": "target",
+   "text": "der Fisch. der Fisch.",
+   "onscreen": "der Fisch",
+   "card": "board",
+   "heading": "isch /isch/",
+   "ar_line": "السين والشين بعده تصيران صوتاً واحداً",
+   "bar": "السمكة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 27,
+   "speaker": "narration",
+   "text": "والموضع في الكلمة يغيّر النطق أيضاً. البداية، ثم الوسط، ثم النهاية.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 28,
+   "speaker": "narration",
+   "text": "في البداية:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 29,
+   "speaker": "target",
+   "text": "der Igel. der Igel.",
+   "onscreen": "der Igel",
+   "card": "board",
+   "ar_line": "القنفذ",
+   "bar": "القنفذ",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 30,
+   "speaker": "narration",
+   "text": "في الوسط:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 31,
+   "speaker": "target",
+   "text": "der Tiger. der Tiger.",
+   "onscreen": "der Tiger",
+   "card": "board",
+   "ar_line": "النمر",
+   "bar": "النمر",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 32,
+   "speaker": "narration",
+   "text": "في النهاية:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 33,
+   "speaker": "target",
+   "text": "das Taxi. das Taxi.",
+   "onscreen": "das Taxi",
+   "card": "board",
+   "ar_line": "سيارة الأجرة",
+   "bar": "سيارة الأجرة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 34,
+   "speaker": "narration",
+   "text": "الآن مثال واحد لكل حالة أخذناها. استمع وكرر.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 35,
+   "speaker": "narration",
+   "text": "طويل، هاء بعده:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 36,
+   "speaker": "target",
+   "text": "die Liebe. die Liebe.",
+   "onscreen": "die Liebe",
+   "card": "board",
+   "ar_line": "الحب",
+   "bar": "الحب",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "طويل في الوسط:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 38,
+   "speaker": "target",
+   "text": "der Tiger. der Tiger.",
+   "onscreen": "der Tiger",
+   "card": "board",
+   "ar_line": "النمر",
+   "bar": "النمر",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 39,
+   "speaker": "narration",
+   "text": "قصير:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 40,
+   "speaker": "target",
+   "text": "der Tisch. der Tisch.",
+   "onscreen": "der Tisch",
+   "card": "board",
+   "ar_line": "الطاولة",
+   "bar": "الطاولة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 41,
+   "speaker": "narration",
+   "text": "قصير في الوسط:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 42,
+   "speaker": "target",
+   "text": "die Mitte. die Mitte.",
+   "onscreen": "die Mitte",
+   "card": "board",
+   "ar_line": "الوسط",
+   "bar": "الوسط",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 43,
+   "speaker": "narration",
+   "text": "في النهاية:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 44,
+   "speaker": "target",
+   "text": "das Taxi. das Taxi.",
+   "onscreen": "das Taxi",
+   "card": "board",
+   "ar_line": "سيارة الأجرة",
+   "bar": "سيارة الأجرة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 45,
+   "speaker": "narration",
+   "text": "نكرر الآن كل الأمثلة مرة أخيرة. بعد كل كلمة لك وقت تكرر فيه بصوت عالٍ.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "I i",
+   "heading": "Ih · /i/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 46,
+   "speaker": "target",
+   "text": "die Liebe.",
+   "onscreen": "die Liebe",
+   "card": "board",
+   "ar_line": "الحب",
+   "bar": "الحب",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 47,
+   "speaker": "target",
+   "text": "der Tiger.",
+   "onscreen": "der Tiger",
+   "card": "board",
+   "ar_line": "النمر",
+   "bar": "النمر",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 48,
+   "speaker": "target",
+   "text": "der Tisch.",
+   "onscreen": "der Tisch",
+   "card": "board",
+   "ar_line": "الطاولة",
+   "bar": "الطاولة",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "die Mitte.",
+   "onscreen": "die Mitte",
+   "card": "board",
+   "ar_line": "الوسط",
+   "bar": "الوسط",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 50,
+   "speaker": "target",
+   "text": "das Taxi.",
+   "onscreen": "das Taxi",
+   "card": "board",
+   "ar_line": "سيارة الأجرة",
+   "bar": "سيارة الأجرة",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 51,
+   "speaker": "narration",
+   "text": "هذه كلمات الدرس في قائمة واحدة. اقرأها بعدي.",
+   "onscreen": "كلمات الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "die Liebe",
+     "tr": "الحب"
+    },
+    {
+     "word": "der Tiger",
+     "tr": "النمر"
+    },
+    {
+     "word": "der Tisch",
+     "tr": "الطاولة"
+    },
+    {
+     "word": "die Mitte",
+     "tr": "الوسط"
+    },
+    {
+     "word": "das Taxi",
+     "tr": "سيارة الأجرة"
+    }
+   ],
+   "bar": "كلمات الدرس"
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "انتهى هذا الحرف. في الدرس القادم نأخذ حرفاً آخر بكل حالاته.",
+   "onscreen": "الدرس القادم",
+   "card": "title",
+   "sub": "إلى اللقاء",
+   "bar": ""
+  }
+ ],
+ "voice": {
+  "narration": "ar-SA-ZariyahNeural",
+  "target": "de-DE-TanjaNeural"
+ }
+}
