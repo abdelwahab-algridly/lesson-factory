@@ -297,11 +297,11 @@
   {
    "n": 28,
    "speaker": "narration",
-   "text": "الحركة في آخر الكلمة المشددة تُنطق طويلة. والاستثناء: الـ e الأخيرة غير المشددة تُنطق [ə]..",
+   "text": "الحركة في آخر الكلمة تُنطق طويلة، إلا الـ e الأخيرة فتُنطق [ə]..",
    "onscreen": "",
    "card": "board",
    "heading": "حركة آخر الكلمة المشددة",
-   "ar_line": "الحركة في آخر الكلمة المشددة تُنطق طويلة. والاستثناء: الـ e الأخيرة غير المشددة تُنطق [ə].",
+   "ar_line": "الحركة في آخر الكلمة تُنطق طويلة، إلا الـ e الأخيرة فتُنطق [ə].",
    "src": "Phonetik: unbetontes finales -e ist [ə] (Duden Aussprachewörterbuch)",
    "bar": ""
   },
@@ -477,10 +477,10 @@
   {
    "n": 45,
    "speaker": "target",
-   "text": "die Häuser. die Häuser.",
-   "onscreen": "die Häuser · —",
+   "text": "die Bäume. die Bäume.",
+   "onscreen": "die Bäume",
    "card": "board",
-   "bar": "البيوت",
+   "bar": "الأشجار",
    "rate": "-12%",
    "extra_pause": 0.8
   },

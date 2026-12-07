@@ -43,6 +43,7 @@
     "plural": "die Männer",
     "ar": "الرجل",
     "ipa": "[man]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Mann)",
     "vowel_length": "short"
    },
@@ -51,6 +52,7 @@
     "plural": "—",
     "ar": "الفاكهة",
     "ipa": "[oːpst]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Obst)",
     "vowel_length": "long"
    }
@@ -66,6 +68,7 @@
     "plural": "—",
     "ar": "الماء",
     "ipa": "[ˈvasɐ]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Wasser)",
     "vowel_length": "short"
    }
@@ -81,6 +84,7 @@
     "plural": "die Blumen",
     "ar": "الزهرة",
     "ipa": "[ˈbluːmə]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Blume)",
     "vowel_length": "long"
    }
@@ -96,6 +100,7 @@
     "plural": "die Haare",
     "ar": "الشعر",
     "ipa": "[haːɐ̯]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Haar)",
     "vowel_length": "long"
    }
@@ -111,6 +116,7 @@
     "plural": "die Zahlen",
     "ar": "الرقم",
     "ipa": "[ʦaːl]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Zahl)",
     "vowel_length": "long"
    }
@@ -126,6 +132,7 @@
     "plural": "—",
     "ar": "الحب",
     "ipa": "[ˈliːbə]",
+    "singular_from": null,
     "ipa_source": "de.wiktionary.org",
     "vowel_length": "long"
    }
@@ -141,6 +148,7 @@
     "plural": "die Namen",
     "ar": "الاسم",
     "ipa": "[ˈnaːmə]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Name)",
     "vowel_length": "long"
    },
@@ -149,6 +157,7 @@
     "plural": "die Kameras",
     "ar": "الكاميرا",
     "ipa": "[ˈkaməʀa]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Kamera)",
     "vowel_length": "short"
    }
@@ -156,7 +165,7 @@
   {
    "id": "A-R08",
    "group": "long",
-   "rule_ar": "الحركة في آخر الكلمة المشددة تُنطق طويلة. والاستثناء: الـ e الأخيرة غير المشددة تُنطق [ə].",
+   "rule_ar": "الحركة في آخر الكلمة تُنطق طويلة، إلا الـ e الأخيرة فتُنطق [ə].",
    "source": "Phonetik: unbetontes finales -e ist [ə] (Duden Aussprachewörterbuch)",
    "source_url": null,
    "example": {
@@ -164,6 +173,7 @@
     "plural": "die Omas",
     "ar": "الجدة",
     "ipa": "[ˈoːma]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Oma)",
     "vowel_length": "long"
    }
@@ -179,6 +189,7 @@
     "plural": "die Straßen",
     "ar": "الشارع",
     "ipa": "[ˈʃtʁaːsə]",
+    "singular_from": null,
     "ipa_source": "Duden",
     "vowel_length": "long"
    }
@@ -194,6 +205,7 @@
     "plural": "die Bärte",
     "ar": "اللحية",
     "ipa": "[baːɐ̯t]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Bart)",
     "vowel_length": "long"
    },
@@ -202,6 +214,7 @@
     "plural": null,
     "ar": "قاسٍ",
     "ipa": "[haʁt]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/hart)",
     "vowel_length": "short"
    }
@@ -217,6 +230,7 @@
     "plural": "die Väter",
     "ar": "الأب",
     "ipa": "[ˈfaːtɐ]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Vater)",
     "vowel_length": "long"
    }
@@ -232,6 +246,7 @@
     "plural": null,
     "ar": "يقول",
     "ipa": "[ˈzaːɡn̩]",
+    "singular_from": null,
     "ipa_source": "de.wiktionary.org",
     "vowel_length": "long"
    }
@@ -247,6 +262,7 @@
     "plural": "die Häuser",
     "ar": "البيت",
     "ipa": "[haʊ̯s]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Haus)",
     "vowel_length": "diphthong"
    }
@@ -262,6 +278,7 @@
     "plural": "—",
     "ar": "شهر مايو",
     "ipa": "[maɪ̯]",
+    "singular_from": null,
     "ipa_source": "DWDS (dwds.de/wb/Mai)",
     "vowel_length": "diphthong"
    }
@@ -273,11 +290,12 @@
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
    "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
    "example": {
-    "word": "die Häuser",
-    "plural": "—",
-    "ar": "البيوت",
-    "ipa": "[ˈhɔɪ̯zɐ]",
-    "ipa_source": "de.wiktionary.org",
+    "word": "die Bäume",
+    "plural": null,
+    "ar": "الأشجار",
+    "ipa": "[ˈbɔʏ̯mə]",
+    "singular_from": "der Baum",
+    "ipa_source": "Duden",
     "vowel_length": "diphthong"
    }
   }
@@ -288,6 +306,7 @@
    "plural": "die Männer",
    "ar": "الرجل",
    "ipa": "[man]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Mann)",
    "vowel_length": "short",
    "rule_id": "A-R01",
@@ -298,6 +317,7 @@
    "plural": "—",
    "ar": "الفاكهة",
    "ipa": "[oːpst]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Obst)",
    "vowel_length": "long",
    "rule_id": "A-R01",
@@ -308,6 +328,7 @@
    "plural": "—",
    "ar": "الماء",
    "ipa": "[ˈvasɐ]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Wasser)",
    "vowel_length": "short",
    "rule_id": "A-R02",
@@ -318,6 +339,7 @@
    "plural": "die Blumen",
    "ar": "الزهرة",
    "ipa": "[ˈbluːmə]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Blume)",
    "vowel_length": "long",
    "rule_id": "A-R03",
@@ -328,6 +350,7 @@
    "plural": "die Haare",
    "ar": "الشعر",
    "ipa": "[haːɐ̯]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Haar)",
    "vowel_length": "long",
    "rule_id": "A-R04",
@@ -338,6 +361,7 @@
    "plural": "die Zahlen",
    "ar": "الرقم",
    "ipa": "[ʦaːl]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Zahl)",
    "vowel_length": "long",
    "rule_id": "A-R05",
@@ -348,6 +372,7 @@
    "plural": "—",
    "ar": "الحب",
    "ipa": "[ˈliːbə]",
+   "singular_from": null,
    "ipa_source": "de.wiktionary.org",
    "vowel_length": "long",
    "rule_id": "A-R06",
@@ -358,6 +383,7 @@
    "plural": "die Namen",
    "ar": "الاسم",
    "ipa": "[ˈnaːmə]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Name)",
    "vowel_length": "long",
    "rule_id": "A-R07",
@@ -368,6 +394,7 @@
    "plural": "die Kameras",
    "ar": "الكاميرا",
    "ipa": "[ˈkaməʀa]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Kamera)",
    "vowel_length": "short",
    "rule_id": "A-R07",
@@ -378,6 +405,7 @@
    "plural": "die Omas",
    "ar": "الجدة",
    "ipa": "[ˈoːma]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Oma)",
    "vowel_length": "long",
    "rule_id": "A-R08",
@@ -388,6 +416,7 @@
    "plural": "die Straßen",
    "ar": "الشارع",
    "ipa": "[ˈʃtʁaːsə]",
+   "singular_from": null,
    "ipa_source": "Duden",
    "vowel_length": "long",
    "rule_id": "A-R09",
@@ -398,6 +427,7 @@
    "plural": "die Bärte",
    "ar": "اللحية",
    "ipa": "[baːɐ̯t]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Bart)",
    "vowel_length": "long",
    "rule_id": "A-R10",
@@ -408,6 +438,7 @@
    "plural": null,
    "ar": "قاسٍ",
    "ipa": "[haʁt]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/hart)",
    "vowel_length": "short",
    "rule_id": "A-R10",
@@ -418,6 +449,7 @@
    "plural": "die Väter",
    "ar": "الأب",
    "ipa": "[ˈfaːtɐ]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Vater)",
    "vowel_length": "long",
    "rule_id": "A-R11",
@@ -428,6 +460,7 @@
    "plural": null,
    "ar": "يقول",
    "ipa": "[ˈzaːɡn̩]",
+   "singular_from": null,
    "ipa_source": "de.wiktionary.org",
    "vowel_length": "long",
    "rule_id": "A-R12",
@@ -438,6 +471,7 @@
    "plural": "die Häuser",
    "ar": "البيت",
    "ipa": "[haʊ̯s]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Haus)",
    "vowel_length": "diphthong",
    "rule_id": "A-R13",
@@ -448,17 +482,19 @@
    "plural": "—",
    "ar": "شهر مايو",
    "ipa": "[maɪ̯]",
+   "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Mai)",
    "vowel_length": "diphthong",
    "rule_id": "A-R14",
    "role": "rule example"
   },
   {
-   "word": "die Häuser",
-   "plural": "—",
-   "ar": "البيوت",
-   "ipa": "[ˈhɔɪ̯zɐ]",
-   "ipa_source": "de.wiktionary.org",
+   "word": "die Bäume",
+   "plural": null,
+   "ar": "الأشجار",
+   "ipa": "[ˈbɔʏ̯mə]",
+   "singular_from": "der Baum",
+   "ipa_source": "Duden",
    "vowel_length": "diphthong",
    "rule_id": "A-R15",
    "role": "rule example"
@@ -619,9 +655,9 @@
    "role": "rule example"
   },
   {
-   "word": "die Häuser",
-   "ipa": "[ˈhɔɪ̯zɐ]",
-   "ipa_source": "de.wiktionary.org",
+   "word": "die Bäume",
+   "ipa": "[ˈbɔʏ̯mə]",
+   "ipa_source": "Duden",
    "expected_vowel_length": "diphthong",
    "expected_stress": "first syllable of the stem",
    "rule_id": "A-R15",

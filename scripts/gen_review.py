@@ -12,7 +12,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cases_de as C  # noqa: E402
-from words_de import plural as de_plural, shown as de_shown  # noqa: E402
+from words_de import plural as de_plural, shown as de_shown, singular_of  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IPA_PATH = os.path.join(ROOT, "review", "ipa_de.json")
@@ -29,7 +29,7 @@ WORD_LENGTH = {
     "Haus": "diphthong", "Mai": "diphthong", "Häuser": "diphthong",
     "Mann": "short", "Wasser": "short", "hart": "short", "Feder": "long",
     "Fuß": "long", "heiß": "diphthong", "groß": "long", "schließen": "long",
-    "Fluss": "short", "muss": "short", "Füße": "long", "Tasche": "short",
+    "Fluss": "short", "muss": "short", "Bäume": "diphthong", "Füße": "long", "Tasche": "short",
     "Spiel": "long", "Kino": "long",
 }
 LETTERS = {
@@ -67,7 +67,7 @@ def word_entry(word, ipa, extra=None, src=None):
     w = de_shown(word)
     lem = w.split()[-1]
     entry = {"word": w, "plural": de_plural(word), "ar": None,
-             "ipa": ipa.get(lem),
+             "ipa": ipa.get(lem), "singular_from": singular_of(w),
              "ipa_source": (src or {}).get(lem, "DWDS (dwds.de/wb/%s)" % lem),
              "vowel_length": WORD_LENGTH.get(lem)}
     if extra:

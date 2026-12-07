@@ -430,7 +430,7 @@ SPECIAL_RULES = [
       "der Mai", "شهر مايو", G_G1, counter=None, counter_tr=None),
     R("eu · äu",
       "الحرفان eu (و äu) معاً يُنطقان حركة مركبة واحدة [ɔʏ̯].",
-      "die Häuser", "البيوت", G_G1, counter=None, counter_tr=None),
+      "die Bäume", "الأشجار", G_G1, counter=None, counter_tr=None),
 ]
 CAVEATS = {}
 # The reference behind each rule, with the page it can be opened at. A section
@@ -529,7 +529,7 @@ TEXT_FIX2 = {
     "النهاية في آخر الكلمة تُنطق صوتاً خفيفاً.": "الحرفان er في آخر الكلمة يُنطقان [ɐ].",
     "النهاية في آخر الكلمة تخفّ فيها الحركة.": "الحرفان en في آخر الكلمة يُنطقان [n̩] في الكلام العادي.",
     "الحركة في آخر الكلمة المشددة تُنطق طويلة.":
-        "الحركة في آخر الكلمة المشددة تُنطق طويلة. والاستثناء: الـ e الأخيرة غير المشددة تُنطق [ə].",
+        "الحركة في آخر الكلمة تُنطق طويلة، إلا الـ e الأخيرة فتُنطق [ə].",
 }
 for _r in SHORT_RULES + LONG_RULES + SPECIAL_RULES:
     if _r["spoken"] in TEXT_FIX2:

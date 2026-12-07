@@ -91,6 +91,24 @@ PLURAL.update({
 })
 
 
+# Plural forms used as headwords, with the singular they come from. The data
+# shows the singular instead of a dash, because a plural headword is not a noun
+# without a plural.
+SINGULAR = {"Bäume": "der Baum", "Häuser": "das Haus", "Füße": "der Fuß",
+            "Köpfe": "der Kopf", "Räder": "das Rad", "Söhne": "der Sohn",
+            "Zähne": "der Zahn", "Äpfel": "der Apfel", "Mütter": "die Mutter",
+            "Töchter": "die Tochter", "Küsse": "der Kuss"}
+
+
+def singular_of(word):
+    w = str(word or "").strip()
+    for art in ("der ", "die ", "das "):
+        if w.startswith(art):
+            w = w[len(art):]
+            break
+    return SINGULAR.get(w)
+
+
 def plural(word):
     """The plural of a noun, "—" when it has no used plural, None for a word
     that is not a noun (adjective, verb). Never a copy of the singular and
@@ -103,6 +121,8 @@ def plural(word):
             is_noun = True
             break
     if not is_noun:
+        return None
+    if w in SINGULAR:
         return None
     p = PLURAL.get(w)
     if not p:
