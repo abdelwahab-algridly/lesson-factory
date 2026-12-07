@@ -13,6 +13,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # different Pages projects, so a relative path in the manifest points at the
 # wrong host. Set ZIEL_BASE to the media project's origin.
 BASE = os.environ.get("ZIEL_BASE", "").rstrip("/")
+# Video comes from jsDelivr over the media branch, pinned to a commit: the branch
+# alias serves a stale copy for minutes, a commit hash never does.
+MEDIA_BASE = os.environ.get("MEDIA_BASE", "").rstrip("/")
+MAX_MEDIA_BYTES = 20 * 1024 * 1024  # jsDelivr's per-file ceiling for GitHub
+
+
+def V(path):
+    return (MEDIA_BASE + path) if MEDIA_BASE else U(path)
 
 
 def U(path):
@@ -65,6 +73,12 @@ def main():
         dur = None
         if os.path.exists(meta):
             dur = round(json.load(open(meta, encoding="utf-8"))["duration_sec"])
+        mp4 = os.path.join(outdir, lid + ".mp4")
+        if os.path.exists(mp4) and os.path.getsize(mp4) > MAX_MEDIA_BYTES:
+            raise SystemExit(
+                "%s is %.1f MB, over jsDelivr's 20 MB ceiling for GitHub files: "
+                "it would 403 in the player. Split or re-encode before publishing."
+                % (mp4, os.path.getsize(mp4) / 1048576.0))
         videos.append({
             "id": lid,
             "slot": num,
@@ -73,7 +87,7 @@ def main():
             "title_ar": lesson.get("title"),
             "duration_s": dur or lesson.get("duration_target_sec"),
             "status": "published" if os.path.exists(os.path.join(outdir, lid + ".mp4")) else "planned",
-            "video": U("/%s.mp4" % lid),
+            "video": V("/%s.mp4" % lid),
             "poster": U("/%s.jpg" % lid),
             "vtt": vtt,
             "pdf": U("/%s.pdf" % lid),
