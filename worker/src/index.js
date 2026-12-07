@@ -196,8 +196,8 @@ function detect(){
 function parse(vtt){
   const out = [];
   if (!vtt) return out;
-  for (const block of vtt.replace(/\r/g, "").split("\n\n")) {
-    const lines = block.split("\n").filter(Boolean);
+  for (const block of vtt.replace(/\\r/g, "").split("\\n\\n")) {
+    const lines = block.split("\\n").filter(Boolean);
     const i = lines.findIndex((l) => l.includes("-->"));
     if (i < 0) continue;
     const [a, b] = lines[i].split("-->").map((x) => x.trim());
