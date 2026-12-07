@@ -17,6 +17,8 @@ LANG = {"lang": "de", "level": "A1.1", "teacher": "teacher_f1",
         "voice": {"narration": "ar-SY-AmanyNeural", "target": "de-DE-TanjaNeural"},
         "duration_target_sec": 600}
 
+PHONEMES = {'A': '/a/', 'B': '/b/', 'C': '/ts/ · /k/', 'D': '/d/', 'E': '/e/', 'F': '/f/', 'G': '/g/', 'H': '/h/', 'I': '/ɪ/', 'J': '/j/', 'K': '/k/', 'L': '/l/', 'M': '/m/', 'N': '/n/', 'O': '/o/', 'P': '/p/', 'Q': '/k/', 'R': '/ʁ/', 'S': '/s/', 'T': '/t/', 'U': '/u/', 'V': '/f/', 'W': '/v/', 'X': '/ks/', 'Y': '/y/', 'Z': '/ts/', 'Ä': '/ɛ/', 'Ö': '/ø/', 'Ü': '/y/', 'ß': '/s/'}
+
 LATIN_NAMES = {'A': 'Ah', 'B': 'Beh', 'C': 'Zeh', 'D': 'Deh', 'E': 'Eh', 'F': 'Ef', 'G': 'Geh', 'H': 'Ha', 'I': 'Ih', 'J': 'Jott', 'K': 'Kah', 'L': 'El', 'M': 'Em', 'N': 'En', 'O': 'Oh', 'P': 'Peh', 'Q': 'Kuh', 'R': 'Er', 'S': 'Es', 'T': 'Teh', 'U': 'Uh', 'V': 'Vau', 'W': 'Weh', 'X': 'Iks', 'Y': 'Ypsilon', 'Z': 'Zett', 'Ä': 'Äh', 'Ö': 'Öh', 'Ü': 'Üh', 'ß': 'Es-zett'}
 
 MORE_TR = {'name': 'اسم', 'mann': 'رجل', 'bitte': 'من فضلك', 'ball': 'كرة', 'celsius': 'مئوية', 'circa': 'حوالي', 'du': 'أنت', 'dir': 'لك', 'bett': 'سرير', 'beet': 'حوض نباتات', 'frau': 'امرأة', 'frei': 'حر', 'gut': 'جيد', 'gehen': 'يمشي', 'hund': 'كلب', 'haben': 'يملك', 'kino': 'سينما', 'fisch': 'سمكة', 'jahr': 'سنة', 'jung': 'شاب', 'kind': 'طفل', 'kaffee': 'قهوة', 'liebe': 'حب', 'lila': 'بنفسجي', 'milch': 'حليب', 'mutter': 'أم', 'neun': 'تسعة', 'nicht': 'ليس', 'sohn': 'ابن', 'sonne': 'شمس', 'pilz': 'فطر', 'plan': 'خطة', 'quark': 'جبن طازج', 'qualität': 'جودة', 'rad': 'عجلة', 'reise': 'رحلة', 'haus': 'بيت', 'sagen': 'يقول', 'tisch': 'طاولة', 'tante': 'خالة', 'uhr': 'ساعة', 'vier': 'أربعة', 'vogel': 'طائر', 'wein': 'نبيذ', 'warm': 'دافئ', 'text': 'نص', 'box': 'صندوق', 'typ': 'نوع', 'system': 'نظام', 'zeit': 'وقت', 'zug': 'قطار', 'bär': 'دب', 'spät': 'متأخر', 'schön': 'جميل', 'könig': 'ملك', 'für': 'من أجل', 'müde': 'متعب', 'heißen': 'يُسمى', 'groß': 'كبير', 'ich': 'أنا', 'nacht': 'ليل', 'mein': 'خاصتي', 'bier': 'بيرة', 'baum': 'شجرة', 'häuser': 'بيوت', 'straße': 'شارع', 'sport': 'رياضة', 'spiel': 'لعبة', 'packen': 'يحزم', 'brücke': 'جسر', 'kopf': 'رأس', 'pflanze': 'نبات', 'deutsch': 'الألمانية', 'matsch': 'طين', 'singen': 'يغني', 'lange': 'طويلاً', 'apfel': 'تفاحة'}
@@ -171,7 +173,7 @@ NAMES = {
     "Ü": "أو أوملاوت", "ß": "إس تسيت",
 }
 
-_ALPHA = [list(LETTERS.keys())[i:i + 4] for i in range(0, len(LETTERS), 4)]
+_ALPHA = [list(LETTERS.keys())[i:i + 5] for i in range(0, len(LETTERS), 5)]
 LESSONS = []
 for _i, _g in enumerate(_ALPHA, start=1):
     LESSONS.append((_i, "أصوات الحروف وأسماؤها: " + " · ".join(_g), _g))
@@ -482,29 +484,47 @@ def build_sentences(num, title, _items):
     return blocks, title
 
 
+VOWEL_KEYS = set("AEIOUÄÖÜ")
+
+
 def alphabet_groups():
-    """Letters split into videos of four, so the practice fits in 5-7 minutes."""
+    """Five letters per video, so the classification and the practice fit in 5-7 minutes."""
     keys = list(LETTERS.keys())
-    return [keys[i:i + 4] for i in range(0, len(keys), 4)]
+    return [keys[i:i + 5] for i in range(0, len(keys), 5)]
 
 
 def build_alphabet(spec_num, title, items):
-    """One letter at a time: German name, then the sound, then three words with practice.
+    """Per letter: German name, Vokal or Konsonant, the sound through three words, then both joined.
 
-    The Arabic narrator never pronounces a German name, a German word or a
-    transliteration of one; it introduces and then gives the meaning.
+    The Arabic narrator (Fusha) never pronounces a German name or word; it introduces,
+    the German voice speaks, and the strip translates as each step is spoken.
     """
-    blocks = [("title", "في هذا الدرس نأخذ أصوات الحروف خطوة خطوة: اسم الحرف بالألماني، ثم صوته، ثم ثلاث كلمات نكررها. استمع وكرر بصوت عالٍ.",
+    blocks = [("title", "في هذا الدرس نأخذ خمسة أصوات: اسم كل حرف بالألماني، ثم نوعه: صوت متحرك أم ساكن، ثم صوته في ثلاث كلمات، ثم الاسم والصوت معاً. استمع وكرر بصوت عالٍ.",
                title, "title", {"sub": "الدرس %d · A1.1" % spec_num, "bar": ""})]
     for k in items:
         it = LETTERS[k]
         low = k.lower()
         latin = LATIN_NAMES.get(k, k)
-        head = {"big": "%s %s" % (k, low), "heading": "الاسم: %s · الصوت: %s" % (latin, it["sound"])}
+        ph = PHONEMES.get(k, "")
+        is_v = k in VOWEL_KEYS
+        # Latin only: a mixed Arabic/Latin line with slashes gets reordered by the
+        # bidi algorithm and reads as gibberish
+        head = {"big": "%s %s" % (k, low),
+                "heading": "%s · %s · %s" % (latin, ph, "Vokal" if is_v else "Konsonant")}
+        # 1. the letter and its German name
         blocks.append(("narration", "الحرف %s. اسمه بالألماني:" % k, "%s %s" % (k, low), "letter",
                        dict(head, onscreen="", bar="")))
         blocks.append(("target", "%s. %s." % (latin, latin), "%s %s" % (k, low), "letter",
                        dict(head, onscreen="", bar=latin, rate="-12%")))
+        # 2. Vokal or Konsonant, the German term itself spoken and shown
+        term = "Vokal" if is_v else "Konsonant"
+        blocks.append(("narration", "هذا الحرف %s. بالألماني:" % ("صوت متحرك" if is_v else "صوت ساكن"),
+                       "%s %s" % (k, low), "letter", dict(head, onscreen="", bar="")))
+        blocks.append(("target", "%s. %s." % (term, term),
+                       "%s · %s" % (term, "صوت متحرك" if is_v else "صوت ساكن"), "letter",
+                       dict(head, onscreen="%s · %s" % (term, "صوت متحرك" if is_v else "صوت ساكن"),
+                            bar=term, rate="-12%")))
+        # 3. the sound through three words
         blocks.append(("narration", "صوته في هذه الكلمات:", "%s %s" % (k, low), "letter",
                        dict(head, onscreen="", bar="")))
         for w in [it["word"]] + list(it["more"]):
@@ -514,14 +534,22 @@ def build_alphabet(spec_num, title, items):
                            {"bar": tr, "rate": "-12%", "extra_pause": 0.8}))
             blocks.append(("narration", "%s." % tr if tr else "اسمع فقط.", "%s = %s" % (w, tr), "board",
                            {"bar": tr}))
-        blocks.append(("narration", "أعد بعدي الاسم، ثم الكلمات الثلاث.", "%s %s" % (k, low), "letter",
+        # 4. name and sound joined
+        blocks.append(("narration", "الاسم والصوت معاً:", "%s %s" % (k, low), "letter",
                        dict(head, onscreen="", bar="")))
-        blocks.append(("target", "%s. %s." % (latin, latin), "%s %s" % (k, low), "letter",
-                       dict(head, onscreen="", bar=latin, rate="-12%")))
-        for w in [it["word"]] + list(it["more"]):
-            tr = MORE_TR.get(w.lower(), "")
-            blocks.append(("target", "%s. %s." % (w, w), "%s = %s" % (w, tr), "board",
-                           {"bar": tr, "rate": "-12%", "extra_pause": 0.8}))
+        blocks.append(("target", "%s. %s." % (latin, it["word"]),
+                       "%s · %s = %s" % (latin, it["word"], it["tr"]), "letter",
+                       dict(head, onscreen="%s · %s = %s" % (latin, it["word"], it["tr"]),
+                            bar=it["tr"], rate="-12%")))
+    # practice pass over the whole video
+    blocks.append(("narration", "نراجع الآن الحروف الخمسة: الاسم، ثم كلمة واحدة من كل حرف.",
+                   "مراجعة", "title", {"sub": "مراجعة", "bar": ""}))
+    for k in items:
+        it = LETTERS[k]
+        latin = LATIN_NAMES.get(k, k)
+        blocks.append(("target", "%s. %s." % (latin, it["word"]),
+                       "%s · %s = %s" % (latin, it["word"], it["tr"]), "board",
+                       {"bar": it["tr"], "rate": "-12%", "extra_pause": 0.8}))
     blocks.append(("narration", "انتهى هذا الجزء. في الجزء القادم نكمل الحروف التالية.",
                    "الدرس القادم", "title", {"sub": "إلى اللقاء", "bar": ""}))
     return blocks, title

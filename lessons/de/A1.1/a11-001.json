@@ -1,6 +1,6 @@
 {
  "id": "a11-001",
- "title": "أصوات الحروف وأسماؤها: A · B · C · D",
+ "title": "أصوات الحروف وأسماؤها: A · B · C · D · E",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
@@ -18,8 +18,8 @@
   {
    "n": 1,
    "speaker": "title",
-   "text": "في هذا الدرس نأخذ أصوات الحروف خطوة خطوة: اسم الحرف بالألماني، ثم صوته، ثم ثلاث كلمات نكررها. استمع وكرر بصوت عالٍ.",
-   "onscreen": "أصوات الحروف وأسماؤها: A · B · C · D",
+   "text": "في هذا الدرس نأخذ خمسة أصوات: اسم كل حرف بالألماني، ثم نوعه: صوت متحرك أم ساكن، ثم صوته في ثلاث كلمات، ثم الاسم والصوت معاً. استمع وكرر بصوت عالٍ.",
+   "onscreen": "أصوات الحروف وأسماؤها: A · B · C · D · E",
    "card": "title",
    "sub": "الدرس 1 · A1.1",
    "bar": ""
@@ -31,7 +31,7 @@
    "onscreen": "",
    "card": "letter",
    "big": "A a",
-   "heading": "الاسم: Ah · الصوت: آه مفتوحة",
+   "heading": "Ah · /a/ · Vokal",
    "bar": ""
   },
   {
@@ -41,22 +41,43 @@
    "onscreen": "",
    "card": "letter",
    "big": "A a",
-   "heading": "الاسم: Ah · الصوت: آه مفتوحة",
+   "heading": "Ah · /a/ · Vokal",
    "bar": "Ah",
    "rate": "-12%"
   },
   {
    "n": 4,
    "speaker": "narration",
-   "text": "صوته في هذه الكلمات:",
+   "text": "هذا الحرف صوت متحرك. بالألماني:",
    "onscreen": "",
    "card": "letter",
    "big": "A a",
-   "heading": "الاسم: Ah · الصوت: آه مفتوحة",
+   "heading": "Ah · /a/ · Vokal",
    "bar": ""
   },
   {
    "n": 5,
+   "speaker": "target",
+   "text": "Vokal. Vokal.",
+   "onscreen": "Vokal · صوت متحرك",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": "Vokal",
+   "rate": "-12%"
+  },
+  {
+   "n": 6,
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 7,
    "speaker": "narration",
    "text": "كلمة:",
    "onscreen": "Apfel = تفاحة",
@@ -64,7 +85,7 @@
    "bar": ""
   },
   {
-   "n": 6,
+   "n": 8,
    "speaker": "target",
    "text": "Apfel. Apfel.",
    "onscreen": "Apfel = تفاحة",
@@ -74,7 +95,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 7,
+   "n": 9,
    "speaker": "narration",
    "text": "تفاحة.",
    "onscreen": "Apfel = تفاحة",
@@ -82,7 +103,7 @@
    "bar": "تفاحة"
   },
   {
-   "n": 8,
+   "n": 10,
    "speaker": "narration",
    "text": "كلمة:",
    "onscreen": "Name = اسم",
@@ -90,7 +111,7 @@
    "bar": ""
   },
   {
-   "n": 9,
+   "n": 11,
    "speaker": "target",
    "text": "Name. Name.",
    "onscreen": "Name = اسم",
@@ -100,7 +121,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 10,
+   "n": 12,
    "speaker": "narration",
    "text": "اسم.",
    "onscreen": "Name = اسم",
@@ -108,7 +129,7 @@
    "bar": "اسم"
   },
   {
-   "n": 11,
+   "n": 13,
    "speaker": "narration",
    "text": "كلمة:",
    "onscreen": "Mann = رجل",
@@ -116,7 +137,7 @@
    "bar": ""
   },
   {
-   "n": 12,
+   "n": 14,
    "speaker": "target",
    "text": "Mann. Mann.",
    "onscreen": "Mann = رجل",
@@ -126,7 +147,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 13,
+   "n": 15,
    "speaker": "narration",
    "text": "رجل.",
    "onscreen": "Mann = رجل",
@@ -134,89 +155,80 @@
    "bar": "رجل"
   },
   {
-   "n": 14,
-   "speaker": "narration",
-   "text": "أعد بعدي الاسم، ثم الكلمات الثلاث.",
-   "onscreen": "",
-   "card": "letter",
-   "big": "A a",
-   "heading": "الاسم: Ah · الصوت: آه مفتوحة",
-   "bar": ""
-  },
-  {
-   "n": 15,
-   "speaker": "target",
-   "text": "Ah. Ah.",
-   "onscreen": "",
-   "card": "letter",
-   "big": "A a",
-   "heading": "الاسم: Ah · الصوت: آه مفتوحة",
-   "bar": "Ah",
-   "rate": "-12%"
-  },
-  {
    "n": 16,
-   "speaker": "target",
-   "text": "Apfel. Apfel.",
-   "onscreen": "Apfel = تفاحة",
-   "card": "board",
-   "bar": "تفاحة",
-   "rate": "-12%",
-   "extra_pause": 0.8
+   "speaker": "narration",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": ""
   },
   {
    "n": 17,
    "speaker": "target",
-   "text": "Name. Name.",
-   "onscreen": "Name = اسم",
-   "card": "board",
-   "bar": "اسم",
-   "rate": "-12%",
-   "extra_pause": 0.8
+   "text": "Ah. Apfel.",
+   "onscreen": "Ah · Apfel = تفاحة",
+   "card": "letter",
+   "big": "A a",
+   "heading": "Ah · /a/ · Vokal",
+   "bar": "تفاحة",
+   "rate": "-12%"
   },
   {
    "n": 18,
-   "speaker": "target",
-   "text": "Mann. Mann.",
-   "onscreen": "Mann = رجل",
-   "card": "board",
-   "bar": "رجل",
-   "rate": "-12%",
-   "extra_pause": 0.8
-  },
-  {
-   "n": 19,
    "speaker": "narration",
    "text": "الحرف B. اسمه بالألماني:",
    "onscreen": "",
    "card": "letter",
    "big": "B b",
-   "heading": "الاسم: Beh · الصوت: ب",
+   "heading": "Beh · /b/ · Konsonant",
    "bar": ""
   },
   {
-   "n": 20,
+   "n": 19,
    "speaker": "target",
    "text": "Beh. Beh.",
    "onscreen": "",
    "card": "letter",
    "big": "B b",
-   "heading": "الاسم: Beh · الصوت: ب",
+   "heading": "Beh · /b/ · Konsonant",
    "bar": "Beh",
    "rate": "-12%"
   },
   {
+   "n": 20,
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "B b",
+   "heading": "Beh · /b/ · Konsonant",
+   "bar": ""
+  },
+  {
    "n": 21,
+   "speaker": "target",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "Konsonant · صوت ساكن",
+   "card": "letter",
+   "big": "B b",
+   "heading": "Beh · /b/ · Konsonant",
+   "bar": "Konsonant",
+   "rate": "-12%"
+  },
+  {
+   "n": 22,
    "speaker": "narration",
    "text": "صوته في هذه الكلمات:",
    "onscreen": "",
    "card": "letter",
    "big": "B b",
-   "heading": "الاسم: Beh · الصوت: ب",
+   "heading": "Beh · /b/ · Konsonant",
    "bar": ""
   },
   {
-   "n": 22,
+   "n": 23,
    "speaker": "narration",
    "text": "كلمة:",
    "onscreen": "Buch = ",
@@ -224,7 +236,7 @@
    "bar": ""
   },
   {
-   "n": 23,
+   "n": 24,
    "speaker": "target",
    "text": "Buch. Buch.",
    "onscreen": "Buch = ",
@@ -234,7 +246,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 24,
+   "n": 25,
    "speaker": "narration",
    "text": "اسمع فقط.",
    "onscreen": "Buch = ",
@@ -242,7 +254,7 @@
    "bar": ""
   },
   {
-   "n": 25,
+   "n": 26,
    "speaker": "narration",
    "text": "كلمة:",
    "onscreen": "bitte = من فضلك",
@@ -250,7 +262,7 @@
    "bar": ""
   },
   {
-   "n": 26,
+   "n": 27,
    "speaker": "target",
    "text": "bitte. bitte.",
    "onscreen": "bitte = من فضلك",
@@ -260,7 +272,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 27,
+   "n": 28,
    "speaker": "narration",
    "text": "من فضلك.",
    "onscreen": "bitte = من فضلك",
@@ -268,7 +280,7 @@
    "bar": "من فضلك"
   },
   {
-   "n": 28,
+   "n": 29,
    "speaker": "narration",
    "text": "كلمة:",
    "onscreen": "Ball = كرة",
@@ -276,7 +288,7 @@
    "bar": ""
   },
   {
-   "n": 29,
+   "n": 30,
    "speaker": "target",
    "text": "Ball. Ball.",
    "onscreen": "Ball = كرة",
@@ -286,7 +298,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 30,
+   "n": 31,
    "speaker": "narration",
    "text": "كرة.",
    "onscreen": "Ball = كرة",
@@ -294,75 +306,66 @@
    "bar": "كرة"
   },
   {
-   "n": 31,
-   "speaker": "narration",
-   "text": "أعد بعدي الاسم، ثم الكلمات الثلاث.",
-   "onscreen": "",
-   "card": "letter",
-   "big": "B b",
-   "heading": "الاسم: Beh · الصوت: ب",
-   "bar": ""
-  },
-  {
    "n": 32,
-   "speaker": "target",
-   "text": "Beh. Beh.",
+   "speaker": "narration",
+   "text": "الاسم والصوت معاً:",
    "onscreen": "",
    "card": "letter",
    "big": "B b",
-   "heading": "الاسم: Beh · الصوت: ب",
-   "bar": "Beh",
-   "rate": "-12%"
+   "heading": "Beh · /b/ · Konsonant",
+   "bar": ""
   },
   {
    "n": 33,
    "speaker": "target",
-   "text": "Buch. Buch.",
-   "onscreen": "Buch = ",
-   "card": "board",
-   "bar": "",
-   "rate": "-12%",
-   "extra_pause": 0.8
+   "text": "Beh. Buch.",
+   "onscreen": "Beh · Buch = كتاب",
+   "card": "letter",
+   "big": "B b",
+   "heading": "Beh · /b/ · Konsonant",
+   "bar": "كتاب",
+   "rate": "-12%"
   },
   {
    "n": 34,
-   "speaker": "target",
-   "text": "bitte. bitte.",
-   "onscreen": "bitte = من فضلك",
-   "card": "board",
-   "bar": "من فضلك",
-   "rate": "-12%",
-   "extra_pause": 0.8
-  },
-  {
-   "n": 35,
-   "speaker": "target",
-   "text": "Ball. Ball.",
-   "onscreen": "Ball = كرة",
-   "card": "board",
-   "bar": "كرة",
-   "rate": "-12%",
-   "extra_pause": 0.8
-  },
-  {
-   "n": 36,
    "speaker": "narration",
    "text": "الحرف C. اسمه بالألماني:",
    "onscreen": "",
    "card": "letter",
    "big": "C c",
-   "heading": "الاسم: Zeh · الصوت: تس أو كاف",
+   "heading": "Zeh · /ts/ · /k/ · Konsonant",
    "bar": ""
   },
   {
-   "n": 37,
+   "n": 35,
    "speaker": "target",
    "text": "Zeh. Zeh.",
    "onscreen": "",
    "card": "letter",
    "big": "C c",
-   "heading": "الاسم: Zeh · الصوت: تس أو كاف",
+   "heading": "Zeh · /ts/ · /k/ · Konsonant",
    "bar": "Zeh",
+   "rate": "-12%"
+  },
+  {
+   "n": 36,
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "C c",
+   "heading": "Zeh · /ts/ · /k/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 37,
+   "speaker": "target",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "Konsonant · صوت ساكن",
+   "card": "letter",
+   "big": "C c",
+   "heading": "Zeh · /ts/ · /k/ · Konsonant",
+   "bar": "Konsonant",
    "rate": "-12%"
   },
   {
@@ -372,7 +375,7 @@
    "onscreen": "",
    "card": "letter",
    "big": "C c",
-   "heading": "الاسم: Zeh · الصوت: تس أو كاف",
+   "heading": "Zeh · /ts/ · /k/ · Konsonant",
    "bar": ""
   },
   {
@@ -456,87 +459,78 @@
   {
    "n": 48,
    "speaker": "narration",
-   "text": "أعد بعدي الاسم، ثم الكلمات الثلاث.",
+   "text": "الاسم والصوت معاً:",
    "onscreen": "",
    "card": "letter",
    "big": "C c",
-   "heading": "الاسم: Zeh · الصوت: تس أو كاف",
+   "heading": "Zeh · /ts/ · /k/ · Konsonant",
    "bar": ""
   },
   {
    "n": 49,
    "speaker": "target",
-   "text": "Zeh. Zeh.",
-   "onscreen": "",
+   "text": "Zeh. Computer.",
+   "onscreen": "Zeh · Computer = حاسوب",
    "card": "letter",
    "big": "C c",
-   "heading": "الاسم: Zeh · الصوت: تس أو كاف",
-   "bar": "Zeh",
+   "heading": "Zeh · /ts/ · /k/ · Konsonant",
+   "bar": "حاسوب",
    "rate": "-12%"
   },
   {
    "n": 50,
-   "speaker": "target",
-   "text": "Computer. Computer.",
-   "onscreen": "Computer = ",
-   "card": "board",
-   "bar": "",
-   "rate": "-12%",
-   "extra_pause": 0.8
-  },
-  {
-   "n": 51,
-   "speaker": "target",
-   "text": "Celsius. Celsius.",
-   "onscreen": "Celsius = مئوية",
-   "card": "board",
-   "bar": "مئوية",
-   "rate": "-12%",
-   "extra_pause": 0.8
-  },
-  {
-   "n": 52,
-   "speaker": "target",
-   "text": "circa. circa.",
-   "onscreen": "circa = حوالي",
-   "card": "board",
-   "bar": "حوالي",
-   "rate": "-12%",
-   "extra_pause": 0.8
-  },
-  {
-   "n": 53,
    "speaker": "narration",
    "text": "الحرف D. اسمه بالألماني:",
    "onscreen": "",
    "card": "letter",
    "big": "D d",
-   "heading": "الاسم: Deh · الصوت: د",
+   "heading": "Deh · /d/ · Konsonant",
    "bar": ""
   },
   {
-   "n": 54,
+   "n": 51,
    "speaker": "target",
    "text": "Deh. Deh.",
    "onscreen": "",
    "card": "letter",
    "big": "D d",
-   "heading": "الاسم: Deh · الصوت: د",
+   "heading": "Deh · /d/ · Konsonant",
    "bar": "Deh",
    "rate": "-12%"
   },
   {
-   "n": 55,
+   "n": 52,
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 53,
+   "speaker": "target",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "Konsonant · صوت ساكن",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "bar": "Konsonant",
+   "rate": "-12%"
+  },
+  {
+   "n": 54,
    "speaker": "narration",
    "text": "صوته في هذه الكلمات:",
    "onscreen": "",
    "card": "letter",
    "big": "D d",
-   "heading": "الاسم: Deh · الصوت: د",
+   "heading": "Deh · /d/ · Konsonant",
    "bar": ""
   },
   {
-   "n": 56,
+   "n": 55,
    "speaker": "narration",
    "text": "كلمة:",
    "onscreen": "Danke = ",
@@ -544,7 +538,7 @@
    "bar": ""
   },
   {
-   "n": 57,
+   "n": 56,
    "speaker": "target",
    "text": "Danke. Danke.",
    "onscreen": "Danke = ",
@@ -554,7 +548,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 58,
+   "n": 57,
    "speaker": "narration",
    "text": "اسمع فقط.",
    "onscreen": "Danke = ",
@@ -562,7 +556,7 @@
    "bar": ""
   },
   {
-   "n": 59,
+   "n": 58,
    "speaker": "narration",
    "text": "كلمة:",
    "onscreen": "du = أنت",
@@ -570,7 +564,7 @@
    "bar": ""
   },
   {
-   "n": 60,
+   "n": 59,
    "speaker": "target",
    "text": "du. du.",
    "onscreen": "du = أنت",
@@ -580,7 +574,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 61,
+   "n": 60,
    "speaker": "narration",
    "text": "أنت.",
    "onscreen": "du = أنت",
@@ -588,7 +582,7 @@
    "bar": "أنت"
   },
   {
-   "n": 62,
+   "n": 61,
    "speaker": "narration",
    "text": "كلمة:",
    "onscreen": "dir = لك",
@@ -596,7 +590,7 @@
    "bar": ""
   },
   {
-   "n": 63,
+   "n": 62,
    "speaker": "target",
    "text": "dir. dir.",
    "onscreen": "dir = لك",
@@ -606,7 +600,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 64,
+   "n": 63,
    "speaker": "narration",
    "text": "لك.",
    "onscreen": "dir = لك",
@@ -614,58 +608,238 @@
    "bar": "لك"
   },
   {
-   "n": 65,
+   "n": 64,
    "speaker": "narration",
-   "text": "أعد بعدي الاسم، ثم الكلمات الثلاث.",
+   "text": "الاسم والصوت معاً:",
    "onscreen": "",
    "card": "letter",
    "big": "D d",
-   "heading": "الاسم: Deh · الصوت: د",
+   "heading": "Deh · /d/ · Konsonant",
    "bar": ""
   },
   {
-   "n": 66,
+   "n": 65,
    "speaker": "target",
-   "text": "Deh. Deh.",
-   "onscreen": "",
+   "text": "Deh. Danke.",
+   "onscreen": "Deh · Danke = شكراً",
    "card": "letter",
    "big": "D d",
-   "heading": "الاسم: Deh · الصوت: د",
-   "bar": "Deh",
+   "heading": "Deh · /d/ · Konsonant",
+   "bar": "شكراً",
    "rate": "-12%"
+  },
+  {
+   "n": 66,
+   "speaker": "narration",
+   "text": "الحرف E. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": ""
   },
   {
    "n": 67,
    "speaker": "target",
-   "text": "Danke. Danke.",
-   "onscreen": "Danke = ",
+   "text": "Eh. Eh.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": "Eh",
+   "rate": "-12%"
+  },
+  {
+   "n": 68,
+   "speaker": "narration",
+   "text": "هذا الحرف صوت متحرك. بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 69,
+   "speaker": "target",
+   "text": "Vokal. Vokal.",
+   "onscreen": "Vokal · صوت متحرك",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": "Vokal",
+   "rate": "-12%"
+  },
+  {
+   "n": 70,
+   "speaker": "narration",
+   "text": "صوته في هذه الكلمات:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 71,
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Elefant = ",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 72,
+   "speaker": "target",
+   "text": "Elefant. Elefant.",
+   "onscreen": "Elefant = ",
    "card": "board",
    "bar": "",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 68,
-   "speaker": "target",
-   "text": "du. du.",
-   "onscreen": "du = أنت",
+   "n": 73,
+   "speaker": "narration",
+   "text": "اسمع فقط.",
+   "onscreen": "Elefant = ",
    "card": "board",
-   "bar": "أنت",
+   "bar": ""
+  },
+  {
+   "n": 74,
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Bett = سرير",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 75,
+   "speaker": "target",
+   "text": "Bett. Bett.",
+   "onscreen": "Bett = سرير",
+   "card": "board",
+   "bar": "سرير",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 69,
-   "speaker": "target",
-   "text": "dir. dir.",
-   "onscreen": "dir = لك",
+   "n": 76,
+   "speaker": "narration",
+   "text": "سرير.",
+   "onscreen": "Bett = سرير",
    "card": "board",
-   "bar": "لك",
+   "bar": "سرير"
+  },
+  {
+   "n": 77,
+   "speaker": "narration",
+   "text": "كلمة:",
+   "onscreen": "Beet = حوض نباتات",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 78,
+   "speaker": "target",
+   "text": "Beet. Beet.",
+   "onscreen": "Beet = حوض نباتات",
+   "card": "board",
+   "bar": "حوض نباتات",
    "rate": "-12%",
    "extra_pause": 0.8
   },
   {
-   "n": 70,
+   "n": 79,
+   "speaker": "narration",
+   "text": "حوض نباتات.",
+   "onscreen": "Beet = حوض نباتات",
+   "card": "board",
+   "bar": "حوض نباتات"
+  },
+  {
+   "n": 80,
+   "speaker": "narration",
+   "text": "الاسم والصوت معاً:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": ""
+  },
+  {
+   "n": 81,
+   "speaker": "target",
+   "text": "Eh. Elefant.",
+   "onscreen": "Eh · Elefant = فيل",
+   "card": "letter",
+   "big": "E e",
+   "heading": "Eh · /e/ · Vokal",
+   "bar": "فيل",
+   "rate": "-12%"
+  },
+  {
+   "n": 82,
+   "speaker": "narration",
+   "text": "نراجع الآن الحروف الخمسة: الاسم، ثم كلمة واحدة من كل حرف.",
+   "onscreen": "مراجعة",
+   "card": "title",
+   "sub": "مراجعة",
+   "bar": ""
+  },
+  {
+   "n": 83,
+   "speaker": "target",
+   "text": "Ah. Apfel.",
+   "onscreen": "Ah · Apfel = تفاحة",
+   "card": "board",
+   "bar": "تفاحة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 84,
+   "speaker": "target",
+   "text": "Beh. Buch.",
+   "onscreen": "Beh · Buch = كتاب",
+   "card": "board",
+   "bar": "كتاب",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 85,
+   "speaker": "target",
+   "text": "Zeh. Computer.",
+   "onscreen": "Zeh · Computer = حاسوب",
+   "card": "board",
+   "bar": "حاسوب",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 86,
+   "speaker": "target",
+   "text": "Deh. Danke.",
+   "onscreen": "Deh · Danke = شكراً",
+   "card": "board",
+   "bar": "شكراً",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 87,
+   "speaker": "target",
+   "text": "Eh. Elefant.",
+   "onscreen": "Eh · Elefant = فيل",
+   "card": "board",
+   "bar": "فيل",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 88,
    "speaker": "narration",
    "text": "انتهى هذا الجزء. في الجزء القادم نكمل الحروف التالية.",
    "onscreen": "الدرس القادم",
