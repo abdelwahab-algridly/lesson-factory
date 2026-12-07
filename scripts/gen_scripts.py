@@ -171,19 +171,22 @@ NAMES = {
     "Ü": "أو أوملاوت", "ß": "إس تسيت",
 }
 
-LESSONS = [
-    (1, "الحروف الألمانية وأسماؤها: من A إلى Z", [k for k in ["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z","Ä","Ö","Ü","ß"]]),
-    (2, "الحركات القصيرة: a e i o u ä ö ü", ["A", "E", "I", "O", "U", "Ä", "Ö", "Ü"]),
-    (3, "الحركات الطويلة: aa ee ie oo uh", ["A", "E", "I", "O", "U"]),
-    (4, "الحركات المركبة: ei ai eu äu au", ["EI", "IE", "AU", "EU"]),
-    (5, "الأصوات: sch s z ß", ["SCH", "S", "Z"]),
-    (6, "الصوتان ch و h", ["CH", "H"]),
-    (7, "المجموعات الساكنة: sp st pf ts qu ng nk", ["ST", "SP", "CK", "PF", "TSCH", "NG"]),
-    (8, "الحروف: p v w j", ["P", "V", "W", "J"]),
-    (9, "الحرفان r و l", ["R", "L"]),
-    (10, "السكون في آخر الكلمة", ["B", "D", "G"]),
-    (11, "النبر وطول الصوت", []),
-    (12, "مراجعة وامتحان", []),
+_ALPHA = [list(LETTERS.keys())[i:i + 4] for i in range(0, len(LETTERS), 4)]
+LESSONS = []
+for _i, _g in enumerate(_ALPHA, start=1):
+    LESSONS.append((_i, "أصوات الحروف وأسماؤها: " + " · ".join(_g), _g))
+LESSONS += [
+    (9, "الأصوات المتحركة القصيرة: a e i o u ä ö ü", ["A", "E", "I", "O", "U", "Ä", "Ö", "Ü"]),
+    (10, "الأصوات المتحركة الطويلة: aa ee ie oo uh", ["A", "E", "I", "O", "U"]),
+    (11, "الأصوات المتحركة المركبة: ei ai eu äu au", ["EI", "IE", "AU", "EU"]),
+    (12, "الأصوات الساكنة: sch s z ß", ["SCH", "S", "Z"]),
+    (13, "الصوتان ch و h", ["CH", "H"]),
+    (14, "الأصوات الساكنة المركبة: sp st pf ts qu ng nk", ["ST", "SP", "CK", "PF", "TSCH", "NG"]),
+    (15, "الأصوات الساكنة: p v w j", ["P", "V", "W", "J"]),
+    (16, "الصوتان r و l", ["R", "L"]),
+    (17, "السكون في آخر الكلمة", ["B", "D", "G"]),
+    (18, "النبر وطول الصوت والنهايات الضعيفة", []),
+    (19, "مراجعة وامتحان", []),
 ]
 
 
@@ -479,35 +482,53 @@ def build_sentences(num, title, _items):
     return blocks, title
 
 
-def build_alphabet(spec_num, title, items):
-    """Lesson 1: the whole alphabet, the German name of every letter, one example word each."""
+def alphabet_groups():
+    """Letters split into videos of four, so the practice fits in 5-7 minutes."""
     keys = list(LETTERS.keys())
-    blocks = [("title", "في هذا الدرس نأخذ الحروف الألمانية كلها، اسم كل حرف كما يُنطق في الألمانية، ومعه كلمة واحدة نسمع فيها الحرف.",
+    return [keys[i:i + 4] for i in range(0, len(keys), 4)]
+
+
+def build_alphabet(spec_num, title, items):
+    """One letter at a time: German name, then the sound, then three words with practice.
+
+    The Arabic narrator never pronounces a German name, a German word or a
+    transliteration of one; it introduces and then gives the meaning.
+    """
+    blocks = [("title", "في هذا الدرس نأخذ أصوات الحروف خطوة خطوة: اسم الحرف بالألماني، ثم صوته، ثم ثلاث كلمات نكررها. استمع وكرر بصوت عالٍ.",
                title, "title", {"sub": "الدرس %d · A1.1" % spec_num, "bar": ""})]
-    for k in keys:
+    for k in items:
         it = LETTERS[k]
         low = k.lower()
         latin = LATIN_NAMES.get(k, k)
-        blocks.append(("narration", "الحرف %s. اسمه %s. مثال: %s." % (k, it["name"], it["word"]),
-                       "%s %s" % (k, low), "letter",
-                       {"big": "%s %s" % (k, low),
-                        "heading": "اسم الحرف: %s · %s" % (it["name"], latin),
-                        "onscreen": "%s = %s" % (it["word"], it["tr"]), "bar": it["name"]}))
-        blocks.append(("target", "%s … %s." % (latin, latin),
-                       "%s %s · %s" % (k, low, it["name"]), "letter",
-                       {"big": "%s %s" % (k, low),
-                        "heading": "اسم الحرف: %s · %s" % (it["name"], latin),
-                        "onscreen": "", "bar": it["name"], "rate": "-12%"}))
-        blocks.append(("target", "%s … %s." % (it["word"], it["word"]),
-                       "%s = %s" % (it["word"], it["tr"]), "board",
-                       {"bar": it["tr"], "rate": "-12%", "extra_pause": 1.0}))
-    blocks.append(("narration", "هذه الحروف كلها. في الدرس القادم نبدأ بأصوات الحركات القصيرة.",
+        head = {"big": "%s %s" % (k, low), "heading": "الاسم: %s · الصوت: %s" % (latin, it["sound"])}
+        blocks.append(("narration", "الحرف %s. اسمه بالألماني:" % k, "%s %s" % (k, low), "letter",
+                       dict(head, onscreen="", bar="")))
+        blocks.append(("target", "%s. %s." % (latin, latin), "%s %s" % (k, low), "letter",
+                       dict(head, onscreen="", bar=latin, rate="-12%")))
+        blocks.append(("narration", "صوته في هذه الكلمات:", "%s %s" % (k, low), "letter",
+                       dict(head, onscreen="", bar="")))
+        for w in [it["word"]] + list(it["more"]):
+            tr = MORE_TR.get(w.lower(), "")
+            blocks.append(("narration", "كلمة:", "%s = %s" % (w, tr), "board", {"bar": ""}))
+            blocks.append(("target", "%s. %s." % (w, w), "%s = %s" % (w, tr), "board",
+                           {"bar": tr, "rate": "-12%", "extra_pause": 0.8}))
+            blocks.append(("narration", "%s." % tr if tr else "اسمع فقط.", "%s = %s" % (w, tr), "board",
+                           {"bar": tr}))
+        blocks.append(("narration", "أعد بعدي الاسم، ثم الكلمات الثلاث.", "%s %s" % (k, low), "letter",
+                       dict(head, onscreen="", bar="")))
+        blocks.append(("target", "%s. %s." % (latin, latin), "%s %s" % (k, low), "letter",
+                       dict(head, onscreen="", bar=latin, rate="-12%")))
+        for w in [it["word"]] + list(it["more"]):
+            tr = MORE_TR.get(w.lower(), "")
+            blocks.append(("target", "%s. %s." % (w, w), "%s = %s" % (w, tr), "board",
+                           {"bar": tr, "rate": "-12%", "extra_pause": 0.8}))
+    blocks.append(("narration", "انتهى هذا الجزء. في الجزء القادم نكمل الحروف التالية.",
                    "الدرس القادم", "title", {"sub": "إلى اللقاء", "bar": ""}))
     return blocks, title
 
 
 def build(spec_num, title, items):
-    if spec_num == 1:
+    if spec_num <= len(alphabet_groups()):
         return build_alphabet(spec_num, title, items)
     if items:
         blocks, t = build_letters(spec_num, title, items)
@@ -604,7 +625,7 @@ def to_lesson(num, title, blocks):
                "card": b[3] if len(b) > 3 else "board"}
         if len(b) > 4 and isinstance(b[4], dict):
             blk.update(b[4])
-        if not blk.get("bar"):
+        if "bar" not in blk:
             # last resort: the Arabic half of the onscreen line, or a card default
             for sep in (" = ", " — "):
                 if sep in blk["onscreen"]:

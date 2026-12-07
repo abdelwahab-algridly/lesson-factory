@@ -20,6 +20,7 @@ CACHE = os.path.join(ROOT, ".cache")
 
 def estimate(path):
     lesson = json.load(open(path, encoding="utf-8"))
+    win_lo, win_hi = lesson.get("duration_window_sec") or [300, 420]
     blocks = lesson["blocks"]
     adir = os.path.join(CACHE, "audio")
     os.makedirs(adir, exist_ok=True)
@@ -42,7 +43,7 @@ def estimate(path):
     gap = (target - speech - extras) / n if speech + extras < target else 0.15
     gap = max(0.10, min(gap, 2.5))
     total = speech + n * gap + extras
-    ok = 540 <= total <= 660
+    ok = win_lo <= total <= win_hi
     print("%s blocks=%d speech=%.1fs gap=%.2fs estimate=%.1fs %s" % (
         os.path.basename(path), n, speech, gap, total, "OK" if ok else "OUT OF WINDOW"))
     return ok
