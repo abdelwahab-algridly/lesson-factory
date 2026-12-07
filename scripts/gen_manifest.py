@@ -21,18 +21,18 @@ LANGS = ["de", "ar", "en", "fr", "it", "es", "tr", "ru"]
 
 # German titles for the twelve sound lessons of A1.1
 TITLE_DE = {
-    1: "Das Alphabet und die Namen der Buchstaben",
-    2: "Kurze Vokale: a e i o u ä ö ü",
-    3: "Lange Vokale: aa ee ie oo uh",
-    4: "Diphthonge: ei ai eu äu au",
-    5: "Die Laute sch s z ß",
-    6: "Die beiden ch-Laute und h",
-    7: "Konsonantenverbindungen: sp st pf ts qu ng nk",
-    8: "Die Buchstaben p v w j",
-    9: "Die Buchstaben r und l",
-    10: "Auslautverhärtung: b p, d t, g k",
-    11: "Wortbetonung und Vokallänge",
-    12: "Wiederholung und Test",
+    1: "Die Buchstaben A B C D E",
+    2: "Die Buchstaben F G H I J K",
+    3: "Die Buchstaben L M N O P Q",
+    4: "Die Buchstaben R S T U V W",
+    5: "Die letzten Buchstaben: X Y Z",
+    6: "Umlaute und ss: Ä Ö Ü ß",
+    7: "Die Laute SCH und CH",
+    8: "Die Laute EI IE AU EU",
+    9: "Weitere Lautverbindungen: ST SP CK PF TSCH NG",
+    10: "Kurze und lange Vokale",
+    11: "Wörter in Silben lesen",
+    12: "Wiederholung: Wörter aus dem Kurs",
 }
 BLOCKS = {n: "sounds" for n in range(1, 13)}
 
