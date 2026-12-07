@@ -9,7 +9,7 @@
   "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
- "footer": "المعلمة أماني · A1.1",
+ "footer": "الدرس 5 · A1.1",
  "blocks": [
   {
    "n": 1,
@@ -17,7 +17,8 @@
    "text": "أهلاً بك في الدرس رقم 5. نواصل اليوم طريق النطق الألماني، وسنأخذ ستة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
    "onscreen": "الدرس 5: الحروف الألمانية: R · S · T · U · V · W",
    "card": "title",
-   "sub": "A1.1 · النطق"
+   "sub": "A1.1 · النطق",
+   "bar": ""
   },
   {
    "n": 2,
@@ -26,7 +27,8 @@
    "onscreen": "Rot = أحمر",
    "card": "letter",
    "big": "R r",
-   "heading": "صوت الحرف: ر"
+   "heading": "صوت الحرف: ر",
+   "bar": "أحمر"
   },
   {
    "n": 3,
@@ -36,7 +38,8 @@
    "card": "letter",
    "big": "R r",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "أحمر"
   },
   {
    "n": 4,
@@ -44,14 +47,16 @@
    "text": "Rot … Rad · Reise.",
    "onscreen": "Rot · Rad · Reise",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "أحمر"
   },
   {
    "n": 5,
    "speaker": "narration",
    "text": "انتبه هنا: الراء الألمانية من الحلق، قريبة من الغين الخفيفة في أول الكلمة.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 6,
@@ -59,14 +64,16 @@
    "text": "R · O · T … Rot.",
    "onscreen": "R · O · T — Rot",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "أحمر"
   },
   {
    "n": 7,
    "speaker": "narration",
    "text": "Rot فيها ثلاثة أحرف. أول حرف إر، وبعده أو وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 8,
@@ -75,7 +82,8 @@
    "onscreen": "Sonne = شمس",
    "card": "letter",
    "big": "S s",
-   "heading": "صوت الحرف: ز في الأول، س في الآخر"
+   "heading": "صوت الحرف: ز في الأول، س في الآخر",
+   "bar": "شمس"
   },
   {
    "n": 9,
@@ -85,7 +93,8 @@
    "card": "letter",
    "big": "S s",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "شمس"
   },
   {
    "n": 10,
@@ -93,14 +102,16 @@
    "text": "Sonne … Haus · sagen.",
    "onscreen": "Sonne · Haus · sagen",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "شمس"
   },
   {
    "n": 11,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف S في أول الكلمة قبل متحرك يُنطق ز، وفي آخر الكلمة س.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 12,
@@ -108,14 +119,16 @@
    "text": "S · O · N · N · E … Sonne.",
    "onscreen": "S · O · N · N · E — Sonne",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "شمس"
   },
   {
    "n": 13,
    "speaker": "narration",
    "text": "Sonne فيها خمسة أحرف. أول حرف إس، وبعده أو وإن وإن وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 14,
@@ -124,7 +137,8 @@
    "onscreen": "Tag = يوم",
    "card": "letter",
    "big": "T t",
-   "heading": "صوت الحرف: ت"
+   "heading": "صوت الحرف: ت",
+   "bar": "يوم"
   },
   {
    "n": 15,
@@ -134,7 +148,8 @@
    "card": "letter",
    "big": "T t",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "يوم"
   },
   {
    "n": 16,
@@ -142,14 +157,16 @@
    "text": "Tag … Tisch · Tante.",
    "onscreen": "Tag · Tisch · Tante",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "يوم"
   },
   {
    "n": 17,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف T كالعربية، ولا تخلطه بالحرف D.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 18,
@@ -157,14 +174,16 @@
    "text": "T · A · G … Tag.",
    "onscreen": "T · A · G — Tag",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "يوم"
   },
   {
    "n": 19,
    "speaker": "narration",
    "text": "Tag فيها ثلاثة أحرف. أول حرف تيه، وبعده آه وجيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 20,
@@ -173,7 +192,8 @@
    "onscreen": "Uhr = ساعة",
    "card": "letter",
    "big": "U u",
-   "heading": "صوت الحرف: أو مضمومة"
+   "heading": "صوت الحرف: أو مضمومة",
+   "bar": "ساعة"
   },
   {
    "n": 21,
@@ -183,7 +203,8 @@
    "card": "letter",
    "big": "U u",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "ساعة"
   },
   {
    "n": 22,
@@ -191,14 +212,16 @@
    "text": "Uhr … Mutter · gut.",
    "onscreen": "Uhr · Mutter · gut",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "ساعة"
   },
   {
    "n": 23,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف U طويل كما في Uhr وقصير كما في Mutter، والشفتان مستديرتان.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 24,
@@ -206,14 +229,16 @@
    "text": "U · H · R … Uhr.",
    "onscreen": "U · H · R — Uhr",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "ساعة"
   },
   {
    "n": 25,
    "speaker": "narration",
    "text": "Uhr فيها ثلاثة أحرف. أول حرف أو، وبعده ها وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 26,
@@ -222,7 +247,8 @@
    "onscreen": "Vater = أب",
    "card": "letter",
    "big": "V v",
-   "heading": "صوت الحرف: ف"
+   "heading": "صوت الحرف: ف",
+   "bar": "أب"
   },
   {
    "n": 27,
@@ -232,7 +258,8 @@
    "card": "letter",
    "big": "V v",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "أب"
   },
   {
    "n": 28,
@@ -240,14 +267,16 @@
    "text": "Vater … vier · Vogel.",
    "onscreen": "Vater · vier · Vogel",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "أب"
   },
   {
    "n": 29,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف V يُنطق ف غالباً، وفي كلمات أجنبية فقط يُنطق ڤ.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 30,
@@ -255,14 +284,16 @@
    "text": "V · A · T · E · R … Vater.",
    "onscreen": "V · A · T · E · R — Vater",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "أب"
   },
   {
    "n": 31,
    "speaker": "narration",
    "text": "Vater فيها خمسة أحرف. أول حرف فاو، وبعده آه وتيه وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 32,
@@ -271,7 +302,8 @@
    "onscreen": "Wasser = ماء",
    "card": "letter",
    "big": "W w",
-   "heading": "صوت الحرف: ڤ"
+   "heading": "صوت الحرف: ڤ",
+   "bar": "ماء"
   },
   {
    "n": 33,
@@ -281,7 +313,8 @@
    "card": "letter",
    "big": "W w",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "ماء"
   },
   {
    "n": 34,
@@ -289,14 +322,16 @@
    "text": "Wasser … Wein · warm.",
    "onscreen": "Wasser · Wein · warm",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "ماء"
   },
   {
    "n": 35,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف W يُنطق ڤ لا و. Wasser = ڤاسر.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 36,
@@ -304,14 +339,16 @@
    "text": "W · A · S · S · E · R … Wasser.",
    "onscreen": "W · A · S · S · E · R — Wasser",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "ماء"
   },
   {
    "n": 37,
    "speaker": "narration",
    "text": "Wasser فيها ستة أحرف. أول حرف فيه، وبعده آه وإس وإس وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 38,
@@ -344,7 +381,8 @@
      "word": "Wasser",
      "tr": "ماء"
     }
-   ]
+   ],
+   "bar": "كلمات الدرس"
   },
   {
    "n": 39,
@@ -366,7 +404,8 @@
      "tr": "يوم"
     }
    ],
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
   },
   {
    "n": 40,
@@ -388,7 +427,8 @@
      "tr": "ماء"
     }
    ],
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
   },
   {
    "n": 41,
@@ -396,7 +436,8 @@
    "text": "Rot: إر · أو · تيه. Rot.",
    "onscreen": "Rot — إر · أو · تيه",
    "card": "board",
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "أحمر"
   },
   {
    "n": 42,
@@ -404,7 +445,8 @@
    "text": "Sonne: إس · أو · إن · إن · إيه. Sonne.",
    "onscreen": "Sonne — إس · أو · إن · إن · إيه",
    "card": "board",
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "شمس"
   },
   {
    "n": 43,
@@ -412,7 +454,8 @@
    "text": "Tag: تيه · آه · جيه. Tag.",
    "onscreen": "Tag — تيه · آه · جيه",
    "card": "board",
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "يوم"
   },
   {
    "n": 44,
@@ -420,21 +463,24 @@
    "text": "Uhr … Mutter … Uhr.",
    "onscreen": "Uhr · Mutter · Uhr",
    "card": "board",
-   "extra_pause": 3.0
+   "extra_pause": 3.0,
+   "bar": ""
   },
   {
    "n": 45,
    "speaker": "narration",
    "text": "استمع إلى الفرق: Uhr، أو طويلة طويلة، ومعناها ساعة. وMutter، أو قصيرة قصيرة، ومعناها أم. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
    "onscreen": "فرق المدة",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 46,
    "speaker": "narration",
    "text": "جملة تدريب: Rot beginnt mit R. ومعناها أن كلمة Rot تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Rot beginnt mit R.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Rot تبدأ بحرف R"
   },
   {
    "n": 47,
@@ -442,14 +488,16 @@
    "text": "Rot beginnt mit R.",
    "onscreen": "Rot beginnt mit R.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Rot تبدأ بحرف R"
   },
   {
    "n": 48,
    "speaker": "narration",
    "text": "جملة تدريب: Sonne beginnt mit S. ومعناها أن كلمة Sonne تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Sonne beginnt mit S.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Sonne تبدأ بحرف S"
   },
   {
    "n": 49,
@@ -457,14 +505,16 @@
    "text": "Sonne beginnt mit S.",
    "onscreen": "Sonne beginnt mit S.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Sonne تبدأ بحرف S"
   },
   {
    "n": 50,
    "speaker": "narration",
    "text": "جملة تدريب: Tag beginnt mit T. ومعناها أن كلمة Tag تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Tag beginnt mit T.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Tag تبدأ بحرف T"
   },
   {
    "n": 51,
@@ -472,14 +522,16 @@
    "text": "Tag beginnt mit T.",
    "onscreen": "Tag beginnt mit T.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Tag تبدأ بحرف T"
   },
   {
    "n": 52,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Uhr hat 3 Buchstaben. ومعناها أن عدد أحرف كلمة Uhr هو ثلاثة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Uhr hat 3 Buchstaben.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Uhr تبدأ بحرف U"
   },
   {
    "n": 53,
@@ -487,14 +539,16 @@
    "text": "Das Wort Uhr hat 3 Buchstaben.",
    "onscreen": "Das Wort Uhr hat 3 Buchstaben.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Uhr تبدأ بحرف U"
   },
   {
    "n": 54,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Vater hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Vater هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Vater hat fünf Buchstaben.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Vater تبدأ بحرف V"
   },
   {
    "n": 55,
@@ -502,14 +556,16 @@
    "text": "Das Wort Vater hat fünf Buchstaben.",
    "onscreen": "Das Wort Vater hat fünf Buchstaben.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Vater تبدأ بحرف V"
   },
   {
    "n": 56,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Wasser hat sechs Buchstaben. ومعناها أن عدد أحرف كلمة Wasser هو ستة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Wasser hat sechs Buchstaben.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Wasser تبدأ بحرف W"
   },
   {
    "n": 57,
@@ -517,14 +573,16 @@
    "text": "Das Wort Wasser hat sechs Buchstaben.",
    "onscreen": "Das Wort Wasser hat sechs Buchstaben.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Wasser تبدأ بحرف W"
   },
   {
    "n": 58,
    "speaker": "narration",
    "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
    "onscreen": "مراجعة",
-   "card": "board"
+   "card": "board",
+   "bar": "الكلمات الست"
   },
   {
    "n": 59,
@@ -538,7 +596,8 @@
      "tr": "أحمر"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "أحمر"
   },
   {
    "n": 60,
@@ -552,7 +611,8 @@
      "tr": "شمس"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "شمس"
   },
   {
    "n": 61,
@@ -566,7 +626,8 @@
      "tr": "يوم"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "يوم"
   },
   {
    "n": 62,
@@ -580,7 +641,8 @@
      "tr": "ساعة"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "ساعة"
   },
   {
    "n": 63,
@@ -594,7 +656,8 @@
      "tr": "أب"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "أب"
   },
   {
    "n": 64,
@@ -608,7 +671,8 @@
      "tr": "ماء"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "ماء"
   },
   {
    "n": 65,
@@ -620,14 +684,16 @@
     "أحمر",
     "شمس",
     "يوم"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 66,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: أحمر. وفيها الحرف R الذي أخذناه.",
    "onscreen": "الإجابة: أحمر",
-   "card": "board"
+   "card": "board",
+   "bar": "Rot = أحمر"
   },
   {
    "n": 67,
@@ -639,14 +705,16 @@
     "شمس",
     "أحمر",
     "يوم"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 68,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: شمس. وفيها الحرف S الذي أخذناه.",
    "onscreen": "الإجابة: شمس",
-   "card": "board"
+   "card": "board",
+   "bar": "Sonne = شمس"
   },
   {
    "n": 69,
@@ -658,14 +726,16 @@
     "يوم",
     "أحمر",
     "شمس"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 70,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: يوم. وفيها الحرف T الذي أخذناه.",
    "onscreen": "الإجابة: يوم",
-   "card": "board"
+   "card": "board",
+   "bar": "Tag = يوم"
   },
   {
    "n": 71,
@@ -677,14 +747,16 @@
     "ساعة",
     "أحمر",
     "شمس"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 72,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: ساعة. وفيها الحرف U الذي أخذناه.",
    "onscreen": "الإجابة: ساعة",
-   "card": "board"
+   "card": "board",
+   "bar": "Uhr = ساعة"
   },
   {
    "n": 73,
@@ -696,28 +768,32 @@
     "أب",
     "أحمر",
     "شمس"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 74,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: أب. وفيها الحرف V الذي أخذناه.",
    "onscreen": "الإجابة: أب",
-   "card": "board"
+   "card": "board",
+   "bar": "Vater = أب"
   },
   {
    "n": 75,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم R وS وT وU وV وW. القاعدة التي يجب أن تتذكرها: الراء الألمانية من الحلق، قريبة من الغين الخفيفة في أول الكلمة. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
-   "card": "board"
+   "card": "board",
+   "bar": "خلاصة الدرس"
   },
   {
    "n": 76,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
-   "card": "board"
+   "card": "board",
+   "bar": "الواجب"
   },
   {
    "n": 77,
@@ -725,7 +801,8 @@
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",
    "card": "title",
-   "sub": "إلى اللقاء"
+   "sub": "إلى اللقاء",
+   "bar": "إلى اللقاء"
   }
  ]
 }

@@ -9,7 +9,7 @@
   "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
- "footer": "المعلمة أماني · A1.1",
+ "footer": "الدرس 4 · A1.1",
  "blocks": [
   {
    "n": 1,
@@ -17,7 +17,8 @@
    "text": "أهلاً بك في الدرس رقم 4. نواصل اليوم طريق النطق الألماني، وسنأخذ ستة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
    "onscreen": "الدرس 4: الحروف الألمانية: L · M · N · O · P · Q",
    "card": "title",
-   "sub": "A1.1 · النطق"
+   "sub": "A1.1 · النطق",
+   "bar": ""
   },
   {
    "n": 2,
@@ -26,7 +27,8 @@
    "onscreen": "Lampe = مصباح",
    "card": "letter",
    "big": "L l",
-   "heading": "صوت الحرف: ل"
+   "heading": "صوت الحرف: ل",
+   "bar": "مصباح"
   },
   {
    "n": 3,
@@ -36,7 +38,8 @@
    "card": "letter",
    "big": "L l",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "مصباح"
   },
   {
    "n": 4,
@@ -44,14 +47,16 @@
    "text": "Lampe … Liebe · lila.",
    "onscreen": "Lampe · Liebe · lila",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مصباح"
   },
   {
    "n": 5,
    "speaker": "narration",
    "text": "انتبه هنا: اللام الألمانية أغمق من العربية؛ طرف اللسان على سقف الحلق خلف الأسنان.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 6,
@@ -59,14 +64,16 @@
    "text": "L · A · M · P · E … Lampe.",
    "onscreen": "L · A · M · P · E — Lampe",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مصباح"
   },
   {
    "n": 7,
    "speaker": "narration",
    "text": "Lampe فيها خمسة أحرف. أول حرف إل، وبعده آه وإم وبيه وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 8,
@@ -75,7 +82,8 @@
    "onscreen": "Mann = رجل",
    "card": "letter",
    "big": "M m",
-   "heading": "صوت الحرف: م"
+   "heading": "صوت الحرف: م",
+   "bar": "رجل"
   },
   {
    "n": 9,
@@ -85,7 +93,8 @@
    "card": "letter",
    "big": "M m",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "رجل"
   },
   {
    "n": 10,
@@ -93,14 +102,16 @@
    "text": "Mann … Milch · Mutter.",
    "onscreen": "Mann · Milch · Mutter",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "رجل"
   },
   {
    "n": 11,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف M كالعربية تماماً، لكن أطبق الشفتين كاملاً.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 12,
@@ -108,14 +119,16 @@
    "text": "M · A · N · N … Mann.",
    "onscreen": "M · A · N · N — Mann",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "رجل"
   },
   {
    "n": 13,
    "speaker": "narration",
    "text": "Mann فيها أربعة أحرف. أول حرف إم، وبعده آه وإن وإن. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 14,
@@ -124,7 +137,8 @@
    "onscreen": "Name = اسم",
    "card": "letter",
    "big": "N n",
-   "heading": "صوت الحرف: ن"
+   "heading": "صوت الحرف: ن",
+   "bar": "اسم"
   },
   {
    "n": 15,
@@ -134,7 +148,8 @@
    "card": "letter",
    "big": "N n",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "اسم"
   },
   {
    "n": 16,
@@ -142,14 +157,16 @@
    "text": "Name … neun · nicht.",
    "onscreen": "Name · neun · nicht",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "اسم"
   },
   {
    "n": 17,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف N خفيف، ومخرجه من طرف اللسان مع خروج الهواء من الأنف.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 18,
@@ -157,14 +174,16 @@
    "text": "N · A · M · E … Name.",
    "onscreen": "N · A · M · E — Name",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "اسم"
   },
   {
    "n": 19,
    "speaker": "narration",
    "text": "Name فيها أربعة أحرف. أول حرف إن، وبعده آه وإم وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 20,
@@ -173,7 +192,8 @@
    "onscreen": "Obst = فاكهة",
    "card": "letter",
    "big": "O o",
-   "heading": "صوت الحرف: أو"
+   "heading": "صوت الحرف: أو",
+   "bar": "فاكهة"
   },
   {
    "n": 21,
@@ -183,7 +203,8 @@
    "card": "letter",
    "big": "O o",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "فاكهة"
   },
   {
    "n": 22,
@@ -191,14 +212,16 @@
    "text": "Obst … Sohn · Sonne.",
    "onscreen": "Obst · Sohn · Sonne",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "فاكهة"
   },
   {
    "n": 23,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف O طويل كما في Sohn وقصير كما في Sonne، والفم مستدير.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 24,
@@ -206,14 +229,16 @@
    "text": "O · B · S · T … Obst.",
    "onscreen": "O · B · S · T — Obst",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "فاكهة"
   },
   {
    "n": 25,
    "speaker": "narration",
    "text": "Obst فيها أربعة أحرف. أول حرف أو، وبعده بيه وإس وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 26,
@@ -222,7 +247,8 @@
    "onscreen": "Papier = ورق",
    "card": "letter",
    "big": "P p",
-   "heading": "صوت الحرف: پ"
+   "heading": "صوت الحرف: پ",
+   "bar": "ورق"
   },
   {
    "n": 27,
@@ -232,7 +258,8 @@
    "card": "letter",
    "big": "P p",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "ورق"
   },
   {
    "n": 28,
@@ -240,14 +267,16 @@
    "text": "Papier … Pilz · Plan.",
    "onscreen": "Papier · Pilz · Plan",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "ورق"
   },
   {
    "n": 29,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف P يختلف عن B، ففي P يخرج نفس هواء وفي B لا.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 30,
@@ -255,14 +284,16 @@
    "text": "P · A · P · I · E · R … Papier.",
    "onscreen": "P · A · P · I · E · R — Papier",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "ورق"
   },
   {
    "n": 31,
    "speaker": "narration",
    "text": "Papier فيها ستة أحرف. أول حرف بيه، وبعده آه وبيه وإي وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 32,
@@ -271,7 +302,8 @@
    "onscreen": "Quelle = مصدر",
    "card": "letter",
    "big": "Q q",
-   "heading": "صوت الحرف: كڤ"
+   "heading": "صوت الحرف: كڤ",
+   "bar": "مصدر"
   },
   {
    "n": 33,
@@ -281,7 +313,8 @@
    "card": "letter",
    "big": "Q q",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "مصدر"
   },
   {
    "n": 34,
@@ -289,14 +322,16 @@
    "text": "Quelle … Quark · Qualität.",
    "onscreen": "Quelle · Quark · Qualität",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مصدر"
   },
   {
    "n": 35,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف Q يأتي دائماً مع U، ويُنطق كڤ، مثل Quelle = كڤيله.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 36,
@@ -304,14 +339,16 @@
    "text": "Q · U · E · L · L · E … Quelle.",
    "onscreen": "Q · U · E · L · L · E — Quelle",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مصدر"
   },
   {
    "n": 37,
    "speaker": "narration",
    "text": "Quelle فيها ستة أحرف. أول حرف كو، وبعده أو وإيه وإل وإل وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 38,
@@ -344,7 +381,8 @@
      "word": "Quelle",
      "tr": "مصدر"
     }
-   ]
+   ],
+   "bar": "كلمات الدرس"
   },
   {
    "n": 39,
@@ -366,7 +404,8 @@
      "tr": "اسم"
     }
    ],
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
   },
   {
    "n": 40,
@@ -388,7 +427,8 @@
      "tr": "مصدر"
     }
    ],
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
   },
   {
    "n": 41,
@@ -396,7 +436,8 @@
    "text": "Lampe: إل · آه · إم · بيه · إيه. Lampe.",
    "onscreen": "Lampe — إل · آه · إم · بيه · إيه",
    "card": "board",
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "مصباح"
   },
   {
    "n": 42,
@@ -404,7 +445,8 @@
    "text": "Mann: إم · آه · إن · إن. Mann.",
    "onscreen": "Mann — إم · آه · إن · إن",
    "card": "board",
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "رجل"
   },
   {
    "n": 43,
@@ -412,7 +454,8 @@
    "text": "Name: إن · آه · إم · إيه. Name.",
    "onscreen": "Name — إن · آه · إم · إيه",
    "card": "board",
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "اسم"
   },
   {
    "n": 44,
@@ -420,21 +463,24 @@
    "text": "Sohn … Sonne … Sohn.",
    "onscreen": "Sohn · Sonne · Sohn",
    "card": "board",
-   "extra_pause": 3.0
+   "extra_pause": 3.0,
+   "bar": ""
   },
   {
    "n": 45,
    "speaker": "narration",
    "text": "استمع إلى الفرق: Sohn، أو طويلة طويلة، ومعناها ابن. وSonne، أو قصيرة قصيرة، ومعناها شمس. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
    "onscreen": "فرق المدة",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 46,
    "speaker": "narration",
    "text": "جملة تدريب: Lampe beginnt mit L. ومعناها أن كلمة Lampe تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Lampe beginnt mit L.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Lampe تبدأ بحرف L"
   },
   {
    "n": 47,
@@ -442,14 +488,16 @@
    "text": "Lampe beginnt mit L.",
    "onscreen": "Lampe beginnt mit L.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Lampe تبدأ بحرف L"
   },
   {
    "n": 48,
    "speaker": "narration",
    "text": "جملة تدريب: Mann beginnt mit M. ومعناها أن كلمة Mann تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Mann beginnt mit M.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Mann تبدأ بحرف M"
   },
   {
    "n": 49,
@@ -457,14 +505,16 @@
    "text": "Mann beginnt mit M.",
    "onscreen": "Mann beginnt mit M.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Mann تبدأ بحرف M"
   },
   {
    "n": 50,
    "speaker": "narration",
    "text": "جملة تدريب: Name beginnt mit N. ومعناها أن كلمة Name تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Name beginnt mit N.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Name تبدأ بحرف N"
   },
   {
    "n": 51,
@@ -472,14 +522,16 @@
    "text": "Name beginnt mit N.",
    "onscreen": "Name beginnt mit N.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Name تبدأ بحرف N"
   },
   {
    "n": 52,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Obst hat vier Buchstaben. ومعناها أن عدد أحرف كلمة Obst هو أربعة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Obst hat vier Buchstaben.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Obst تبدأ بحرف O"
   },
   {
    "n": 53,
@@ -487,14 +539,16 @@
    "text": "Das Wort Obst hat vier Buchstaben.",
    "onscreen": "Das Wort Obst hat vier Buchstaben.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Obst تبدأ بحرف O"
   },
   {
    "n": 54,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Papier hat sechs Buchstaben. ومعناها أن عدد أحرف كلمة Papier هو ستة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Papier hat sechs Buchstaben.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Papier تبدأ بحرف P"
   },
   {
    "n": 55,
@@ -502,14 +556,16 @@
    "text": "Das Wort Papier hat sechs Buchstaben.",
    "onscreen": "Das Wort Papier hat sechs Buchstaben.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Papier تبدأ بحرف P"
   },
   {
    "n": 56,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Quelle hat sechs Buchstaben. ومعناها أن عدد أحرف كلمة Quelle هو ستة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Quelle hat sechs Buchstaben.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Quelle تبدأ بحرف Q"
   },
   {
    "n": 57,
@@ -517,14 +573,16 @@
    "text": "Das Wort Quelle hat sechs Buchstaben.",
    "onscreen": "Das Wort Quelle hat sechs Buchstaben.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Quelle تبدأ بحرف Q"
   },
   {
    "n": 58,
    "speaker": "narration",
    "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
    "onscreen": "مراجعة",
-   "card": "board"
+   "card": "board",
+   "bar": "الكلمات الست"
   },
   {
    "n": 59,
@@ -538,7 +596,8 @@
      "tr": "مصباح"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مصباح"
   },
   {
    "n": 60,
@@ -552,7 +611,8 @@
      "tr": "رجل"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "رجل"
   },
   {
    "n": 61,
@@ -566,7 +626,8 @@
      "tr": "اسم"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "اسم"
   },
   {
    "n": 62,
@@ -580,7 +641,8 @@
      "tr": "فاكهة"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "فاكهة"
   },
   {
    "n": 63,
@@ -594,7 +656,8 @@
      "tr": "ورق"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "ورق"
   },
   {
    "n": 64,
@@ -608,7 +671,8 @@
      "tr": "مصدر"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مصدر"
   },
   {
    "n": 65,
@@ -620,14 +684,16 @@
     "مصباح",
     "رجل",
     "اسم"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 66,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: مصباح. وفيها الحرف L الذي أخذناه.",
    "onscreen": "الإجابة: مصباح",
-   "card": "board"
+   "card": "board",
+   "bar": "Lampe = مصباح"
   },
   {
    "n": 67,
@@ -639,14 +705,16 @@
     "رجل",
     "مصباح",
     "اسم"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 68,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: رجل. وفيها الحرف M الذي أخذناه.",
    "onscreen": "الإجابة: رجل",
-   "card": "board"
+   "card": "board",
+   "bar": "Mann = رجل"
   },
   {
    "n": 69,
@@ -658,14 +726,16 @@
     "اسم",
     "مصباح",
     "رجل"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 70,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: اسم. وفيها الحرف N الذي أخذناه.",
    "onscreen": "الإجابة: اسم",
-   "card": "board"
+   "card": "board",
+   "bar": "Name = اسم"
   },
   {
    "n": 71,
@@ -677,14 +747,16 @@
     "فاكهة",
     "مصباح",
     "رجل"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 72,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: فاكهة. وفيها الحرف O الذي أخذناه.",
    "onscreen": "الإجابة: فاكهة",
-   "card": "board"
+   "card": "board",
+   "bar": "Obst = فاكهة"
   },
   {
    "n": 73,
@@ -696,28 +768,32 @@
     "ورق",
     "مصباح",
     "رجل"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 74,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: ورق. وفيها الحرف P الذي أخذناه.",
    "onscreen": "الإجابة: ورق",
-   "card": "board"
+   "card": "board",
+   "bar": "Papier = ورق"
   },
   {
    "n": 75,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم L وM وN وO وP وQ. القاعدة التي يجب أن تتذكرها: اللام الألمانية أغمق من العربية؛ طرف اللسان على سقف الحلق خلف الأسنان. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
-   "card": "board"
+   "card": "board",
+   "bar": "خلاصة الدرس"
   },
   {
    "n": 76,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
-   "card": "board"
+   "card": "board",
+   "bar": "الواجب"
   },
   {
    "n": 77,
@@ -725,7 +801,8 @@
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",
    "card": "title",
-   "sub": "إلى اللقاء"
+   "sub": "إلى اللقاء",
+   "bar": "إلى اللقاء"
   }
  ]
 }

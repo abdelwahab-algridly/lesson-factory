@@ -9,7 +9,7 @@
   "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
- "footer": "المعلمة أماني · A1.1",
+ "footer": "الدرس 9 · A1.1",
  "blocks": [
   {
    "n": 1,
@@ -17,14 +17,16 @@
    "text": "أهلاً بك في الدرس رقم 9. أخذنا حتى الآن الحروف والأصوات. اليوم نعمل شيئاً مختلفاً: نأخذ كلمات ألمانية حقيقية ونقرأها مقطعاً مقطعاً، كما يتعلم الطفل القراءة. تقسم الكلمة الطويلة إلى أجزاء صغيرة، وتقرأ كل جزء، ثم تجمعها.",
    "onscreen": "نقرأ كلمات كاملة مقطعاً مقطعاً",
    "card": "title",
-   "sub": "الدرس 9 · A1.1"
+   "sub": "الدرس 9 · A1.1",
+   "bar": "الدرس 9"
   },
   {
    "n": 2,
    "speaker": "narration",
    "text": "الكلمة رقم 1: Schule، ومعناها مدرسة. مقاطعها شو، له. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
    "onscreen": "Schule = مدرسة",
-   "card": "board"
+   "card": "board",
+   "bar": "مدرسة"
   },
   {
    "n": 3,
@@ -32,7 +34,8 @@
    "text": "Schu … le.",
    "onscreen": "Schu · le",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مقاطع الكلمة"
   },
   {
    "n": 4,
@@ -40,21 +43,24 @@
    "text": "Schule.",
    "onscreen": "Schule",
    "card": "board",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "مدرسة"
   },
   {
    "n": 5,
    "speaker": "narration",
    "text": "انتبه: الحرفان SCH في أول الكلمة يُنطقان ش، والمقطع LE في الآخر خفيف.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": "Schule"
   },
   {
    "n": 6,
    "speaker": "narration",
    "text": "الكلمة رقم 2: Wasser، ومعناها ماء. مقاطعها ڤا، سر. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
    "onscreen": "Wasser = ماء",
-   "card": "board"
+   "card": "board",
+   "bar": "ماء"
   },
   {
    "n": 7,
@@ -62,7 +68,8 @@
    "text": "Was … ser.",
    "onscreen": "Was · ser",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مقاطع الكلمة"
   },
   {
    "n": 8,
@@ -70,21 +77,24 @@
    "text": "Wasser.",
    "onscreen": "Wasser",
    "card": "board",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "ماء"
   },
   {
    "n": 9,
    "speaker": "narration",
    "text": "انتبه: الحرف W يُنطق ڤ، والحرفان SS في الوسط يقصران الحركة قبلهما.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": "Wasser"
   },
   {
    "n": 10,
    "speaker": "narration",
    "text": "الكلمة رقم 3: Brötchen، ومعناها خبز صغير. مقاطعها بروت، خن. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
    "onscreen": "Brötchen = خبز صغير",
-   "card": "board"
+   "card": "board",
+   "bar": "خبز صغير"
   },
   {
    "n": 11,
@@ -92,7 +102,8 @@
    "text": "Bröt … chen.",
    "onscreen": "Bröt · chen",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مقاطع الكلمة"
   },
   {
    "n": 12,
@@ -100,21 +111,24 @@
    "text": "Brötchen.",
    "onscreen": "Brötchen",
    "card": "board",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "خبز صغير"
   },
   {
    "n": 13,
    "speaker": "narration",
    "text": "انتبه: الحرف Ö بشفتين مستديرتين، والحروف CHEN في الآخر تُنطق خن خفيفة.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": "Brötchen"
   },
   {
    "n": 14,
    "speaker": "narration",
    "text": "الكلمة رقم 4: Krankenhaus، ومعناها مستشفى. مقاطعها كران، كن، هاوس. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
    "onscreen": "Krankenhaus = مستشفى",
-   "card": "board"
+   "card": "board",
+   "bar": "مستشفى"
   },
   {
    "n": 15,
@@ -122,7 +136,8 @@
    "text": "Kran … ken … haus.",
    "onscreen": "Kran · ken · haus",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مقاطع الكلمة"
   },
   {
    "n": 16,
@@ -130,21 +145,24 @@
    "text": "Krankenhaus.",
    "onscreen": "Krankenhaus",
    "card": "board",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "مستشفى"
   },
   {
    "n": 17,
    "speaker": "narration",
    "text": "انتبه: كلمة مركبة من Kranken بمعنى مرضى وHaus بمعنى بيت، فمعناها بيت المرضى.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": "Krankenhaus"
   },
   {
    "n": 18,
    "speaker": "narration",
    "text": "الكلمة رقم 5: Flughafen، ومعناها مطار. مقاطعها فلوغ، ها، فن. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
    "onscreen": "Flughafen = مطار",
-   "card": "board"
+   "card": "board",
+   "bar": "مطار"
   },
   {
    "n": 19,
@@ -152,7 +170,8 @@
    "text": "Flug … ha … fen.",
    "onscreen": "Flug · ha · fen",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مقاطع الكلمة"
   },
   {
    "n": 20,
@@ -160,21 +179,24 @@
    "text": "Flughafen.",
    "onscreen": "Flughafen",
    "card": "board",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "مطار"
   },
   {
    "n": 21,
    "speaker": "narration",
    "text": "انتبه: الحرف H في الوسط يفصل المقطعين، فلا تصلهما.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": "Flughafen"
   },
   {
    "n": 22,
    "speaker": "narration",
    "text": "الكلمة رقم 6: Straßenbahn، ومعناها ترام. مقاطعها شترا، سن، بان. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
    "onscreen": "Straßenbahn = ترام",
-   "card": "board"
+   "card": "board",
+   "bar": "ترام"
   },
   {
    "n": 23,
@@ -182,7 +204,8 @@
    "text": "Stra … ßen … bahn.",
    "onscreen": "Stra · ßen · bahn",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مقاطع الكلمة"
   },
   {
    "n": 24,
@@ -190,21 +213,24 @@
    "text": "Straßenbahn.",
    "onscreen": "Straßenbahn",
    "card": "board",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "ترام"
   },
   {
    "n": 25,
    "speaker": "narration",
    "text": "انتبه: الحرف ß يُنطق س قوية، والكلمة مركبة من Straße أي شارع وBahn أي خط.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": "Straßenbahn"
   },
   {
    "n": 26,
    "speaker": "narration",
    "text": "الكلمة رقم 7: Bahnhof، ومعناها محطة القطار. مقاطعها بان، هوف. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
    "onscreen": "Bahnhof = محطة القطار",
-   "card": "board"
+   "card": "board",
+   "bar": "محطة القطار"
   },
   {
    "n": 27,
@@ -212,7 +238,8 @@
    "text": "Bahn … hof.",
    "onscreen": "Bahn · hof",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مقاطع الكلمة"
   },
   {
    "n": 28,
@@ -220,21 +247,24 @@
    "text": "Bahnhof.",
    "onscreen": "Bahnhof",
    "card": "board",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "محطة القطار"
   },
   {
    "n": 29,
    "speaker": "narration",
    "text": "انتبه: كلمة مركبة من Bahn قطار وHof ساحة، والحرف H في الوسط يفصل المقطعين.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": "Bahnhof"
   },
   {
    "n": 30,
    "speaker": "narration",
    "text": "الكلمة رقم 8: Apotheke، ومعناها صيدلية. مقاطعها آ، بو، تيه، كه. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
    "onscreen": "Apotheke = صيدلية",
-   "card": "board"
+   "card": "board",
+   "bar": "صيدلية"
   },
   {
    "n": 31,
@@ -242,7 +272,8 @@
    "text": "Apo … the … ke.",
    "onscreen": "Apo · the · ke",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مقاطع الكلمة"
   },
   {
    "n": 32,
@@ -250,21 +281,24 @@
    "text": "Apotheke.",
    "onscreen": "Apotheke",
    "card": "board",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "صيدلية"
   },
   {
    "n": 33,
    "speaker": "narration",
    "text": "انتبه: الحرفان PH في الوسط يُنطقان ف، والحرف E في الآخر خفيف.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": "Apotheke"
   },
   {
    "n": 34,
    "speaker": "narration",
    "text": "الكلمة رقم 9: Entschuldigung، ومعناها عذراً / من فضلك. مقاطعها إنت، شول، دي، غونغ. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
    "onscreen": "Entschuldigung = عذراً / من فضلك",
-   "card": "board"
+   "card": "board",
+   "bar": "عذراً / من فضلك"
   },
   {
    "n": 35,
@@ -272,7 +306,8 @@
    "text": "Ent … schul … di … gung.",
    "onscreen": "Ent · schul · di · gung",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مقاطع الكلمة"
   },
   {
    "n": 36,
@@ -280,21 +315,24 @@
    "text": "Entschuldigung.",
    "onscreen": "Entschuldigung",
    "card": "board",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "عذراً / من فضلك"
   },
   {
    "n": 37,
    "speaker": "narration",
    "text": "انتبه: أطول كلمة في الدرس. الحروف SCH في الوسط تُنطق ش، والحرف G في الآخر خفيف.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": "Entschuldigung"
   },
   {
    "n": 38,
    "speaker": "narration",
    "text": "الكلمة رقم 10: Freund، ومعناها صديق. مقاطعها فرويند. سأقرأها مقطعاً مقطعاً، وكرر بعدي.",
    "onscreen": "Freund = صديق",
-   "card": "board"
+   "card": "board",
+   "bar": "صديق"
   },
   {
    "n": 39,
@@ -302,7 +340,8 @@
    "text": "Freund.",
    "onscreen": "Freund",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مقاطع الكلمة"
   },
   {
    "n": 40,
@@ -310,14 +349,16 @@
    "text": "Freund.",
    "onscreen": "Freund",
    "card": "board",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "صديق"
   },
   {
    "n": 41,
    "speaker": "narration",
    "text": "انتبه: الحرفان EU يُنطقان أوي، والحرف D في الآخر يتحول إلى ت: فروينت.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": "Freund"
   },
   {
    "n": 42,
@@ -350,7 +391,8 @@
      "word": "Straßenbahn",
      "tr": "ترام"
     }
-   ]
+   ],
+   "bar": "كلمات الدرس"
   },
   {
    "n": 43,
@@ -358,14 +400,16 @@
    "text": "Schule · Wasser · Brötchen · Krankenhaus · Flughafen · Straßenbahn.",
    "onscreen": "Schule · Wasser · Brötchen · Krankenhaus · Flughafen · Straßenbahn",
    "card": "wordlist",
-   "extra_pause": 3.0
+   "extra_pause": 3.0,
+   "bar": "كلمات الدرس"
   },
   {
    "n": 44,
    "speaker": "narration",
    "text": "جملة تدريب: Das Wort Schule hat 2 Silben. ومعناها أن كلمة Schule فيها 2 مقاطع. استمع ثم كرر.",
    "onscreen": "Das Wort Schule hat 2 Silben.",
-   "card": "board"
+   "card": "board",
+   "bar": "عدد مقاطع كلمة Schule هو 2"
   },
   {
    "n": 45,
@@ -373,14 +417,16 @@
    "text": "Das Wort Schule hat 2 Silben.",
    "onscreen": "Das Wort Schule hat 2 Silben.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "عدد مقاطع كلمة Schule هو 2"
   },
   {
    "n": 46,
    "speaker": "narration",
    "text": "جملة تدريب: Das Wort Wasser hat 2 Silben. ومعناها أن كلمة Wasser فيها 2 مقاطع. استمع ثم كرر.",
    "onscreen": "Das Wort Wasser hat 2 Silben.",
-   "card": "board"
+   "card": "board",
+   "bar": "عدد مقاطع كلمة Wasser هو 2"
   },
   {
    "n": 47,
@@ -388,14 +434,16 @@
    "text": "Das Wort Wasser hat 2 Silben.",
    "onscreen": "Das Wort Wasser hat 2 Silben.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "عدد مقاطع كلمة Wasser هو 2"
   },
   {
    "n": 48,
    "speaker": "narration",
    "text": "جملة تدريب: Das Wort Brötchen hat 2 Silben. ومعناها أن كلمة Brötchen فيها 2 مقاطع. استمع ثم كرر.",
    "onscreen": "Das Wort Brötchen hat 2 Silben.",
-   "card": "board"
+   "card": "board",
+   "bar": "عدد مقاطع كلمة Brötchen هو 2"
   },
   {
    "n": 49,
@@ -403,14 +451,16 @@
    "text": "Das Wort Brötchen hat 2 Silben.",
    "onscreen": "Das Wort Brötchen hat 2 Silben.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "عدد مقاطع كلمة Brötchen هو 2"
   },
   {
    "n": 50,
    "speaker": "narration",
    "text": "جملة تدريب: Das Wort Krankenhaus hat 3 Silben. ومعناها أن كلمة Krankenhaus فيها ثلاثة مقاطع. استمع ثم كرر.",
    "onscreen": "Das Wort Krankenhaus hat 3 Silben.",
-   "card": "board"
+   "card": "board",
+   "bar": "عدد مقاطع كلمة Krankenhaus هو ثلاثة"
   },
   {
    "n": 51,
@@ -418,14 +468,16 @@
    "text": "Das Wort Krankenhaus hat 3 Silben.",
    "onscreen": "Das Wort Krankenhaus hat 3 Silben.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "عدد مقاطع كلمة Krankenhaus هو ثلاثة"
   },
   {
    "n": 52,
    "speaker": "narration",
    "text": "مراجعة أخيرة قبل الأسئلة: سأقرأ كلمات الدرس مرة أخرى واحدة واحدة، وتكرر بعد كل كلمة.",
    "onscreen": "مراجعة",
-   "card": "board"
+   "card": "board",
+   "bar": "الكلمات الست"
   },
   {
    "n": 53,
@@ -439,7 +491,8 @@
      "tr": "مدرسة"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مدرسة"
   },
   {
    "n": 54,
@@ -453,7 +506,8 @@
      "tr": "ماء"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "ماء"
   },
   {
    "n": 55,
@@ -467,7 +521,8 @@
      "tr": "خبز صغير"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "خبز صغير"
   },
   {
    "n": 56,
@@ -481,7 +536,8 @@
      "tr": "مستشفى"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مستشفى"
   },
   {
    "n": 57,
@@ -495,7 +551,8 @@
      "tr": "مطار"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "مطار"
   },
   {
    "n": 58,
@@ -509,7 +566,8 @@
      "tr": "ترام"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "ترام"
   },
   {
    "n": 59,
@@ -521,14 +579,16 @@
     "مدرسة",
     "ماء",
     "خبز صغير"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 60,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: مدرسة. مقاطعها شو وله.",
    "onscreen": "الإجابة: مدرسة",
-   "card": "board"
+   "card": "board",
+   "bar": "Schule = مدرسة"
   },
   {
    "n": 61,
@@ -540,14 +600,16 @@
     "ماء",
     "مدرسة",
     "خبز صغير"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 62,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: ماء. مقاطعها ڤا وسر.",
    "onscreen": "الإجابة: ماء",
-   "card": "board"
+   "card": "board",
+   "bar": "Wasser = ماء"
   },
   {
    "n": 63,
@@ -559,14 +621,16 @@
     "خبز صغير",
     "مدرسة",
     "ماء"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 64,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: خبز صغير. مقاطعها بروت وخن.",
    "onscreen": "الإجابة: خبز صغير",
-   "card": "board"
+   "card": "board",
+   "bar": "Brötchen = خبز صغير"
   },
   {
    "n": 65,
@@ -578,14 +642,16 @@
     "مستشفى",
     "مدرسة",
     "ماء"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 66,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: مستشفى. مقاطعها كران وكن وهاوس.",
    "onscreen": "الإجابة: مستشفى",
-   "card": "board"
+   "card": "board",
+   "bar": "Krankenhaus = مستشفى"
   },
   {
    "n": 67,
@@ -597,28 +663,32 @@
     "مطار",
     "مدرسة",
     "ماء"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 68,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: مطار. مقاطعها فلوغ وها وفن.",
    "onscreen": "الإجابة: مطار",
-   "card": "board"
+   "card": "board",
+   "bar": "Flughafen = مطار"
   },
   {
    "n": 69,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم كلمات كاملة وقاعدة التقطيع. القاعدة التي يجب أن تتذكرها: الحرفان SCH في أول الكلمة يُنطقان ش، والمقطع LE في الآخر خفيف. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
-   "card": "board"
+   "card": "board",
+   "bar": "خلاصة الدرس"
   },
   {
    "n": 70,
    "speaker": "narration",
    "text": "واجبك: اكتب كلمات الدرس في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
-   "card": "board"
+   "card": "board",
+   "bar": "الواجب"
   },
   {
    "n": 71,
@@ -626,7 +696,8 @@
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",
    "card": "title",
-   "sub": "إلى اللقاء"
+   "sub": "إلى اللقاء",
+   "bar": "إلى اللقاء"
   }
  ]
 }

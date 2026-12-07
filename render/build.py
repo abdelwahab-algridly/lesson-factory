@@ -160,11 +160,6 @@ def main():
         png = os.path.join(work, "card-%03d.png" % i)
         render_card(b, lesson, lang, i + 1, n).save(png)
         b["_card"] = png
-    base, mouth, eyes = render_assets()
-    mouth_png = os.path.join(work, "mouth.png")
-    eyes_png = os.path.join(work, "eyes.png")
-    mouth.save(mouth_png)
-    eyes.save(eyes_png)
     cards_sec = time.time() - t
 
     if args.cards_only:
@@ -179,13 +174,10 @@ def main():
         b = blocks[i]
         out = os.path.join(work, "block-%03d.mp4" % i)
         dur = b["_total"]
-        vf = ("[0:v][1:v]overlay=0:0:enable='lt(mod(t,0.28),0.14)'[a];"
-              "[a][2:v]overlay=0:0:enable='lt(mod(t,4.3),0.13)'[v]")
         run(["ffmpeg", "-y", "-loglevel", "error",
              "-loop", "1", "-framerate", str(fps), "-i", b["_card"],
-             "-i", mouth_png, "-i", eyes_png, "-i", b["_audio"],
-             "-filter_complex", vf,
-             "-map", "[v]", "-map", "3:a",
+             "-i", b["_audio"],
+             "-map", "0:v", "-map", "1:a",
              "-af", "apad",
              "-t", "%.3f" % dur,
              "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",

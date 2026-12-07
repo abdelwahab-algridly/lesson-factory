@@ -122,13 +122,32 @@ def _header(d, lesson, lang, index, total):
 
 
 def _board(d):
-    d.rounded_rectangle([44, 128, 884, 664], radius=26, fill=BOARD,
+    d.rounded_rectangle([22, 122, 1258, 602], radius=26, fill=BOARD,
                         outline=(226, 222, 210), width=2)
-    d.rectangle([44, 128, 884, 138], fill=GOLD)
+    d.rectangle([22, 122, 1258, 132], fill=GOLD)
+
+
+def _bar(d, text):
+    """Bottom bar: the Arabic meaning of the German being spoken right now."""
+    d.rectangle([22, 600, 1258, 690], fill=GREEN)
+    d.rectangle([22, 596, 1258, 600], fill=GOLD)
+    t = (text or "").strip()
+    if not t:
+        return
+    f = font(40, True)
+    lines = wrap(t, f, BX1 - BX0 - 40)
+    if len(lines) > 2:
+        f = font(32, True)
+        lines = wrap(t, f, BX1 - BX0 - 40)[:2]
+    lh = f.size * 1.3
+    y = 610 + (90 - len(lines) * lh) / 2 + 2
+    for ln in lines:
+        d.text((BCX - wlen(f, ln) / 2, y), ln, font=f, fill=WHITE)
+        y += lh
 
 
 def _footer(d, text):
-    d.text((64, 678), ar(text), font=font(17), fill=MUTED)
+    d.text((26, 696), ar(text), font=font(16), fill=MUTED)
 
 
 def teacher_layers():
@@ -210,9 +229,10 @@ def render_assets():
     return _LAYERS
 
 
-BX0, BX1 = 74, 854          # board inner box
+BX0, BX1 = 30, 1250         # board inner box, full width inside a narrow margin
+BY0, BY1 = 126, 596
 BCX = (BX0 + BX1) / 2
-BCY = 396
+BCY = (BY0 + BY1) / 2
 
 
 def _fit(lines, maxw, maxh, start, bold=False, ratio=1.34, min_size=24):
@@ -258,12 +278,12 @@ def render_card(block, lesson, lang, index, total):
     onscreen = block.get("onscreen") or ""
     heading = block.get("heading") or ""
     maxw = BX1 - BX0
-    maxh = 430
+    maxh = 400
 
     if kind == "title":
-        f_t, lines, lh = _fit([onscreen], maxw, 300, 76, bold=True, ratio=1.25)
         sub = block.get("sub") or ""
-        sub_h = 64 if sub else 0
+        sub_h = 74 if sub else 0
+        f_t, lines, lh = _fit([onscreen], maxw, 400 - sub_h - 30, 96, bold=True, ratio=1.3)
         total = len(lines) * lh + sub_h + 24
         y = BCY - total / 2
         for ln in lines:
@@ -279,9 +299,9 @@ def render_card(block, lesson, lang, index, total):
 
     elif kind == "letter":
         big = block.get("big") or onscreen
-        f_b, bl, blh = _fit([big], 720, 230, 200, bold=True, ratio=1.15)
-        f_h, hl, hlh = _fit([heading], 720, 70, 46, bold=True) if heading else (None, [], 0)
-        f_w, wl, wlh = _fit([onscreen], 720, 90, 40) if onscreen else (None, [], 0)
+        f_b, bl, blh = _fit([big], 1100, 300, 280, bold=True, ratio=1.15)
+        f_h, hl, hlh = _fit([heading], 1100, 80, 58, bold=True) if heading else (None, [], 0)
+        f_w, wl, wlh = _fit([onscreen], 1100, 100, 48) if onscreen else (None, [], 0)
         total = len(bl) * blh + (len(hl) * hlh + 16 if hl else 0) + (len(wl) * wlh if wl else 0)
         y = BCY - total / 2
         for ln in bl:
@@ -304,10 +324,10 @@ def render_card(block, lesson, lang, index, total):
         top = 150
         if heading:
             top = _heading(d, heading, top, 40) + 8
-        avail = 636 - top
+        avail = BY1 - top
         n = max(1, len(rows))
-        row_h = min(104, avail / n)
-        size = int(min(46, row_h * 0.46))
+        row_h = min(120, avail / n)
+        size = int(min(60, row_h * 0.5))
         f_w = font(size, True)
         f_t = font(int(size * 0.86))
         y = top + (avail - row_h * n) / 2
@@ -323,11 +343,11 @@ def render_card(block, lesson, lang, index, total):
             y += row_h
 
     elif kind == "quiz":
-        f_q, ql, qlh = _fit([onscreen], maxw, 200, 56, bold=True)
+        f_q, ql, qlh = _fit([onscreen], maxw, 200, 70, bold=True)
         opts = (block.get("options") or [])[:4]
         badge = ["أ", "ب", "ج", "د"]
-        opt_h = min(92, 330 / max(1, len(opts)))
-        f_o = font(int(min(40, opt_h * 0.44)))
+        opt_h = min(104, 340 / max(1, len(opts)))
+        f_o = font(int(min(50, opt_h * 0.46)))
         total = (len(ql) * qlh) + (30 if heading else 0) + opt_h * len(opts) + 10
         y = BCY - total / 2
         if heading:
@@ -350,7 +370,7 @@ def render_card(block, lesson, lang, index, total):
             y += opt_h
 
     else:  # board
-        f_b, bl, blh = _fit([onscreen], maxw, maxh, 112, ratio=1.42)
+        f_b, bl, blh = _fit([onscreen], maxw, maxh, 150, ratio=1.42)
         head_h = 0
         if heading:
             f_h = font(44, True)
@@ -366,8 +386,6 @@ def render_card(block, lesson, lang, index, total):
             d.text((BCX - wlen(f_b, ln) / 2, y), t, font=f_b, fill=INK)
             y += blh
 
+    _bar(d, block.get("bar") or "")
     _footer(d, (lesson.get("footer") or ""))
-    base, _mouth, _eyes = render_assets()
-    im = im.convert("RGBA")
-    im.alpha_composite(base)
     return im.convert("RGB")

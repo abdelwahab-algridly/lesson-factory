@@ -9,7 +9,7 @@
   "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
- "footer": "المعلمة أماني · A1.1",
+ "footer": "الدرس 1 · A1.1",
  "blocks": [
   {
    "n": 1,
@@ -17,7 +17,8 @@
    "text": "أهلاً بك في أول درس في سلسلة النطق الألماني، ومعك أماني. هذا الدرس أساس كل ما بعده، ولا يحتاج منك إلا أن تسمع وتكرر بصوت عالٍ. سنأخذ خمسة عناصر، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
    "onscreen": "الدرس 1: نطق الحروف الألمانية: A · B · C · D · E",
    "card": "title",
-   "sub": "A1.1 · النطق"
+   "sub": "A1.1 · النطق",
+   "bar": ""
   },
   {
    "n": 2,
@@ -26,7 +27,8 @@
    "onscreen": "Apfel = تفاحة",
    "card": "letter",
    "big": "A a",
-   "heading": "صوت الحرف: آه مفتوحة"
+   "heading": "صوت الحرف: آه مفتوحة",
+   "bar": "تفاحة"
   },
   {
    "n": 3,
@@ -36,7 +38,8 @@
    "card": "letter",
    "big": "A a",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "تفاحة"
   },
   {
    "n": 4,
@@ -44,14 +47,16 @@
    "text": "Apfel … Name · Mann.",
    "onscreen": "Apfel · Name · Mann",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "تفاحة"
   },
   {
    "n": 5,
    "speaker": "narration",
    "text": "انتبه هنا: للحرف A مدتان، طويلة كما في Name وقصيرة كما في Mann، والمدة تغيّر المعنى.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 6,
@@ -59,14 +64,16 @@
    "text": "A · P · F · E · L … Apfel.",
    "onscreen": "A · P · F · E · L — Apfel",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "تفاحة"
   },
   {
    "n": 7,
    "speaker": "narration",
    "text": "Apfel فيها خمسة أحرف. أول حرف آه، وبعده بيه وإف وإيه وإل. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 8,
@@ -75,7 +82,8 @@
    "onscreen": "Buch = كتاب",
    "card": "letter",
    "big": "B b",
-   "heading": "صوت الحرف: ب"
+   "heading": "صوت الحرف: ب",
+   "bar": "كتاب"
   },
   {
    "n": 9,
@@ -85,7 +93,8 @@
    "card": "letter",
    "big": "B b",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "كتاب"
   },
   {
    "n": 10,
@@ -93,14 +102,16 @@
    "text": "Buch … bitte · Ball.",
    "onscreen": "Buch · bitte · Ball",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كتاب"
   },
   {
    "n": 11,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف B في آخر الكلمة يتحول إلى پ، فكلمة halb تُنطق halp.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 12,
@@ -108,14 +119,16 @@
    "text": "B · U · C · H … Buch.",
    "onscreen": "B · U · C · H — Buch",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كتاب"
   },
   {
    "n": 13,
    "speaker": "narration",
    "text": "Buch فيها أربعة أحرف. أول حرف بيه، وبعده أو وتسيه وها. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 14,
@@ -124,7 +137,8 @@
    "onscreen": "Computer = حاسوب",
    "card": "letter",
    "big": "C c",
-   "heading": "صوت الحرف: تس أو كاف"
+   "heading": "صوت الحرف: تس أو كاف",
+   "bar": "حاسوب"
   },
   {
    "n": 15,
@@ -134,7 +148,8 @@
    "card": "letter",
    "big": "C c",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "حاسوب"
   },
   {
    "n": 16,
@@ -142,14 +157,16 @@
    "text": "Computer … Celsius · circa.",
    "onscreen": "Computer · Celsius · circa",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "حاسوب"
   },
   {
    "n": 17,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف C منفرداً نادر، فقبل A وO وU يُنطق كاف، وقبل E وI يُنطق تس.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 18,
@@ -157,14 +174,16 @@
    "text": "C · O · M · P · U · T · E · R … Computer.",
    "onscreen": "C · O · M · P · U · T · E · R — Computer",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "حاسوب"
   },
   {
    "n": 19,
    "speaker": "narration",
    "text": "Computer فيها ثمانية أحرف. أول حرف تسيه، وبعده أو وإم وبيه وأو وتيه وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 20,
@@ -173,7 +192,8 @@
    "onscreen": "Danke = شكراً",
    "card": "letter",
    "big": "D d",
-   "heading": "صوت الحرف: د"
+   "heading": "صوت الحرف: د",
+   "bar": "شكراً"
   },
   {
    "n": 21,
@@ -183,7 +203,8 @@
    "card": "letter",
    "big": "D d",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "شكراً"
   },
   {
    "n": 22,
@@ -191,14 +212,16 @@
    "text": "Danke … du · dir.",
    "onscreen": "Danke · du · dir",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "شكراً"
   },
   {
    "n": 23,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف D في آخر الكلمة يتحول إلى ت، فكلمة Kind تُنطق Kint.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 24,
@@ -206,14 +229,16 @@
    "text": "D · A · N · K · E … Danke.",
    "onscreen": "D · A · N · K · E — Danke",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "شكراً"
   },
   {
    "n": 25,
    "speaker": "narration",
    "text": "Danke فيها خمسة أحرف. أول حرف ديه، وبعده آه وإن وكا وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 26,
@@ -222,7 +247,8 @@
    "onscreen": "Elefant = فيل",
    "card": "letter",
    "big": "E e",
-   "heading": "صوت الحرف: إ مفتوحة"
+   "heading": "صوت الحرف: إ مفتوحة",
+   "bar": "فيل"
   },
   {
    "n": 27,
@@ -232,7 +258,8 @@
    "card": "letter",
    "big": "E e",
    "heading": "أعد بعدي",
-   "extra_pause": 1.5
+   "extra_pause": 1.5,
+   "bar": "فيل"
   },
   {
    "n": 28,
@@ -240,14 +267,16 @@
    "text": "Elefant … Bett · Beet.",
    "onscreen": "Elefant · Bett · Beet",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "فيل"
   },
   {
    "n": 29,
    "speaker": "narration",
    "text": "انتبه هنا: للحرف E ثلاث حالات: طويلة كما في Beet، وقصيرة كما في Bett، وخفيفة في الآخر كما في bitte.",
    "onscreen": "انتبه",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 30,
@@ -255,14 +284,16 @@
    "text": "E · L · E · F · A · N · T … Elefant.",
    "onscreen": "E · L · E · F · A · N · T — Elefant",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "فيل"
   },
   {
    "n": 31,
    "speaker": "narration",
    "text": "Elefant فيها سبعة أحرف. أول حرف إيه، وبعده إل وإيه وإف وآه وإن وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "هجِّ بنفسك",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 32,
@@ -291,7 +322,8 @@
      "word": "Elefant",
      "tr": "فيل"
     }
-   ]
+   ],
+   "bar": "كلمات الدرس"
   },
   {
    "n": 33,
@@ -309,7 +341,8 @@
      "tr": "كتاب"
     }
    ],
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
   },
   {
    "n": 34,
@@ -331,7 +364,8 @@
      "tr": "فيل"
     }
    ],
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
   },
   {
    "n": 35,
@@ -339,7 +373,8 @@
    "text": "Apfel: آه · بيه · إف · إيه · إل. Apfel.",
    "onscreen": "Apfel — آه · بيه · إف · إيه · إل",
    "card": "board",
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "تفاحة"
   },
   {
    "n": 36,
@@ -347,7 +382,8 @@
    "text": "Buch: بيه · أو · تسيه · ها. Buch.",
    "onscreen": "Buch — بيه · أو · تسيه · ها",
    "card": "board",
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "كتاب"
   },
   {
    "n": 37,
@@ -355,7 +391,8 @@
    "text": "Computer: تسيه · أو · إم · بيه · أو · تيه · إيه · إر. Computer.",
    "onscreen": "Computer — تسيه · أو · إم · بيه · أو · تيه · إيه · إر",
    "card": "board",
-   "extra_pause": 2.5
+   "extra_pause": 2.5,
+   "bar": "حاسوب"
   },
   {
    "n": 38,
@@ -363,14 +400,16 @@
    "text": "Staat … Stadt … Staat.",
    "onscreen": "Staat · Stadt · Staat",
    "card": "board",
-   "extra_pause": 3.0
+   "extra_pause": 3.0,
+   "bar": ""
   },
   {
    "n": 39,
    "speaker": "narration",
    "text": "استمع إلى الفرق: Staat، آه طويلة طويلة، ومعناها دولة. وStadt، آه قصيرة قصيرة، ومعناها مدينة. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
    "onscreen": "فرق المدة",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 40,
@@ -378,21 +417,24 @@
    "text": "Beet … Bett … Beet.",
    "onscreen": "Beet · Bett · Beet",
    "card": "board",
-   "extra_pause": 3.0
+   "extra_pause": 3.0,
+   "bar": ""
   },
   {
    "n": 41,
    "speaker": "narration",
    "text": "استمع إلى الفرق: Beet، إيه طويلة طويلة، ومعناها حوض زرع. وBett، إيه قصيرة قصيرة، ومعناها سرير. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
    "onscreen": "فرق المدة",
-   "card": "board"
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 42,
    "speaker": "narration",
    "text": "جملة تدريب: Apfel beginnt mit A. ومعناها أن كلمة Apfel تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Apfel beginnt mit A.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Apfel تبدأ بحرف A"
   },
   {
    "n": 43,
@@ -400,14 +442,16 @@
    "text": "Apfel beginnt mit A.",
    "onscreen": "Apfel beginnt mit A.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Apfel تبدأ بحرف A"
   },
   {
    "n": 44,
    "speaker": "narration",
    "text": "جملة تدريب: Buch beginnt mit B. ومعناها أن كلمة Buch تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Buch beginnt mit B.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Buch تبدأ بحرف B"
   },
   {
    "n": 45,
@@ -415,14 +459,16 @@
    "text": "Buch beginnt mit B.",
    "onscreen": "Buch beginnt mit B.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Buch تبدأ بحرف B"
   },
   {
    "n": 46,
    "speaker": "narration",
    "text": "جملة تدريب: Computer beginnt mit C. ومعناها أن كلمة Computer تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
    "onscreen": "Computer beginnt mit C.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Computer تبدأ بحرف C"
   },
   {
    "n": 47,
@@ -430,14 +476,16 @@
    "text": "Computer beginnt mit C.",
    "onscreen": "Computer beginnt mit C.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Computer تبدأ بحرف C"
   },
   {
    "n": 48,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Danke hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Danke هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Danke hat fünf Buchstaben.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Danke تبدأ بحرف D"
   },
   {
    "n": 49,
@@ -445,14 +493,16 @@
    "text": "Das Wort Danke hat fünf Buchstaben.",
    "onscreen": "Das Wort Danke hat fünf Buchstaben.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Danke تبدأ بحرف D"
   },
   {
    "n": 50,
    "speaker": "narration",
    "text": "جملة ثانية: Das Wort Elefant hat sieben Buchstaben. ومعناها أن عدد أحرف كلمة Elefant هو سبعة. لاحظ أننا نعد الحروف بالألمانية.",
    "onscreen": "Das Wort Elefant hat sieben Buchstaben.",
-   "card": "board"
+   "card": "board",
+   "bar": "كلمة Elefant تبدأ بحرف E"
   },
   {
    "n": 51,
@@ -460,14 +510,16 @@
    "text": "Das Wort Elefant hat sieben Buchstaben.",
    "onscreen": "Das Wort Elefant hat sieben Buchstaben.",
    "card": "board",
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كلمة Elefant تبدأ بحرف E"
   },
   {
    "n": 52,
    "speaker": "narration",
    "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
    "onscreen": "مراجعة",
-   "card": "board"
+   "card": "board",
+   "bar": "الكلمات الست"
   },
   {
    "n": 53,
@@ -481,7 +533,8 @@
      "tr": "تفاحة"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "تفاحة"
   },
   {
    "n": 54,
@@ -495,7 +548,8 @@
      "tr": "كتاب"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "كتاب"
   },
   {
    "n": 55,
@@ -509,7 +563,8 @@
      "tr": "حاسوب"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "حاسوب"
   },
   {
    "n": 56,
@@ -523,7 +578,8 @@
      "tr": "شكراً"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "شكراً"
   },
   {
    "n": 57,
@@ -537,7 +593,8 @@
      "tr": "فيل"
     }
    ],
-   "extra_pause": 2.0
+   "extra_pause": 2.0,
+   "bar": "فيل"
   },
   {
    "n": 58,
@@ -549,14 +606,16 @@
     "تفاحة",
     "كتاب",
     "حاسوب"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 59,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: تفاحة. وفيها الحرف A الذي أخذناه.",
    "onscreen": "الإجابة: تفاحة",
-   "card": "board"
+   "card": "board",
+   "bar": "Apfel = تفاحة"
   },
   {
    "n": 60,
@@ -568,14 +627,16 @@
     "كتاب",
     "تفاحة",
     "حاسوب"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 61,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: كتاب. وفيها الحرف B الذي أخذناه.",
    "onscreen": "الإجابة: كتاب",
-   "card": "board"
+   "card": "board",
+   "bar": "Buch = كتاب"
   },
   {
    "n": 62,
@@ -587,14 +648,16 @@
     "حاسوب",
     "تفاحة",
     "كتاب"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 63,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: حاسوب. وفيها الحرف C الذي أخذناه.",
    "onscreen": "الإجابة: حاسوب",
-   "card": "board"
+   "card": "board",
+   "bar": "Computer = حاسوب"
   },
   {
    "n": 64,
@@ -606,14 +669,16 @@
     "شكراً",
     "تفاحة",
     "كتاب"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 65,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: شكراً. وفيها الحرف D الذي أخذناه.",
    "onscreen": "الإجابة: شكراً",
-   "card": "board"
+   "card": "board",
+   "bar": "Danke = شكراً"
   },
   {
    "n": 66,
@@ -625,28 +690,32 @@
     "فيل",
     "تفاحة",
     "كتاب"
-   ]
+   ],
+   "bar": "اختر معنى الكلمة"
   },
   {
    "n": 67,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: فيل. وفيها الحرف E الذي أخذناه.",
    "onscreen": "الإجابة: فيل",
-   "card": "board"
+   "card": "board",
+   "bar": "Elefant = فيل"
   },
   {
    "n": 68,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم A وB وC وD وE. القاعدة التي يجب أن تتذكرها: للحرف A مدتان، طويلة كما في Name وقصيرة كما في Mann، والمدة تغيّر المعنى. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
-   "card": "board"
+   "card": "board",
+   "bar": "خلاصة الدرس"
   },
   {
    "n": 69,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
-   "card": "board"
+   "card": "board",
+   "bar": "الواجب"
   },
   {
    "n": 70,
@@ -654,7 +723,8 @@
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",
    "card": "title",
-   "sub": "إلى اللقاء"
+   "sub": "إلى اللقاء",
+   "bar": "إلى اللقاء"
   }
  ]
 }
