@@ -512,7 +512,7 @@ def build_alphabet(spec_num, title, items):
         head = {"big": "%s %s" % (k, low),
                 "heading": "%s · %s · %s" % (latin, ph, "Vokal" if is_v else "Konsonant")}
         # 1. the letter and its German name
-        blocks.append(("narration", "الحرف %s. اسمه بالألماني:" % k, "%s %s" % (k, low), "letter",
+        blocks.append(("narration", "هذا الحرف. اسمه بالألماني:", "%s %s" % (k, low), "letter",
                        dict(head, onscreen="", bar="")))
         blocks.append(("target", "%s. %s." % (latin, latin), "%s %s" % (k, low), "letter",
                        dict(head, onscreen="", bar=latin, rate="-12%")))

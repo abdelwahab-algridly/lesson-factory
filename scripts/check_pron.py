@@ -14,7 +14,7 @@ def check(path):
     d = json.load(open(path))
     bad = []
     for i, b in enumerate(d["blocks"]):
-        if b.get("speaker") not in ("ar", "narrator"):
+        if b.get("speaker") not in ("narration", "title"):
             continue
         t = b.get("text", "")
         if LATIN.search(t):
