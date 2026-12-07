@@ -1,0 +1,495 @@
+{
+ "id": "a11-011",
+ "title": "الحرف Deh: كل حالاته",
+ "lang": "de",
+ "level": "A1.1",
+ "footer": "الدرس 11 · A1.1",
+ "duration_window_sec": [
+  300,
+  420
+ ],
+ "duration_target_sec": 360,
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "نأخذ اليوم حرفاً واحداً بكل حالاته: أصواته، وما يجعله طويلاً أو قصيراً، وما يفعله به الحرف المجاور، ثم مواضعه في الكلمة، ومثال لكل حالة.",
+   "onscreen": "الحرف ديه D",
+   "card": "title",
+   "sub": "الدرس 11 · A1.1",
+   "bar": ""
+  },
+  {
+   "n": 2,
+   "speaker": "narration",
+   "text": "هذا الحرف. اسمه بالألماني:",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 3,
+   "speaker": "target",
+   "text": "Deh. Deh.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "bar": "Deh",
+   "rate": "-12%"
+  },
+  {
+   "n": 4,
+   "speaker": "narration",
+   "text": "هذا الحرف صوت ساكن، ويعطي أكثر من صوت، وسنأخذ كل حالة.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 5,
+   "speaker": "target",
+   "text": "Konsonant. Konsonant.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "ar_line": "صوت ساكن",
+   "bar": "Konsonant",
+   "rate": "-12%"
+  },
+  {
+   "n": 6,
+   "speaker": "narration",
+   "text": "كم صوتاً يعطيه؟ يعطي صوتين. نأخذها واحدة واحدة.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 7,
+   "speaker": "narration",
+   "text": "صوت أصلي: دال واضحة في أول الكلمة ووسطها.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "ar_line": "صوت أصلي",
+   "bar": ""
+  },
+  {
+   "n": 8,
+   "speaker": "narration",
+   "text": "صوت متحول: في آخر الكلمة يتحول إلى تاء مهموسة.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /t/ · Konsonant",
+   "ar_line": "صوت متحول",
+   "bar": ""
+  },
+  {
+   "n": 9,
+   "speaker": "narration",
+   "text": "ما الذي يجعل الصوت طويلاً وما الذي يجعله قصيراً؟ كل قاعدة مع مثالها بصوت ألماني.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 10,
+   "speaker": "narration",
+   "text": "في أول الكلمة يُنطق دالاً واضحة.",
+   "onscreen": "der Tag",
+   "card": "board",
+   "ar_line": "في أول الكلمة يُنطق دالاً واضحة",
+   "bar": "اليوم"
+  },
+  {
+   "n": 11,
+   "speaker": "target",
+   "text": "der Tag. der Tag.",
+   "onscreen": "der Tag",
+   "card": "board",
+   "ar_line": "في أول الكلمة يُنطق دالاً واضحة",
+   "bar": "اليوم",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 12,
+   "speaker": "narration",
+   "text": "في وسط الكلمة بين حركتين يبقى دالاً واضحة.",
+   "onscreen": "die Räder",
+   "card": "board",
+   "ar_line": "في وسط الكلمة بين حركتين يبقى دالاً واضحة",
+   "bar": "العجلات"
+  },
+  {
+   "n": 13,
+   "speaker": "target",
+   "text": "die Räder. die Räder.",
+   "onscreen": "die Räder",
+   "card": "board",
+   "ar_line": "في وسط الكلمة بين حركتين يبقى دالاً واضحة",
+   "bar": "العجلات",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 14,
+   "speaker": "narration",
+   "text": "في آخر الكلمة يتحول إلى التاء المهموسة.",
+   "onscreen": "das Rad",
+   "card": "board",
+   "ar_line": "في آخر الكلمة يتحول إلى التاء المهموسة",
+   "bar": "العجلة"
+  },
+  {
+   "n": 15,
+   "speaker": "target",
+   "text": "das Rad. das Rad.",
+   "onscreen": "das Rad",
+   "card": "board",
+   "ar_line": "في آخر الكلمة يتحول إلى التاء المهموسة",
+   "bar": "العجلة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 16,
+   "speaker": "narration",
+   "text": "الحرف مع التاء بعده يُنطق صوتاً واحداً.",
+   "onscreen": "die Stadt",
+   "card": "board",
+   "ar_line": "الحرف مع التاء بعده يُنطق صوتاً واحداً",
+   "bar": "المدينة"
+  },
+  {
+   "n": 17,
+   "speaker": "target",
+   "text": "die Stadt. die Stadt.",
+   "onscreen": "die Stadt",
+   "card": "board",
+   "ar_line": "الحرف مع التاء بعده يُنطق صوتاً واحداً",
+   "bar": "المدينة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 18,
+   "speaker": "narration",
+   "text": "وماذا يفعل الحرف الذي قبله أو بعده؟",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 19,
+   "speaker": "narration",
+   "text": "إذا جاء في آخر المقطع صار مهموساً.",
+   "onscreen": "das Rad",
+   "card": "board",
+   "heading": "d + حرف ساكن /t/",
+   "ar_line": "إذا جاء في آخر المقطع صار مهموساً",
+   "bar": "العجلة"
+  },
+  {
+   "n": 20,
+   "speaker": "target",
+   "text": "das Rad. das Rad.",
+   "onscreen": "das Rad",
+   "card": "board",
+   "heading": "d + حرف ساكن /t/",
+   "ar_line": "إذا جاء في آخر المقطع صار مهموساً",
+   "bar": "العجلة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 21,
+   "speaker": "narration",
+   "text": "الحرفان معاً صوت واحد مهموس.",
+   "onscreen": "die Stadt",
+   "card": "board",
+   "heading": "dt /t/",
+   "ar_line": "الحرفان معاً صوت واحد مهموس",
+   "bar": "المدينة"
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "die Stadt. die Stadt.",
+   "onscreen": "die Stadt",
+   "card": "board",
+   "heading": "dt /t/",
+   "ar_line": "الحرفان معاً صوت واحد مهموس",
+   "bar": "المدينة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "والموضع في الكلمة يغيّر النطق أيضاً. البداية، ثم الوسط، ثم النهاية.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 24,
+   "speaker": "narration",
+   "text": "في البداية:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 25,
+   "speaker": "target",
+   "text": "der Tag. der Tag.",
+   "onscreen": "der Tag",
+   "card": "board",
+   "ar_line": "اليوم",
+   "bar": "اليوم",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 26,
+   "speaker": "narration",
+   "text": "في الوسط:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 27,
+   "speaker": "target",
+   "text": "die Räder. die Räder.",
+   "onscreen": "die Räder",
+   "card": "board",
+   "ar_line": "العجلات",
+   "bar": "العجلات",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 28,
+   "speaker": "narration",
+   "text": "في النهاية:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 29,
+   "speaker": "target",
+   "text": "das Rad. das Rad.",
+   "onscreen": "das Rad",
+   "card": "board",
+   "ar_line": "العجلة",
+   "bar": "العجلة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 30,
+   "speaker": "narration",
+   "text": "الآن مثال واحد لكل حالة أخذناها. استمع وكرر.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 31,
+   "speaker": "narration",
+   "text": "في البداية:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 32,
+   "speaker": "target",
+   "text": "der Tag. der Tag.",
+   "onscreen": "der Tag",
+   "card": "board",
+   "ar_line": "اليوم",
+   "bar": "اليوم",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 33,
+   "speaker": "narration",
+   "text": "في الوسط:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 34,
+   "speaker": "target",
+   "text": "die Räder. die Räder.",
+   "onscreen": "die Räder",
+   "card": "board",
+   "ar_line": "العجلات",
+   "bar": "العجلات",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 35,
+   "speaker": "narration",
+   "text": "في النهاية، مهموس:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 36,
+   "speaker": "target",
+   "text": "das Rad. das Rad.",
+   "onscreen": "das Rad",
+   "card": "board",
+   "ar_line": "العجلة",
+   "bar": "العجلة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 37,
+   "speaker": "narration",
+   "text": "مع التاء بعده:",
+   "onscreen": "",
+   "card": "board",
+   "ar_line": "",
+   "bar": ""
+  },
+  {
+   "n": 38,
+   "speaker": "target",
+   "text": "die Stadt. die Stadt.",
+   "onscreen": "die Stadt",
+   "card": "board",
+   "ar_line": "المدينة",
+   "bar": "المدينة",
+   "rate": "-12%",
+   "extra_pause": 0.8
+  },
+  {
+   "n": 39,
+   "speaker": "narration",
+   "text": "نكرر الآن كل الأمثلة مرة أخيرة. بعد كل كلمة لك وقت تكرر فيه بصوت عالٍ.",
+   "onscreen": "",
+   "card": "letter",
+   "big": "D d",
+   "heading": "Deh · /d/ · Konsonant",
+   "bar": ""
+  },
+  {
+   "n": 40,
+   "speaker": "target",
+   "text": "der Tag.",
+   "onscreen": "der Tag",
+   "card": "board",
+   "ar_line": "اليوم",
+   "bar": "اليوم",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 41,
+   "speaker": "target",
+   "text": "die Räder.",
+   "onscreen": "die Räder",
+   "card": "board",
+   "ar_line": "العجلات",
+   "bar": "العجلات",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 42,
+   "speaker": "target",
+   "text": "das Rad.",
+   "onscreen": "das Rad",
+   "card": "board",
+   "ar_line": "العجلة",
+   "bar": "العجلة",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 43,
+   "speaker": "target",
+   "text": "die Stadt.",
+   "onscreen": "die Stadt",
+   "card": "board",
+   "ar_line": "المدينة",
+   "bar": "المدينة",
+   "rate": "-12%",
+   "extra_pause": 2.5
+  },
+  {
+   "n": 44,
+   "speaker": "narration",
+   "text": "هذه كلمات الدرس في قائمة واحدة. اقرأها بعدي.",
+   "onscreen": "كلمات الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "der Tag",
+     "tr": "اليوم"
+    },
+    {
+     "word": "die Räder",
+     "tr": "العجلات"
+    },
+    {
+     "word": "das Rad",
+     "tr": "العجلة"
+    },
+    {
+     "word": "die Stadt",
+     "tr": "المدينة"
+    }
+   ],
+   "bar": "كلمات الدرس"
+  },
+  {
+   "n": 45,
+   "speaker": "narration",
+   "text": "انتهى هذا الحرف. في الدرس القادم نأخذ حرفاً آخر بكل حالاته.",
+   "onscreen": "الدرس القادم",
+   "card": "title",
+   "sub": "إلى اللقاء",
+   "bar": ""
+  }
+ ],
+ "voice": {
+  "narration": "ar-SA-ZariyahNeural",
+  "target": "de-DE-TanjaNeural"
+ }
+}
