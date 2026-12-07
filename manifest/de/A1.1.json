@@ -1,0 +1,128 @@
+{
+ "level": "A1.1",
+ "language": "de",
+ "count": 12,
+ "default_subtitle": "auto",
+ "fallback_subtitle": "en",
+ "german_always_visible": true,
+ "storage_key": "lf_lang",
+ "lessons": [
+  {
+   "id": "a11-001",
+   "number": 1,
+   "title": "الحروف الألمانية وأسماؤها: من A إلى Z",
+   "duration_sec": 360,
+   "video": "https://github.com/abdelwahab-algridly/lesson-factory/releases/download/videos-de/a11-001.mp4",
+   "subtitles": {
+    "de": "https://raw.githubusercontent.com/abdelwahab-algridly/lesson-factory/main/subs/de/a11-001.vtt",
+    "ar": "https://raw.githubusercontent.com/abdelwahab-algridly/lesson-factory/main/subs/ar/a11-001.vtt",
+    "en": "https://raw.githubusercontent.com/abdelwahab-algridly/lesson-factory/main/subs/en/a11-001.vtt",
+    "fr": "https://raw.githubusercontent.com/abdelwahab-algridly/lesson-factory/main/subs/fr/a11-001.vtt",
+    "it": "https://raw.githubusercontent.com/abdelwahab-algridly/lesson-factory/main/subs/it/a11-001.vtt",
+    "es": "https://raw.githubusercontent.com/abdelwahab-algridly/lesson-factory/main/subs/es/a11-001.vtt",
+    "tr": "https://raw.githubusercontent.com/abdelwahab-algridly/lesson-factory/main/subs/tr/a11-001.vtt",
+    "ru": "https://raw.githubusercontent.com/abdelwahab-algridly/lesson-factory/main/subs/ru/a11-001.vtt"
+   },
+   "status": "ready"
+  },
+  {
+   "id": "a11-002",
+   "number": 2,
+   "title": "الحروف الألمانية: F · G · H · I · J · K",
+   "duration_sec": 600,
+   "video": "https://github.com/abdelwahab-algridly/lesson-factory/releases/download/videos-de/a11-002.mp4",
+   "subtitles": {},
+   "status": "planned"
+  },
+  {
+   "id": "a11-003",
+   "number": 3,
+   "title": "الحروف الألمانية: L · M · N · O · P · Q",
+   "duration_sec": 600,
+   "video": "https://github.com/abdelwahab-algridly/lesson-factory/releases/download/videos-de/a11-003.mp4",
+   "subtitles": {},
+   "status": "planned"
+  },
+  {
+   "id": "a11-004",
+   "number": 4,
+   "title": "الحروف الألمانية: R · S · T · U · V · W",
+   "duration_sec": 600,
+   "video": "https://github.com/abdelwahab-algridly/lesson-factory/releases/download/videos-de/a11-004.mp4",
+   "subtitles": {},
+   "status": "planned"
+  },
+  {
+   "id": "a11-005",
+   "number": 5,
+   "title": "آخر الحروف: X · Y · Z",
+   "duration_sec": 600,
+   "video": "https://github.com/abdelwahab-algridly/lesson-factory/releases/download/videos-de/a11-005.mp4",
+   "subtitles": {},
+   "status": "planned"
+  },
+  {
+   "id": "a11-006",
+   "number": 6,
+   "title": "الأوملاوت وß: Ä · Ö · Ü · ß",
+   "duration_sec": 600,
+   "video": "https://github.com/abdelwahab-algridly/lesson-factory/releases/download/videos-de/a11-006.mp4",
+   "subtitles": {},
+   "status": "planned"
+  },
+  {
+   "id": "a11-007",
+   "number": 7,
+   "title": "الأصوات المركبة: SCH · CH",
+   "duration_sec": 600,
+   "video": "https://github.com/abdelwahab-algridly/lesson-factory/releases/download/videos-de/a11-007.mp4",
+   "subtitles": {},
+   "status": "planned"
+  },
+  {
+   "id": "a11-008",
+   "number": 8,
+   "title": "الأصوات المركبة: EI · IE · AU · EU",
+   "duration_sec": 600,
+   "video": "https://github.com/abdelwahab-algridly/lesson-factory/releases/download/videos-de/a11-008.mp4",
+   "subtitles": {},
+   "status": "planned"
+  },
+  {
+   "id": "a11-009",
+   "number": 9,
+   "title": "أصوات مركبة أخرى: ST · SP · CK · PF · TSCH · NG",
+   "duration_sec": 600,
+   "video": "https://github.com/abdelwahab-algridly/lesson-factory/releases/download/videos-de/a11-009.mp4",
+   "subtitles": {},
+   "status": "planned"
+  },
+  {
+   "id": "a11-010",
+   "number": 10,
+   "title": "الحركة القصيرة والطويلة: a · e · i · o · u",
+   "duration_sec": 600,
+   "video": "https://github.com/abdelwahab-algridly/lesson-factory/releases/download/videos-de/a11-010.mp4",
+   "subtitles": {},
+   "status": "planned"
+  },
+  {
+   "id": "a11-011",
+   "number": 11,
+   "title": "نقرأ كلمات كاملة مقطعاً مقطعاً",
+   "duration_sec": 600,
+   "video": "https://github.com/abdelwahab-algridly/lesson-factory/releases/download/videos-de/a11-011.mp4",
+   "subtitles": {},
+   "status": "planned"
+  },
+  {
+   "id": "a11-012",
+   "number": 12,
+   "title": "قراءة مراجعة: كلمات تعلمناها فقط",
+   "duration_sec": 600,
+   "video": "https://github.com/abdelwahab-algridly/lesson-factory/releases/download/videos-de/a11-012.mp4",
+   "subtitles": {},
+   "status": "planned"
+  }
+ ]
+}
