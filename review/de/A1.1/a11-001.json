@@ -60,7 +60,7 @@
   {
    "id": "A-R02",
    "group": "short",
-   "rule_ar": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß.",
+   "rule_ar": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß، بشرط أن يبقى الصوت سيناً مهموساً في كل صيغ الكلمة: die Straße، die Straßen. وإذا صار الصوت مجهوراً في صيغة أخرى كُتب s: das Haus، die Häuser.",
    "source": "grammis § 25 ß nach langem Vokal",
    "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6180",
    "example": {
@@ -165,23 +165,7 @@
   {
    "id": "A-R08",
    "group": "long",
-   "rule_ar": "الحركة في آخر الكلمة تُنطق طويلة، إلا الـ e الأخيرة فتُنطق [ə].",
-   "source": "Phonetik: unbetontes finales -e ist [ə] (Duden Aussprachewörterbuch)",
-   "source_url": null,
-   "example": {
-    "word": "die Oma",
-    "plural": "die Omas",
-    "ar": "الجدة",
-    "ipa": "[ˈoːma]",
-    "singular_from": null,
-    "ipa_source": "DWDS (dwds.de/wb/Oma)",
-    "vowel_length": "long"
-   }
-  },
-  {
-   "id": "A-R09",
-   "group": "long",
-   "rule_ar": "ß بعد حركة طويلة أو مركبة.",
+   "rule_ar": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß، بشرط أن يبقى الصوت سيناً مهموساً في كل صيغ الكلمة: die Straße، die Straßen. وإذا صار الصوت مجهوراً في صيغة أخرى كُتب s: das Haus، die Häuser.",
    "source": "grammis § 25 ß nach langem Vokal",
    "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6180",
    "example": {
@@ -195,7 +179,7 @@
    }
   },
   {
-   "id": "A-R10",
+   "id": "A-R09",
    "group": "special",
    "rule_ar": "الراء بعد الحركة لا تمنع الطول.",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
@@ -220,7 +204,7 @@
    }
   },
   {
-   "id": "A-R11",
+   "id": "A-R10",
    "group": "special",
    "rule_ar": "الحرفان er في آخر الكلمة يُنطقان [ɐ].",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
@@ -236,7 +220,7 @@
    }
   },
   {
-   "id": "A-R12",
+   "id": "A-R11",
    "group": "special",
    "rule_ar": "الحرفان en في آخر الكلمة يُنطقان [n̩] في الكلام العادي.",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
@@ -252,7 +236,7 @@
    }
   },
   {
-   "id": "A-R13",
+   "id": "A-R12",
    "group": "special",
    "rule_ar": "الحرفان au معاً يُنطقان حركة مركبة واحدة [aʊ̯].",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
@@ -268,7 +252,7 @@
    }
   },
   {
-   "id": "A-R14",
+   "id": "A-R13",
    "group": "special",
    "rule_ar": "الحرفان ei (و ai) معاً يُنطقان حركة مركبة واحدة [aɪ̯].",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
@@ -284,7 +268,7 @@
    }
   },
   {
-   "id": "A-R15",
+   "id": "A-R14",
    "group": "special",
    "rule_ar": "الحرفان eu (و äu) معاً يُنطقان حركة مركبة واحدة [ɔʏ̯].",
    "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
@@ -401,17 +385,6 @@
    "role": "counterexample"
   },
   {
-   "word": "die Oma",
-   "plural": "die Omas",
-   "ar": "الجدة",
-   "ipa": "[ˈoːma]",
-   "singular_from": null,
-   "ipa_source": "DWDS (dwds.de/wb/Oma)",
-   "vowel_length": "long",
-   "rule_id": "A-R08",
-   "role": "rule example"
-  },
-  {
    "word": "die Straße",
    "plural": "die Straßen",
    "ar": "الشارع",
@@ -419,7 +392,7 @@
    "singular_from": null,
    "ipa_source": "Duden",
    "vowel_length": "long",
-   "rule_id": "A-R09",
+   "rule_id": "A-R08",
    "role": "rule example"
   },
   {
@@ -430,7 +403,7 @@
    "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Bart)",
    "vowel_length": "long",
-   "rule_id": "A-R10",
+   "rule_id": "A-R09",
    "role": "rule example"
   },
   {
@@ -441,7 +414,7 @@
    "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/hart)",
    "vowel_length": "short",
-   "rule_id": "A-R10",
+   "rule_id": "A-R09",
    "role": "counterexample"
   },
   {
@@ -452,7 +425,7 @@
    "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Vater)",
    "vowel_length": "long",
-   "rule_id": "A-R11",
+   "rule_id": "A-R10",
    "role": "rule example"
   },
   {
@@ -463,7 +436,7 @@
    "singular_from": null,
    "ipa_source": "de.wiktionary.org",
    "vowel_length": "long",
-   "rule_id": "A-R12",
+   "rule_id": "A-R11",
    "role": "rule example"
   },
   {
@@ -474,7 +447,7 @@
    "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Haus)",
    "vowel_length": "diphthong",
-   "rule_id": "A-R13",
+   "rule_id": "A-R12",
    "role": "rule example"
   },
   {
@@ -485,7 +458,7 @@
    "singular_from": null,
    "ipa_source": "DWDS (dwds.de/wb/Mai)",
    "vowel_length": "diphthong",
-   "rule_id": "A-R14",
+   "rule_id": "A-R13",
    "role": "rule example"
   },
   {
@@ -496,7 +469,7 @@
    "singular_from": "der Baum",
    "ipa_source": "Duden",
    "vowel_length": "diphthong",
-   "rule_id": "A-R15",
+   "rule_id": "A-R14",
    "role": "rule example"
   }
  ],
@@ -583,21 +556,12 @@
    "role": "counterexample"
   },
   {
-   "word": "die Oma",
-   "ipa": "[ˈoːma]",
-   "ipa_source": "DWDS (dwds.de/wb/Oma)",
-   "expected_vowel_length": "long",
-   "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R08",
-   "role": "rule example"
-  },
-  {
    "word": "die Straße",
    "ipa": "[ˈʃtʁaːsə]",
    "ipa_source": "Duden",
    "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R09",
+   "rule_id": "A-R08",
    "role": "rule example"
   },
   {
@@ -606,7 +570,7 @@
    "ipa_source": "DWDS (dwds.de/wb/Bart)",
    "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R10",
+   "rule_id": "A-R09",
    "role": "rule example"
   },
   {
@@ -615,7 +579,7 @@
    "ipa_source": "DWDS (dwds.de/wb/hart)",
    "expected_vowel_length": "short",
    "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R10",
+   "rule_id": "A-R09",
    "role": "counterexample"
   },
   {
@@ -624,7 +588,7 @@
    "ipa_source": "DWDS (dwds.de/wb/Vater)",
    "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R11",
+   "rule_id": "A-R10",
    "role": "rule example"
   },
   {
@@ -633,7 +597,7 @@
    "ipa_source": "de.wiktionary.org",
    "expected_vowel_length": "long",
    "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R12",
+   "rule_id": "A-R11",
    "role": "rule example"
   },
   {
@@ -642,7 +606,7 @@
    "ipa_source": "DWDS (dwds.de/wb/Haus)",
    "expected_vowel_length": "diphthong",
    "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R13",
+   "rule_id": "A-R12",
    "role": "rule example"
   },
   {
@@ -651,7 +615,7 @@
    "ipa_source": "DWDS (dwds.de/wb/Mai)",
    "expected_vowel_length": "diphthong",
    "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R14",
+   "rule_id": "A-R13",
    "role": "rule example"
   },
   {
@@ -660,7 +624,7 @@
    "ipa_source": "Duden",
    "expected_vowel_length": "diphthong",
    "expected_stress": "first syllable of the stem",
-   "rule_id": "A-R15",
+   "rule_id": "A-R14",
    "role": "rule example"
   }
  ],
@@ -672,7 +636,7 @@
   300,
   420
  ],
- "blocks": 67,
+ "blocks": 65,
  "video_url": null,
  "status": "data for review; video not published"
 }

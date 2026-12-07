@@ -1,0 +1,127 @@
+{
+ "batch": "A1.1 letters 001-011",
+ "count": 11,
+ "note": "data for review; the sha placeholder is filled on push",
+ "lessons": [
+  {
+   "id": "a11-001",
+   "letter": "A",
+   "name_de": "Ah",
+   "rules": 14,
+   "words": 17,
+   "ipa_missing": [],
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-001.json"
+  },
+  {
+   "id": "a11-002",
+   "letter": "E",
+   "name_de": "Eh",
+   "rules": 14,
+   "words": 22,
+   "ipa_missing": [
+    "das Meer"
+   ],
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-002.json"
+  },
+  {
+   "id": "a11-003",
+   "letter": "I",
+   "name_de": "Ih",
+   "rules": 14,
+   "words": 21,
+   "ipa_missing": [],
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-003.json"
+  },
+  {
+   "id": "a11-004",
+   "letter": "O",
+   "name_de": "Oh",
+   "rules": 14,
+   "words": 22,
+   "ipa_missing": [
+    "der Kopf",
+    "der Sohn"
+   ],
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-004.json"
+  },
+  {
+   "id": "a11-005",
+   "letter": "U",
+   "name_de": "Uh",
+   "rules": 14,
+   "words": 22,
+   "ipa_missing": [
+    "der Bruder",
+    "die Kuh",
+    "die Quelle"
+   ],
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-005.json"
+  },
+  {
+   "id": "a11-006",
+   "letter": "Ä",
+   "name_de": "Äh",
+   "rules": 14,
+   "words": 21,
+   "ipa_missing": [
+    "der Käse",
+    "die Zähne"
+   ],
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-006.json"
+  },
+  {
+   "id": "a11-007",
+   "letter": "Ö",
+   "name_de": "Öh",
+   "rules": 14,
+   "words": 21,
+   "ipa_missing": [
+    "die Köpfe",
+    "die Söhne",
+    "die Töchter"
+   ],
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-007.json"
+  },
+  {
+   "id": "a11-008",
+   "letter": "Ü",
+   "name_de": "Üh",
+   "rules": 14,
+   "words": 21,
+   "ipa_missing": [],
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-008.json"
+  },
+  {
+   "id": "a11-009",
+   "letter": "ß",
+   "name_de": "Es-zett",
+   "rules": 3,
+   "words": 11,
+   "ipa_missing": [
+    "muss"
+   ],
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-009.json"
+  },
+  {
+   "id": "a11-010",
+   "letter": "B",
+   "name_de": "Beh",
+   "rules": 3,
+   "words": 8,
+   "ipa_missing": [
+    "die Ebbe",
+    "halb"
+   ],
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-010.json"
+  },
+  {
+   "id": "a11-011",
+   "letter": "D",
+   "name_de": "Deh",
+   "rules": 3,
+   "words": 8,
+   "ipa_missing": [],
+   "review_url": "https://cdn.jsdelivr.net/gh/abdelwahab-algridly/lesson-factory@{sha}/review/de/A1.1/a11-011.json"
+  }
+ ]
+}

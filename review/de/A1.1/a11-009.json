@@ -1,0 +1,325 @@
+{
+ "id": "a11-009",
+ "level": "A1.1",
+ "lang": "de",
+ "letter": {
+  "latin": "ß",
+  "name_de": "Es-zett",
+  "name_ar": "إس-تسيت",
+  "kind_de": "Konsonant",
+  "kind_ar": "صوت ساكن",
+  "sounds": [
+   [
+    "صوت واحد",
+    "/s/",
+    "سيناً مهموساً، ولا يأتي هذا الحرف في أول الكلمة أبداً"
+   ]
+  ]
+ },
+ "structure": [
+  "letter and name",
+  "how many sounds",
+  "each sound: its rules with sources",
+  "each rule immediately followed by its example words",
+  "neighbour effects",
+  "positions in the word",
+  "practice pass",
+  "word list recap"
+ ],
+ "rules": [
+  {
+   "id": "ß-R01",
+   "group": "special",
+   "rule_ar": "الراء بعد الحركة لا تمنع الطول.",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "der Bart",
+    "plural": "die Bärte",
+    "ar": "اللحية",
+    "ipa": "[baːɐ̯t]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Bart)",
+    "vowel_length": "long"
+   },
+   "counterexample": {
+    "word": "hart",
+    "plural": null,
+    "ar": "قاسٍ",
+    "ipa": "[haʁt]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/hart)",
+    "vowel_length": "short"
+   }
+  },
+  {
+   "id": "ß-R02",
+   "group": "special",
+   "rule_ar": "الحرفان er في آخر الكلمة يُنطقان [ɐ].",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "der Vater",
+    "plural": "die Väter",
+    "ar": "الأب",
+    "ipa": "[ˈfaːtɐ]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Vater)",
+    "vowel_length": "long"
+   }
+  },
+  {
+   "id": "ß-R03",
+   "group": "special",
+   "rule_ar": "الحرفان en في آخر الكلمة يُنطقان [n̩] في الكلام العادي.",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "sagen",
+    "plural": null,
+    "ar": "يقول",
+    "ipa": "[ˈzaːɡn̩]",
+    "singular_from": null,
+    "ipa_source": "de.wiktionary.org",
+    "vowel_length": "long"
+   }
+  }
+ ],
+ "examples": [
+  {
+   "word": "der Bart",
+   "plural": "die Bärte",
+   "ar": "اللحية",
+   "ipa": "[baːɐ̯t]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Bart)",
+   "vowel_length": "long",
+   "rule_id": "ß-R01",
+   "role": "rule example"
+  },
+  {
+   "word": "hart",
+   "plural": null,
+   "ar": "قاسٍ",
+   "ipa": "[haʁt]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/hart)",
+   "vowel_length": "short",
+   "rule_id": "ß-R01",
+   "role": "counterexample"
+  },
+  {
+   "word": "der Vater",
+   "plural": "die Väter",
+   "ar": "الأب",
+   "ipa": "[ˈfaːtɐ]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Vater)",
+   "vowel_length": "long",
+   "rule_id": "ß-R02",
+   "role": "rule example"
+  },
+  {
+   "word": "sagen",
+   "plural": null,
+   "ar": "يقول",
+   "ipa": "[ˈzaːɡn̩]",
+   "singular_from": null,
+   "ipa_source": "de.wiktionary.org",
+   "vowel_length": "long",
+   "rule_id": "ß-R03",
+   "role": "rule example"
+  },
+  {
+   "word": "die Straße",
+   "plural": "die Straßen",
+   "ar": "الشارع",
+   "ipa": "[ˈʃtʁaːsə]",
+   "singular_from": null,
+   "ipa_source": "Duden",
+   "vowel_length": "long",
+   "rule_id": null,
+   "case": "في الوسط"
+  },
+  {
+   "word": "das Maß",
+   "plural": "die Maße",
+   "ar": "المقياس",
+   "ipa": "[maːs]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Maß)",
+   "vowel_length": "long",
+   "rule_id": null,
+   "case": "في النهاية"
+  },
+  {
+   "word": "das Wasser",
+   "plural": "—",
+   "ar": "الماء",
+   "ipa": "[ˈvasɐ]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Wasser)",
+   "vowel_length": "short",
+   "rule_id": null,
+   "case": "مقارنة"
+  },
+  {
+   "word": "der Fuß",
+   "plural": "—",
+   "ar": "القدم",
+   "ipa": "[fuːs]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Fuß)",
+   "vowel_length": "long",
+   "rule_id": null,
+   "case": "طويل"
+  },
+  {
+   "word": "heiß",
+   "plural": null,
+   "ar": "حار",
+   "ipa": "[haɪ̯s]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/heiß)",
+   "vowel_length": "diphthong",
+   "rule_id": null,
+   "case": "طويل"
+  },
+  {
+   "word": "der Fluss",
+   "plural": "—",
+   "ar": "النهر",
+   "ipa": "[flʊs]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Fluss)",
+   "vowel_length": "short",
+   "rule_id": null,
+   "case": "قصير"
+  },
+  {
+   "word": "muss",
+   "plural": null,
+   "ar": "يجب",
+   "ipa": null,
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/muss)",
+   "vowel_length": "short",
+   "rule_id": null,
+   "case": "قصير"
+  }
+ ],
+ "audio_check": [
+  {
+   "word": "der Bart",
+   "ipa": "[baːɐ̯t]",
+   "ipa_source": "DWDS (dwds.de/wb/Bart)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "ß-R01",
+   "role": "rule example"
+  },
+  {
+   "word": "hart",
+   "ipa": "[haʁt]",
+   "ipa_source": "DWDS (dwds.de/wb/hart)",
+   "expected_vowel_length": "short",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "ß-R01",
+   "role": "counterexample"
+  },
+  {
+   "word": "der Vater",
+   "ipa": "[ˈfaːtɐ]",
+   "ipa_source": "DWDS (dwds.de/wb/Vater)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "ß-R02",
+   "role": "rule example"
+  },
+  {
+   "word": "sagen",
+   "ipa": "[ˈzaːɡn̩]",
+   "ipa_source": "de.wiktionary.org",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "ß-R03",
+   "role": "rule example"
+  },
+  {
+   "word": "die Straße",
+   "ipa": "[ˈʃtʁaːsə]",
+   "ipa_source": "Duden",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "das Maß",
+   "ipa": "[maːs]",
+   "ipa_source": "DWDS (dwds.de/wb/Maß)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "das Wasser",
+   "ipa": "[ˈvasɐ]",
+   "ipa_source": "DWDS (dwds.de/wb/Wasser)",
+   "expected_vowel_length": "short",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "der Fuß",
+   "ipa": "[fuːs]",
+   "ipa_source": "DWDS (dwds.de/wb/Fuß)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "heiß",
+   "ipa": "[haɪ̯s]",
+   "ipa_source": "DWDS (dwds.de/wb/heiß)",
+   "expected_vowel_length": "diphthong",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "der Fluss",
+   "ipa": "[flʊs]",
+   "ipa_source": "DWDS (dwds.de/wb/Fluss)",
+   "expected_vowel_length": "short",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "muss",
+   "ipa": null,
+   "ipa_source": "DWDS (dwds.de/wb/muss)",
+   "expected_vowel_length": "short",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  }
+ ],
+ "ipa_missing": [
+  "muss"
+ ],
+ "audio_check_kind": "gross-error alarm only: compares clip length per syllable with the same vowel-length class. It does not hear stress, a schwa or a final -er, and a flag is not a verdict.",
+ "plural_rule": "A noun with no used plural shows a dash. Adjectives and verbs have no plural field.",
+ "duration_sec": null,
+ "duration_window_sec": [
+  300,
+  420
+ ],
+ "blocks": 53,
+ "video_url": null,
+ "status": "data for review; video not published"
+}

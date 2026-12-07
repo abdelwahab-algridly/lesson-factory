@@ -212,7 +212,7 @@
    "n": 20,
    "speaker": "target",
    "text": "die Räder. die Räder.",
-   "onscreen": "die Räder · —",
+   "onscreen": "die Räder",
    "card": "board",
    "ar_line": "العجلات",
    "bar": "العجلات",
@@ -449,7 +449,7 @@
      "tr": "اليوم"
     },
     {
-     "word": "die Räder · —",
+     "word": "die Räder",
      "tr": "العجلات"
     },
     {

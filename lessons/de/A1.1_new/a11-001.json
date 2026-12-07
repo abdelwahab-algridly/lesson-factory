@@ -149,11 +149,11 @@
   {
    "n": 14,
    "speaker": "narration",
-   "text": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß..",
+   "text": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß، بشرط أن يبقى الصوت سيناً مهموساً في كل صيغ الكلمة: die Straße، die Straßen. وإذا صار الصوت مجهوراً في صيغة أخرى كُتب s: das Haus، die Häuser..",
    "onscreen": "",
    "card": "board",
    "heading": "ß بعد حركة قصيرة",
-   "ar_line": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß.",
+   "ar_line": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß، بشرط أن يبقى الصوت سيناً مهموساً في كل صيغ الكلمة: die Straße، die Straßen. وإذا صار الصوت مجهوراً في صيغة أخرى كُتب s: das Haus، die Häuser.",
    "src": "grammis § 25 ß nach langem Vokal",
    "bar": ""
   },
@@ -297,37 +297,16 @@
   {
    "n": 28,
    "speaker": "narration",
-   "text": "الحركة في آخر الكلمة تُنطق طويلة، إلا الـ e الأخيرة فتُنطق [ə]..",
-   "onscreen": "",
-   "card": "board",
-   "heading": "حركة آخر الكلمة المشددة",
-   "ar_line": "الحركة في آخر الكلمة تُنطق طويلة، إلا الـ e الأخيرة فتُنطق [ə].",
-   "src": "Phonetik: unbetontes finales -e ist [ə] (Duden Aussprachewörterbuch)",
-   "bar": ""
-  },
-  {
-   "n": 29,
-   "speaker": "target",
-   "text": "die Oma. die Oma.",
-   "onscreen": "die Oma · die Omas",
-   "card": "board",
-   "bar": "الجدة",
-   "rate": "-12%",
-   "extra_pause": 0.8
-  },
-  {
-   "n": 30,
-   "speaker": "narration",
-   "text": "ß بعد حركة طويلة أو مركبة..",
+   "text": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß، بشرط أن يبقى الصوت سيناً مهموساً في كل صيغ الكلمة: die Straße، die Straßen. وإذا صار الصوت مجهوراً في صيغة أخرى كُتب s: das Haus، die Häuser..",
    "onscreen": "",
    "card": "board",
    "heading": "ß بعد حركة طويلة",
-   "ar_line": "ß بعد حركة طويلة أو مركبة.",
+   "ar_line": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß، بشرط أن يبقى الصوت سيناً مهموساً في كل صيغ الكلمة: die Straße، die Straßen. وإذا صار الصوت مجهوراً في صيغة أخرى كُتب s: das Haus، die Häuser.",
    "src": "grammis § 25 ß nach langem Vokal",
    "bar": ""
   },
   {
-   "n": 31,
+   "n": 29,
    "speaker": "target",
    "text": "die Straße. die Straße.",
    "onscreen": "die Straße · die Straßen",
@@ -337,7 +316,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 32,
+   "n": 30,
    "speaker": "narration",
    "text": "حالات خاصة تغيّر الصوت لا الطول وحده:",
    "onscreen": "",
@@ -346,7 +325,7 @@
    "bar": ""
   },
   {
-   "n": 33,
+   "n": 31,
    "speaker": "narration",
    "text": "الراء بعد الحركة لا تمنع الطول..",
    "onscreen": "",
@@ -357,7 +336,7 @@
    "bar": ""
   },
   {
-   "n": 34,
+   "n": 32,
    "speaker": "target",
    "text": "der Bart. der Bart.",
    "onscreen": "der Bart · die Bärte",
@@ -367,7 +346,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 35,
+   "n": 33,
    "speaker": "target",
    "text": "hart. hart.",
    "onscreen": "hart",
@@ -380,7 +359,7 @@
    "extra_pause": 0.9
   },
   {
-   "n": 36,
+   "n": 34,
    "speaker": "narration",
    "text": "الحرفان er في آخر الكلمة يُنطقان [ɐ]..",
    "onscreen": "",
@@ -391,7 +370,7 @@
    "bar": ""
   },
   {
-   "n": 37,
+   "n": 35,
    "speaker": "target",
    "text": "der Vater. der Vater.",
    "onscreen": "der Vater · die Väter",
@@ -401,7 +380,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 38,
+   "n": 36,
    "speaker": "narration",
    "text": "الحرفان en في آخر الكلمة يُنطقان [n̩] في الكلام العادي..",
    "onscreen": "",
@@ -412,7 +391,7 @@
    "bar": ""
   },
   {
-   "n": 39,
+   "n": 37,
    "speaker": "target",
    "text": "sagen. sagen.",
    "onscreen": "sagen",
@@ -422,7 +401,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 40,
+   "n": 38,
    "speaker": "narration",
    "text": "الحرفان au معاً يُنطقان حركة مركبة واحدة [aʊ̯]..",
    "onscreen": "",
@@ -433,7 +412,7 @@
    "bar": ""
   },
   {
-   "n": 41,
+   "n": 39,
    "speaker": "target",
    "text": "das Haus. das Haus.",
    "onscreen": "das Haus · die Häuser",
@@ -443,7 +422,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 42,
+   "n": 40,
    "speaker": "narration",
    "text": "الحرفان ei (و ai) معاً يُنطقان حركة مركبة واحدة [aɪ̯]..",
    "onscreen": "",
@@ -454,7 +433,7 @@
    "bar": ""
   },
   {
-   "n": 43,
+   "n": 41,
    "speaker": "target",
    "text": "der Mai. der Mai.",
    "onscreen": "der Mai · —",
@@ -464,7 +443,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 44,
+   "n": 42,
    "speaker": "narration",
    "text": "الحرفان eu (و äu) معاً يُنطقان حركة مركبة واحدة [ɔʏ̯]..",
    "onscreen": "",
@@ -475,7 +454,7 @@
    "bar": ""
   },
   {
-   "n": 45,
+   "n": 43,
    "speaker": "target",
    "text": "die Bäume. die Bäume.",
    "onscreen": "die Bäume",
@@ -485,7 +464,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 46,
+   "n": 44,
    "speaker": "narration",
    "text": "وماذا يفعل الحرف الذي قبله أو بعده؟",
    "onscreen": "",
@@ -495,7 +474,7 @@
    "bar": ""
   },
   {
-   "n": 47,
+   "n": 45,
    "speaker": "narration",
    "text": "إذا جاء بعده صوت الضمة صارا صوتاً واحداً.",
    "onscreen": "das Haus",
@@ -505,7 +484,7 @@
    "bar": "البيت"
   },
   {
-   "n": 48,
+   "n": 46,
    "speaker": "target",
    "text": "das Haus. das Haus.",
    "onscreen": "das Haus",
@@ -517,7 +496,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 49,
+   "n": 47,
    "speaker": "narration",
    "text": "إذا جاء بعده صوت الياء صارا صوتاً واحداً.",
    "onscreen": "der Mai",
@@ -527,7 +506,7 @@
    "bar": "شهر مايو"
   },
   {
-   "n": 50,
+   "n": 48,
    "speaker": "target",
    "text": "der Mai. der Mai.",
    "onscreen": "der Mai",
@@ -539,7 +518,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 51,
+   "n": 49,
    "speaker": "narration",
    "text": "الراء بعده تمنع الطول.",
    "onscreen": "hart",
@@ -549,7 +528,7 @@
    "bar": "قاسٍ"
   },
   {
-   "n": 52,
+   "n": 50,
    "speaker": "target",
    "text": "hart. hart.",
    "onscreen": "hart",
@@ -561,7 +540,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 53,
+   "n": 51,
    "speaker": "narration",
    "text": "والموضع في الكلمة يغيّر النطق أيضاً. البداية، ثم الوسط، ثم النهاية.",
    "onscreen": "",
@@ -571,7 +550,7 @@
    "bar": ""
   },
   {
-   "n": 54,
+   "n": 52,
    "speaker": "narration",
    "text": "في البداية:",
    "onscreen": "",
@@ -580,7 +559,7 @@
    "bar": ""
   },
   {
-   "n": 55,
+   "n": 53,
    "speaker": "target",
    "text": "der Abend. der Abend.",
    "onscreen": "der Abend",
@@ -591,7 +570,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 56,
+   "n": 54,
    "speaker": "narration",
    "text": "في الوسط:",
    "onscreen": "",
@@ -600,7 +579,7 @@
    "bar": ""
   },
   {
-   "n": 57,
+   "n": 55,
    "speaker": "target",
    "text": "der Name. der Name.",
    "onscreen": "der Name",
@@ -611,7 +590,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 58,
+   "n": 56,
    "speaker": "narration",
    "text": "في النهاية:",
    "onscreen": "",
@@ -620,7 +599,7 @@
    "bar": ""
   },
   {
-   "n": 59,
+   "n": 57,
    "speaker": "target",
    "text": "die Oma. die Oma.",
    "onscreen": "die Oma",
@@ -631,7 +610,7 @@
    "extra_pause": 0.8
   },
   {
-   "n": 60,
+   "n": 58,
    "speaker": "narration",
    "text": "نكرر الآن كل الأمثلة مرة أخيرة. بعد كل كلمة لك وقت تكرر فيه بصوت عالٍ.",
    "onscreen": "",
@@ -641,7 +620,7 @@
    "bar": ""
   },
   {
-   "n": 61,
+   "n": 59,
    "speaker": "target",
    "text": "das Haar.",
    "onscreen": "das Haar",
@@ -652,7 +631,7 @@
    "extra_pause": 2.5
   },
   {
-   "n": 62,
+   "n": 60,
    "speaker": "target",
    "text": "die Zahl.",
    "onscreen": "die Zahl",
@@ -663,7 +642,7 @@
    "extra_pause": 2.5
   },
   {
-   "n": 63,
+   "n": 61,
    "speaker": "target",
    "text": "der Name.",
    "onscreen": "der Name",
@@ -674,7 +653,7 @@
    "extra_pause": 2.5
   },
   {
-   "n": 64,
+   "n": 62,
    "speaker": "target",
    "text": "der Mann.",
    "onscreen": "der Mann",
@@ -685,7 +664,7 @@
    "extra_pause": 2.5
   },
   {
-   "n": 65,
+   "n": 63,
    "speaker": "target",
    "text": "das Haus.",
    "onscreen": "das Haus",
@@ -696,7 +675,7 @@
    "extra_pause": 2.5
   },
   {
-   "n": 66,
+   "n": 64,
    "speaker": "narration",
    "text": "هذه كلمات الدرس في قائمة واحدة. اقرأها بعدي.",
    "onscreen": "كلمات الدرس",
@@ -726,7 +705,7 @@
    "bar": "كلمات الدرس"
   },
   {
-   "n": 67,
+   "n": 65,
    "speaker": "narration",
    "text": "انتهى هذا الحرف. في الدرس القادم نأخذ حرفاً آخر بكل حالاته.",
    "onscreen": "الدرس القادم",

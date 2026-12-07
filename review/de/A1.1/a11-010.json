@@ -1,0 +1,271 @@
+{
+ "id": "a11-010",
+ "level": "A1.1",
+ "lang": "de",
+ "letter": {
+  "latin": "B",
+  "name_de": "Beh",
+  "name_ar": "بيه",
+  "kind_de": "Konsonant",
+  "kind_ar": "صوت ساكن",
+  "sounds": [
+   [
+    "صوت أصلي",
+    "/b/",
+    "باء واضحة في أول الكلمة ووسطها"
+   ],
+   [
+    "صوت متحول",
+    "/p/",
+    "في آخر الكلمة يتحول إلى باء مهموسة قريبة من پ"
+   ]
+  ]
+ },
+ "structure": [
+  "letter and name",
+  "how many sounds",
+  "each sound: its rules with sources",
+  "each rule immediately followed by its example words",
+  "neighbour effects",
+  "positions in the word",
+  "practice pass",
+  "word list recap"
+ ],
+ "rules": [
+  {
+   "id": "B-R01",
+   "group": "special",
+   "rule_ar": "الراء بعد الحركة لا تمنع الطول.",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "der Bart",
+    "plural": "die Bärte",
+    "ar": "اللحية",
+    "ipa": "[baːɐ̯t]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Bart)",
+    "vowel_length": "long"
+   },
+   "counterexample": {
+    "word": "hart",
+    "plural": null,
+    "ar": "قاسٍ",
+    "ipa": "[haʁt]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/hart)",
+    "vowel_length": "short"
+   }
+  },
+  {
+   "id": "B-R02",
+   "group": "special",
+   "rule_ar": "الحرفان er في آخر الكلمة يُنطقان [ɐ].",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "der Vater",
+    "plural": "die Väter",
+    "ar": "الأب",
+    "ipa": "[ˈfaːtɐ]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Vater)",
+    "vowel_length": "long"
+   }
+  },
+  {
+   "id": "B-R03",
+   "group": "special",
+   "rule_ar": "الحرفان en في آخر الكلمة يُنطقان [n̩] في الكلام العادي.",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "sagen",
+    "plural": null,
+    "ar": "يقول",
+    "ipa": "[ˈzaːɡn̩]",
+    "singular_from": null,
+    "ipa_source": "de.wiktionary.org",
+    "vowel_length": "long"
+   }
+  }
+ ],
+ "examples": [
+  {
+   "word": "der Bart",
+   "plural": "die Bärte",
+   "ar": "اللحية",
+   "ipa": "[baːɐ̯t]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Bart)",
+   "vowel_length": "long",
+   "rule_id": "B-R01",
+   "role": "rule example"
+  },
+  {
+   "word": "hart",
+   "plural": null,
+   "ar": "قاسٍ",
+   "ipa": "[haʁt]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/hart)",
+   "vowel_length": "short",
+   "rule_id": "B-R01",
+   "role": "counterexample"
+  },
+  {
+   "word": "der Vater",
+   "plural": "die Väter",
+   "ar": "الأب",
+   "ipa": "[ˈfaːtɐ]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Vater)",
+   "vowel_length": "long",
+   "rule_id": "B-R02",
+   "role": "rule example"
+  },
+  {
+   "word": "sagen",
+   "plural": null,
+   "ar": "يقول",
+   "ipa": "[ˈzaːɡn̩]",
+   "singular_from": null,
+   "ipa_source": "de.wiktionary.org",
+   "vowel_length": "long",
+   "rule_id": "B-R03",
+   "role": "rule example"
+  },
+  {
+   "word": "das Buch",
+   "plural": "die Bücher",
+   "ar": "الكتاب",
+   "ipa": "[buːχ]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Buch)",
+   "vowel_length": null,
+   "rule_id": null,
+   "case": "في البداية"
+  },
+  {
+   "word": "die Liebe",
+   "plural": "—",
+   "ar": "الحب",
+   "ipa": "[ˈliːbə]",
+   "singular_from": null,
+   "ipa_source": "de.wiktionary.org",
+   "vowel_length": "long",
+   "rule_id": null,
+   "case": "في الوسط"
+  },
+  {
+   "word": "halb",
+   "plural": null,
+   "ar": "نصف",
+   "ipa": null,
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/halb)",
+   "vowel_length": null,
+   "rule_id": null,
+   "case": "في النهاية، مهموس"
+  },
+  {
+   "word": "die Ebbe",
+   "plural": "die Ebben",
+   "ar": "الجزر",
+   "ipa": null,
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Ebbe)",
+   "vowel_length": null,
+   "rule_id": null,
+   "case": "مضعف"
+  }
+ ],
+ "audio_check": [
+  {
+   "word": "der Bart",
+   "ipa": "[baːɐ̯t]",
+   "ipa_source": "DWDS (dwds.de/wb/Bart)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "B-R01",
+   "role": "rule example"
+  },
+  {
+   "word": "hart",
+   "ipa": "[haʁt]",
+   "ipa_source": "DWDS (dwds.de/wb/hart)",
+   "expected_vowel_length": "short",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "B-R01",
+   "role": "counterexample"
+  },
+  {
+   "word": "der Vater",
+   "ipa": "[ˈfaːtɐ]",
+   "ipa_source": "DWDS (dwds.de/wb/Vater)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "B-R02",
+   "role": "rule example"
+  },
+  {
+   "word": "sagen",
+   "ipa": "[ˈzaːɡn̩]",
+   "ipa_source": "de.wiktionary.org",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "B-R03",
+   "role": "rule example"
+  },
+  {
+   "word": "das Buch",
+   "ipa": "[buːχ]",
+   "ipa_source": "DWDS (dwds.de/wb/Buch)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "die Liebe",
+   "ipa": "[ˈliːbə]",
+   "ipa_source": "de.wiktionary.org",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "halb",
+   "ipa": null,
+   "ipa_source": "DWDS (dwds.de/wb/halb)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "die Ebbe",
+   "ipa": null,
+   "ipa_source": "DWDS (dwds.de/wb/Ebbe)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  }
+ ],
+ "ipa_missing": [
+  "die Ebbe",
+  "halb"
+ ],
+ "audio_check_kind": "gross-error alarm only: compares clip length per syllable with the same vowel-length class. It does not hear stress, a schwa or a final -er, and a flag is not a verdict.",
+ "plural_rule": "A noun with no used plural shows a dash. Adjectives and verbs have no plural field.",
+ "duration_sec": null,
+ "duration_window_sec": [
+  300,
+  420
+ ],
+ "blocks": 43,
+ "video_url": null,
+ "status": "data for review; video not published"
+}

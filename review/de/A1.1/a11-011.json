@@ -1,0 +1,268 @@
+{
+ "id": "a11-011",
+ "level": "A1.1",
+ "lang": "de",
+ "letter": {
+  "latin": "D",
+  "name_de": "Deh",
+  "name_ar": "ديه",
+  "kind_de": "Konsonant",
+  "kind_ar": "صوت ساكن",
+  "sounds": [
+   [
+    "صوت أصلي",
+    "/d/",
+    "دال واضحة في أول الكلمة ووسطها"
+   ],
+   [
+    "صوت متحول",
+    "/t/",
+    "في آخر الكلمة يتحول إلى تاء مهموسة"
+   ]
+  ]
+ },
+ "structure": [
+  "letter and name",
+  "how many sounds",
+  "each sound: its rules with sources",
+  "each rule immediately followed by its example words",
+  "neighbour effects",
+  "positions in the word",
+  "practice pass",
+  "word list recap"
+ ],
+ "rules": [
+  {
+   "id": "D-R01",
+   "group": "special",
+   "rule_ar": "الراء بعد الحركة لا تمنع الطول.",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "der Bart",
+    "plural": "die Bärte",
+    "ar": "اللحية",
+    "ipa": "[baːɐ̯t]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Bart)",
+    "vowel_length": "long"
+   },
+   "counterexample": {
+    "word": "hart",
+    "plural": null,
+    "ar": "قاسٍ",
+    "ipa": "[haʁt]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/hart)",
+    "vowel_length": "short"
+   }
+  },
+  {
+   "id": "D-R02",
+   "group": "special",
+   "rule_ar": "الحرفان er في آخر الكلمة يُنطقان [ɐ].",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "der Vater",
+    "plural": "die Väter",
+    "ar": "الأب",
+    "ipa": "[ˈfaːtɐ]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Vater)",
+    "vowel_length": "long"
+   }
+  },
+  {
+   "id": "D-R03",
+   "group": "special",
+   "rule_ar": "الحرفان en في آخر الكلمة يُنطقان [n̩] في الكلام العادي.",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "sagen",
+    "plural": null,
+    "ar": "يقول",
+    "ipa": "[ˈzaːɡn̩]",
+    "singular_from": null,
+    "ipa_source": "de.wiktionary.org",
+    "vowel_length": "long"
+   }
+  }
+ ],
+ "examples": [
+  {
+   "word": "der Bart",
+   "plural": "die Bärte",
+   "ar": "اللحية",
+   "ipa": "[baːɐ̯t]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Bart)",
+   "vowel_length": "long",
+   "rule_id": "D-R01",
+   "role": "rule example"
+  },
+  {
+   "word": "hart",
+   "plural": null,
+   "ar": "قاسٍ",
+   "ipa": "[haʁt]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/hart)",
+   "vowel_length": "short",
+   "rule_id": "D-R01",
+   "role": "counterexample"
+  },
+  {
+   "word": "der Vater",
+   "plural": "die Väter",
+   "ar": "الأب",
+   "ipa": "[ˈfaːtɐ]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Vater)",
+   "vowel_length": "long",
+   "rule_id": "D-R02",
+   "role": "rule example"
+  },
+  {
+   "word": "sagen",
+   "plural": null,
+   "ar": "يقول",
+   "ipa": "[ˈzaːɡn̩]",
+   "singular_from": null,
+   "ipa_source": "de.wiktionary.org",
+   "vowel_length": "long",
+   "rule_id": "D-R03",
+   "role": "rule example"
+  },
+  {
+   "word": "der Tag",
+   "plural": "die Tage",
+   "ar": "اليوم",
+   "ipa": "[taːk]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Tag)",
+   "vowel_length": null,
+   "rule_id": null,
+   "case": "في البداية"
+  },
+  {
+   "word": "die Räder",
+   "plural": null,
+   "ar": "العجلات",
+   "ipa": "[ˈʀɛːdɐ]",
+   "singular_from": "das Rad",
+   "ipa_source": "DWDS (dwds.de/wb/Räder)",
+   "vowel_length": null,
+   "rule_id": null,
+   "case": "في الوسط"
+  },
+  {
+   "word": "das Rad",
+   "plural": "die Räder",
+   "ar": "العجلة",
+   "ipa": "[ʀaːt]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Rad)",
+   "vowel_length": null,
+   "rule_id": null,
+   "case": "في النهاية، مهموس"
+  },
+  {
+   "word": "die Stadt",
+   "plural": "die Städte",
+   "ar": "المدينة",
+   "ipa": "[ʃtat]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Stadt)",
+   "vowel_length": null,
+   "rule_id": null,
+   "case": "مع التاء بعده"
+  }
+ ],
+ "audio_check": [
+  {
+   "word": "der Bart",
+   "ipa": "[baːɐ̯t]",
+   "ipa_source": "DWDS (dwds.de/wb/Bart)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "D-R01",
+   "role": "rule example"
+  },
+  {
+   "word": "hart",
+   "ipa": "[haʁt]",
+   "ipa_source": "DWDS (dwds.de/wb/hart)",
+   "expected_vowel_length": "short",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "D-R01",
+   "role": "counterexample"
+  },
+  {
+   "word": "der Vater",
+   "ipa": "[ˈfaːtɐ]",
+   "ipa_source": "DWDS (dwds.de/wb/Vater)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "D-R02",
+   "role": "rule example"
+  },
+  {
+   "word": "sagen",
+   "ipa": "[ˈzaːɡn̩]",
+   "ipa_source": "de.wiktionary.org",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "D-R03",
+   "role": "rule example"
+  },
+  {
+   "word": "der Tag",
+   "ipa": "[taːk]",
+   "ipa_source": "DWDS (dwds.de/wb/Tag)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "die Räder",
+   "ipa": "[ˈʀɛːdɐ]",
+   "ipa_source": "DWDS (dwds.de/wb/Räder)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "das Rad",
+   "ipa": "[ʀaːt]",
+   "ipa_source": "DWDS (dwds.de/wb/Rad)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "die Stadt",
+   "ipa": "[ʃtat]",
+   "ipa_source": "DWDS (dwds.de/wb/Stadt)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  }
+ ],
+ "ipa_missing": [],
+ "audio_check_kind": "gross-error alarm only: compares clip length per syllable with the same vowel-length class. It does not hear stress, a schwa or a final -er, and a flag is not a verdict.",
+ "plural_rule": "A noun with no used plural shows a dash. Adjectives and verbs have no plural field.",
+ "duration_sec": null,
+ "duration_window_sec": [
+  300,
+  420
+ ],
+ "blocks": 43,
+ "video_url": null,
+ "status": "data for review; video not published"
+}

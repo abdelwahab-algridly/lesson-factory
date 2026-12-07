@@ -1,0 +1,722 @@
+{
+ "id": "a11-003",
+ "level": "A1.1",
+ "lang": "de",
+ "letter": {
+  "latin": "I",
+  "name_de": "Ih",
+  "name_ar": "إي",
+  "kind_de": "Vokal",
+  "kind_ar": "صوت متحرك",
+  "sounds": [
+   [
+    "طويل",
+    "/i:/",
+    "صوت طويل، نسمعه في كلمة مثل القنفذ"
+   ],
+   [
+    "قصير",
+    "/i/",
+    "صوت قصير، نسمعه في كلمة مثل الطاولة"
+   ]
+  ]
+ },
+ "structure": [
+  "letter and name",
+  "how many sounds",
+  "each sound: its rules with sources",
+  "each rule immediately followed by its example words",
+  "neighbour effects",
+  "positions in the word",
+  "practice pass",
+  "word list recap"
+ ],
+ "rules": [
+  {
+   "id": "I-R01",
+   "group": "short",
+   "rule_ar": "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة.",
+   "source": "grammis § 2 Konsonanten · Duden Konsonantenverdopplung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6150",
+   "example": {
+    "word": "der Mann",
+    "plural": "die Männer",
+    "ar": "الرجل",
+    "ipa": "[man]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Mann)",
+    "vowel_length": "short"
+   },
+   "counterexample": {
+    "word": "das Obst",
+    "plural": "—",
+    "ar": "الفاكهة",
+    "ipa": "[oːpst]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Obst)",
+    "vowel_length": "long"
+   }
+  },
+  {
+   "id": "I-R02",
+   "group": "short",
+   "rule_ar": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß، بشرط أن يبقى الصوت سيناً مهموساً في كل صيغ الكلمة: die Straße، die Straßen. وإذا صار الصوت مجهوراً في صيغة أخرى كُتب s: das Haus، die Häuser.",
+   "source": "grammis § 25 ß nach langem Vokal",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6180",
+   "example": {
+    "word": "das Wasser",
+    "plural": "—",
+    "ar": "الماء",
+    "ipa": "[ˈvasɐ]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Wasser)",
+    "vowel_length": "short"
+   }
+  },
+  {
+   "id": "I-R03",
+   "group": "short",
+   "rule_ar": "الـ e في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً (ə)، لا حركة كاملة.",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "die Blume",
+    "plural": "die Blumen",
+    "ar": "الزهرة",
+    "ipa": "[ˈbluːmə]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Blume)",
+    "vowel_length": "long"
+   }
+  },
+  {
+   "id": "I-R04",
+   "group": "long",
+   "rule_ar": "الحركة تُكتب مرتين (aa, ee, oo) فتطول.",
+   "source": "grammis § 9 aa ee oo",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+   "example": {
+    "word": "das Haar",
+    "plural": "die Haare",
+    "ar": "الشعر",
+    "ipa": "[haːɐ̯]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Haar)",
+    "vowel_length": "long"
+   }
+  },
+  {
+   "id": "I-R05",
+   "group": "long",
+   "rule_ar": "الهاء بعد الحركة لا تُنطق وتطول الحركة.",
+   "source": "grammis § 8 h vor l m n r",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+   "example": {
+    "word": "die Zahl",
+    "plural": "die Zahlen",
+    "ar": "الرقم",
+    "ipa": "[ʦaːl]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Zahl)",
+    "vowel_length": "long"
+   }
+  },
+  {
+   "id": "I-R06",
+   "group": "long",
+   "rule_ar": "الحرفان ie معاً يُنطقان ياءً طويلة.",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "die Liebe",
+    "plural": "—",
+    "ar": "الحب",
+    "ipa": "[ˈliːbə]",
+    "singular_from": null,
+    "ipa_source": "de.wiktionary.org",
+    "vowel_length": "long"
+   }
+  },
+  {
+   "id": "I-R07",
+   "group": "long",
+   "rule_ar": "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة.",
+   "source": "grammis § 1.3 lange Vokale",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6174",
+   "example": {
+    "word": "der Name",
+    "plural": "die Namen",
+    "ar": "الاسم",
+    "ipa": "[ˈnaːmə]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Name)",
+    "vowel_length": "long"
+   },
+   "counterexample": {
+    "word": "die Kamera",
+    "plural": "die Kameras",
+    "ar": "الكاميرا",
+    "ipa": "[ˈkaməʀa]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Kamera)",
+    "vowel_length": "short"
+   }
+  },
+  {
+   "id": "I-R08",
+   "group": "long",
+   "rule_ar": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß، بشرط أن يبقى الصوت سيناً مهموساً في كل صيغ الكلمة: die Straße، die Straßen. وإذا صار الصوت مجهوراً في صيغة أخرى كُتب s: das Haus، die Häuser.",
+   "source": "grammis § 25 ß nach langem Vokal",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6180",
+   "example": {
+    "word": "die Straße",
+    "plural": "die Straßen",
+    "ar": "الشارع",
+    "ipa": "[ˈʃtʁaːsə]",
+    "singular_from": null,
+    "ipa_source": "Duden",
+    "vowel_length": "long"
+   }
+  },
+  {
+   "id": "I-R09",
+   "group": "special",
+   "rule_ar": "الراء بعد الحركة لا تمنع الطول.",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "der Bart",
+    "plural": "die Bärte",
+    "ar": "اللحية",
+    "ipa": "[baːɐ̯t]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Bart)",
+    "vowel_length": "long"
+   },
+   "counterexample": {
+    "word": "hart",
+    "plural": null,
+    "ar": "قاسٍ",
+    "ipa": "[haʁt]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/hart)",
+    "vowel_length": "short"
+   }
+  },
+  {
+   "id": "I-R10",
+   "group": "special",
+   "rule_ar": "الحرفان er في آخر الكلمة يُنطقان [ɐ].",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "der Vater",
+    "plural": "die Väter",
+    "ar": "الأب",
+    "ipa": "[ˈfaːtɐ]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Vater)",
+    "vowel_length": "long"
+   }
+  },
+  {
+   "id": "I-R11",
+   "group": "special",
+   "rule_ar": "الحرفان en في آخر الكلمة يُنطقان [n̩] في الكلام العادي.",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "sagen",
+    "plural": null,
+    "ar": "يقول",
+    "ipa": "[ˈzaːɡn̩]",
+    "singular_from": null,
+    "ipa_source": "de.wiktionary.org",
+    "vowel_length": "long"
+   }
+  },
+  {
+   "id": "I-R12",
+   "group": "special",
+   "rule_ar": "الحرفان au معاً يُنطقان حركة مركبة واحدة [aʊ̯].",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "das Haus",
+    "plural": "die Häuser",
+    "ar": "البيت",
+    "ipa": "[haʊ̯s]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Haus)",
+    "vowel_length": "diphthong"
+   }
+  },
+  {
+   "id": "I-R13",
+   "group": "special",
+   "rule_ar": "الحرفان ei (و ai) معاً يُنطقان حركة مركبة واحدة [aɪ̯].",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "der Mai",
+    "plural": "—",
+    "ar": "شهر مايو",
+    "ipa": "[maɪ̯]",
+    "singular_from": null,
+    "ipa_source": "DWDS (dwds.de/wb/Mai)",
+    "vowel_length": "diphthong"
+   }
+  },
+  {
+   "id": "I-R14",
+   "group": "special",
+   "rule_ar": "الحرفان eu (و äu) معاً يُنطقان حركة مركبة واحدة [ɔʏ̯].",
+   "source": "grammis § 1.1 Laut-Buchstaben-Zuordnung",
+   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6145",
+   "example": {
+    "word": "die Bäume",
+    "plural": null,
+    "ar": "الأشجار",
+    "ipa": "[ˈbɔʏ̯mə]",
+    "singular_from": "der Baum",
+    "ipa_source": "Duden",
+    "vowel_length": "diphthong"
+   }
+  }
+ ],
+ "examples": [
+  {
+   "word": "der Mann",
+   "plural": "die Männer",
+   "ar": "الرجل",
+   "ipa": "[man]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Mann)",
+   "vowel_length": "short",
+   "rule_id": "I-R01",
+   "role": "rule example"
+  },
+  {
+   "word": "das Obst",
+   "plural": "—",
+   "ar": "الفاكهة",
+   "ipa": "[oːpst]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Obst)",
+   "vowel_length": "long",
+   "rule_id": "I-R01",
+   "role": "counterexample"
+  },
+  {
+   "word": "das Wasser",
+   "plural": "—",
+   "ar": "الماء",
+   "ipa": "[ˈvasɐ]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Wasser)",
+   "vowel_length": "short",
+   "rule_id": "I-R02",
+   "role": "rule example"
+  },
+  {
+   "word": "die Blume",
+   "plural": "die Blumen",
+   "ar": "الزهرة",
+   "ipa": "[ˈbluːmə]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Blume)",
+   "vowel_length": "long",
+   "rule_id": "I-R03",
+   "role": "rule example"
+  },
+  {
+   "word": "das Haar",
+   "plural": "die Haare",
+   "ar": "الشعر",
+   "ipa": "[haːɐ̯]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Haar)",
+   "vowel_length": "long",
+   "rule_id": "I-R04",
+   "role": "rule example"
+  },
+  {
+   "word": "die Zahl",
+   "plural": "die Zahlen",
+   "ar": "الرقم",
+   "ipa": "[ʦaːl]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Zahl)",
+   "vowel_length": "long",
+   "rule_id": "I-R05",
+   "role": "rule example"
+  },
+  {
+   "word": "die Liebe",
+   "plural": "—",
+   "ar": "الحب",
+   "ipa": "[ˈliːbə]",
+   "singular_from": null,
+   "ipa_source": "de.wiktionary.org",
+   "vowel_length": "long",
+   "rule_id": "I-R06",
+   "role": "rule example"
+  },
+  {
+   "word": "der Name",
+   "plural": "die Namen",
+   "ar": "الاسم",
+   "ipa": "[ˈnaːmə]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Name)",
+   "vowel_length": "long",
+   "rule_id": "I-R07",
+   "role": "rule example"
+  },
+  {
+   "word": "die Kamera",
+   "plural": "die Kameras",
+   "ar": "الكاميرا",
+   "ipa": "[ˈkaməʀa]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Kamera)",
+   "vowel_length": "short",
+   "rule_id": "I-R07",
+   "role": "counterexample"
+  },
+  {
+   "word": "die Straße",
+   "plural": "die Straßen",
+   "ar": "الشارع",
+   "ipa": "[ˈʃtʁaːsə]",
+   "singular_from": null,
+   "ipa_source": "Duden",
+   "vowel_length": "long",
+   "rule_id": "I-R08",
+   "role": "rule example"
+  },
+  {
+   "word": "der Bart",
+   "plural": "die Bärte",
+   "ar": "اللحية",
+   "ipa": "[baːɐ̯t]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Bart)",
+   "vowel_length": "long",
+   "rule_id": "I-R09",
+   "role": "rule example"
+  },
+  {
+   "word": "hart",
+   "plural": null,
+   "ar": "قاسٍ",
+   "ipa": "[haʁt]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/hart)",
+   "vowel_length": "short",
+   "rule_id": "I-R09",
+   "role": "counterexample"
+  },
+  {
+   "word": "der Vater",
+   "plural": "die Väter",
+   "ar": "الأب",
+   "ipa": "[ˈfaːtɐ]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Vater)",
+   "vowel_length": "long",
+   "rule_id": "I-R10",
+   "role": "rule example"
+  },
+  {
+   "word": "sagen",
+   "plural": null,
+   "ar": "يقول",
+   "ipa": "[ˈzaːɡn̩]",
+   "singular_from": null,
+   "ipa_source": "de.wiktionary.org",
+   "vowel_length": "long",
+   "rule_id": "I-R11",
+   "role": "rule example"
+  },
+  {
+   "word": "das Haus",
+   "plural": "die Häuser",
+   "ar": "البيت",
+   "ipa": "[haʊ̯s]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Haus)",
+   "vowel_length": "diphthong",
+   "rule_id": "I-R12",
+   "role": "rule example"
+  },
+  {
+   "word": "der Mai",
+   "plural": "—",
+   "ar": "شهر مايو",
+   "ipa": "[maɪ̯]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Mai)",
+   "vowel_length": "diphthong",
+   "rule_id": "I-R13",
+   "role": "rule example"
+  },
+  {
+   "word": "die Bäume",
+   "plural": null,
+   "ar": "الأشجار",
+   "ipa": "[ˈbɔʏ̯mə]",
+   "singular_from": "der Baum",
+   "ipa_source": "Duden",
+   "vowel_length": "diphthong",
+   "rule_id": "I-R14",
+   "role": "rule example"
+  },
+  {
+   "word": "der Tiger",
+   "plural": "—",
+   "ar": "النمر",
+   "ipa": "[ˈtiːgɐ]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Tiger)",
+   "vowel_length": null,
+   "rule_id": null,
+   "case": "طويل في الوسط"
+  },
+  {
+   "word": "der Tisch",
+   "plural": "die Tische",
+   "ar": "الطاولة",
+   "ipa": "[ˈtɪʃ]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Tisch)",
+   "vowel_length": null,
+   "rule_id": null,
+   "case": "قصير"
+  },
+  {
+   "word": "die Mitte",
+   "plural": "die Mitten",
+   "ar": "الوسط",
+   "ipa": "[ˈmɪtə]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Mitte)",
+   "vowel_length": null,
+   "rule_id": null,
+   "case": "قصير في الوسط"
+  },
+  {
+   "word": "das Taxi",
+   "plural": "die Taxis",
+   "ar": "سيارة الأجرة",
+   "ipa": "[ˈtaksi]",
+   "singular_from": null,
+   "ipa_source": "DWDS (dwds.de/wb/Taxi)",
+   "vowel_length": null,
+   "rule_id": null,
+   "case": "في النهاية"
+  }
+ ],
+ "audio_check": [
+  {
+   "word": "der Mann",
+   "ipa": "[man]",
+   "ipa_source": "DWDS (dwds.de/wb/Mann)",
+   "expected_vowel_length": "short",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R01",
+   "role": "rule example"
+  },
+  {
+   "word": "das Obst",
+   "ipa": "[oːpst]",
+   "ipa_source": "DWDS (dwds.de/wb/Obst)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R01",
+   "role": "counterexample"
+  },
+  {
+   "word": "das Wasser",
+   "ipa": "[ˈvasɐ]",
+   "ipa_source": "DWDS (dwds.de/wb/Wasser)",
+   "expected_vowel_length": "short",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R02",
+   "role": "rule example"
+  },
+  {
+   "word": "die Blume",
+   "ipa": "[ˈbluːmə]",
+   "ipa_source": "DWDS (dwds.de/wb/Blume)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R03",
+   "role": "rule example"
+  },
+  {
+   "word": "das Haar",
+   "ipa": "[haːɐ̯]",
+   "ipa_source": "DWDS (dwds.de/wb/Haar)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R04",
+   "role": "rule example"
+  },
+  {
+   "word": "die Zahl",
+   "ipa": "[ʦaːl]",
+   "ipa_source": "DWDS (dwds.de/wb/Zahl)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R05",
+   "role": "rule example"
+  },
+  {
+   "word": "die Liebe",
+   "ipa": "[ˈliːbə]",
+   "ipa_source": "de.wiktionary.org",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R06",
+   "role": "rule example"
+  },
+  {
+   "word": "der Name",
+   "ipa": "[ˈnaːmə]",
+   "ipa_source": "DWDS (dwds.de/wb/Name)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R07",
+   "role": "rule example"
+  },
+  {
+   "word": "die Kamera",
+   "ipa": "[ˈkaməʀa]",
+   "ipa_source": "DWDS (dwds.de/wb/Kamera)",
+   "expected_vowel_length": "short",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R07",
+   "role": "counterexample"
+  },
+  {
+   "word": "die Straße",
+   "ipa": "[ˈʃtʁaːsə]",
+   "ipa_source": "Duden",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R08",
+   "role": "rule example"
+  },
+  {
+   "word": "der Bart",
+   "ipa": "[baːɐ̯t]",
+   "ipa_source": "DWDS (dwds.de/wb/Bart)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R09",
+   "role": "rule example"
+  },
+  {
+   "word": "hart",
+   "ipa": "[haʁt]",
+   "ipa_source": "DWDS (dwds.de/wb/hart)",
+   "expected_vowel_length": "short",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R09",
+   "role": "counterexample"
+  },
+  {
+   "word": "der Vater",
+   "ipa": "[ˈfaːtɐ]",
+   "ipa_source": "DWDS (dwds.de/wb/Vater)",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R10",
+   "role": "rule example"
+  },
+  {
+   "word": "sagen",
+   "ipa": "[ˈzaːɡn̩]",
+   "ipa_source": "de.wiktionary.org",
+   "expected_vowel_length": "long",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R11",
+   "role": "rule example"
+  },
+  {
+   "word": "das Haus",
+   "ipa": "[haʊ̯s]",
+   "ipa_source": "DWDS (dwds.de/wb/Haus)",
+   "expected_vowel_length": "diphthong",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R12",
+   "role": "rule example"
+  },
+  {
+   "word": "der Mai",
+   "ipa": "[maɪ̯]",
+   "ipa_source": "DWDS (dwds.de/wb/Mai)",
+   "expected_vowel_length": "diphthong",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R13",
+   "role": "rule example"
+  },
+  {
+   "word": "die Bäume",
+   "ipa": "[ˈbɔʏ̯mə]",
+   "ipa_source": "Duden",
+   "expected_vowel_length": "diphthong",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": "I-R14",
+   "role": "rule example"
+  },
+  {
+   "word": "der Tiger",
+   "ipa": "[ˈtiːgɐ]",
+   "ipa_source": "DWDS (dwds.de/wb/Tiger)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "der Tisch",
+   "ipa": "[ˈtɪʃ]",
+   "ipa_source": "DWDS (dwds.de/wb/Tisch)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "die Mitte",
+   "ipa": "[ˈmɪtə]",
+   "ipa_source": "DWDS (dwds.de/wb/Mitte)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  },
+  {
+   "word": "das Taxi",
+   "ipa": "[ˈtaksi]",
+   "ipa_source": "DWDS (dwds.de/wb/Taxi)",
+   "expected_vowel_length": "varies",
+   "expected_stress": "first syllable of the stem",
+   "rule_id": null,
+   "role": null
+  }
+ ],
+ "ipa_missing": [],
+ "audio_check_kind": "gross-error alarm only: compares clip length per syllable with the same vowel-length class. It does not hear stress, a schwa or a final -er, and a flag is not a verdict.",
+ "plural_rule": "A noun with no used plural shows a dash. Adjectives and verbs have no plural field.",
+ "duration_sec": null,
+ "duration_window_sec": [
+  300,
+  420
+ ],
+ "blocks": 65,
+ "video_url": null,
+ "status": "data for review; video not published"
+}
