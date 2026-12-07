@@ -155,7 +155,7 @@ def letter_lesson(key, num):
 
     return {
         "id": "a11-%03d" % num,
-        "title": "الحرف %s: كل حالاته" % latin,
+        "title": "الحرف %s: صوته وقواعده وكلماته" % latin,
         "lang": "de", "level": "A1.1",
         "footer": "الدرس %d · A1.1" % num,
         "duration_window_sec": [300, 420],
