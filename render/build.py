@@ -36,13 +36,18 @@ DUR_RE = re.compile(r"Duration:\s*(\d+):(\d+):(\d+\.?\d*)")
 
 
 def probe_duration(path):
-    """Duration in seconds. Read the mp3 header in Python first (no external tool),
-    then ffprobe, then ffmpeg's own header parse."""
-    try:
-        from mutagen.mp3 import MP3
-        return float(MP3(path).info.length)
-    except Exception:  # noqa: BLE001
-        pass
+    """Duration in seconds of a finished mp4, or of an mp3 clip.
+
+    mutagen only reads mp3: it happily parses an mp4 container as mp3 and returns
+    a nonsense length, which is what made a 520 s lesson report 56 s. So the
+    mp3 path is used for .mp3 only and ffprobe owns every other container.
+    """
+    if path.lower().endswith(".mp3"):
+        try:
+            from mutagen.mp3 import MP3
+            return float(MP3(path).info.length)
+        except Exception:  # noqa: BLE001
+            pass
     try:
         p = run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                  "-of", "csv=p=0", path])

@@ -1,8 +1,12 @@
 """Voice for the lessons.
 
-First choice is edge-tts (natural Arabic and German voices, free, no key).
-If a clip still fails after retries, the same text is spoken by piper, which runs
-fully offline, so a blocked or throttled endpoint can never stop a whole lesson.
+Edge TTS only (free, no key), female voices: ar-SY-AmanyNeural for the Fusha
+narration and de-DE-TanjaNeural for the German.
+
+There is no offline fallback on purpose: both bundled piper models are male, and
+the owner's rule is female voices only, so a clip Edge cannot produce fails the
+render loudly instead of shipping a voice he ruled out. Throttling is handled by
+waiting and retrying, not by changing voice.
 """
 import asyncio
 import hashlib
@@ -26,7 +30,12 @@ def _ok(path):
     return os.path.exists(path) and os.path.getsize(path) > 600
 
 
-async def _synth_one(text, voice, rate, path, retries=4):
+def _throttled(err):
+    t = str(err).lower()
+    return any(k in t for k in ("429", "too many", "rate limit", "throttl", "503", "502", "timeout"))
+
+
+async def _synth_one(text, voice, rate, path, retries=6):
     last = None
     for attempt in range(retries):
         try:
@@ -37,6 +46,9 @@ async def _synth_one(text, voice, rate, path, retries=4):
             last = "tiny file"
         except Exception as e:  # noqa: BLE001
             last = repr(e)
+            if _throttled(e):
+                await asyncio.sleep(min(60, 8 * (attempt + 1)))
+                continue
         await asyncio.sleep(1.0 + 1.5 * attempt + 0.4 * attempt)
     print("edge-tts failed for %r: %s" % (text[:40], last), file=sys.stderr)
     return False
@@ -94,8 +106,10 @@ def synth_many(items, concurrency=2):
         return []
     res = asyncio.run(_run(todo, concurrency))
     left = [i for i, ok in zip(todo, res) if not ok]
-    for it in left:
-        time.sleep(1.0)
-        if not piper_say(it["text"], it["voice"], it["path"]):
-            asyncio.run(_synth_one(it["text"], it["voice"], it["rate"], it["path"], retries=2))
+    if left:
+        print("%d clips failed the first pass, waiting 30s then retrying" % len(left), file=sys.stderr)
+        time.sleep(30)
+        for it in left:
+            if not asyncio.run(_synth_one(it["text"], it["voice"], it["rate"], it["path"], retries=4)):
+                raise RuntimeError("edge-tts could not produce %r with %s" % (it["text"][:40], it["voice"]))
     return res

@@ -9,6 +9,7 @@
   "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
+ "footer": "المعلمة أماني · A1.1",
  "blocks": [
   {
    "n": 1,
@@ -430,6 +431,187 @@
   },
   {
    "n": 46,
+   "speaker": "narration",
+   "text": "جملة تدريب: Lampe beginnt mit L. ومعناها أن كلمة Lampe تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Lampe beginnt mit L.",
+   "card": "board"
+  },
+  {
+   "n": 47,
+   "speaker": "target",
+   "text": "Lampe beginnt mit L.",
+   "onscreen": "Lampe beginnt mit L.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 48,
+   "speaker": "narration",
+   "text": "جملة تدريب: Mann beginnt mit M. ومعناها أن كلمة Mann تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Mann beginnt mit M.",
+   "card": "board"
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "Mann beginnt mit M.",
+   "onscreen": "Mann beginnt mit M.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 50,
+   "speaker": "narration",
+   "text": "جملة تدريب: Name beginnt mit N. ومعناها أن كلمة Name تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Name beginnt mit N.",
+   "card": "board"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Name beginnt mit N.",
+   "onscreen": "Name beginnt mit N.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Obst hat vier Buchstaben. ومعناها أن عدد أحرف كلمة Obst هو أربعة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Obst hat vier Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 53,
+   "speaker": "target",
+   "text": "Das Wort Obst hat vier Buchstaben.",
+   "onscreen": "Das Wort Obst hat vier Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 54,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Papier hat sechs Buchstaben. ومعناها أن عدد أحرف كلمة Papier هو ستة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Papier hat sechs Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 55,
+   "speaker": "target",
+   "text": "Das Wort Papier hat sechs Buchstaben.",
+   "onscreen": "Das Wort Papier hat sechs Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 56,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Quelle hat sechs Buchstaben. ومعناها أن عدد أحرف كلمة Quelle هو ستة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Quelle hat sechs Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 57,
+   "speaker": "target",
+   "text": "Das Wort Quelle hat sechs Buchstaben.",
+   "onscreen": "Das Wort Quelle hat sechs Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 58,
+   "speaker": "narration",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board"
+  },
+  {
+   "n": 59,
+   "speaker": "target",
+   "text": "Lampe.",
+   "onscreen": "Lampe — مصباح",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Lampe",
+     "tr": "مصباح"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 60,
+   "speaker": "target",
+   "text": "Mann.",
+   "onscreen": "Mann — رجل",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Mann",
+     "tr": "رجل"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 61,
+   "speaker": "target",
+   "text": "Name.",
+   "onscreen": "Name — اسم",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Name",
+     "tr": "اسم"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 62,
+   "speaker": "target",
+   "text": "Obst.",
+   "onscreen": "Obst — فاكهة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Obst",
+     "tr": "فاكهة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 63,
+   "speaker": "target",
+   "text": "Papier.",
+   "onscreen": "Papier — ورق",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Papier",
+     "tr": "ورق"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 64,
+   "speaker": "target",
+   "text": "Quelle.",
+   "onscreen": "Quelle — مصدر",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Quelle",
+     "tr": "مصدر"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 65,
    "speaker": "quiz",
    "text": "السؤال رقم 1: ما معنى كلمة Lampe؟",
    "onscreen": "Lampe = ؟",
@@ -441,14 +623,14 @@
    ]
   },
   {
-   "n": 47,
+   "n": 66,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: مصباح. وفيها الحرف L الذي أخذناه.",
    "onscreen": "الإجابة: مصباح",
    "card": "board"
   },
   {
-   "n": 48,
+   "n": 67,
    "speaker": "quiz",
    "text": "السؤال رقم 2: ما معنى كلمة Mann؟",
    "onscreen": "Mann = ؟",
@@ -460,14 +642,14 @@
    ]
   },
   {
-   "n": 49,
+   "n": 68,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: رجل. وفيها الحرف M الذي أخذناه.",
    "onscreen": "الإجابة: رجل",
    "card": "board"
   },
   {
-   "n": 50,
+   "n": 69,
    "speaker": "quiz",
    "text": "السؤال رقم 3: ما معنى كلمة Name؟",
    "onscreen": "Name = ؟",
@@ -479,14 +661,14 @@
    ]
   },
   {
-   "n": 51,
+   "n": 70,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: اسم. وفيها الحرف N الذي أخذناه.",
    "onscreen": "الإجابة: اسم",
    "card": "board"
   },
   {
-   "n": 52,
+   "n": 71,
    "speaker": "quiz",
    "text": "السؤال رقم 4: ما معنى كلمة Obst؟",
    "onscreen": "Obst = ؟",
@@ -498,14 +680,14 @@
    ]
   },
   {
-   "n": 53,
+   "n": 72,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: فاكهة. وفيها الحرف O الذي أخذناه.",
    "onscreen": "الإجابة: فاكهة",
    "card": "board"
   },
   {
-   "n": 54,
+   "n": 73,
    "speaker": "quiz",
    "text": "السؤال رقم 5: ما معنى كلمة Papier؟",
    "onscreen": "Papier = ؟",
@@ -517,28 +699,28 @@
    ]
   },
   {
-   "n": 55,
+   "n": 74,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: ورق. وفيها الحرف P الذي أخذناه.",
    "onscreen": "الإجابة: ورق",
    "card": "board"
   },
   {
-   "n": 56,
+   "n": 75,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم L وM وN وO وP وQ. القاعدة التي يجب أن تتذكرها: اللام الألمانية أغمق من العربية؛ طرف اللسان على سقف الحلق خلف الأسنان. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board"
   },
   {
-   "n": 57,
+   "n": 76,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board"
   },
   {
-   "n": 58,
+   "n": 77,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",

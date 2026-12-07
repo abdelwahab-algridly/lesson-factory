@@ -15,7 +15,7 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANG = {"lang": "de", "level": "A1.1", "teacher": "teacher_f1",
         "voice": {"narration": "ar-SY-AmanyNeural", "target": "de-DE-TanjaNeural"},
-        "duration_target_sec": 600}
+        "duration_target_sec": 600, "footer": "المعلمة أماني · A1.1"}
 
 LETTERS = {
     "A": dict(name="آه", sound="آه مفتوحة", word="Apfel", tr="تفاحة", more=["Name", "Mann"],
@@ -114,6 +114,9 @@ VOWELS = {
     "O": ("Sohn", "ابن", "Sonne", "شمس", "أو طويلة مقابل أو قصيرة"),
     "U": ("Uhr", "ساعة", "Mutter", "أم", "أو طويلة مقابل أو قصيرة"),
 }
+
+GER_NUM = {4: "vier", 5: "fünf", 6: "sechs", 7: "sieben", 8: "acht", 9: "neun",
+           10: "zehn", 11: "elf", 12: "zwölf"}
 
 COUNT = {3: "ثلاثة", 4: "أربعة", 5: "خمسة", 6: "ستة", 7: "سبعة", 8: "ثمانية",
          9: "تسعة", 10: "عشرة", 11: "أحد عشر", 12: "اثنا عشر"}
@@ -270,7 +273,7 @@ def quiz_reverse(pairs):
 def build_letters(num, title, items):
     n_txt = COUNT.get(len(items), str(len(items)))
     if num == 1:
-        intro = ("أهلاً بك في أول درس في سلسلة النطق الألماني. هذا الدرس أساس كل ما بعده، "
+        intro = ("أهلاً بك في أول درس في سلسلة النطق الألماني، ومعك أماني. هذا الدرس أساس كل ما بعده، "
                  "ولا يحتاج منك إلا أن تسمع وتكرر بصوت عالٍ. سنأخذ %s عناصر، نستمع إلى كل واحد منها "
                  "ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف." % n_txt)
     else:
@@ -314,10 +317,41 @@ def build_letters(num, title, items):
                                long_w, label.split(" مقابل ")[0], long_tr, short_w,
                                label.split(" مقابل ")[-1], short_tr),
                            "فرق المدة", "board"))
+    for w in words[:3]:
+        sent = "%s beginnt mit %s." % (w["word"], key_for_word(w["word"], items))
+        blocks.append(("narration",
+                       "جملة تدريب: %s ومعناها أن كلمة %s تبدأ بالصوت الذي أخذناه. استمع ثم كرر." % (sent, w["word"]),
+                       sent, "board"))
+        blocks.append(("target", sent, sent, "board", {"extra_pause": 2.0}))
+    for w in words[3:6]:
+        n = len(w["word"])
+        sent = "Das Wort %s hat %s Buchstaben." % (w["word"], GER_NUM.get(n, str(n)))
+        blocks.append(("narration",
+                       "جملة ثانية: %s ومعناها أن عدد أحرف كلمة %s هو %s. لاحظ أننا نعد الحروف بالألمانية." % (
+                           sent, w["word"], COUNT.get(n, str(n))),
+                       sent, "board"))
+        blocks.append(("target", sent, sent, "board", {"extra_pause": 2.0}))
+
+    blocks.append(("narration",
+                   "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+                   "مراجعة", "board"))
+    for w in words:
+        blocks.append(("target", de_sentence(w["word"]), "%s — %s" % (w["word"], w["tr"]),
+                       "wordlist", {"rows": [w], "extra_pause": 2.0}))
+
     blocks.extend(quiz_blocks(pairs))
     rule = (LETTERS.get(items[0]) or SOUNDS.get(items[0]))["note"]
     blocks.extend(tail_blocks(" و".join(items), rule, "الكلمات الست"))
     return blocks, title
+
+
+def key_for_word(word, items):
+    """The lesson item a practice word belongs to."""
+    for k in items:
+        it = LETTERS.get(k) or SOUNDS.get(k)
+        if it and it["word"] == word:
+            return k
+    return items[0]
 
 
 def build_words(num, title, _items):
@@ -325,7 +359,7 @@ def build_words(num, title, _items):
                "أهلاً بك في الدرس رقم %d. أخذنا حتى الآن الحروف والأصوات. "
                "اليوم نعمل شيئاً مختلفاً: نأخذ كلمات ألمانية حقيقية ونقرأها مقطعاً مقطعاً، "
                "كما يتعلم الطفل القراءة. تقسم الكلمة الطويلة إلى أجزاء صغيرة، وتقرأ كل جزء، ثم تجمعها." % num,
-               "الدرس %d: %s" % (num, title), "title", {"sub": "A1.1 · القراءة"})]
+               title, "title", {"sub": "الدرس %d · A1.1" % num})]
     for i, (word, tr, syl, note) in enumerate(WORDS9):
         blocks.append(("narration",
                        "الكلمة رقم %d: %s، ومعناها %s. مقاطعها %s. "
@@ -352,7 +386,7 @@ def build_sentences(num, title, _items):
                "أهلاً بك في الدرس رقم %d. هذا هو الدرس العاشر، ونختم به الحروف ونبدأ الكلام. "
                "ستتعلم اليوم أن تحيّي أحداً بالألمانية وتعرّفه بنفسك، %s جمل فقط، "
                "لكنك تخرج بها من الدرس قادراً على بدء محادثة حقيقية." % (num, COUNT.get(len(SENT10), str(len(SENT10)))),
-               "الدرس %d: %s" % (num, title), "title", {"sub": "A1.1 · أول كلام"})]
+               title, "title", {"sub": "الدرس %d · A1.1" % num})]
     for i, (de, ar, note) in enumerate(SENT10):
         blocks.append(("narration",
                        "الجملة رقم %d: %s. معناها %s %s" % (

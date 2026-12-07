@@ -67,6 +67,9 @@ jobs:
             --out out/${{ matrix.lesson }}.mp4 \
             --workers ${{ github.event.inputs.workers }}
 
+      - name: No male voice in any clip
+        run: python3 scripts/check_voices.py ${{ matrix.lesson }} .cache/audio
+
       - name: Verify duration
         run: ffprobe -v error -show_entries format=duration,size -of default=nw=1 out/${{ matrix.lesson }}.mp4
 

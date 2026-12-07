@@ -9,6 +9,7 @@
   "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
+ "footer": "المعلمة أماني · A1.1",
  "blocks": [
   {
    "n": 1,
@@ -464,6 +465,187 @@
   },
   {
    "n": 50,
+   "speaker": "narration",
+   "text": "جملة تدريب: Taxi beginnt mit X. ومعناها أن كلمة Taxi تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Taxi beginnt mit X.",
+   "card": "board"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Taxi beginnt mit X.",
+   "onscreen": "Taxi beginnt mit X.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "جملة تدريب: Yoga beginnt mit Y. ومعناها أن كلمة Yoga تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Yoga beginnt mit Y.",
+   "card": "board"
+  },
+  {
+   "n": 53,
+   "speaker": "target",
+   "text": "Yoga beginnt mit Y.",
+   "onscreen": "Yoga beginnt mit Y.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 54,
+   "speaker": "narration",
+   "text": "جملة تدريب: Zahl beginnt mit Z. ومعناها أن كلمة Zahl تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Zahl beginnt mit Z.",
+   "card": "board"
+  },
+  {
+   "n": 55,
+   "speaker": "target",
+   "text": "Zahl beginnt mit Z.",
+   "onscreen": "Zahl beginnt mit Z.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 56,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Äpfel hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Äpfel هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Äpfel hat fünf Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 57,
+   "speaker": "target",
+   "text": "Das Wort Äpfel hat fünf Buchstaben.",
+   "onscreen": "Das Wort Äpfel hat fünf Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 58,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Öl hat 2 Buchstaben. ومعناها أن عدد أحرف كلمة Öl هو 2. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Öl hat 2 Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 59,
+   "speaker": "target",
+   "text": "Das Wort Öl hat 2 Buchstaben.",
+   "onscreen": "Das Wort Öl hat 2 Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 60,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Übung hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Übung هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Übung hat fünf Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 61,
+   "speaker": "target",
+   "text": "Das Wort Übung hat fünf Buchstaben.",
+   "onscreen": "Das Wort Übung hat fünf Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 62,
+   "speaker": "narration",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board"
+  },
+  {
+   "n": 63,
+   "speaker": "target",
+   "text": "Taxi.",
+   "onscreen": "Taxi — سيارة أجرة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Taxi",
+     "tr": "سيارة أجرة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 64,
+   "speaker": "target",
+   "text": "Yoga.",
+   "onscreen": "Yoga — يوغا",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Yoga",
+     "tr": "يوغا"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 65,
+   "speaker": "target",
+   "text": "Zahl.",
+   "onscreen": "Zahl — رقم",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Zahl",
+     "tr": "رقم"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 66,
+   "speaker": "target",
+   "text": "Äpfel.",
+   "onscreen": "Äpfel — تفاح",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Äpfel",
+     "tr": "تفاح"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 67,
+   "speaker": "target",
+   "text": "Öl.",
+   "onscreen": "Öl — زيت",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Öl",
+     "tr": "زيت"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 68,
+   "speaker": "target",
+   "text": "Übung.",
+   "onscreen": "Übung — تمرين",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Übung",
+     "tr": "تمرين"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 69,
    "speaker": "quiz",
    "text": "السؤال رقم 1: ما معنى كلمة Taxi؟",
    "onscreen": "Taxi = ؟",
@@ -475,14 +657,14 @@
    ]
   },
   {
-   "n": 51,
+   "n": 70,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: سيارة أجرة. وفيها الحرف X الذي أخذناه.",
    "onscreen": "الإجابة: سيارة أجرة",
    "card": "board"
   },
   {
-   "n": 52,
+   "n": 71,
    "speaker": "quiz",
    "text": "السؤال رقم 2: ما معنى كلمة Yoga؟",
    "onscreen": "Yoga = ؟",
@@ -494,14 +676,14 @@
    ]
   },
   {
-   "n": 53,
+   "n": 72,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: يوغا. وفيها الحرف Y الذي أخذناه.",
    "onscreen": "الإجابة: يوغا",
    "card": "board"
   },
   {
-   "n": 54,
+   "n": 73,
    "speaker": "quiz",
    "text": "السؤال رقم 3: ما معنى كلمة Zahl؟",
    "onscreen": "Zahl = ؟",
@@ -513,14 +695,14 @@
    ]
   },
   {
-   "n": 55,
+   "n": 74,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: رقم. وفيها الحرف Z الذي أخذناه.",
    "onscreen": "الإجابة: رقم",
    "card": "board"
   },
   {
-   "n": 56,
+   "n": 75,
    "speaker": "quiz",
    "text": "السؤال رقم 4: ما معنى كلمة Äpfel؟",
    "onscreen": "Äpfel = ؟",
@@ -532,14 +714,14 @@
    ]
   },
   {
-   "n": 57,
+   "n": 76,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: تفاح. وفيها الحرف Ä الذي أخذناه.",
    "onscreen": "الإجابة: تفاح",
    "card": "board"
   },
   {
-   "n": 58,
+   "n": 77,
    "speaker": "quiz",
    "text": "السؤال رقم 5: ما معنى كلمة Öl؟",
    "onscreen": "Öl = ؟",
@@ -551,28 +733,28 @@
    ]
   },
   {
-   "n": 59,
+   "n": 78,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: زيت. وفيها الحرف Ö الذي أخذناه.",
    "onscreen": "الإجابة: زيت",
    "card": "board"
   },
   {
-   "n": 60,
+   "n": 79,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم X وY وZ وÄ وÖ وÜ وß. القاعدة التي يجب أن تتذكرها: الحرف X يُنطق كس، ويأتي في وسط الكلمة أو آخرها. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board"
   },
   {
-   "n": 61,
+   "n": 80,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board"
   },
   {
-   "n": 62,
+   "n": 81,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",

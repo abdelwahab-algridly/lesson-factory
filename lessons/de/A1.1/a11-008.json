@@ -9,6 +9,7 @@
   "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
+ "footer": "المعلمة أماني · A1.1",
  "blocks": [
   {
    "n": 1,
@@ -415,6 +416,187 @@
   },
   {
    "n": 44,
+   "speaker": "narration",
+   "text": "جملة تدريب: Stadt beginnt mit ST. ومعناها أن كلمة Stadt تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Stadt beginnt mit ST.",
+   "card": "board"
+  },
+  {
+   "n": 45,
+   "speaker": "target",
+   "text": "Stadt beginnt mit ST.",
+   "onscreen": "Stadt beginnt mit ST.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 46,
+   "speaker": "narration",
+   "text": "جملة تدريب: Sport beginnt mit SP. ومعناها أن كلمة Sport تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Sport beginnt mit SP.",
+   "card": "board"
+  },
+  {
+   "n": 47,
+   "speaker": "target",
+   "text": "Sport beginnt mit SP.",
+   "onscreen": "Sport beginnt mit SP.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 48,
+   "speaker": "narration",
+   "text": "جملة تدريب: Zucker beginnt mit CK. ومعناها أن كلمة Zucker تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Zucker beginnt mit CK.",
+   "card": "board"
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "Zucker beginnt mit CK.",
+   "onscreen": "Zucker beginnt mit CK.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 50,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Pferd hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Pferd هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Pferd hat fünf Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Das Wort Pferd hat fünf Buchstaben.",
+   "onscreen": "Das Wort Pferd hat fünf Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Tschüss hat sieben Buchstaben. ومعناها أن عدد أحرف كلمة Tschüss هو سبعة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Tschüss hat sieben Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 53,
+   "speaker": "target",
+   "text": "Das Wort Tschüss hat sieben Buchstaben.",
+   "onscreen": "Das Wort Tschüss hat sieben Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 54,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Junge hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Junge هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Junge hat fünf Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 55,
+   "speaker": "target",
+   "text": "Das Wort Junge hat fünf Buchstaben.",
+   "onscreen": "Das Wort Junge hat fünf Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 56,
+   "speaker": "narration",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board"
+  },
+  {
+   "n": 57,
+   "speaker": "target",
+   "text": "Stadt.",
+   "onscreen": "Stadt — مدينة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Stadt",
+     "tr": "مدينة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 58,
+   "speaker": "target",
+   "text": "Sport.",
+   "onscreen": "Sport — رياضة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Sport",
+     "tr": "رياضة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 59,
+   "speaker": "target",
+   "text": "Zucker.",
+   "onscreen": "Zucker — سكر",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Zucker",
+     "tr": "سكر"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 60,
+   "speaker": "target",
+   "text": "Pferd.",
+   "onscreen": "Pferd — حصان",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Pferd",
+     "tr": "حصان"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 61,
+   "speaker": "target",
+   "text": "Tschüss.",
+   "onscreen": "Tschüss — سلام",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Tschüss",
+     "tr": "سلام"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 62,
+   "speaker": "target",
+   "text": "Junge.",
+   "onscreen": "Junge — ولد",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Junge",
+     "tr": "ولد"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 63,
    "speaker": "quiz",
    "text": "السؤال رقم 1: ما معنى كلمة Stadt؟",
    "onscreen": "Stadt = ؟",
@@ -426,14 +608,14 @@
    ]
   },
   {
-   "n": 45,
+   "n": 64,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: مدينة. وفيها الصوت ST الذي أخذناه.",
    "onscreen": "الإجابة: مدينة",
    "card": "board"
   },
   {
-   "n": 46,
+   "n": 65,
    "speaker": "quiz",
    "text": "السؤال رقم 2: ما معنى كلمة Sport؟",
    "onscreen": "Sport = ؟",
@@ -445,14 +627,14 @@
    ]
   },
   {
-   "n": 47,
+   "n": 66,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: رياضة. وفيها الصوت SP الذي أخذناه.",
    "onscreen": "الإجابة: رياضة",
    "card": "board"
   },
   {
-   "n": 48,
+   "n": 67,
    "speaker": "quiz",
    "text": "السؤال رقم 3: ما معنى كلمة Zucker؟",
    "onscreen": "Zucker = ؟",
@@ -464,14 +646,14 @@
    ]
   },
   {
-   "n": 49,
+   "n": 68,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: سكر. وفيها الصوت CK الذي أخذناه.",
    "onscreen": "الإجابة: سكر",
    "card": "board"
   },
   {
-   "n": 50,
+   "n": 69,
    "speaker": "quiz",
    "text": "السؤال رقم 4: ما معنى كلمة Pferd؟",
    "onscreen": "Pferd = ؟",
@@ -483,14 +665,14 @@
    ]
   },
   {
-   "n": 51,
+   "n": 70,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: حصان. وفيها الصوت PF الذي أخذناه.",
    "onscreen": "الإجابة: حصان",
    "card": "board"
   },
   {
-   "n": 52,
+   "n": 71,
    "speaker": "quiz",
    "text": "السؤال رقم 5: ما معنى كلمة Tschüss؟",
    "onscreen": "Tschüss = ؟",
@@ -502,28 +684,28 @@
    ]
   },
   {
-   "n": 53,
+   "n": 72,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: سلام. وفيها الصوت TSCH الذي أخذناه.",
    "onscreen": "الإجابة: سلام",
    "card": "board"
   },
   {
-   "n": 54,
+   "n": 73,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم ST وSP وCK وPF وTSCH وNG. القاعدة التي يجب أن تتذكرها: في أول الكلمة يُنطق شت، وفي الوسط ست كما في Fenster. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board"
   },
   {
-   "n": 55,
+   "n": 74,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board"
   },
   {
-   "n": 56,
+   "n": 75,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",

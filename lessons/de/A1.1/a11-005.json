@@ -9,6 +9,7 @@
   "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
+ "footer": "المعلمة أماني · A1.1",
  "blocks": [
   {
    "n": 1,
@@ -430,6 +431,187 @@
   },
   {
    "n": 46,
+   "speaker": "narration",
+   "text": "جملة تدريب: Rot beginnt mit R. ومعناها أن كلمة Rot تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Rot beginnt mit R.",
+   "card": "board"
+  },
+  {
+   "n": 47,
+   "speaker": "target",
+   "text": "Rot beginnt mit R.",
+   "onscreen": "Rot beginnt mit R.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 48,
+   "speaker": "narration",
+   "text": "جملة تدريب: Sonne beginnt mit S. ومعناها أن كلمة Sonne تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Sonne beginnt mit S.",
+   "card": "board"
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "Sonne beginnt mit S.",
+   "onscreen": "Sonne beginnt mit S.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 50,
+   "speaker": "narration",
+   "text": "جملة تدريب: Tag beginnt mit T. ومعناها أن كلمة Tag تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Tag beginnt mit T.",
+   "card": "board"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Tag beginnt mit T.",
+   "onscreen": "Tag beginnt mit T.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Uhr hat 3 Buchstaben. ومعناها أن عدد أحرف كلمة Uhr هو ثلاثة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Uhr hat 3 Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 53,
+   "speaker": "target",
+   "text": "Das Wort Uhr hat 3 Buchstaben.",
+   "onscreen": "Das Wort Uhr hat 3 Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 54,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Vater hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Vater هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Vater hat fünf Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 55,
+   "speaker": "target",
+   "text": "Das Wort Vater hat fünf Buchstaben.",
+   "onscreen": "Das Wort Vater hat fünf Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 56,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Wasser hat sechs Buchstaben. ومعناها أن عدد أحرف كلمة Wasser هو ستة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Wasser hat sechs Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 57,
+   "speaker": "target",
+   "text": "Das Wort Wasser hat sechs Buchstaben.",
+   "onscreen": "Das Wort Wasser hat sechs Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 58,
+   "speaker": "narration",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board"
+  },
+  {
+   "n": 59,
+   "speaker": "target",
+   "text": "Rot.",
+   "onscreen": "Rot — أحمر",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Rot",
+     "tr": "أحمر"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 60,
+   "speaker": "target",
+   "text": "Sonne.",
+   "onscreen": "Sonne — شمس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Sonne",
+     "tr": "شمس"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 61,
+   "speaker": "target",
+   "text": "Tag.",
+   "onscreen": "Tag — يوم",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Tag",
+     "tr": "يوم"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 62,
+   "speaker": "target",
+   "text": "Uhr.",
+   "onscreen": "Uhr — ساعة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Uhr",
+     "tr": "ساعة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 63,
+   "speaker": "target",
+   "text": "Vater.",
+   "onscreen": "Vater — أب",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Vater",
+     "tr": "أب"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 64,
+   "speaker": "target",
+   "text": "Wasser.",
+   "onscreen": "Wasser — ماء",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Wasser",
+     "tr": "ماء"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 65,
    "speaker": "quiz",
    "text": "السؤال رقم 1: ما معنى كلمة Rot؟",
    "onscreen": "Rot = ؟",
@@ -441,14 +623,14 @@
    ]
   },
   {
-   "n": 47,
+   "n": 66,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: أحمر. وفيها الحرف R الذي أخذناه.",
    "onscreen": "الإجابة: أحمر",
    "card": "board"
   },
   {
-   "n": 48,
+   "n": 67,
    "speaker": "quiz",
    "text": "السؤال رقم 2: ما معنى كلمة Sonne؟",
    "onscreen": "Sonne = ؟",
@@ -460,14 +642,14 @@
    ]
   },
   {
-   "n": 49,
+   "n": 68,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: شمس. وفيها الحرف S الذي أخذناه.",
    "onscreen": "الإجابة: شمس",
    "card": "board"
   },
   {
-   "n": 50,
+   "n": 69,
    "speaker": "quiz",
    "text": "السؤال رقم 3: ما معنى كلمة Tag؟",
    "onscreen": "Tag = ؟",
@@ -479,14 +661,14 @@
    ]
   },
   {
-   "n": 51,
+   "n": 70,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: يوم. وفيها الحرف T الذي أخذناه.",
    "onscreen": "الإجابة: يوم",
    "card": "board"
   },
   {
-   "n": 52,
+   "n": 71,
    "speaker": "quiz",
    "text": "السؤال رقم 4: ما معنى كلمة Uhr؟",
    "onscreen": "Uhr = ؟",
@@ -498,14 +680,14 @@
    ]
   },
   {
-   "n": 53,
+   "n": 72,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: ساعة. وفيها الحرف U الذي أخذناه.",
    "onscreen": "الإجابة: ساعة",
    "card": "board"
   },
   {
-   "n": 54,
+   "n": 73,
    "speaker": "quiz",
    "text": "السؤال رقم 5: ما معنى كلمة Vater؟",
    "onscreen": "Vater = ؟",
@@ -517,28 +699,28 @@
    ]
   },
   {
-   "n": 55,
+   "n": 74,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: أب. وفيها الحرف V الذي أخذناه.",
    "onscreen": "الإجابة: أب",
    "card": "board"
   },
   {
-   "n": 56,
+   "n": 75,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم R وS وT وU وV وW. القاعدة التي يجب أن تتذكرها: الراء الألمانية من الحلق، قريبة من الغين الخفيفة في أول الكلمة. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board"
   },
   {
-   "n": 57,
+   "n": 76,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board"
   },
   {
-   "n": 58,
+   "n": 77,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",

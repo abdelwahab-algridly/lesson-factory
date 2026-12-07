@@ -9,6 +9,7 @@
   "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
+ "footer": "المعلمة أماني · A1.1",
  "blocks": [
   {
    "n": 1,
@@ -433,6 +434,158 @@
   },
   {
    "n": 48,
+   "speaker": "narration",
+   "text": "جملة تدريب: Apfel beginnt mit A. ومعناها أن كلمة Apfel تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Apfel beginnt mit A.",
+   "card": "board"
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "Apfel beginnt mit A.",
+   "onscreen": "Apfel beginnt mit A.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 50,
+   "speaker": "narration",
+   "text": "جملة تدريب: Elefant beginnt mit E. ومعناها أن كلمة Elefant تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Elefant beginnt mit E.",
+   "card": "board"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Elefant beginnt mit E.",
+   "onscreen": "Elefant beginnt mit E.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "جملة تدريب: ist beginnt mit I. ومعناها أن كلمة ist تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "ist beginnt mit I.",
+   "card": "board"
+  },
+  {
+   "n": 53,
+   "speaker": "target",
+   "text": "ist beginnt mit I.",
+   "onscreen": "ist beginnt mit I.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 54,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Obst hat vier Buchstaben. ومعناها أن عدد أحرف كلمة Obst هو أربعة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Obst hat vier Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 55,
+   "speaker": "target",
+   "text": "Das Wort Obst hat vier Buchstaben.",
+   "onscreen": "Das Wort Obst hat vier Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 56,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Uhr hat 3 Buchstaben. ومعناها أن عدد أحرف كلمة Uhr هو ثلاثة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Uhr hat 3 Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 57,
+   "speaker": "target",
+   "text": "Das Wort Uhr hat 3 Buchstaben.",
+   "onscreen": "Das Wort Uhr hat 3 Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 58,
+   "speaker": "narration",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board"
+  },
+  {
+   "n": 59,
+   "speaker": "target",
+   "text": "Apfel.",
+   "onscreen": "Apfel — تفاحة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Apfel",
+     "tr": "تفاحة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 60,
+   "speaker": "target",
+   "text": "Elefant.",
+   "onscreen": "Elefant — فيل",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Elefant",
+     "tr": "فيل"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 61,
+   "speaker": "target",
+   "text": "ist.",
+   "onscreen": "ist — هو",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "ist",
+     "tr": "هو"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 62,
+   "speaker": "target",
+   "text": "Obst.",
+   "onscreen": "Obst — فاكهة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Obst",
+     "tr": "فاكهة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 63,
+   "speaker": "target",
+   "text": "Uhr.",
+   "onscreen": "Uhr — ساعة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Uhr",
+     "tr": "ساعة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 64,
    "speaker": "quiz",
    "text": "السؤال رقم 1: ما معنى كلمة Apfel؟",
    "onscreen": "Apfel = ؟",
@@ -444,14 +597,14 @@
    ]
   },
   {
-   "n": 49,
+   "n": 65,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: تفاحة. وفيها الحرف A الذي أخذناه.",
    "onscreen": "الإجابة: تفاحة",
    "card": "board"
   },
   {
-   "n": 50,
+   "n": 66,
    "speaker": "quiz",
    "text": "السؤال رقم 2: ما معنى كلمة Elefant؟",
    "onscreen": "Elefant = ؟",
@@ -463,14 +616,14 @@
    ]
   },
   {
-   "n": 51,
+   "n": 67,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: فيل. وفيها الحرف E الذي أخذناه.",
    "onscreen": "الإجابة: فيل",
    "card": "board"
   },
   {
-   "n": 52,
+   "n": 68,
    "speaker": "quiz",
    "text": "السؤال رقم 3: ما معنى كلمة ist؟",
    "onscreen": "ist = ؟",
@@ -482,14 +635,14 @@
    ]
   },
   {
-   "n": 53,
+   "n": 69,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: هو. وفيها الحرف I الذي أخذناه.",
    "onscreen": "الإجابة: هو",
    "card": "board"
   },
   {
-   "n": 54,
+   "n": 70,
    "speaker": "quiz",
    "text": "السؤال رقم 4: ما معنى كلمة Obst؟",
    "onscreen": "Obst = ؟",
@@ -501,14 +654,14 @@
    ]
   },
   {
-   "n": 55,
+   "n": 71,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: فاكهة. وفيها الحرف O الذي أخذناه.",
    "onscreen": "الإجابة: فاكهة",
    "card": "board"
   },
   {
-   "n": 56,
+   "n": 72,
    "speaker": "quiz",
    "text": "السؤال رقم 5: ما معنى كلمة Uhr؟",
    "onscreen": "Uhr = ؟",
@@ -520,28 +673,28 @@
    ]
   },
   {
-   "n": 57,
+   "n": 73,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: ساعة. وفيها الحرف U الذي أخذناه.",
    "onscreen": "الإجابة: ساعة",
    "card": "board"
   },
   {
-   "n": 58,
+   "n": 74,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم A وE وI وO وU. القاعدة التي يجب أن تتذكرها: للحرف A مدتان، طويلة كما في Name وقصيرة كما في Mann، والمدة تغيّر المعنى. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board"
   },
   {
-   "n": 59,
+   "n": 75,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board"
   },
   {
-   "n": 60,
+   "n": 76,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",

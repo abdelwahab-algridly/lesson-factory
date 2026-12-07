@@ -9,6 +9,7 @@
   "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
+ "footer": "المعلمة أماني · A1.1",
  "blocks": [
   {
    "n": 1,
@@ -415,6 +416,187 @@
   },
   {
    "n": 44,
+   "speaker": "narration",
+   "text": "جملة تدريب: Schule beginnt mit SCH. ومعناها أن كلمة Schule تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Schule beginnt mit SCH.",
+   "card": "board"
+  },
+  {
+   "n": 45,
+   "speaker": "target",
+   "text": "Schule beginnt mit SCH.",
+   "onscreen": "Schule beginnt mit SCH.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 46,
+   "speaker": "narration",
+   "text": "جملة تدريب: Buch beginnt mit CH. ومعناها أن كلمة Buch تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Buch beginnt mit CH.",
+   "card": "board"
+  },
+  {
+   "n": 47,
+   "speaker": "target",
+   "text": "Buch beginnt mit CH.",
+   "onscreen": "Buch beginnt mit CH.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 48,
+   "speaker": "narration",
+   "text": "جملة تدريب: ein beginnt mit EI. ومعناها أن كلمة ein تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "ein beginnt mit EI.",
+   "card": "board"
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "ein beginnt mit EI.",
+   "onscreen": "ein beginnt mit EI.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 50,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Liebe hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Liebe هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Liebe hat fünf Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Das Wort Liebe hat fünf Buchstaben.",
+   "onscreen": "Das Wort Liebe hat fünf Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Haus hat vier Buchstaben. ومعناها أن عدد أحرف كلمة Haus هو أربعة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Haus hat vier Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 53,
+   "speaker": "target",
+   "text": "Das Wort Haus hat vier Buchstaben.",
+   "onscreen": "Das Wort Haus hat vier Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 54,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort neu hat 3 Buchstaben. ومعناها أن عدد أحرف كلمة neu هو ثلاثة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort neu hat 3 Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 55,
+   "speaker": "target",
+   "text": "Das Wort neu hat 3 Buchstaben.",
+   "onscreen": "Das Wort neu hat 3 Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 56,
+   "speaker": "narration",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board"
+  },
+  {
+   "n": 57,
+   "speaker": "target",
+   "text": "Schule.",
+   "onscreen": "Schule — مدرسة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Schule",
+     "tr": "مدرسة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 58,
+   "speaker": "target",
+   "text": "Buch.",
+   "onscreen": "Buch — كتاب",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Buch",
+     "tr": "كتاب"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 59,
+   "speaker": "target",
+   "text": "ein.",
+   "onscreen": "ein — واحد",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "ein",
+     "tr": "واحد"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 60,
+   "speaker": "target",
+   "text": "Liebe.",
+   "onscreen": "Liebe — حب",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Liebe",
+     "tr": "حب"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 61,
+   "speaker": "target",
+   "text": "Haus.",
+   "onscreen": "Haus — بيت",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Haus",
+     "tr": "بيت"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 62,
+   "speaker": "target",
+   "text": "neu.",
+   "onscreen": "neu — جديد",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "neu",
+     "tr": "جديد"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 63,
    "speaker": "quiz",
    "text": "السؤال رقم 1: ما معنى كلمة Schule؟",
    "onscreen": "Schule = ؟",
@@ -426,14 +608,14 @@
    ]
   },
   {
-   "n": 45,
+   "n": 64,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: مدرسة. وفيها الصوت SCH الذي أخذناه.",
    "onscreen": "الإجابة: مدرسة",
    "card": "board"
   },
   {
-   "n": 46,
+   "n": 65,
    "speaker": "quiz",
    "text": "السؤال رقم 2: ما معنى كلمة Buch؟",
    "onscreen": "Buch = ؟",
@@ -445,14 +627,14 @@
    ]
   },
   {
-   "n": 47,
+   "n": 66,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: كتاب. وفيها الصوت CH الذي أخذناه.",
    "onscreen": "الإجابة: كتاب",
    "card": "board"
   },
   {
-   "n": 48,
+   "n": 67,
    "speaker": "quiz",
    "text": "السؤال رقم 3: ما معنى كلمة ein؟",
    "onscreen": "ein = ؟",
@@ -464,14 +646,14 @@
    ]
   },
   {
-   "n": 49,
+   "n": 68,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: واحد. وفيها الصوت EI الذي أخذناه.",
    "onscreen": "الإجابة: واحد",
    "card": "board"
   },
   {
-   "n": 50,
+   "n": 69,
    "speaker": "quiz",
    "text": "السؤال رقم 4: ما معنى كلمة Liebe؟",
    "onscreen": "Liebe = ؟",
@@ -483,14 +665,14 @@
    ]
   },
   {
-   "n": 51,
+   "n": 70,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: حب. وفيها الصوت IE الذي أخذناه.",
    "onscreen": "الإجابة: حب",
    "card": "board"
   },
   {
-   "n": 52,
+   "n": 71,
    "speaker": "quiz",
    "text": "السؤال رقم 5: ما معنى كلمة Haus؟",
    "onscreen": "Haus = ؟",
@@ -502,28 +684,28 @@
    ]
   },
   {
-   "n": 53,
+   "n": 72,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: بيت. وفيها الصوت AU الذي أخذناه.",
    "onscreen": "الإجابة: بيت",
    "card": "board"
   },
   {
-   "n": 54,
+   "n": 73,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم SCH وCH وEI وIE وAU وEU. القاعدة التي يجب أن تتذكرها: ثلاثة حروف وصوت واحد هو ش. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board"
   },
   {
-   "n": 55,
+   "n": 74,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board"
   },
   {
-   "n": 56,
+   "n": 75,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",

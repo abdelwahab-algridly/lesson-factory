@@ -74,12 +74,18 @@ class Canvas:
         return getattr(self._d, name)
 
 
+def wlen(fnt, text):
+    """Width of a string as it will actually be shaped and drawn."""
+    t = "" if text is None else str(text)
+    return fnt.getlength(t, direction=direction_of(t), language="ar")
+
+
 def wrap(text, fnt, maxw):
     words = str(text).split()
     lines, cur = [], ""
     for word in words:
         cand = (cur + " " + word).strip()
-        if not cur or fnt.getlength(ar(cand)) <= maxw:
+        if not cur or wlen(fnt, cand) <= maxw:
             cur = cand
         else:
             lines.append(cur)
@@ -217,7 +223,7 @@ def _fit(lines, maxw, maxh, start, bold=False, ratio=1.34, min_size=24):
         wrapped = []
         for ln in lines:
             wrapped.extend(wrap(ln, f, maxw))
-        if len(wrapped) * size * ratio <= maxh and all(f.getlength(ar(w)) <= maxw for w in wrapped):
+        if len(wrapped) * size * ratio <= maxh and all(wlen(f, w) <= maxw for w in wrapped):
             return f, wrapped, size * ratio
         size -= 2
     f = font(min_size, bold)
@@ -231,14 +237,14 @@ def _center(d, wrapped, f, lh, cy, fill, cx=BCX):
     y = cy - (len(wrapped) * lh) / 2 + (lh - f.size) / 2
     for ln in wrapped:
         t = ar(ln)
-        d.text((cx - f.getlength(t) / 2, y), t, font=f, fill=fill)
+        d.text((cx - wlen(f, ln) / 2, y), t, font=f, fill=fill)
         y += lh
 
 
 def _heading(d, text, y, size=40, fill=None):
     f = font(size, True)
     t = ar(text)
-    d.text((BCX - f.getlength(t) / 2, y), t, font=f, fill=fill or GREEN)
+    d.text((BCX - wlen(f, text) / 2, y), t, font=f, fill=fill or GREEN)
     return y + size * 1.3
 
 
@@ -262,12 +268,12 @@ def render_card(block, lesson, lang, index, total):
         y = BCY - total / 2
         for ln in lines:
             t = ar(ln)
-            d.text((BCX - f_t.getlength(t) / 2, y), t, font=f_t, fill=GREEN)
+            d.text((BCX - wlen(f_t, ln) / 2, y), t, font=f_t, fill=GREEN)
             y += lh
         if sub:
             f_s = font(34)
             t = ar(sub)
-            d.text((BCX - f_s.getlength(t) / 2, y + 6), t, font=f_s, fill=MUTED)
+            d.text((BCX - wlen(f_s, sub) / 2, y + 6), t, font=f_s, fill=MUTED)
             y += sub_h
         d.rectangle([BCX - 80, y + 14, BCX + 80, y + 21], fill=GOLD)
 
@@ -280,17 +286,17 @@ def render_card(block, lesson, lang, index, total):
         y = BCY - total / 2
         for ln in bl:
             t = ln
-            d.text((BCX - f_b.getlength(t) / 2, y), t, font=f_b, fill=GREEN)
+            d.text((BCX - wlen(f_b, ln) / 2, y), t, font=f_b, fill=GREEN)
             y += blh
         if hl:
             y += 26
             for ln in hl:
                 t = ar(ln)
-                d.text((BCX - f_h.getlength(t) / 2, y), t, font=f_h, fill=INK)
+                d.text((BCX - wlen(f_h, ln) / 2, y), t, font=f_h, fill=INK)
                 y += hlh
         for ln in wl:
             t = ar(ln)
-            d.text((BCX - f_w.getlength(t) / 2, y), t, font=f_w, fill=MUTED)
+            d.text((BCX - wlen(f_w, ln) / 2, y), t, font=f_w, fill=MUTED)
             y += wlh
 
     elif kind == "wordlist":
@@ -313,7 +319,7 @@ def render_card(block, lesson, lang, index, total):
             tr = ar(row.get("tr", ""))
             ty = y + (row_h - f_w.size) / 2 - 2
             d.text((BX0 + 6, ty), word, font=f_w, fill=GREEN)
-            d.text((BX1 - 12 - f_t.getlength(tr), ty + 3), tr, font=f_t, fill=INK)
+            d.text((BX1 - 12 - wlen(f_t, row.get("tr", "")), ty + 3), tr, font=f_t, fill=INK)
             y += row_h
 
     elif kind == "quiz":
@@ -328,7 +334,7 @@ def render_card(block, lesson, lang, index, total):
             y = _heading(d, heading, y, 34, GOLD) + 6
         for ln in ql:
             t = ar(ln)
-            d.text((BCX - f_q.getlength(t) / 2, y), t, font=f_q, fill=INK)
+            d.text((BCX - wlen(f_q, ln) / 2, y), t, font=f_q, fill=INK)
             y += qlh
         y += 10
         for i, opt in enumerate(opts):
@@ -340,7 +346,7 @@ def render_card(block, lesson, lang, index, total):
             fb = font(30, True)
             d.text((BX1 - 41, cy - 2), bt, font=fb, fill=WHITE, anchor="mm")
             t = ar(opt)
-            d.text((BX1 - 78 - f_o.getlength(t), y + (opt_h - 6 - f_o.size) / 2), t, font=f_o, fill=INK)
+            d.text((BX1 - 78 - wlen(f_o, opt), y + (opt_h - 6 - f_o.size) / 2), t, font=f_o, fill=INK)
             y += opt_h
 
     else:  # board
@@ -353,15 +359,15 @@ def render_card(block, lesson, lang, index, total):
         y = BCY - total / 2
         if heading:
             t = ar(heading)
-            d.text((BCX - f_h.getlength(t) / 2, y), t, font=f_h, fill=GREEN)
+            d.text((BCX - wlen(f_h, heading) / 2, y), t, font=f_h, fill=GREEN)
             y += head_h
         for ln in bl:
             t = ar(ln)
-            d.text((BCX - f_b.getlength(t) / 2, y), t, font=f_b, fill=INK)
+            d.text((BCX - wlen(f_b, ln) / 2, y), t, font=f_b, fill=INK)
             y += blh
 
+    _footer(d, (lesson.get("footer") or ""))
     base, _mouth, _eyes = render_assets()
     im = im.convert("RGBA")
     im.alpha_composite(base)
-    _footer(d, "")
     return im.convert("RGB")

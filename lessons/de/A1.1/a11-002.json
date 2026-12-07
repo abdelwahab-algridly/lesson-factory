@@ -9,6 +9,7 @@
   "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
+ "footer": "المعلمة أماني · A1.1",
  "blocks": [
   {
    "n": 1,
@@ -430,6 +431,187 @@
   },
   {
    "n": 46,
+   "speaker": "narration",
+   "text": "جملة تدريب: Fisch beginnt mit F. ومعناها أن كلمة Fisch تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Fisch beginnt mit F.",
+   "card": "board"
+  },
+  {
+   "n": 47,
+   "speaker": "target",
+   "text": "Fisch beginnt mit F.",
+   "onscreen": "Fisch beginnt mit F.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 48,
+   "speaker": "narration",
+   "text": "جملة تدريب: Garten beginnt mit G. ومعناها أن كلمة Garten تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Garten beginnt mit G.",
+   "card": "board"
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "Garten beginnt mit G.",
+   "onscreen": "Garten beginnt mit G.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 50,
+   "speaker": "narration",
+   "text": "جملة تدريب: Haus beginnt mit H. ومعناها أن كلمة Haus تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Haus beginnt mit H.",
+   "card": "board"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Haus beginnt mit H.",
+   "onscreen": "Haus beginnt mit H.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort ist hat 3 Buchstaben. ومعناها أن عدد أحرف كلمة ist هو ثلاثة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort ist hat 3 Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 53,
+   "speaker": "target",
+   "text": "Das Wort ist hat 3 Buchstaben.",
+   "onscreen": "Das Wort ist hat 3 Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 54,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Ja hat 2 Buchstaben. ومعناها أن عدد أحرف كلمة Ja هو 2. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Ja hat 2 Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 55,
+   "speaker": "target",
+   "text": "Das Wort Ja hat 2 Buchstaben.",
+   "onscreen": "Das Wort Ja hat 2 Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 56,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Katze hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Katze هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Katze hat fünf Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 57,
+   "speaker": "target",
+   "text": "Das Wort Katze hat fünf Buchstaben.",
+   "onscreen": "Das Wort Katze hat fünf Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 58,
+   "speaker": "narration",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board"
+  },
+  {
+   "n": 59,
+   "speaker": "target",
+   "text": "Fisch.",
+   "onscreen": "Fisch — سمكة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Fisch",
+     "tr": "سمكة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 60,
+   "speaker": "target",
+   "text": "Garten.",
+   "onscreen": "Garten — حديقة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Garten",
+     "tr": "حديقة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 61,
+   "speaker": "target",
+   "text": "Haus.",
+   "onscreen": "Haus — بيت",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Haus",
+     "tr": "بيت"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 62,
+   "speaker": "target",
+   "text": "ist.",
+   "onscreen": "ist — هو",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "ist",
+     "tr": "هو"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 63,
+   "speaker": "target",
+   "text": "Ja.",
+   "onscreen": "Ja — نعم",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Ja",
+     "tr": "نعم"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 64,
+   "speaker": "target",
+   "text": "Katze.",
+   "onscreen": "Katze — قطة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Katze",
+     "tr": "قطة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 65,
    "speaker": "quiz",
    "text": "السؤال رقم 1: ما معنى كلمة Fisch؟",
    "onscreen": "Fisch = ؟",
@@ -441,14 +623,14 @@
    ]
   },
   {
-   "n": 47,
+   "n": 66,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: سمكة. وفيها الحرف F الذي أخذناه.",
    "onscreen": "الإجابة: سمكة",
    "card": "board"
   },
   {
-   "n": 48,
+   "n": 67,
    "speaker": "quiz",
    "text": "السؤال رقم 2: ما معنى كلمة Garten؟",
    "onscreen": "Garten = ؟",
@@ -460,14 +642,14 @@
    ]
   },
   {
-   "n": 49,
+   "n": 68,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: حديقة. وفيها الحرف G الذي أخذناه.",
    "onscreen": "الإجابة: حديقة",
    "card": "board"
   },
   {
-   "n": 50,
+   "n": 69,
    "speaker": "quiz",
    "text": "السؤال رقم 3: ما معنى كلمة Haus؟",
    "onscreen": "Haus = ؟",
@@ -479,14 +661,14 @@
    ]
   },
   {
-   "n": 51,
+   "n": 70,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: بيت. وفيها الحرف H الذي أخذناه.",
    "onscreen": "الإجابة: بيت",
    "card": "board"
   },
   {
-   "n": 52,
+   "n": 71,
    "speaker": "quiz",
    "text": "السؤال رقم 4: ما معنى كلمة ist؟",
    "onscreen": "ist = ؟",
@@ -498,14 +680,14 @@
    ]
   },
   {
-   "n": 53,
+   "n": 72,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: هو. وفيها الحرف I الذي أخذناه.",
    "onscreen": "الإجابة: هو",
    "card": "board"
   },
   {
-   "n": 54,
+   "n": 73,
    "speaker": "quiz",
    "text": "السؤال رقم 5: ما معنى كلمة Ja؟",
    "onscreen": "Ja = ؟",
@@ -517,28 +699,28 @@
    ]
   },
   {
-   "n": 55,
+   "n": 74,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: نعم. وفيها الحرف J الذي أخذناه.",
    "onscreen": "الإجابة: نعم",
    "card": "board"
   },
   {
-   "n": 56,
+   "n": 75,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم F وG وH وI وJ وK. القاعدة التي يجب أن تتذكرها: الحرف V أيضاً يُنطق ف، فكلمة Vater تُنطق Fater لا ڤاتر. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board"
   },
   {
-   "n": 57,
+   "n": 76,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board"
   },
   {
-   "n": 58,
+   "n": 77,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",

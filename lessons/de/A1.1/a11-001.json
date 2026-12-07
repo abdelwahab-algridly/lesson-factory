@@ -9,11 +9,12 @@
   "target": "de-DE-TanjaNeural"
  },
  "duration_target_sec": 600,
+ "footer": "المعلمة أماني · A1.1",
  "blocks": [
   {
    "n": 1,
    "speaker": "title",
-   "text": "أهلاً بك في أول درس في سلسلة النطق الألماني. هذا الدرس أساس كل ما بعده، ولا يحتاج منك إلا أن تسمع وتكرر بصوت عالٍ. سنأخذ خمسة عناصر، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
+   "text": "أهلاً بك في أول درس في سلسلة النطق الألماني، ومعك أماني. هذا الدرس أساس كل ما بعده، ولا يحتاج منك إلا أن تسمع وتكرر بصوت عالٍ. سنأخذ خمسة عناصر، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
    "onscreen": "الدرس 1: نطق الحروف الألمانية: A · B · C · D · E",
    "card": "title",
    "sub": "A1.1 · النطق"
@@ -388,6 +389,158 @@
   },
   {
    "n": 42,
+   "speaker": "narration",
+   "text": "جملة تدريب: Apfel beginnt mit A. ومعناها أن كلمة Apfel تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Apfel beginnt mit A.",
+   "card": "board"
+  },
+  {
+   "n": 43,
+   "speaker": "target",
+   "text": "Apfel beginnt mit A.",
+   "onscreen": "Apfel beginnt mit A.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 44,
+   "speaker": "narration",
+   "text": "جملة تدريب: Buch beginnt mit B. ومعناها أن كلمة Buch تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Buch beginnt mit B.",
+   "card": "board"
+  },
+  {
+   "n": 45,
+   "speaker": "target",
+   "text": "Buch beginnt mit B.",
+   "onscreen": "Buch beginnt mit B.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 46,
+   "speaker": "narration",
+   "text": "جملة تدريب: Computer beginnt mit C. ومعناها أن كلمة Computer تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Computer beginnt mit C.",
+   "card": "board"
+  },
+  {
+   "n": 47,
+   "speaker": "target",
+   "text": "Computer beginnt mit C.",
+   "onscreen": "Computer beginnt mit C.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 48,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Danke hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Danke هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Danke hat fünf Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "Das Wort Danke hat fünf Buchstaben.",
+   "onscreen": "Das Wort Danke hat fünf Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 50,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Elefant hat sieben Buchstaben. ومعناها أن عدد أحرف كلمة Elefant هو سبعة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Elefant hat sieben Buchstaben.",
+   "card": "board"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Das Wort Elefant hat sieben Buchstaben.",
+   "onscreen": "Das Wort Elefant hat sieben Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0
+  },
+  {
+   "n": 52,
+   "speaker": "narration",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board"
+  },
+  {
+   "n": 53,
+   "speaker": "target",
+   "text": "Apfel.",
+   "onscreen": "Apfel — تفاحة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Apfel",
+     "tr": "تفاحة"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 54,
+   "speaker": "target",
+   "text": "Buch.",
+   "onscreen": "Buch — كتاب",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Buch",
+     "tr": "كتاب"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 55,
+   "speaker": "target",
+   "text": "Computer.",
+   "onscreen": "Computer — حاسوب",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Computer",
+     "tr": "حاسوب"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 56,
+   "speaker": "target",
+   "text": "Danke.",
+   "onscreen": "Danke — شكراً",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Danke",
+     "tr": "شكراً"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 57,
+   "speaker": "target",
+   "text": "Elefant.",
+   "onscreen": "Elefant — فيل",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Elefant",
+     "tr": "فيل"
+    }
+   ],
+   "extra_pause": 2.0
+  },
+  {
+   "n": 58,
    "speaker": "quiz",
    "text": "السؤال رقم 1: ما معنى كلمة Apfel؟",
    "onscreen": "Apfel = ؟",
@@ -399,14 +552,14 @@
    ]
   },
   {
-   "n": 43,
+   "n": 59,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: تفاحة. وفيها الحرف A الذي أخذناه.",
    "onscreen": "الإجابة: تفاحة",
    "card": "board"
   },
   {
-   "n": 44,
+   "n": 60,
    "speaker": "quiz",
    "text": "السؤال رقم 2: ما معنى كلمة Buch؟",
    "onscreen": "Buch = ؟",
@@ -418,14 +571,14 @@
    ]
   },
   {
-   "n": 45,
+   "n": 61,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: كتاب. وفيها الحرف B الذي أخذناه.",
    "onscreen": "الإجابة: كتاب",
    "card": "board"
   },
   {
-   "n": 46,
+   "n": 62,
    "speaker": "quiz",
    "text": "السؤال رقم 3: ما معنى كلمة Computer؟",
    "onscreen": "Computer = ؟",
@@ -437,14 +590,14 @@
    ]
   },
   {
-   "n": 47,
+   "n": 63,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: حاسوب. وفيها الحرف C الذي أخذناه.",
    "onscreen": "الإجابة: حاسوب",
    "card": "board"
   },
   {
-   "n": 48,
+   "n": 64,
    "speaker": "quiz",
    "text": "السؤال رقم 4: ما معنى كلمة Danke؟",
    "onscreen": "Danke = ؟",
@@ -456,14 +609,14 @@
    ]
   },
   {
-   "n": 49,
+   "n": 65,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: شكراً. وفيها الحرف D الذي أخذناه.",
    "onscreen": "الإجابة: شكراً",
    "card": "board"
   },
   {
-   "n": 50,
+   "n": 66,
    "speaker": "quiz",
    "text": "السؤال رقم 5: ما معنى كلمة Elefant؟",
    "onscreen": "Elefant = ؟",
@@ -475,28 +628,28 @@
    ]
   },
   {
-   "n": 51,
+   "n": 67,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: فيل. وفيها الحرف E الذي أخذناه.",
    "onscreen": "الإجابة: فيل",
    "card": "board"
   },
   {
-   "n": 52,
+   "n": 68,
    "speaker": "narration",
    "text": "لنلخص. أخذنا اليوم A وB وC وD وE. القاعدة التي يجب أن تتذكرها: للحرف A مدتان، طويلة كما في Name وقصيرة كما في Mann، والمدة تغيّر المعنى. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board"
   },
   {
-   "n": 53,
+   "n": 69,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board"
   },
   {
-   "n": 54,
+   "n": 70,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",
