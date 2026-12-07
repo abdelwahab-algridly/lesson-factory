@@ -1,6 +1,6 @@
 {
  "id": "a11-008",
- "title": "أصوات مركبة أخرى: ST · SP · CK · PF · TSCH · NG",
+ "title": "الأصوات المركبة: EI · IE · AU · EU",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
@@ -14,8 +14,8 @@
   {
    "n": 1,
    "speaker": "title",
-   "text": "أهلاً بك في الدرس رقم 8. نواصل اليوم طريق النطق الألماني، وسنأخذ ستة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
-   "onscreen": "الدرس 8: أصوات مركبة أخرى: ST · SP · CK · PF · TSCH · NG",
+   "text": "أهلاً بك في الدرس رقم 8. نواصل اليوم طريق النطق الألماني، وسنأخذ أربعة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
+   "onscreen": "الدرس 8: الأصوات المركبة: EI · IE · AU · EU",
    "card": "title",
    "sub": "A1.1 · النطق",
    "bar": ""
@@ -23,29 +23,29 @@
   {
    "n": 2,
    "speaker": "letter",
-   "text": "نبدأ بالصوت المركب ST. يُسمى في الألمانية إس تيه، وصوته شت في أول الكلمة. أول كلمة: Stadt، ومعناها مدينة.",
-   "onscreen": "Stadt = مدينة",
+   "text": "نبدأ بالصوت المركب EI. يُسمى في الألمانية إيه إي، وصوته آي. أول كلمة: ein، ومعناها واحد.",
+   "onscreen": "ein = واحد",
    "card": "letter",
-   "big": "ST",
-   "heading": "اسم الحرف: إس تيه · ST",
-   "bar": "مدينة"
+   "big": "EI",
+   "heading": "اسم الحرف: إيه إي · EI",
+   "bar": "واحد"
   },
   {
    "n": 3,
    "speaker": "target",
-   "text": "Stadt.",
-   "onscreen": "Stadt — مدينة",
+   "text": "ein.",
+   "onscreen": "ein — واحد",
    "card": "letter",
-   "big": "ST",
+   "big": "EI",
    "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "مدينة"
+   "bar": "واحد"
   },
   {
    "n": 4,
    "speaker": "target",
-   "text": "Stadt … Stadt.",
-   "onscreen": "Stadt",
+   "text": "ein … ein.",
+   "onscreen": "ein",
    "card": "board",
    "extra_pause": 1.5,
    "bar": "",
@@ -54,27 +54,27 @@
   {
    "n": 5,
    "speaker": "target",
-   "text": "Straße … Straße.",
-   "onscreen": "Straße = شارع",
+   "text": "Wein … Wein.",
+   "onscreen": "Wein = نبيذ",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "شارع",
+   "bar": "نبيذ",
    "rate": "-12%"
   },
   {
    "n": 6,
    "speaker": "target",
-   "text": "Sport … Sport.",
-   "onscreen": "Sport = رياضة",
+   "text": "mein … mein.",
+   "onscreen": "mein = خاصتي",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "رياضة",
+   "bar": "خاصتي",
    "rate": "-12%"
   },
   {
    "n": 7,
    "speaker": "narration",
-   "text": "انتبه هنا: في أول الكلمة يُنطق شت، وفي الوسط ست كما في Fenster.",
+   "text": "انتبه هنا: الحرفان EI يُنطقان آي، عكس IE الذي يُنطق إي طويلة.",
    "onscreen": "انتبه",
    "card": "board",
    "bar": ""
@@ -82,17 +82,17 @@
   {
    "n": 8,
    "speaker": "target",
-   "text": "Es, Teh, Ah, Deh, Teh. Stadt. Stadt.",
-   "onscreen": "S · T · A · D · T — Stadt",
+   "text": "Eh, Ih, En. ein. ein.",
+   "onscreen": "E · I · N — ein",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "مدينة",
+   "bar": "واحد",
    "rate": "-12%"
   },
   {
    "n": 9,
    "speaker": "narration",
-   "text": "Stadt فيها خمسة أحرف. أول حرف إس، وبعده تيه وآه وديه وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "text": "ein فيها ثلاثة أحرف. أول حرف إيه، وبعده إي وإن. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
@@ -100,58 +100,58 @@
   {
    "n": 10,
    "speaker": "letter",
-   "text": "ننتقل إلى الصوت المركب SP. يُسمى إس بيه، وصوته شب في أول الكلمة. وكلمة Sport معناها رياضة.",
-   "onscreen": "Sport = رياضة",
+   "text": "ننتقل إلى الصوت المركب IE. يُسمى إي إي، وصوته إي طويلة. وكلمة Liebe معناها حب.",
+   "onscreen": "Liebe = حب",
    "card": "letter",
-   "big": "SP",
-   "heading": "اسم الحرف: إس بيه · SP",
-   "bar": "رياضة"
+   "big": "IE",
+   "heading": "اسم الحرف: إي إي · IE",
+   "bar": "حب"
   },
   {
    "n": 11,
    "speaker": "target",
-   "text": "Sport.",
-   "onscreen": "Sport — رياضة",
+   "text": "Liebe.",
+   "onscreen": "Liebe — حب",
    "card": "letter",
-   "big": "SP",
+   "big": "IE",
    "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "رياضة"
+   "bar": "حب"
   },
   {
    "n": 12,
    "speaker": "target",
-   "text": "Sport … Sport.",
-   "onscreen": "Sport = رياضة",
+   "text": "Liebe … Liebe.",
+   "onscreen": "Liebe = حب",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "رياضة",
+   "bar": "حب",
    "rate": "-12%"
   },
   {
    "n": 13,
    "speaker": "target",
-   "text": "Spiel … Spiel.",
-   "onscreen": "Spiel = لعبة",
+   "text": "vier … vier.",
+   "onscreen": "vier = أربعة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "لعبة",
+   "bar": "أربعة",
    "rate": "-12%"
   },
   {
    "n": 14,
    "speaker": "target",
-   "text": "spät … spät.",
-   "onscreen": "spät = متأخر",
+   "text": "Bier … Bier.",
+   "onscreen": "Bier = بيرة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "متأخر",
+   "bar": "بيرة",
    "rate": "-12%"
   },
   {
    "n": 15,
    "speaker": "narration",
-   "text": "انتبه هنا: في أول الكلمة يُنطق شب، وفي الوسط سب كما في Wespe.",
+   "text": "انتبه هنا: الحرفان IE يُنطقان إي طويلة، وهذا أشهر خطأ للمبتدئ.",
    "onscreen": "انتبه",
    "card": "board",
    "bar": ""
@@ -159,17 +159,17 @@
   {
    "n": 16,
    "speaker": "target",
-   "text": "Es, Peh, Oh, Er, Teh. Sport. Sport.",
-   "onscreen": "S · P · O · R · T — Sport",
+   "text": "El, Ih, Eh, Beh, Eh. Liebe. Liebe.",
+   "onscreen": "L · I · E · B · E — Liebe",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "رياضة",
+   "bar": "حب",
    "rate": "-12%"
   },
   {
    "n": 17,
    "speaker": "narration",
-   "text": "Sport فيها خمسة أحرف. أول حرف إس، وبعده بيه وأو وإر وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "text": "Liebe فيها خمسة أحرف. أول حرف إل، وبعده إي وإيه وبيه وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
@@ -177,58 +177,58 @@
   {
    "n": 18,
    "speaker": "letter",
-   "text": "ننتقل إلى الصوت المركب CK. يُسمى تسيه كا، وصوته ك. وكلمة Zucker معناها سكر.",
-   "onscreen": "Zucker = سكر",
+   "text": "ننتقل إلى الصوت المركب AU. يُسمى آه أو، وصوته آو. وكلمة Haus معناها بيت.",
+   "onscreen": "Haus = بيت",
    "card": "letter",
-   "big": "CK",
-   "heading": "اسم الحرف: تسيه كا · CK",
-   "bar": "سكر"
+   "big": "AU",
+   "heading": "اسم الحرف: آه أو · AU",
+   "bar": "بيت"
   },
   {
    "n": 19,
    "speaker": "target",
-   "text": "Zucker.",
-   "onscreen": "Zucker — سكر",
+   "text": "Haus.",
+   "onscreen": "Haus — بيت",
    "card": "letter",
-   "big": "CK",
+   "big": "AU",
    "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "سكر"
+   "bar": "بيت"
   },
   {
    "n": 20,
    "speaker": "target",
-   "text": "Zucker … Zucker.",
-   "onscreen": "Zucker",
+   "text": "Haus … Haus.",
+   "onscreen": "Haus = بيت",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "",
+   "bar": "بيت",
    "rate": "-12%"
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "packen … packen.",
-   "onscreen": "packen = يحزم",
+   "text": "Baum … Baum.",
+   "onscreen": "Baum = شجرة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "يحزم",
+   "bar": "شجرة",
    "rate": "-12%"
   },
   {
    "n": 22,
    "speaker": "target",
-   "text": "Brücke … Brücke.",
-   "onscreen": "Brücke = جسر",
+   "text": "Frau … Frau.",
+   "onscreen": "Frau = امرأة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "جسر",
+   "bar": "امرأة",
    "rate": "-12%"
   },
   {
    "n": 23,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرفان CK يُنطقان ك، ويقصران الحركة قبلهما.",
+   "text": "انتبه هنا: الحرفان AU يُنطقان آو، صوت واحد لا حرفان.",
    "onscreen": "انتبه",
    "card": "board",
    "bar": ""
@@ -236,17 +236,17 @@
   {
    "n": 24,
    "speaker": "target",
-   "text": "Zett, Uh, Zeh, Kah, Eh, Er. Zucker. Zucker.",
-   "onscreen": "Z · U · C · K · E · R — Zucker",
+   "text": "Ha, Ah, Uh, Es. Haus. Haus.",
+   "onscreen": "H · A · U · S — Haus",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "سكر",
+   "bar": "بيت",
    "rate": "-12%"
   },
   {
    "n": 25,
    "speaker": "narration",
-   "text": "Zucker فيها ستة أحرف. أول حرف تسيت، وبعده أو وتسيه وكا وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "text": "Haus فيها أربعة أحرف. أول حرف ها، وبعده آه وأو وإس. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
@@ -254,29 +254,29 @@
   {
    "n": 26,
    "speaker": "letter",
-   "text": "ننتقل إلى الصوت المركب PF. يُسمى بيه إف، وصوته پف. وكلمة Pferd معناها حصان.",
-   "onscreen": "Pferd = حصان",
+   "text": "الصوت المركب التالي EU. يُسمى إيه أو، وصوته أوي. ومثال عليه: neu، ومعناها جديد.",
+   "onscreen": "neu = جديد",
    "card": "letter",
-   "big": "PF",
-   "heading": "اسم الحرف: بيه إف · PF",
-   "bar": "حصان"
+   "big": "EU",
+   "heading": "اسم الحرف: إيه أو · EU",
+   "bar": "جديد"
   },
   {
    "n": 27,
    "speaker": "target",
-   "text": "Pferd.",
-   "onscreen": "Pferd — حصان",
+   "text": "neu.",
+   "onscreen": "neu — جديد",
    "card": "letter",
-   "big": "PF",
+   "big": "EU",
    "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "حصان"
+   "bar": "جديد"
   },
   {
    "n": 28,
    "speaker": "target",
-   "text": "Pferd … Pferd.",
-   "onscreen": "Pferd",
+   "text": "neu … neu.",
+   "onscreen": "neu",
    "card": "board",
    "extra_pause": 1.5,
    "bar": "",
@@ -285,27 +285,27 @@
   {
    "n": 29,
    "speaker": "target",
-   "text": "Kopf … Kopf.",
-   "onscreen": "Kopf = رأس",
+   "text": "neun … neun.",
+   "onscreen": "neun = تسعة",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "رأس",
+   "bar": "تسعة",
    "rate": "-12%"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "Pflanze … Pflanze.",
-   "onscreen": "Pflanze = نبات",
+   "text": "Häuser … Häuser.",
+   "onscreen": "Häuser = بيوت",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "نبات",
+   "bar": "بيوت",
    "rate": "-12%"
   },
   {
    "n": 31,
    "speaker": "narration",
-   "text": "انتبه هنا: PF صوت واحد، پ ثم ف من دون فاصل.",
+   "text": "انتبه هنا: EU وÄU كلاهما يُنطق أوي.",
    "onscreen": "انتبه",
    "card": "board",
    "bar": ""
@@ -313,386 +313,182 @@
   {
    "n": 32,
    "speaker": "target",
-   "text": "Peh, Ef, Eh, Er, Deh. Pferd. Pferd.",
-   "onscreen": "P · F · E · R · D — Pferd",
+   "text": "En, Eh, Uh. neu. neu.",
+   "onscreen": "N · E · U — neu",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "حصان",
+   "bar": "جديد",
    "rate": "-12%"
   },
   {
    "n": 33,
    "speaker": "narration",
-   "text": "Pferd فيها خمسة أحرف. أول حرف بيه، وبعده إف وإيه وإر وديه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "text": "neu فيها ثلاثة أحرف. أول حرف إن، وبعده إيه وأو. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
    "n": 34,
-   "speaker": "letter",
-   "text": "ننتقل إلى الصوت المركب TSCH. يُسمى تيه إس تسيه ها، وصوته تش. وكلمة Tschüss معناها سلام.",
-   "onscreen": "Tschüss = سلام",
-   "card": "letter",
-   "big": "TSCH",
-   "heading": "اسم الحرف: تيه إس تسيه ها · TSCH",
-   "bar": "سلام"
-  },
-  {
-   "n": 35,
-   "speaker": "target",
-   "text": "Tschüss.",
-   "onscreen": "Tschüss — سلام",
-   "card": "letter",
-   "big": "TSCH",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "سلام"
-  },
-  {
-   "n": 36,
-   "speaker": "target",
-   "text": "Tschüss … Tschüss.",
-   "onscreen": "Tschüss",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
-  },
-  {
-   "n": 37,
-   "speaker": "target",
-   "text": "Deutsch … Deutsch.",
-   "onscreen": "Deutsch = الألمانية",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "الألمانية",
-   "rate": "-12%"
-  },
-  {
-   "n": 38,
-   "speaker": "target",
-   "text": "Matsch … Matsch.",
-   "onscreen": "Matsch = طين",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "طين",
-   "rate": "-12%"
-  },
-  {
-   "n": 39,
-   "speaker": "narration",
-   "text": "انتبه هنا: TSCH يُنطق تش كما في العربية.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 40,
-   "speaker": "target",
-   "text": "Teh, Es, Zeh, Ha, Üh, Es, Es. Tschüss. Tschüss.",
-   "onscreen": "T · S · C · H · Ü · S · S — Tschüss",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "سلام",
-   "rate": "-12%"
-  },
-  {
-   "n": 41,
-   "speaker": "narration",
-   "text": "Tschüss فيها سبعة أحرف. أول حرف تيه، وبعده إس وتسيه وها وأو أوملاوت وإس وإس. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 42,
-   "speaker": "letter",
-   "text": "الصوت المركب التالي NG. يُسمى إن جيه، وصوته نغ خفيفة. ومثال عليه: Junge، ومعناها ولد.",
-   "onscreen": "Junge = ولد",
-   "card": "letter",
-   "big": "NG",
-   "heading": "اسم الحرف: إن جيه · NG",
-   "bar": "ولد"
-  },
-  {
-   "n": 43,
-   "speaker": "target",
-   "text": "Junge.",
-   "onscreen": "Junge — ولد",
-   "card": "letter",
-   "big": "NG",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "ولد"
-  },
-  {
-   "n": 44,
-   "speaker": "target",
-   "text": "Junge … Junge.",
-   "onscreen": "Junge",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
-  },
-  {
-   "n": 45,
-   "speaker": "target",
-   "text": "singen … singen.",
-   "onscreen": "singen = يغني",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "يغني",
-   "rate": "-12%"
-  },
-  {
-   "n": 46,
-   "speaker": "target",
-   "text": "lange … lange.",
-   "onscreen": "lange = طويلاً",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "طويلاً",
-   "rate": "-12%"
-  },
-  {
-   "n": 47,
-   "speaker": "narration",
-   "text": "انتبه هنا: NG صوت واحد يخرج من الأنف، ولا تنطق الجيم بعده.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 48,
-   "speaker": "target",
-   "text": "Jott, Uh, En, Geh, Eh. Junge. Junge.",
-   "onscreen": "J · U · N · G · E — Junge",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "ولد",
-   "rate": "-12%"
-  },
-  {
-   "n": 49,
-   "speaker": "narration",
-   "text": "Junge فيها خمسة أحرف. أول حرف يوت، وبعده أو وإن وجيه وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 50,
    "speaker": "wordlist",
    "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
    "onscreen": "كلمات الدرس",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Stadt",
-     "tr": "مدينة"
+     "word": "ein",
+     "tr": "واحد"
     },
     {
-     "word": "Sport",
-     "tr": "رياضة"
+     "word": "Liebe",
+     "tr": "حب"
     },
     {
-     "word": "Zucker",
-     "tr": "سكر"
+     "word": "Haus",
+     "tr": "بيت"
     },
     {
-     "word": "Pferd",
-     "tr": "حصان"
-    },
-    {
-     "word": "Tschüss",
-     "tr": "سلام"
-    },
-    {
-     "word": "Junge",
-     "tr": "ولد"
+     "word": "neu",
+     "tr": "جديد"
     }
    ],
    "bar": "كلمات الدرس"
   },
   {
-   "n": 51,
+   "n": 35,
    "speaker": "target",
-   "text": "Stadt · Sport · Zucker.",
-   "onscreen": "Stadt · Sport · Zucker",
+   "text": "ein · Liebe.",
+   "onscreen": "ein · Liebe",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Stadt",
-     "tr": "مدينة"
+     "word": "ein",
+     "tr": "واحد"
     },
     {
-     "word": "Sport",
-     "tr": "رياضة"
-    },
-    {
-     "word": "Zucker",
-     "tr": "سكر"
+     "word": "Liebe",
+     "tr": "حب"
     }
    ],
    "extra_pause": 2.5,
    "bar": "كلمات الدرس"
   },
   {
-   "n": 52,
+   "n": 36,
    "speaker": "target",
-   "text": "Pferd · Tschüss · Junge.",
-   "onscreen": "Pferd · Tschüss · Junge",
+   "text": "Haus · neu.",
+   "onscreen": "Haus · neu",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Pferd",
-     "tr": "حصان"
+     "word": "Haus",
+     "tr": "بيت"
     },
     {
-     "word": "Tschüss",
-     "tr": "سلام"
-    },
-    {
-     "word": "Junge",
-     "tr": "ولد"
+     "word": "neu",
+     "tr": "جديد"
     }
    ],
    "extra_pause": 2.5,
    "bar": "كلمات الدرس"
   },
   {
-   "n": 53,
+   "n": 37,
    "speaker": "target",
-   "text": "Stadt: Es, Teh, Ah, Deh, Teh. Stadt. Stadt.",
-   "onscreen": "Stadt — إس · تيه · آه · ديه · تيه",
+   "text": "ein: Eh, Ih, En. ein. ein.",
+   "onscreen": "ein — إيه · إي · إن",
    "card": "board",
    "extra_pause": 2.5,
-   "bar": "مدينة"
+   "bar": "واحد"
   },
   {
-   "n": 54,
+   "n": 38,
    "speaker": "target",
-   "text": "Sport: Es, Peh, Oh, Er, Teh. Sport. Sport.",
-   "onscreen": "Sport — إس · بيه · أو · إر · تيه",
+   "text": "Liebe: El, Ih, Eh, Beh, Eh. Liebe. Liebe.",
+   "onscreen": "Liebe — إل · إي · إيه · بيه · إيه",
    "card": "board",
    "extra_pause": 2.5,
-   "bar": "رياضة"
+   "bar": "حب"
   },
   {
-   "n": 55,
+   "n": 39,
    "speaker": "target",
-   "text": "Zucker: Zett, Uh, Zeh, Kah, Eh, Er. Zucker. Zucker.",
-   "onscreen": "Zucker — تسيت · أو · تسيه · كا · إيه · إر",
+   "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
+   "onscreen": "Haus — ها · آه · أو · إس",
    "card": "board",
    "extra_pause": 2.5,
-   "bar": "سكر"
+   "bar": "بيت"
   },
   {
-   "n": 56,
+   "n": 40,
    "speaker": "narration",
-   "text": "جملة تدريب: Stadt beginnt mit ST. ومعناها أن كلمة Stadt تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Stadt beginnt mit ST.",
+   "text": "جملة تدريب: ein beginnt mit EI. ومعناها أن كلمة ein تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "ein beginnt mit EI.",
    "card": "board",
-   "bar": "كلمة Stadt تبدأ بحرف ST"
+   "bar": "كلمة ein تبدأ بحرف EI"
   },
   {
-   "n": 57,
+   "n": 41,
    "speaker": "target",
-   "text": "Stadt beginnt mit ST.",
-   "onscreen": "Stadt beginnt mit ST.",
+   "text": "ein beginnt mit EI.",
+   "onscreen": "ein beginnt mit EI.",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "كلمة Stadt تبدأ بحرف ST"
+   "bar": "كلمة ein تبدأ بحرف EI"
   },
   {
-   "n": 58,
+   "n": 42,
    "speaker": "narration",
-   "text": "جملة تدريب: Sport beginnt mit SP. ومعناها أن كلمة Sport تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Sport beginnt mit SP.",
+   "text": "جملة تدريب: Liebe beginnt mit IE. ومعناها أن كلمة Liebe تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Liebe beginnt mit IE.",
    "card": "board",
-   "bar": "كلمة Sport تبدأ بحرف SP"
+   "bar": "كلمة Liebe تبدأ بحرف IE"
   },
   {
-   "n": 59,
+   "n": 43,
    "speaker": "target",
-   "text": "Sport beginnt mit SP.",
-   "onscreen": "Sport beginnt mit SP.",
+   "text": "Liebe beginnt mit IE.",
+   "onscreen": "Liebe beginnt mit IE.",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "كلمة Sport تبدأ بحرف SP"
+   "bar": "كلمة Liebe تبدأ بحرف IE"
   },
   {
-   "n": 60,
+   "n": 44,
    "speaker": "narration",
-   "text": "جملة تدريب: Zucker beginnt mit CK. ومعناها أن كلمة Zucker تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Zucker beginnt mit CK.",
+   "text": "جملة تدريب: Haus beginnt mit AU. ومعناها أن كلمة Haus تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Haus beginnt mit AU.",
    "card": "board",
-   "bar": "كلمة Zucker تبدأ بحرف CK"
+   "bar": "كلمة Haus تبدأ بحرف AU"
   },
   {
-   "n": 61,
+   "n": 45,
    "speaker": "target",
-   "text": "Zucker beginnt mit CK.",
-   "onscreen": "Zucker beginnt mit CK.",
+   "text": "Haus beginnt mit AU.",
+   "onscreen": "Haus beginnt mit AU.",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "كلمة Zucker تبدأ بحرف CK"
+   "bar": "كلمة Haus تبدأ بحرف AU"
   },
   {
-   "n": 62,
+   "n": 46,
    "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Pferd hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Pferd هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Pferd hat fünf Buchstaben.",
+   "text": "جملة ثانية: Das Wort neu hat 3 Buchstaben. ومعناها أن عدد أحرف كلمة neu هو ثلاثة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort neu hat 3 Buchstaben.",
    "card": "board",
-   "bar": "كلمة Pferd تبدأ بحرف PF"
+   "bar": "كلمة neu تبدأ بحرف EU"
   },
   {
-   "n": 63,
+   "n": 47,
    "speaker": "target",
-   "text": "Das Wort Pferd hat fünf Buchstaben.",
-   "onscreen": "Das Wort Pferd hat fünf Buchstaben.",
+   "text": "Das Wort neu hat 3 Buchstaben.",
+   "onscreen": "Das Wort neu hat 3 Buchstaben.",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "كلمة Pferd تبدأ بحرف PF"
+   "bar": "كلمة neu تبدأ بحرف EU"
   },
   {
-   "n": 64,
-   "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Tschüss hat sieben Buchstaben. ومعناها أن عدد أحرف كلمة Tschüss هو سبعة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Tschüss hat sieben Buchstaben.",
-   "card": "board",
-   "bar": "كلمة Tschüss تبدأ بحرف TSCH"
-  },
-  {
-   "n": 65,
-   "speaker": "target",
-   "text": "Das Wort Tschüss hat sieben Buchstaben.",
-   "onscreen": "Das Wort Tschüss hat sieben Buchstaben.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Tschüss تبدأ بحرف TSCH"
-  },
-  {
-   "n": 66,
-   "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Junge hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Junge هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Junge hat fünf Buchstaben.",
-   "card": "board",
-   "bar": "كلمة Junge تبدأ بحرف NG"
-  },
-  {
-   "n": 67,
-   "speaker": "target",
-   "text": "Das Wort Junge hat fünf Buchstaben.",
-   "onscreen": "Das Wort Junge hat fünf Buchstaben.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Junge تبدأ بحرف NG"
-  },
-  {
-   "n": 68,
+   "n": 48,
    "speaker": "narration",
    "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
    "onscreen": "مراجعة",
@@ -700,210 +496,159 @@
    "bar": "الكلمات الست"
   },
   {
-   "n": 69,
+   "n": 49,
    "speaker": "target",
-   "text": "Stadt.",
-   "onscreen": "Stadt — مدينة",
+   "text": "ein.",
+   "onscreen": "ein — واحد",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Stadt",
-     "tr": "مدينة"
+     "word": "ein",
+     "tr": "واحد"
     }
    ],
    "extra_pause": 2.0,
-   "bar": "مدينة"
+   "bar": "واحد"
   },
   {
-   "n": 70,
+   "n": 50,
    "speaker": "target",
-   "text": "Sport.",
-   "onscreen": "Sport — رياضة",
+   "text": "Liebe.",
+   "onscreen": "Liebe — حب",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Sport",
-     "tr": "رياضة"
+     "word": "Liebe",
+     "tr": "حب"
     }
    ],
    "extra_pause": 2.0,
-   "bar": "رياضة"
+   "bar": "حب"
   },
   {
-   "n": 71,
+   "n": 51,
    "speaker": "target",
-   "text": "Zucker.",
-   "onscreen": "Zucker — سكر",
+   "text": "Haus.",
+   "onscreen": "Haus — بيت",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Zucker",
-     "tr": "سكر"
+     "word": "Haus",
+     "tr": "بيت"
     }
    ],
    "extra_pause": 2.0,
-   "bar": "سكر"
+   "bar": "بيت"
   },
   {
-   "n": 72,
+   "n": 52,
    "speaker": "target",
-   "text": "Pferd.",
-   "onscreen": "Pferd — حصان",
+   "text": "neu.",
+   "onscreen": "neu — جديد",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Pferd",
-     "tr": "حصان"
+     "word": "neu",
+     "tr": "جديد"
     }
    ],
    "extra_pause": 2.0,
-   "bar": "حصان"
+   "bar": "جديد"
   },
   {
-   "n": 73,
-   "speaker": "target",
-   "text": "Tschüss.",
-   "onscreen": "Tschüss — سلام",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Tschüss",
-     "tr": "سلام"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "سلام"
-  },
-  {
-   "n": 74,
-   "speaker": "target",
-   "text": "Junge.",
-   "onscreen": "Junge — ولد",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Junge",
-     "tr": "ولد"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "ولد"
-  },
-  {
-   "n": 75,
+   "n": 53,
    "speaker": "quiz",
-   "text": "السؤال رقم 1: ما معنى كلمة Stadt؟",
-   "onscreen": "Stadt = ؟",
+   "text": "السؤال رقم 1: ما معنى كلمة ein؟",
+   "onscreen": "ein = ؟",
    "card": "quiz",
    "options": [
-    "مدينة",
-    "رياضة",
-    "سكر"
+    "واحد",
+    "حب",
+    "بيت"
    ],
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 76,
+   "n": 54,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: مدينة. وفيها الصوت ST الذي أخذناه.",
-   "onscreen": "الإجابة: مدينة",
+   "text": "الإجابة الصحيحة: واحد. وفيها الصوت EI الذي أخذناه.",
+   "onscreen": "الإجابة: واحد",
    "card": "board",
-   "bar": "Stadt = مدينة"
+   "bar": "ein = واحد"
   },
   {
-   "n": 77,
+   "n": 55,
    "speaker": "quiz",
-   "text": "السؤال رقم 2: ما معنى كلمة Sport؟",
-   "onscreen": "Sport = ؟",
+   "text": "السؤال رقم 2: ما معنى كلمة Liebe؟",
+   "onscreen": "Liebe = ؟",
    "card": "quiz",
    "options": [
-    "رياضة",
-    "مدينة",
-    "سكر"
+    "حب",
+    "واحد",
+    "بيت"
    ],
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 78,
+   "n": 56,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: رياضة. وفيها الصوت SP الذي أخذناه.",
-   "onscreen": "الإجابة: رياضة",
+   "text": "الإجابة الصحيحة: حب. وفيها الصوت IE الذي أخذناه.",
+   "onscreen": "الإجابة: حب",
    "card": "board",
-   "bar": "Sport = رياضة"
+   "bar": "Liebe = حب"
   },
   {
-   "n": 79,
+   "n": 57,
    "speaker": "quiz",
-   "text": "السؤال رقم 3: ما معنى كلمة Zucker؟",
-   "onscreen": "Zucker = ؟",
+   "text": "السؤال رقم 3: ما معنى كلمة Haus؟",
+   "onscreen": "Haus = ؟",
    "card": "quiz",
    "options": [
-    "سكر",
-    "مدينة",
-    "رياضة"
+    "بيت",
+    "واحد",
+    "حب"
    ],
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 80,
+   "n": 58,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: سكر. وفيها الصوت CK الذي أخذناه.",
-   "onscreen": "الإجابة: سكر",
+   "text": "الإجابة الصحيحة: بيت. وفيها الصوت AU الذي أخذناه.",
+   "onscreen": "الإجابة: بيت",
    "card": "board",
-   "bar": "Zucker = سكر"
+   "bar": "Haus = بيت"
   },
   {
-   "n": 81,
+   "n": 59,
    "speaker": "quiz",
-   "text": "السؤال رقم 4: ما معنى كلمة Pferd؟",
-   "onscreen": "Pferd = ؟",
+   "text": "السؤال رقم 4: ما معنى كلمة neu؟",
+   "onscreen": "neu = ؟",
    "card": "quiz",
    "options": [
-    "حصان",
-    "مدينة",
-    "رياضة"
+    "جديد",
+    "واحد",
+    "حب"
    ],
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 82,
+   "n": 60,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: حصان. وفيها الصوت PF الذي أخذناه.",
-   "onscreen": "الإجابة: حصان",
+   "text": "الإجابة الصحيحة: جديد. وفيها الصوت EU الذي أخذناه.",
+   "onscreen": "الإجابة: جديد",
    "card": "board",
-   "bar": "Pferd = حصان"
+   "bar": "neu = جديد"
   },
   {
-   "n": 83,
-   "speaker": "quiz",
-   "text": "السؤال رقم 5: ما معنى كلمة Tschüss؟",
-   "onscreen": "Tschüss = ؟",
-   "card": "quiz",
-   "options": [
-    "سلام",
-    "مدينة",
-    "رياضة"
-   ],
-   "bar": "اختر معنى الكلمة"
-  },
-  {
-   "n": 84,
+   "n": 61,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: سلام. وفيها الصوت TSCH الذي أخذناه.",
-   "onscreen": "الإجابة: سلام",
-   "card": "board",
-   "bar": "Tschüss = سلام"
-  },
-  {
-   "n": 85,
-   "speaker": "narration",
-   "text": "لنلخص. أخذنا اليوم ST وSP وCK وPF وTSCH وNG. القاعدة التي يجب أن تتذكرها: في أول الكلمة يُنطق شت، وفي الوسط ست كما في Fenster. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
+   "text": "لنلخص. أخذنا اليوم EI وIE وAU وEU. القاعدة التي يجب أن تتذكرها: الحرفان EI يُنطقان آي، عكس IE الذي يُنطق إي طويلة. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board",
    "bar": "خلاصة الدرس"
   },
   {
-   "n": 86,
+   "n": 62,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
@@ -911,7 +656,7 @@
    "bar": "الواجب"
   },
   {
-   "n": 87,
+   "n": 63,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",

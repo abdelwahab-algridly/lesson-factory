@@ -1,6 +1,6 @@
 {
  "id": "a11-003",
- "title": "الأصوات المركبة: SCH · CH · EI · IE · AU · EU",
+ "title": "الحروف الألمانية: L · M · N · O · P · Q",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
@@ -15,7 +15,7 @@
    "n": 1,
    "speaker": "title",
    "text": "أهلاً بك في الدرس رقم 3. نواصل اليوم طريق النطق الألماني، وسنأخذ ستة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
-   "onscreen": "الدرس 3: الأصوات المركبة: SCH · CH · EI · IE · AU · EU",
+   "onscreen": "الدرس 3: الحروف الألمانية: L · M · N · O · P · Q",
    "card": "title",
    "sub": "A1.1 · النطق",
    "bar": ""
@@ -23,29 +23,29 @@
   {
    "n": 2,
    "speaker": "letter",
-   "text": "نبدأ بالصوت المركب SCH. يُسمى في الألمانية إس تسيه ها، وصوته ش. أول كلمة: Schule، ومعناها مدرسة.",
-   "onscreen": "Schule = مدرسة",
+   "text": "نبدأ بالحرف L. يُسمى في الألمانية إل، وصوته ل. أول كلمة: Lampe، ومعناها مصباح.",
+   "onscreen": "Lampe = مصباح",
    "card": "letter",
-   "big": "SCH",
-   "heading": "اسم الحرف: إس تسيه ها · SCH",
-   "bar": "مدرسة"
+   "big": "L l",
+   "heading": "اسم الحرف: إل · L",
+   "bar": "مصباح"
   },
   {
    "n": 3,
    "speaker": "target",
-   "text": "Schule.",
-   "onscreen": "Schule — مدرسة",
+   "text": "Lampe.",
+   "onscreen": "Lampe — مصباح",
    "card": "letter",
-   "big": "SCH",
+   "big": "L l",
    "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "مدرسة"
+   "bar": "مصباح"
   },
   {
    "n": 4,
    "speaker": "target",
-   "text": "Schule … Schule.",
-   "onscreen": "Schule",
+   "text": "Lampe … Lampe.",
+   "onscreen": "Lampe",
    "card": "board",
    "extra_pause": 1.5,
    "bar": "",
@@ -53,227 +53,6 @@
   },
   {
    "n": 5,
-   "speaker": "target",
-   "text": "schön … schön.",
-   "onscreen": "schön = جميل",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "جميل",
-   "rate": "-12%"
-  },
-  {
-   "n": 6,
-   "speaker": "target",
-   "text": "Fisch … Fisch.",
-   "onscreen": "Fisch = سمكة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "سمكة",
-   "rate": "-12%"
-  },
-  {
-   "n": 7,
-   "speaker": "narration",
-   "text": "انتبه هنا: ثلاثة حروف وصوت واحد هو ش.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 8,
-   "speaker": "target",
-   "text": "Es, Zeh, Ha, Uh, El, Eh. Schule. Schule.",
-   "onscreen": "S · C · H · U · L · E — Schule",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "مدرسة",
-   "rate": "-12%"
-  },
-  {
-   "n": 9,
-   "speaker": "narration",
-   "text": "Schule فيها ستة أحرف. أول حرف إس، وبعده تسيه وها وأو وإل وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 10,
-   "speaker": "letter",
-   "text": "ننتقل إلى الصوت المركب CH. يُسمى تسيه ها، وصوته خ أو ش خفيفة. وكلمة Buch معناها كتاب.",
-   "onscreen": "Buch = كتاب",
-   "card": "letter",
-   "big": "CH",
-   "heading": "اسم الحرف: تسيه ها · CH",
-   "bar": "كتاب"
-  },
-  {
-   "n": 11,
-   "speaker": "target",
-   "text": "Buch.",
-   "onscreen": "Buch — كتاب",
-   "card": "letter",
-   "big": "CH",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "كتاب"
-  },
-  {
-   "n": 12,
-   "speaker": "target",
-   "text": "Buch … Buch.",
-   "onscreen": "Buch",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
-  },
-  {
-   "n": 13,
-   "speaker": "target",
-   "text": "ich … ich.",
-   "onscreen": "ich = أنا",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "أنا",
-   "rate": "-12%"
-  },
-  {
-   "n": 14,
-   "speaker": "target",
-   "text": "Nacht … Nacht.",
-   "onscreen": "Nacht = ليل",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ليل",
-   "rate": "-12%"
-  },
-  {
-   "n": 15,
-   "speaker": "narration",
-   "text": "انتبه هنا: بعد A وO وU يُنطق خ، وبعد I وE يُنطق ش خفيفة.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 16,
-   "speaker": "target",
-   "text": "Beh, Uh, Zeh, Ha. Buch. Buch.",
-   "onscreen": "B · U · C · H — Buch",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كتاب",
-   "rate": "-12%"
-  },
-  {
-   "n": 17,
-   "speaker": "narration",
-   "text": "Buch فيها أربعة أحرف. أول حرف بيه، وبعده أو وتسيه وها. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 18,
-   "speaker": "letter",
-   "text": "ننتقل إلى الصوت المركب EI. يُسمى إيه إي، وصوته آي. وكلمة ein معناها واحد.",
-   "onscreen": "ein = واحد",
-   "card": "letter",
-   "big": "EI",
-   "heading": "اسم الحرف: إيه إي · EI",
-   "bar": "واحد"
-  },
-  {
-   "n": 19,
-   "speaker": "target",
-   "text": "ein.",
-   "onscreen": "ein — واحد",
-   "card": "letter",
-   "big": "EI",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "واحد"
-  },
-  {
-   "n": 20,
-   "speaker": "target",
-   "text": "ein … ein.",
-   "onscreen": "ein",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
-  },
-  {
-   "n": 21,
-   "speaker": "target",
-   "text": "Wein … Wein.",
-   "onscreen": "Wein = نبيذ",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "نبيذ",
-   "rate": "-12%"
-  },
-  {
-   "n": 22,
-   "speaker": "target",
-   "text": "mein … mein.",
-   "onscreen": "mein = خاصتي",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "خاصتي",
-   "rate": "-12%"
-  },
-  {
-   "n": 23,
-   "speaker": "narration",
-   "text": "انتبه هنا: الحرفان EI يُنطقان آي، عكس IE الذي يُنطق إي طويلة.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 24,
-   "speaker": "target",
-   "text": "Eh, Ih, En. ein. ein.",
-   "onscreen": "E · I · N — ein",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "واحد",
-   "rate": "-12%"
-  },
-  {
-   "n": 25,
-   "speaker": "narration",
-   "text": "ein فيها ثلاثة أحرف. أول حرف إيه، وبعده إي وإن. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 26,
-   "speaker": "letter",
-   "text": "ننتقل إلى الصوت المركب IE. يُسمى إي إي، وصوته إي طويلة. وكلمة Liebe معناها حب.",
-   "onscreen": "Liebe = حب",
-   "card": "letter",
-   "big": "IE",
-   "heading": "اسم الحرف: إي إي · IE",
-   "bar": "حب"
-  },
-  {
-   "n": 27,
-   "speaker": "target",
-   "text": "Liebe.",
-   "onscreen": "Liebe — حب",
-   "card": "letter",
-   "big": "IE",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "حب"
-  },
-  {
-   "n": 28,
    "speaker": "target",
    "text": "Liebe … Liebe.",
    "onscreen": "Liebe = حب",
@@ -283,161 +62,151 @@
    "rate": "-12%"
   },
   {
-   "n": 29,
+   "n": 6,
    "speaker": "target",
-   "text": "vier … vier.",
-   "onscreen": "vier = أربعة",
+   "text": "lila … lila.",
+   "onscreen": "lila = بنفسجي",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "أربعة",
+   "bar": "بنفسجي",
    "rate": "-12%"
   },
   {
-   "n": 30,
-   "speaker": "target",
-   "text": "Bier … Bier.",
-   "onscreen": "Bier = بيرة",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "بيرة",
-   "rate": "-12%"
-  },
-  {
-   "n": 31,
+   "n": 7,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرفان IE يُنطقان إي طويلة، وهذا أشهر خطأ للمبتدئ.",
+   "text": "انتبه هنا: اللام الألمانية أغمق من العربية؛ طرف اللسان على سقف الحلق خلف الأسنان.",
    "onscreen": "انتبه",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 32,
+   "n": 8,
    "speaker": "target",
-   "text": "El, Ih, Eh, Beh, Eh. Liebe. Liebe.",
-   "onscreen": "L · I · E · B · E — Liebe",
+   "text": "El, Ah, Em, Peh, Eh. Lampe. Lampe.",
+   "onscreen": "L · A · M · P · E — Lampe",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "حب",
+   "bar": "مصباح",
    "rate": "-12%"
   },
   {
-   "n": 33,
+   "n": 9,
    "speaker": "narration",
-   "text": "Liebe فيها خمسة أحرف. أول حرف إل، وبعده إي وإيه وبيه وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "text": "Lampe فيها خمسة أحرف. أول حرف إل، وبعده آه وإم وبيه وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 34,
+   "n": 10,
    "speaker": "letter",
-   "text": "ننتقل إلى الصوت المركب AU. يُسمى آه أو، وصوته آو. وكلمة Haus معناها بيت.",
-   "onscreen": "Haus = بيت",
+   "text": "ننتقل إلى الحرف M. يُسمى إم، وصوته م. وكلمة Mann معناها رجل.",
+   "onscreen": "Mann = رجل",
    "card": "letter",
-   "big": "AU",
-   "heading": "اسم الحرف: آه أو · AU",
-   "bar": "بيت"
+   "big": "M m",
+   "heading": "اسم الحرف: إم · M",
+   "bar": "رجل"
   },
   {
-   "n": 35,
+   "n": 11,
    "speaker": "target",
-   "text": "Haus.",
-   "onscreen": "Haus — بيت",
+   "text": "Mann.",
+   "onscreen": "Mann — رجل",
    "card": "letter",
-   "big": "AU",
+   "big": "M m",
    "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "بيت"
+   "bar": "رجل"
   },
   {
-   "n": 36,
+   "n": 12,
    "speaker": "target",
-   "text": "Haus … Haus.",
-   "onscreen": "Haus = بيت",
+   "text": "Mann … Mann.",
+   "onscreen": "Mann = رجل",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "بيت",
+   "bar": "رجل",
    "rate": "-12%"
   },
   {
-   "n": 37,
+   "n": 13,
    "speaker": "target",
-   "text": "Baum … Baum.",
-   "onscreen": "Baum = شجرة",
+   "text": "Milch … Milch.",
+   "onscreen": "Milch = حليب",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "شجرة",
+   "bar": "حليب",
    "rate": "-12%"
   },
   {
-   "n": 38,
+   "n": 14,
    "speaker": "target",
-   "text": "Frau … Frau.",
-   "onscreen": "Frau = امرأة",
+   "text": "Mutter … Mutter.",
+   "onscreen": "Mutter = أم",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "امرأة",
+   "bar": "أم",
    "rate": "-12%"
   },
   {
-   "n": 39,
+   "n": 15,
    "speaker": "narration",
-   "text": "انتبه هنا: الحرفان AU يُنطقان آو، صوت واحد لا حرفان.",
+   "text": "انتبه هنا: الحرف M كالعربية تماماً، لكن أطبق الشفتين كاملاً.",
    "onscreen": "انتبه",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 40,
+   "n": 16,
    "speaker": "target",
-   "text": "Ha, Ah, Uh, Es. Haus. Haus.",
-   "onscreen": "H · A · U · S — Haus",
+   "text": "Em, Ah, En, En. Mann. Mann.",
+   "onscreen": "M · A · N · N — Mann",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "بيت",
+   "bar": "رجل",
    "rate": "-12%"
   },
   {
-   "n": 41,
+   "n": 17,
    "speaker": "narration",
-   "text": "Haus فيها أربعة أحرف. أول حرف ها، وبعده آه وأو وإس. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "text": "Mann فيها أربعة أحرف. أول حرف إم، وبعده آه وإن وإن. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
   },
   {
-   "n": 42,
+   "n": 18,
    "speaker": "letter",
-   "text": "الصوت المركب التالي EU. يُسمى إيه أو، وصوته أوي. ومثال عليه: neu، ومعناها جديد.",
-   "onscreen": "neu = جديد",
+   "text": "ننتقل إلى الحرف N. يُسمى إن، وصوته ن. وكلمة Name معناها اسم.",
+   "onscreen": "Name = اسم",
    "card": "letter",
-   "big": "EU",
-   "heading": "اسم الحرف: إيه أو · EU",
-   "bar": "جديد"
+   "big": "N n",
+   "heading": "اسم الحرف: إن · N",
+   "bar": "اسم"
   },
   {
-   "n": 43,
+   "n": 19,
    "speaker": "target",
-   "text": "neu.",
-   "onscreen": "neu — جديد",
+   "text": "Name.",
+   "onscreen": "Name — اسم",
    "card": "letter",
-   "big": "EU",
+   "big": "N n",
    "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "جديد"
+   "bar": "اسم"
   },
   {
-   "n": 44,
+   "n": 20,
    "speaker": "target",
-   "text": "neu … neu.",
-   "onscreen": "neu",
+   "text": "Name … Name.",
+   "onscreen": "Name = اسم",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "",
+   "bar": "اسم",
    "rate": "-12%"
   },
   {
-   "n": 45,
+   "n": 21,
    "speaker": "target",
    "text": "neun … neun.",
    "onscreen": "neun = تسعة",
@@ -447,19 +216,250 @@
    "rate": "-12%"
   },
   {
-   "n": 46,
+   "n": 22,
    "speaker": "target",
-   "text": "Häuser … Häuser.",
-   "onscreen": "Häuser = بيوت",
+   "text": "nicht … nicht.",
+   "onscreen": "nicht = ليس",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "بيوت",
+   "bar": "ليس",
+   "rate": "-12%"
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "انتبه هنا: الحرف N خفيف، ومخرجه من طرف اللسان مع خروج الهواء من الأنف.",
+   "onscreen": "انتبه",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "En, Ah, Em, Eh. Name. Name.",
+   "onscreen": "N · A · M · E — Name",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "اسم",
+   "rate": "-12%"
+  },
+  {
+   "n": 25,
+   "speaker": "narration",
+   "text": "Name فيها أربعة أحرف. أول حرف إن، وبعده آه وإم وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 26,
+   "speaker": "letter",
+   "text": "ننتقل إلى الحرف O. يُسمى أو، وصوته أو. وكلمة Obst معناها فاكهة.",
+   "onscreen": "Obst = فاكهة",
+   "card": "letter",
+   "big": "O o",
+   "heading": "اسم الحرف: أو · O",
+   "bar": "فاكهة"
+  },
+  {
+   "n": 27,
+   "speaker": "target",
+   "text": "Obst.",
+   "onscreen": "Obst — فاكهة",
+   "card": "letter",
+   "big": "O o",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "فاكهة"
+  },
+  {
+   "n": 28,
+   "speaker": "target",
+   "text": "Obst … Obst.",
+   "onscreen": "Obst",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
+  },
+  {
+   "n": 29,
+   "speaker": "target",
+   "text": "Sohn … Sohn.",
+   "onscreen": "Sohn = ابن",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "ابن",
+   "rate": "-12%"
+  },
+  {
+   "n": 30,
+   "speaker": "target",
+   "text": "Sonne … Sonne.",
+   "onscreen": "Sonne = شمس",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "شمس",
+   "rate": "-12%"
+  },
+  {
+   "n": 31,
+   "speaker": "narration",
+   "text": "انتبه هنا: الحرف O طويل كما في Sohn وقصير كما في Sonne، والفم مستدير.",
+   "onscreen": "انتبه",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 32,
+   "speaker": "target",
+   "text": "Oh, Beh, Es, Teh. Obst. Obst.",
+   "onscreen": "O · B · S · T — Obst",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "فاكهة",
+   "rate": "-12%"
+  },
+  {
+   "n": 33,
+   "speaker": "narration",
+   "text": "Obst فيها أربعة أحرف. أول حرف أو، وبعده بيه وإس وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 34,
+   "speaker": "letter",
+   "text": "ننتقل إلى الحرف P. يُسمى بيه، وصوته پ. وكلمة Papier معناها ورق.",
+   "onscreen": "Papier = ورق",
+   "card": "letter",
+   "big": "P p",
+   "heading": "اسم الحرف: بيه · P",
+   "bar": "ورق"
+  },
+  {
+   "n": 35,
+   "speaker": "target",
+   "text": "Papier.",
+   "onscreen": "Papier — ورق",
+   "card": "letter",
+   "big": "P p",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "ورق"
+  },
+  {
+   "n": 36,
+   "speaker": "target",
+   "text": "Papier … Papier.",
+   "onscreen": "Papier",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
+  },
+  {
+   "n": 37,
+   "speaker": "target",
+   "text": "Pilz … Pilz.",
+   "onscreen": "Pilz = فطر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "فطر",
+   "rate": "-12%"
+  },
+  {
+   "n": 38,
+   "speaker": "target",
+   "text": "Plan … Plan.",
+   "onscreen": "Plan = خطة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "خطة",
+   "rate": "-12%"
+  },
+  {
+   "n": 39,
+   "speaker": "narration",
+   "text": "انتبه هنا: الحرف P يختلف عن B، ففي P يخرج نفس هواء وفي B لا.",
+   "onscreen": "انتبه",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 40,
+   "speaker": "target",
+   "text": "Peh, Ah, Peh, Ih, Eh, Er. Papier. Papier.",
+   "onscreen": "P · A · P · I · E · R — Papier",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "ورق",
+   "rate": "-12%"
+  },
+  {
+   "n": 41,
+   "speaker": "narration",
+   "text": "Papier فيها ستة أحرف. أول حرف بيه، وبعده آه وبيه وإي وإيه وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 42,
+   "speaker": "letter",
+   "text": "الحرف التالي Q. يُسمى كو، وصوته كڤ. ومثال عليه: Quelle، ومعناها مصدر.",
+   "onscreen": "Quelle = مصدر",
+   "card": "letter",
+   "big": "Q q",
+   "heading": "اسم الحرف: كو · Q",
+   "bar": "مصدر"
+  },
+  {
+   "n": 43,
+   "speaker": "target",
+   "text": "Quelle.",
+   "onscreen": "Quelle — مصدر",
+   "card": "letter",
+   "big": "Q q",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "مصدر"
+  },
+  {
+   "n": 44,
+   "speaker": "target",
+   "text": "Quelle … Quelle.",
+   "onscreen": "Quelle",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
+  },
+  {
+   "n": 45,
+   "speaker": "target",
+   "text": "Quark … Quark.",
+   "onscreen": "Quark = جبن طازج",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "جبن طازج",
+   "rate": "-12%"
+  },
+  {
+   "n": 46,
+   "speaker": "target",
+   "text": "Qualität … Qualität.",
+   "onscreen": "Qualität = جودة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "جودة",
    "rate": "-12%"
   },
   {
    "n": 47,
    "speaker": "narration",
-   "text": "انتبه هنا: EU وÄU كلاهما يُنطق أوي.",
+   "text": "انتبه هنا: الحرف Q يأتي دائماً مع U، ويُنطق كڤ، مثل Quelle = كڤيله.",
    "onscreen": "انتبه",
    "card": "board",
    "bar": ""
@@ -467,17 +467,17 @@
   {
    "n": 48,
    "speaker": "target",
-   "text": "En, Eh, Uh. neu. neu.",
-   "onscreen": "N · E · U — neu",
+   "text": "Kuh, Uh, Eh, El, El, Eh. Quelle. Quelle.",
+   "onscreen": "Q · U · E · L · L · E — Quelle",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "جديد",
+   "bar": "مصدر",
    "rate": "-12%"
   },
   {
    "n": 49,
    "speaker": "narration",
-   "text": "neu فيها ثلاثة أحرف. أول حرف إن، وبعده إيه وأو. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "text": "Quelle فيها ستة أحرف. أول حرف كو، وبعده أو وإيه وإل وإل وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
    "bar": ""
@@ -490,28 +490,28 @@
    "card": "wordlist",
    "rows": [
     {
-     "word": "Schule",
-     "tr": "مدرسة"
+     "word": "Lampe",
+     "tr": "مصباح"
     },
     {
-     "word": "Buch",
-     "tr": "كتاب"
+     "word": "Mann",
+     "tr": "رجل"
     },
     {
-     "word": "ein",
-     "tr": "واحد"
+     "word": "Name",
+     "tr": "اسم"
     },
     {
-     "word": "Liebe",
-     "tr": "حب"
+     "word": "Obst",
+     "tr": "فاكهة"
     },
     {
-     "word": "Haus",
-     "tr": "بيت"
+     "word": "Papier",
+     "tr": "ورق"
     },
     {
-     "word": "neu",
-     "tr": "جديد"
+     "word": "Quelle",
+     "tr": "مصدر"
     }
    ],
    "bar": "كلمات الدرس"
@@ -519,21 +519,21 @@
   {
    "n": 51,
    "speaker": "target",
-   "text": "Schule · Buch · ein.",
-   "onscreen": "Schule · Buch · ein",
+   "text": "Lampe · Mann · Name.",
+   "onscreen": "Lampe · Mann · Name",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Schule",
-     "tr": "مدرسة"
+     "word": "Lampe",
+     "tr": "مصباح"
     },
     {
-     "word": "Buch",
-     "tr": "كتاب"
+     "word": "Mann",
+     "tr": "رجل"
     },
     {
-     "word": "ein",
-     "tr": "واحد"
+     "word": "Name",
+     "tr": "اسم"
     }
    ],
    "extra_pause": 2.5,
@@ -542,21 +542,21 @@
   {
    "n": 52,
    "speaker": "target",
-   "text": "Liebe · Haus · neu.",
-   "onscreen": "Liebe · Haus · neu",
+   "text": "Obst · Papier · Quelle.",
+   "onscreen": "Obst · Papier · Quelle",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Liebe",
-     "tr": "حب"
+     "word": "Obst",
+     "tr": "فاكهة"
     },
     {
-     "word": "Haus",
-     "tr": "بيت"
+     "word": "Papier",
+     "tr": "ورق"
     },
     {
-     "word": "neu",
-     "tr": "جديد"
+     "word": "Quelle",
+     "tr": "مصدر"
     }
    ],
    "extra_pause": 2.5,
@@ -565,134 +565,151 @@
   {
    "n": 53,
    "speaker": "target",
-   "text": "Schule: Es, Zeh, Ha, Uh, El, Eh. Schule. Schule.",
-   "onscreen": "Schule — إس · تسيه · ها · أو · إل · إيه",
+   "text": "Lampe: El, Ah, Em, Peh, Eh. Lampe. Lampe.",
+   "onscreen": "Lampe — إل · آه · إم · بيه · إيه",
    "card": "board",
    "extra_pause": 2.5,
-   "bar": "مدرسة"
+   "bar": "مصباح"
   },
   {
    "n": 54,
    "speaker": "target",
-   "text": "Buch: Beh, Uh, Zeh, Ha. Buch. Buch.",
-   "onscreen": "Buch — بيه · أو · تسيه · ها",
+   "text": "Mann: Em, Ah, En, En. Mann. Mann.",
+   "onscreen": "Mann — إم · آه · إن · إن",
    "card": "board",
    "extra_pause": 2.5,
-   "bar": "كتاب"
+   "bar": "رجل"
   },
   {
    "n": 55,
    "speaker": "target",
-   "text": "ein: Eh, Ih, En. ein. ein.",
-   "onscreen": "ein — إيه · إي · إن",
+   "text": "Name: En, Ah, Em, Eh. Name. Name.",
+   "onscreen": "Name — إن · آه · إم · إيه",
    "card": "board",
    "extra_pause": 2.5,
-   "bar": "واحد"
+   "bar": "اسم"
   },
   {
    "n": 56,
-   "speaker": "narration",
-   "text": "جملة تدريب: Schule beginnt mit SCH. ومعناها أن كلمة Schule تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Schule beginnt mit SCH.",
+   "speaker": "target",
+   "text": "Sohn … Sonne … Sohn.",
+   "onscreen": "Sohn · Sonne · Sohn",
    "card": "board",
-   "bar": "كلمة Schule تبدأ بحرف SCH"
+   "extra_pause": 3.0,
+   "bar": ""
   },
   {
    "n": 57,
-   "speaker": "target",
-   "text": "Schule beginnt mit SCH.",
-   "onscreen": "Schule beginnt mit SCH.",
+   "speaker": "narration",
+   "text": "استمع إلى الفرق: Sohn، أو طويلة طويلة، ومعناها ابن. وSonne، أو قصيرة قصيرة، ومعناها شمس. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
+   "onscreen": "فرق المدة",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Schule تبدأ بحرف SCH"
+   "bar": ""
   },
   {
    "n": 58,
    "speaker": "narration",
-   "text": "جملة تدريب: Buch beginnt mit CH. ومعناها أن كلمة Buch تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Buch beginnt mit CH.",
+   "text": "جملة تدريب: Lampe beginnt mit L. ومعناها أن كلمة Lampe تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Lampe beginnt mit L.",
    "card": "board",
-   "bar": "كلمة Buch تبدأ بحرف CH"
+   "bar": "كلمة Lampe تبدأ بحرف L"
   },
   {
    "n": 59,
    "speaker": "target",
-   "text": "Buch beginnt mit CH.",
-   "onscreen": "Buch beginnt mit CH.",
+   "text": "Lampe beginnt mit L.",
+   "onscreen": "Lampe beginnt mit L.",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "كلمة Buch تبدأ بحرف CH"
+   "bar": "كلمة Lampe تبدأ بحرف L"
   },
   {
    "n": 60,
    "speaker": "narration",
-   "text": "جملة تدريب: ein beginnt mit EI. ومعناها أن كلمة ein تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "ein beginnt mit EI.",
+   "text": "جملة تدريب: Mann beginnt mit M. ومعناها أن كلمة Mann تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Mann beginnt mit M.",
    "card": "board",
-   "bar": "كلمة ein تبدأ بحرف EI"
+   "bar": "كلمة Mann تبدأ بحرف M"
   },
   {
    "n": 61,
    "speaker": "target",
-   "text": "ein beginnt mit EI.",
-   "onscreen": "ein beginnt mit EI.",
+   "text": "Mann beginnt mit M.",
+   "onscreen": "Mann beginnt mit M.",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "كلمة ein تبدأ بحرف EI"
+   "bar": "كلمة Mann تبدأ بحرف M"
   },
   {
    "n": 62,
    "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Liebe hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Liebe هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Liebe hat fünf Buchstaben.",
+   "text": "جملة تدريب: Name beginnt mit N. ومعناها أن كلمة Name تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Name beginnt mit N.",
    "card": "board",
-   "bar": "كلمة Liebe تبدأ بحرف IE"
+   "bar": "كلمة Name تبدأ بحرف N"
   },
   {
    "n": 63,
    "speaker": "target",
-   "text": "Das Wort Liebe hat fünf Buchstaben.",
-   "onscreen": "Das Wort Liebe hat fünf Buchstaben.",
+   "text": "Name beginnt mit N.",
+   "onscreen": "Name beginnt mit N.",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "كلمة Liebe تبدأ بحرف IE"
+   "bar": "كلمة Name تبدأ بحرف N"
   },
   {
    "n": 64,
    "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Haus hat vier Buchstaben. ومعناها أن عدد أحرف كلمة Haus هو أربعة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Haus hat vier Buchstaben.",
+   "text": "جملة ثانية: Das Wort Obst hat vier Buchstaben. ومعناها أن عدد أحرف كلمة Obst هو أربعة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Obst hat vier Buchstaben.",
    "card": "board",
-   "bar": "كلمة Haus تبدأ بحرف AU"
+   "bar": "كلمة Obst تبدأ بحرف O"
   },
   {
    "n": 65,
    "speaker": "target",
-   "text": "Das Wort Haus hat vier Buchstaben.",
-   "onscreen": "Das Wort Haus hat vier Buchstaben.",
+   "text": "Das Wort Obst hat vier Buchstaben.",
+   "onscreen": "Das Wort Obst hat vier Buchstaben.",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "كلمة Haus تبدأ بحرف AU"
+   "bar": "كلمة Obst تبدأ بحرف O"
   },
   {
    "n": 66,
    "speaker": "narration",
-   "text": "جملة ثانية: Das Wort neu hat 3 Buchstaben. ومعناها أن عدد أحرف كلمة neu هو ثلاثة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort neu hat 3 Buchstaben.",
+   "text": "جملة ثانية: Das Wort Papier hat sechs Buchstaben. ومعناها أن عدد أحرف كلمة Papier هو ستة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Papier hat sechs Buchstaben.",
    "card": "board",
-   "bar": "كلمة neu تبدأ بحرف EU"
+   "bar": "كلمة Papier تبدأ بحرف P"
   },
   {
    "n": 67,
    "speaker": "target",
-   "text": "Das Wort neu hat 3 Buchstaben.",
-   "onscreen": "Das Wort neu hat 3 Buchstaben.",
+   "text": "Das Wort Papier hat sechs Buchstaben.",
+   "onscreen": "Das Wort Papier hat sechs Buchstaben.",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "كلمة neu تبدأ بحرف EU"
+   "bar": "كلمة Papier تبدأ بحرف P"
   },
   {
    "n": 68,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Quelle hat sechs Buchstaben. ومعناها أن عدد أحرف كلمة Quelle هو ستة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Quelle hat sechs Buchstaben.",
+   "card": "board",
+   "bar": "كلمة Quelle تبدأ بحرف Q"
+  },
+  {
+   "n": 69,
+   "speaker": "target",
+   "text": "Das Wort Quelle hat sechs Buchstaben.",
+   "onscreen": "Das Wort Quelle hat sechs Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة Quelle تبدأ بحرف Q"
+  },
+  {
+   "n": 70,
    "speaker": "narration",
    "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
    "onscreen": "مراجعة",
@@ -700,210 +717,210 @@
    "bar": "الكلمات الست"
   },
   {
-   "n": 69,
-   "speaker": "target",
-   "text": "Schule.",
-   "onscreen": "Schule — مدرسة",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Schule",
-     "tr": "مدرسة"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "مدرسة"
-  },
-  {
-   "n": 70,
-   "speaker": "target",
-   "text": "Buch.",
-   "onscreen": "Buch — كتاب",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Buch",
-     "tr": "كتاب"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "كتاب"
-  },
-  {
    "n": 71,
    "speaker": "target",
-   "text": "ein.",
-   "onscreen": "ein — واحد",
+   "text": "Lampe.",
+   "onscreen": "Lampe — مصباح",
    "card": "wordlist",
    "rows": [
     {
-     "word": "ein",
-     "tr": "واحد"
+     "word": "Lampe",
+     "tr": "مصباح"
     }
    ],
    "extra_pause": 2.0,
-   "bar": "واحد"
+   "bar": "مصباح"
   },
   {
    "n": 72,
    "speaker": "target",
-   "text": "Liebe.",
-   "onscreen": "Liebe — حب",
+   "text": "Mann.",
+   "onscreen": "Mann — رجل",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Liebe",
-     "tr": "حب"
+     "word": "Mann",
+     "tr": "رجل"
     }
    ],
    "extra_pause": 2.0,
-   "bar": "حب"
+   "bar": "رجل"
   },
   {
    "n": 73,
    "speaker": "target",
-   "text": "Haus.",
-   "onscreen": "Haus — بيت",
+   "text": "Name.",
+   "onscreen": "Name — اسم",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Haus",
-     "tr": "بيت"
+     "word": "Name",
+     "tr": "اسم"
     }
    ],
    "extra_pause": 2.0,
-   "bar": "بيت"
+   "bar": "اسم"
   },
   {
    "n": 74,
    "speaker": "target",
-   "text": "neu.",
-   "onscreen": "neu — جديد",
+   "text": "Obst.",
+   "onscreen": "Obst — فاكهة",
    "card": "wordlist",
    "rows": [
     {
-     "word": "neu",
-     "tr": "جديد"
+     "word": "Obst",
+     "tr": "فاكهة"
     }
    ],
    "extra_pause": 2.0,
-   "bar": "جديد"
+   "bar": "فاكهة"
   },
   {
    "n": 75,
-   "speaker": "quiz",
-   "text": "السؤال رقم 1: ما معنى كلمة Schule؟",
-   "onscreen": "Schule = ؟",
-   "card": "quiz",
-   "options": [
-    "مدرسة",
-    "كتاب",
-    "واحد"
+   "speaker": "target",
+   "text": "Papier.",
+   "onscreen": "Papier — ورق",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Papier",
+     "tr": "ورق"
+    }
    ],
-   "bar": "اختر معنى الكلمة"
+   "extra_pause": 2.0,
+   "bar": "ورق"
   },
   {
    "n": 76,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: مدرسة. وفيها الصوت SCH الذي أخذناه.",
-   "onscreen": "الإجابة: مدرسة",
-   "card": "board",
-   "bar": "Schule = مدرسة"
+   "speaker": "target",
+   "text": "Quelle.",
+   "onscreen": "Quelle — مصدر",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Quelle",
+     "tr": "مصدر"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "مصدر"
   },
   {
    "n": 77,
    "speaker": "quiz",
-   "text": "السؤال رقم 2: ما معنى كلمة Buch؟",
-   "onscreen": "Buch = ؟",
+   "text": "السؤال رقم 1: ما معنى كلمة Lampe؟",
+   "onscreen": "Lampe = ؟",
    "card": "quiz",
    "options": [
-    "كتاب",
-    "مدرسة",
-    "واحد"
+    "مصباح",
+    "رجل",
+    "اسم"
    ],
    "bar": "اختر معنى الكلمة"
   },
   {
    "n": 78,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: كتاب. وفيها الصوت CH الذي أخذناه.",
-   "onscreen": "الإجابة: كتاب",
+   "text": "الإجابة الصحيحة: مصباح. وفيها الحرف L الذي أخذناه.",
+   "onscreen": "الإجابة: مصباح",
    "card": "board",
-   "bar": "Buch = كتاب"
+   "bar": "Lampe = مصباح"
   },
   {
    "n": 79,
    "speaker": "quiz",
-   "text": "السؤال رقم 3: ما معنى كلمة ein؟",
-   "onscreen": "ein = ؟",
+   "text": "السؤال رقم 2: ما معنى كلمة Mann؟",
+   "onscreen": "Mann = ؟",
    "card": "quiz",
    "options": [
-    "واحد",
-    "مدرسة",
-    "كتاب"
+    "رجل",
+    "مصباح",
+    "اسم"
    ],
    "bar": "اختر معنى الكلمة"
   },
   {
    "n": 80,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: واحد. وفيها الصوت EI الذي أخذناه.",
-   "onscreen": "الإجابة: واحد",
+   "text": "الإجابة الصحيحة: رجل. وفيها الحرف M الذي أخذناه.",
+   "onscreen": "الإجابة: رجل",
    "card": "board",
-   "bar": "ein = واحد"
+   "bar": "Mann = رجل"
   },
   {
    "n": 81,
    "speaker": "quiz",
-   "text": "السؤال رقم 4: ما معنى كلمة Liebe؟",
-   "onscreen": "Liebe = ؟",
+   "text": "السؤال رقم 3: ما معنى كلمة Name؟",
+   "onscreen": "Name = ؟",
    "card": "quiz",
    "options": [
-    "حب",
-    "مدرسة",
-    "كتاب"
+    "اسم",
+    "مصباح",
+    "رجل"
    ],
    "bar": "اختر معنى الكلمة"
   },
   {
    "n": 82,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: حب. وفيها الصوت IE الذي أخذناه.",
-   "onscreen": "الإجابة: حب",
+   "text": "الإجابة الصحيحة: اسم. وفيها الحرف N الذي أخذناه.",
+   "onscreen": "الإجابة: اسم",
    "card": "board",
-   "bar": "Liebe = حب"
+   "bar": "Name = اسم"
   },
   {
    "n": 83,
    "speaker": "quiz",
-   "text": "السؤال رقم 5: ما معنى كلمة Haus؟",
-   "onscreen": "Haus = ؟",
+   "text": "السؤال رقم 4: ما معنى كلمة Obst؟",
+   "onscreen": "Obst = ؟",
    "card": "quiz",
    "options": [
-    "بيت",
-    "مدرسة",
-    "كتاب"
+    "فاكهة",
+    "مصباح",
+    "رجل"
    ],
    "bar": "اختر معنى الكلمة"
   },
   {
    "n": 84,
    "speaker": "narration",
-   "text": "الإجابة الصحيحة: بيت. وفيها الصوت AU الذي أخذناه.",
-   "onscreen": "الإجابة: بيت",
+   "text": "الإجابة الصحيحة: فاكهة. وفيها الحرف O الذي أخذناه.",
+   "onscreen": "الإجابة: فاكهة",
    "card": "board",
-   "bar": "Haus = بيت"
+   "bar": "Obst = فاكهة"
   },
   {
    "n": 85,
+   "speaker": "quiz",
+   "text": "السؤال رقم 5: ما معنى كلمة Papier؟",
+   "onscreen": "Papier = ؟",
+   "card": "quiz",
+   "options": [
+    "ورق",
+    "مصباح",
+    "رجل"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 86,
    "speaker": "narration",
-   "text": "لنلخص. أخذنا اليوم SCH وCH وEI وIE وAU وEU. القاعدة التي يجب أن تتذكرها: ثلاثة حروف وصوت واحد هو ش. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
+   "text": "الإجابة الصحيحة: ورق. وفيها الحرف P الذي أخذناه.",
+   "onscreen": "الإجابة: ورق",
+   "card": "board",
+   "bar": "Papier = ورق"
+  },
+  {
+   "n": 87,
+   "speaker": "narration",
+   "text": "لنلخص. أخذنا اليوم L وM وN وO وP وQ. القاعدة التي يجب أن تتذكرها: اللام الألمانية أغمق من العربية؛ طرف اللسان على سقف الحلق خلف الأسنان. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board",
    "bar": "خلاصة الدرس"
   },
   {
-   "n": 86,
+   "n": 88,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
@@ -911,7 +928,7 @@
    "bar": "الواجب"
   },
   {
-   "n": 87,
+   "n": 89,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",

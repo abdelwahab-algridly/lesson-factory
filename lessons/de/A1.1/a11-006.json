@@ -1,6 +1,6 @@
 {
  "id": "a11-006",
- "title": "آخر الحروف والأوملاوت: X · Y · Z · Ä · Ö · Ü · ß",
+ "title": "الأوملاوت وß: Ä · Ö · Ü · ß",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
@@ -14,8 +14,8 @@
   {
    "n": 1,
    "speaker": "title",
-   "text": "أهلاً بك في الدرس رقم 6. نواصل اليوم طريق النطق الألماني، وسنأخذ سبعة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
-   "onscreen": "الدرس 6: آخر الحروف والأوملاوت: X · Y · Z · Ä · Ö · Ü · ß",
+   "text": "أهلاً بك في الدرس رقم 6. نواصل اليوم طريق النطق الألماني، وسنأخذ أربعة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
+   "onscreen": "الدرس 6: الأوملاوت وß: Ä · Ö · Ü · ß",
    "card": "title",
    "sub": "A1.1 · النطق",
    "bar": ""
@@ -23,238 +23,7 @@
   {
    "n": 2,
    "speaker": "letter",
-   "text": "نبدأ بالحرف X. يُسمى في الألمانية إكس، وصوته كس. أول كلمة: Taxi، ومعناها سيارة أجرة.",
-   "onscreen": "Taxi = سيارة أجرة",
-   "card": "letter",
-   "big": "X x",
-   "heading": "اسم الحرف: إكس · X",
-   "bar": "سيارة أجرة"
-  },
-  {
-   "n": 3,
-   "speaker": "target",
-   "text": "Taxi.",
-   "onscreen": "Taxi — سيارة أجرة",
-   "card": "letter",
-   "big": "X x",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "سيارة أجرة"
-  },
-  {
-   "n": 4,
-   "speaker": "target",
-   "text": "Taxi … Taxi.",
-   "onscreen": "Taxi",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
-  },
-  {
-   "n": 5,
-   "speaker": "target",
-   "text": "Text … Text.",
-   "onscreen": "Text = نص",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "نص",
-   "rate": "-12%"
-  },
-  {
-   "n": 6,
-   "speaker": "target",
-   "text": "Box … Box.",
-   "onscreen": "Box = صندوق",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "صندوق",
-   "rate": "-12%"
-  },
-  {
-   "n": 7,
-   "speaker": "narration",
-   "text": "انتبه هنا: الحرف X يُنطق كس، ويأتي في وسط الكلمة أو آخرها.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 8,
-   "speaker": "target",
-   "text": "Teh, Ah, Iks, Ih. Taxi. Taxi.",
-   "onscreen": "T · A · X · I — Taxi",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "سيارة أجرة",
-   "rate": "-12%"
-  },
-  {
-   "n": 9,
-   "speaker": "narration",
-   "text": "Taxi فيها أربعة أحرف. أول حرف تيه، وبعده آه وإكس وإي. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 10,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف Y. يُسمى إبسيلون، وصوته إبسيلون. وكلمة Yoga معناها يوغا.",
-   "onscreen": "Yoga = يوغا",
-   "card": "letter",
-   "big": "Y y",
-   "heading": "اسم الحرف: إبسيلون · Y",
-   "bar": "يوغا"
-  },
-  {
-   "n": 11,
-   "speaker": "target",
-   "text": "Yoga.",
-   "onscreen": "Yoga — يوغا",
-   "card": "letter",
-   "big": "Y y",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "يوغا"
-  },
-  {
-   "n": 12,
-   "speaker": "target",
-   "text": "Yoga … Yoga.",
-   "onscreen": "Yoga",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
-  },
-  {
-   "n": 13,
-   "speaker": "target",
-   "text": "Typ … Typ.",
-   "onscreen": "Typ = نوع",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "نوع",
-   "rate": "-12%"
-  },
-  {
-   "n": 14,
-   "speaker": "target",
-   "text": "System … System.",
-   "onscreen": "System = نظام",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "نظام",
-   "rate": "-12%"
-  },
-  {
-   "n": 15,
-   "speaker": "narration",
-   "text": "انتبه هنا: الحرف Y في الكلمات الأجنبية يُنطق ي، وفي كلمات يونانية يُنطق إ.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 16,
-   "speaker": "target",
-   "text": "Ypsilon, Oh, Geh, Ah. Yoga. Yoga.",
-   "onscreen": "Y · O · G · A — Yoga",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "يوغا",
-   "rate": "-12%"
-  },
-  {
-   "n": 17,
-   "speaker": "narration",
-   "text": "Yoga فيها أربعة أحرف. أول حرف إبسيلون، وبعده أو وجيه وآه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 18,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف Z. يُسمى تسيت، وصوته تس. وكلمة Zahl معناها رقم.",
-   "onscreen": "Zahl = رقم",
-   "card": "letter",
-   "big": "Z z",
-   "heading": "اسم الحرف: تسيت · Z",
-   "bar": "رقم"
-  },
-  {
-   "n": 19,
-   "speaker": "target",
-   "text": "Zahl.",
-   "onscreen": "Zahl — رقم",
-   "card": "letter",
-   "big": "Z z",
-   "heading": "أعد بعدي",
-   "extra_pause": 1.5,
-   "bar": "رقم"
-  },
-  {
-   "n": 20,
-   "speaker": "target",
-   "text": "Zahl … Zahl.",
-   "onscreen": "Zahl",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "",
-   "rate": "-12%"
-  },
-  {
-   "n": 21,
-   "speaker": "target",
-   "text": "Zeit … Zeit.",
-   "onscreen": "Zeit = وقت",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "وقت",
-   "rate": "-12%"
-  },
-  {
-   "n": 22,
-   "speaker": "target",
-   "text": "Zug … Zug.",
-   "onscreen": "Zug = قطار",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "قطار",
-   "rate": "-12%"
-  },
-  {
-   "n": 23,
-   "speaker": "narration",
-   "text": "انتبه هنا: الحرف Z يُنطق تس لا ز، مثل Zahl = تسال.",
-   "onscreen": "انتبه",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 24,
-   "speaker": "target",
-   "text": "Zett, Ah, Ha, El. Zahl. Zahl.",
-   "onscreen": "Z · A · H · L — Zahl",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "رقم",
-   "rate": "-12%"
-  },
-  {
-   "n": 25,
-   "speaker": "narration",
-   "text": "Zahl فيها أربعة أحرف. أول حرف تسيت، وبعده آه وها وإل. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
-   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
-   "card": "board",
-   "bar": ""
-  },
-  {
-   "n": 26,
-   "speaker": "letter",
-   "text": "ننتقل إلى الحرف Ä. يُسمى آه أوملاوت، وصوته إيه مفتوحة. وكلمة Äpfel معناها تفاح.",
+   "text": "نبدأ بالحرف Ä. يُسمى في الألمانية آه أوملاوت، وصوته إيه مفتوحة. أول كلمة: Äpfel، ومعناها تفاح.",
    "onscreen": "Äpfel = تفاح",
    "card": "letter",
    "big": "Ä ä",
@@ -262,7 +31,7 @@
    "bar": "تفاح"
   },
   {
-   "n": 27,
+   "n": 3,
    "speaker": "target",
    "text": "Äpfel.",
    "onscreen": "Äpfel — تفاح",
@@ -273,7 +42,7 @@
    "bar": "تفاح"
   },
   {
-   "n": 28,
+   "n": 4,
    "speaker": "target",
    "text": "Äpfel … Äpfel.",
    "onscreen": "Äpfel",
@@ -283,7 +52,7 @@
    "rate": "-12%"
   },
   {
-   "n": 29,
+   "n": 5,
    "speaker": "target",
    "text": "Bär … Bär.",
    "onscreen": "Bär = دب",
@@ -293,7 +62,7 @@
    "rate": "-12%"
   },
   {
-   "n": 30,
+   "n": 6,
    "speaker": "target",
    "text": "spät … spät.",
    "onscreen": "spät = متأخر",
@@ -303,7 +72,7 @@
    "rate": "-12%"
   },
   {
-   "n": 31,
+   "n": 7,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف Ä قريب من الفتحة المائلة؛ كإيه لكن الفم أوسع.",
    "onscreen": "انتبه",
@@ -311,7 +80,7 @@
    "bar": ""
   },
   {
-   "n": 32,
+   "n": 8,
    "speaker": "target",
    "text": "Äh, Peh, Ef, Eh, El. Äpfel. Äpfel.",
    "onscreen": "Ä · P · F · E · L — Äpfel",
@@ -321,7 +90,7 @@
    "rate": "-12%"
   },
   {
-   "n": 33,
+   "n": 9,
    "speaker": "narration",
    "text": "Äpfel فيها خمسة أحرف. أول حرف آه أوملاوت، وبعده بيه وإف وإيه وإل. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
@@ -329,7 +98,7 @@
    "bar": ""
   },
   {
-   "n": 34,
+   "n": 10,
    "speaker": "letter",
    "text": "ننتقل إلى الحرف Ö. يُسمى أو أوملاوت، وصوته أو بشفتين مستديرتين. وكلمة Öl معناها زيت.",
    "onscreen": "Öl = زيت",
@@ -339,7 +108,7 @@
    "bar": "زيت"
   },
   {
-   "n": 35,
+   "n": 11,
    "speaker": "target",
    "text": "Öl.",
    "onscreen": "Öl — زيت",
@@ -350,7 +119,7 @@
    "bar": "زيت"
   },
   {
-   "n": 36,
+   "n": 12,
    "speaker": "target",
    "text": "Öl … Öl.",
    "onscreen": "Öl",
@@ -360,7 +129,7 @@
    "rate": "-12%"
   },
   {
-   "n": 37,
+   "n": 13,
    "speaker": "target",
    "text": "schön … schön.",
    "onscreen": "schön = جميل",
@@ -370,7 +139,7 @@
    "rate": "-12%"
   },
   {
-   "n": 38,
+   "n": 14,
    "speaker": "target",
    "text": "König … König.",
    "onscreen": "König = ملك",
@@ -380,7 +149,7 @@
    "rate": "-12%"
   },
   {
-   "n": 39,
+   "n": 15,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف Ö غير موجود في العربية، فانطق إيه مع تدوير الشفتين.",
    "onscreen": "انتبه",
@@ -388,7 +157,7 @@
    "bar": ""
   },
   {
-   "n": 40,
+   "n": 16,
    "speaker": "target",
    "text": "Öh, El. Öl. Öl.",
    "onscreen": "Ö · L — Öl",
@@ -398,7 +167,7 @@
    "rate": "-12%"
   },
   {
-   "n": 41,
+   "n": 17,
    "speaker": "narration",
    "text": "Öl فيها 2 أحرف. أول حرف أو أوملاوت، وبعده إل. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
@@ -406,7 +175,7 @@
    "bar": ""
   },
   {
-   "n": 42,
+   "n": 18,
    "speaker": "letter",
    "text": "ننتقل إلى الحرف Ü. يُسمى أو أوملاوت، وصوته إي بشفتين مستديرتين. وكلمة Übung معناها تمرين.",
    "onscreen": "Übung = تمرين",
@@ -416,7 +185,7 @@
    "bar": "تمرين"
   },
   {
-   "n": 43,
+   "n": 19,
    "speaker": "target",
    "text": "Übung.",
    "onscreen": "Übung — تمرين",
@@ -427,7 +196,7 @@
    "bar": "تمرين"
   },
   {
-   "n": 44,
+   "n": 20,
    "speaker": "target",
    "text": "Übung … Übung.",
    "onscreen": "Übung",
@@ -437,7 +206,7 @@
    "rate": "-12%"
   },
   {
-   "n": 45,
+   "n": 21,
    "speaker": "target",
    "text": "für … für.",
    "onscreen": "für = من أجل",
@@ -447,7 +216,7 @@
    "rate": "-12%"
   },
   {
-   "n": 46,
+   "n": 22,
    "speaker": "target",
    "text": "müde … müde.",
    "onscreen": "müde = متعب",
@@ -457,7 +226,7 @@
    "rate": "-12%"
   },
   {
-   "n": 47,
+   "n": 23,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف Ü يُنطق كإي مع تدوير الشفتين كما في الصفير.",
    "onscreen": "انتبه",
@@ -465,7 +234,7 @@
    "bar": ""
   },
   {
-   "n": 48,
+   "n": 24,
    "speaker": "target",
    "text": "Üh, Beh, Uh, En, Geh. Übung. Übung.",
    "onscreen": "Ü · B · U · N · G — Übung",
@@ -475,7 +244,7 @@
    "rate": "-12%"
   },
   {
-   "n": 49,
+   "n": 25,
    "speaker": "narration",
    "text": "Übung فيها خمسة أحرف. أول حرف أو أوملاوت، وبعده بيه وأو وإن وجيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
@@ -483,7 +252,7 @@
    "bar": ""
   },
   {
-   "n": 50,
+   "n": 26,
    "speaker": "letter",
    "text": "الحرف التالي ß. يُسمى إس تسيت، وصوته س. ومثال عليه: Straße، ومعناها شارع.",
    "onscreen": "Straße = شارع",
@@ -493,7 +262,7 @@
    "bar": "شارع"
   },
   {
-   "n": 51,
+   "n": 27,
    "speaker": "target",
    "text": "Straße.",
    "onscreen": "Straße — شارع",
@@ -504,7 +273,7 @@
    "bar": "شارع"
   },
   {
-   "n": 52,
+   "n": 28,
    "speaker": "target",
    "text": "Straße … Straße.",
    "onscreen": "Straße = شارع",
@@ -514,7 +283,7 @@
    "rate": "-12%"
   },
   {
-   "n": 53,
+   "n": 29,
    "speaker": "target",
    "text": "heißen … heißen.",
    "onscreen": "heißen = يُسمى",
@@ -524,7 +293,7 @@
    "rate": "-12%"
   },
   {
-   "n": 54,
+   "n": 30,
    "speaker": "target",
    "text": "groß … groß.",
    "onscreen": "groß = كبير",
@@ -534,7 +303,7 @@
    "rate": "-12%"
   },
   {
-   "n": 55,
+   "n": 31,
    "speaker": "narration",
    "text": "انتبه هنا: الحرف ß يُنطق س عادية، ويُطال الحرف الذي قبله.",
    "onscreen": "انتبه",
@@ -542,7 +311,7 @@
    "bar": ""
   },
   {
-   "n": 56,
+   "n": 32,
    "speaker": "target",
    "text": "Es, Teh, Er, Ah, SS, Eh. Straße. Straße.",
    "onscreen": "S · T · R · A · SS · E — Straße",
@@ -552,7 +321,7 @@
    "rate": "-12%"
   },
   {
-   "n": 57,
+   "n": 33,
    "speaker": "narration",
    "text": "Straße فيها ستة أحرف. أول حرف إس، وبعده تيه وإر وآه وSS وإيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
    "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
@@ -560,25 +329,13 @@
    "bar": ""
   },
   {
-   "n": 58,
+   "n": 34,
    "speaker": "wordlist",
    "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
    "onscreen": "كلمات الدرس",
    "card": "wordlist",
    "rows": [
     {
-     "word": "Taxi",
-     "tr": "سيارة أجرة"
-    },
-    {
-     "word": "Yoga",
-     "tr": "يوغا"
-    },
-    {
-     "word": "Zahl",
-     "tr": "رقم"
-    },
-    {
      "word": "Äpfel",
      "tr": "تفاح"
     },
@@ -589,38 +346,19 @@
     {
      "word": "Übung",
      "tr": "تمرين"
+    },
+    {
+     "word": "Straße",
+     "tr": "شارع"
     }
    ],
    "bar": "كلمات الدرس"
   },
   {
-   "n": 59,
+   "n": 35,
    "speaker": "target",
-   "text": "Taxi · Yoga · Zahl.",
-   "onscreen": "Taxi · Yoga · Zahl",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Taxi",
-     "tr": "سيارة أجرة"
-    },
-    {
-     "word": "Yoga",
-     "tr": "يوغا"
-    },
-    {
-     "word": "Zahl",
-     "tr": "رقم"
-    }
-   ],
-   "extra_pause": 2.5,
-   "bar": "كلمات الدرس"
-  },
-  {
-   "n": 60,
-   "speaker": "target",
-   "text": "Äpfel · Öl · Übung.",
-   "onscreen": "Äpfel · Öl · Übung",
+   "text": "Äpfel · Öl.",
+   "onscreen": "Äpfel · Öl",
    "card": "wordlist",
    "rows": [
     {
@@ -630,146 +368,127 @@
     {
      "word": "Öl",
      "tr": "زيت"
-    },
-    {
-     "word": "Übung",
-     "tr": "تمرين"
     }
    ],
    "extra_pause": 2.5,
    "bar": "كلمات الدرس"
   },
   {
-   "n": 61,
+   "n": 36,
    "speaker": "target",
-   "text": "Taxi: Teh, Ah, Iks, Ih. Taxi. Taxi.",
-   "onscreen": "Taxi — تيه · آه · إكس · إي",
+   "text": "Übung · Straße.",
+   "onscreen": "Übung · Straße",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Übung",
+     "tr": "تمرين"
+    },
+    {
+     "word": "Straße",
+     "tr": "شارع"
+    }
+   ],
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
+  },
+  {
+   "n": 37,
+   "speaker": "target",
+   "text": "Äpfel: Äh, Peh, Ef, Eh, El. Äpfel. Äpfel.",
+   "onscreen": "Äpfel — آه أوملاوت · بيه · إف · إيه · إل",
    "card": "board",
    "extra_pause": 2.5,
-   "bar": "سيارة أجرة"
+   "bar": "تفاح"
   },
   {
-   "n": 62,
+   "n": 38,
    "speaker": "target",
-   "text": "Yoga: Ypsilon, Oh, Geh, Ah. Yoga. Yoga.",
-   "onscreen": "Yoga — إبسيلون · أو · جيه · آه",
+   "text": "Öl: Öh, El. Öl. Öl.",
+   "onscreen": "Öl — أو أوملاوت · إل",
    "card": "board",
    "extra_pause": 2.5,
-   "bar": "يوغا"
+   "bar": "زيت"
   },
   {
-   "n": 63,
+   "n": 39,
    "speaker": "target",
-   "text": "Zahl: Zett, Ah, Ha, El. Zahl. Zahl.",
-   "onscreen": "Zahl — تسيت · آه · ها · إل",
+   "text": "Übung: Üh, Beh, Uh, En, Geh. Übung. Übung.",
+   "onscreen": "Übung — أو أوملاوت · بيه · أو · إن · جيه",
    "card": "board",
    "extra_pause": 2.5,
-   "bar": "رقم"
+   "bar": "تمرين"
   },
   {
-   "n": 64,
+   "n": 40,
    "speaker": "narration",
-   "text": "جملة تدريب: Taxi beginnt mit X. ومعناها أن كلمة Taxi تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Taxi beginnt mit X.",
-   "card": "board",
-   "bar": "كلمة Taxi تبدأ بحرف X"
-  },
-  {
-   "n": 65,
-   "speaker": "target",
-   "text": "Taxi beginnt mit X.",
-   "onscreen": "Taxi beginnt mit X.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Taxi تبدأ بحرف X"
-  },
-  {
-   "n": 66,
-   "speaker": "narration",
-   "text": "جملة تدريب: Yoga beginnt mit Y. ومعناها أن كلمة Yoga تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Yoga beginnt mit Y.",
-   "card": "board",
-   "bar": "كلمة Yoga تبدأ بحرف Y"
-  },
-  {
-   "n": 67,
-   "speaker": "target",
-   "text": "Yoga beginnt mit Y.",
-   "onscreen": "Yoga beginnt mit Y.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Yoga تبدأ بحرف Y"
-  },
-  {
-   "n": 68,
-   "speaker": "narration",
-   "text": "جملة تدريب: Zahl beginnt mit Z. ومعناها أن كلمة Zahl تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
-   "onscreen": "Zahl beginnt mit Z.",
-   "card": "board",
-   "bar": "كلمة Zahl تبدأ بحرف Z"
-  },
-  {
-   "n": 69,
-   "speaker": "target",
-   "text": "Zahl beginnt mit Z.",
-   "onscreen": "Zahl beginnt mit Z.",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كلمة Zahl تبدأ بحرف Z"
-  },
-  {
-   "n": 70,
-   "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Äpfel hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Äpfel هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Äpfel hat fünf Buchstaben.",
+   "text": "جملة تدريب: Äpfel beginnt mit Ä. ومعناها أن كلمة Äpfel تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Äpfel beginnt mit Ä.",
    "card": "board",
    "bar": "كلمة Äpfel تبدأ بحرف Ä"
   },
   {
-   "n": 71,
+   "n": 41,
    "speaker": "target",
-   "text": "Das Wort Äpfel hat fünf Buchstaben.",
-   "onscreen": "Das Wort Äpfel hat fünf Buchstaben.",
+   "text": "Äpfel beginnt mit Ä.",
+   "onscreen": "Äpfel beginnt mit Ä.",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "كلمة Äpfel تبدأ بحرف Ä"
   },
   {
-   "n": 72,
+   "n": 42,
    "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Öl hat 2 Buchstaben. ومعناها أن عدد أحرف كلمة Öl هو 2. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Öl hat 2 Buchstaben.",
+   "text": "جملة تدريب: Öl beginnt mit Ö. ومعناها أن كلمة Öl تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Öl beginnt mit Ö.",
    "card": "board",
    "bar": "كلمة Öl تبدأ بحرف Ö"
   },
   {
-   "n": 73,
+   "n": 43,
    "speaker": "target",
-   "text": "Das Wort Öl hat 2 Buchstaben.",
-   "onscreen": "Das Wort Öl hat 2 Buchstaben.",
+   "text": "Öl beginnt mit Ö.",
+   "onscreen": "Öl beginnt mit Ö.",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "كلمة Öl تبدأ بحرف Ö"
   },
   {
-   "n": 74,
+   "n": 44,
    "speaker": "narration",
-   "text": "جملة ثانية: Das Wort Übung hat fünf Buchstaben. ومعناها أن عدد أحرف كلمة Übung هو خمسة. لاحظ أننا نعد الحروف بالألمانية.",
-   "onscreen": "Das Wort Übung hat fünf Buchstaben.",
+   "text": "جملة تدريب: Übung beginnt mit Ü. ومعناها أن كلمة Übung تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Übung beginnt mit Ü.",
    "card": "board",
    "bar": "كلمة Übung تبدأ بحرف Ü"
   },
   {
-   "n": 75,
+   "n": 45,
    "speaker": "target",
-   "text": "Das Wort Übung hat fünf Buchstaben.",
-   "onscreen": "Das Wort Übung hat fünf Buchstaben.",
+   "text": "Übung beginnt mit Ü.",
+   "onscreen": "Übung beginnt mit Ü.",
    "card": "board",
    "extra_pause": 2.0,
    "bar": "كلمة Übung تبدأ بحرف Ü"
   },
   {
-   "n": 76,
+   "n": 46,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Straße hat sechs Buchstaben. ومعناها أن عدد أحرف كلمة Straße هو ستة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Straße hat sechs Buchstaben.",
+   "card": "board",
+   "bar": "كلمة Straße تبدأ بحرف ß"
+  },
+  {
+   "n": 47,
+   "speaker": "target",
+   "text": "Das Wort Straße hat sechs Buchstaben.",
+   "onscreen": "Das Wort Straße hat sechs Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة Straße تبدأ بحرف ß"
+  },
+  {
+   "n": 48,
    "speaker": "narration",
    "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
    "onscreen": "مراجعة",
@@ -777,52 +496,7 @@
    "bar": "الكلمات الست"
   },
   {
-   "n": 77,
-   "speaker": "target",
-   "text": "Taxi.",
-   "onscreen": "Taxi — سيارة أجرة",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Taxi",
-     "tr": "سيارة أجرة"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "سيارة أجرة"
-  },
-  {
-   "n": 78,
-   "speaker": "target",
-   "text": "Yoga.",
-   "onscreen": "Yoga — يوغا",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Yoga",
-     "tr": "يوغا"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "يوغا"
-  },
-  {
-   "n": 79,
-   "speaker": "target",
-   "text": "Zahl.",
-   "onscreen": "Zahl — رقم",
-   "card": "wordlist",
-   "rows": [
-    {
-     "word": "Zahl",
-     "tr": "رقم"
-    }
-   ],
-   "extra_pause": 2.0,
-   "bar": "رقم"
-  },
-  {
-   "n": 80,
+   "n": 49,
    "speaker": "target",
    "text": "Äpfel.",
    "onscreen": "Äpfel — تفاح",
@@ -837,7 +511,7 @@
    "bar": "تفاح"
   },
   {
-   "n": 81,
+   "n": 50,
    "speaker": "target",
    "text": "Öl.",
    "onscreen": "Öl — زيت",
@@ -852,7 +526,7 @@
    "bar": "زيت"
   },
   {
-   "n": 82,
+   "n": 51,
    "speaker": "target",
    "text": "Übung.",
    "onscreen": "Übung — تمرين",
@@ -867,83 +541,35 @@
    "bar": "تمرين"
   },
   {
-   "n": 83,
-   "speaker": "quiz",
-   "text": "السؤال رقم 1: ما معنى كلمة Taxi؟",
-   "onscreen": "Taxi = ؟",
-   "card": "quiz",
-   "options": [
-    "سيارة أجرة",
-    "يوغا",
-    "رقم"
+   "n": 52,
+   "speaker": "target",
+   "text": "Straße.",
+   "onscreen": "Straße — شارع",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Straße",
+     "tr": "شارع"
+    }
    ],
-   "bar": "اختر معنى الكلمة"
+   "extra_pause": 2.0,
+   "bar": "شارع"
   },
   {
-   "n": 84,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: سيارة أجرة. وفيها الحرف X الذي أخذناه.",
-   "onscreen": "الإجابة: سيارة أجرة",
-   "card": "board",
-   "bar": "Taxi = سيارة أجرة"
-  },
-  {
-   "n": 85,
+   "n": 53,
    "speaker": "quiz",
-   "text": "السؤال رقم 2: ما معنى كلمة Yoga؟",
-   "onscreen": "Yoga = ؟",
-   "card": "quiz",
-   "options": [
-    "يوغا",
-    "سيارة أجرة",
-    "رقم"
-   ],
-   "bar": "اختر معنى الكلمة"
-  },
-  {
-   "n": 86,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: يوغا. وفيها الحرف Y الذي أخذناه.",
-   "onscreen": "الإجابة: يوغا",
-   "card": "board",
-   "bar": "Yoga = يوغا"
-  },
-  {
-   "n": 87,
-   "speaker": "quiz",
-   "text": "السؤال رقم 3: ما معنى كلمة Zahl؟",
-   "onscreen": "Zahl = ؟",
-   "card": "quiz",
-   "options": [
-    "رقم",
-    "سيارة أجرة",
-    "يوغا"
-   ],
-   "bar": "اختر معنى الكلمة"
-  },
-  {
-   "n": 88,
-   "speaker": "narration",
-   "text": "الإجابة الصحيحة: رقم. وفيها الحرف Z الذي أخذناه.",
-   "onscreen": "الإجابة: رقم",
-   "card": "board",
-   "bar": "Zahl = رقم"
-  },
-  {
-   "n": 89,
-   "speaker": "quiz",
-   "text": "السؤال رقم 4: ما معنى كلمة Äpfel؟",
+   "text": "السؤال رقم 1: ما معنى كلمة Äpfel؟",
    "onscreen": "Äpfel = ؟",
    "card": "quiz",
    "options": [
     "تفاح",
-    "سيارة أجرة",
-    "يوغا"
+    "زيت",
+    "تمرين"
    ],
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 90,
+   "n": 54,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: تفاح. وفيها الحرف Ä الذي أخذناه.",
    "onscreen": "الإجابة: تفاح",
@@ -951,20 +577,20 @@
    "bar": "Äpfel = تفاح"
   },
   {
-   "n": 91,
+   "n": 55,
    "speaker": "quiz",
-   "text": "السؤال رقم 5: ما معنى كلمة Öl؟",
+   "text": "السؤال رقم 2: ما معنى كلمة Öl؟",
    "onscreen": "Öl = ؟",
    "card": "quiz",
    "options": [
     "زيت",
-    "سيارة أجرة",
-    "يوغا"
+    "تفاح",
+    "تمرين"
    ],
    "bar": "اختر معنى الكلمة"
   },
   {
-   "n": 92,
+   "n": 56,
    "speaker": "narration",
    "text": "الإجابة الصحيحة: زيت. وفيها الحرف Ö الذي أخذناه.",
    "onscreen": "الإجابة: زيت",
@@ -972,15 +598,57 @@
    "bar": "Öl = زيت"
   },
   {
-   "n": 93,
+   "n": 57,
+   "speaker": "quiz",
+   "text": "السؤال رقم 3: ما معنى كلمة Übung؟",
+   "onscreen": "Übung = ؟",
+   "card": "quiz",
+   "options": [
+    "تمرين",
+    "تفاح",
+    "زيت"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 58,
    "speaker": "narration",
-   "text": "لنلخص. أخذنا اليوم X وY وZ وÄ وÖ وÜ وß. القاعدة التي يجب أن تتذكرها: الحرف X يُنطق كس، ويأتي في وسط الكلمة أو آخرها. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
+   "text": "الإجابة الصحيحة: تمرين. وفيها الحرف Ü الذي أخذناه.",
+   "onscreen": "الإجابة: تمرين",
+   "card": "board",
+   "bar": "Übung = تمرين"
+  },
+  {
+   "n": 59,
+   "speaker": "quiz",
+   "text": "السؤال رقم 4: ما معنى كلمة Straße؟",
+   "onscreen": "Straße = ؟",
+   "card": "quiz",
+   "options": [
+    "شارع",
+    "تفاح",
+    "زيت"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 60,
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: شارع. وفيها الحرف ß الذي أخذناه.",
+   "onscreen": "الإجابة: شارع",
+   "card": "board",
+   "bar": "Straße = شارع"
+  },
+  {
+   "n": 61,
+   "speaker": "narration",
+   "text": "لنلخص. أخذنا اليوم Ä وÖ وÜ وß. القاعدة التي يجب أن تتذكرها: الحرف Ä قريب من الفتحة المائلة؛ كإيه لكن الفم أوسع. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board",
    "bar": "خلاصة الدرس"
   },
   {
-   "n": 94,
+   "n": 62,
    "speaker": "narration",
    "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
@@ -988,7 +656,7 @@
    "bar": "الواجب"
   },
   {
-   "n": 95,
+   "n": 63,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",

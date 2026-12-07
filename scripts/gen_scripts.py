@@ -174,14 +174,16 @@ NAMES = {
 LESSONS = [
     (1, "نطق الحروف الألمانية: A · B · C · D · E", ["A", "B", "C", "D", "E"]),
     (2, "الحروف الألمانية: F · G · H · I · J · K", ["F", "G", "H", "I", "J", "K"]),
-    (3, "الأصوات المركبة: SCH · CH · EI · IE · AU · EU", ["SCH", "CH", "EI", "IE", "AU", "EU"]),
-    (4, "الحروف الألمانية: L · M · N · O · P · Q", ["L", "M", "N", "O", "P", "Q"]),
-    (5, "الحروف الألمانية: R · S · T · U · V · W", ["R", "S", "T", "U", "V", "W"]),
-    (6, "آخر الحروف والأوملاوت: X · Y · Z · Ä · Ö · Ü · ß", ["X", "Y", "Z", "Ä", "Ö", "Ü", "ß"]),
-    (7, "الحركة القصيرة والطويلة: a · e · i · o · u", ["A", "E", "I", "O", "U"]),
-    (8, "أصوات مركبة أخرى: ST · SP · CK · PF · TSCH · NG", ["ST", "SP", "CK", "PF", "TSCH", "NG"]),
-    (9, "نقرأ كلمات كاملة مقطعاً مقطعاً", []),
-    (10, "أول جمل ألمانية: التحية والتعريف بالنفس", []),
+    (3, "الحروف الألمانية: L · M · N · O · P · Q", ["L", "M", "N", "O", "P", "Q"]),
+    (4, "الحروف الألمانية: R · S · T · U · V · W", ["R", "S", "T", "U", "V", "W"]),
+    (5, "آخر الحروف: X · Y · Z", ["X", "Y", "Z"]),
+    (6, "الأوملاوت وß: Ä · Ö · Ü · ß", ["Ä", "Ö", "Ü", "ß"]),
+    (7, "الأصوات المركبة: SCH · CH", ["SCH", "CH"]),
+    (8, "الأصوات المركبة: EI · IE · AU · EU", ["EI", "IE", "AU", "EU"]),
+    (9, "أصوات مركبة أخرى: ST · SP · CK · PF · TSCH · NG", ["ST", "SP", "CK", "PF", "TSCH", "NG"]),
+    (10, "الحركة القصيرة والطويلة: a · e · i · o · u", ["A", "E", "I", "O", "U"]),
+    (11, "نقرأ كلمات كاملة مقطعاً مقطعاً", []),
+    (12, "قراءة مراجعة: كلمات تعلمناها فقط", []),
 ]
 
 
@@ -479,10 +481,60 @@ def build_sentences(num, title, _items):
 
 def build(spec_num, title, items):
     if items:
-        return build_letters(spec_num, title, items)
-    if spec_num == 9:
+        blocks, t = build_letters(spec_num, title, items)
+        passes = {2: 6, 3: 2}.get(len(items), 0)
+        for k in range(passes):
+            blocks.append(("narration", "نعيد الآن كلمات هذا الدرس مرة أخرى، ببطء، ثم نهجئها.",
+                           "مراجعة", "board", {"bar": ""}))
+            for key in items:
+                it = LETTERS.get(key) or SOUNDS.get(key)
+                if not it:
+                    continue
+                w, tr = it["word"], it["tr"]
+                blocks.append(("target", "%s … %s." % (w, w), "%s = %s" % (w, tr), "board",
+                               {"extra_pause": 1.5, "bar": tr, "rate": "-12%"}))
+                blocks.append(("target", "%s: %s. %s. %s." % (w, spell_latin(w), w, w),
+                               "%s — %s" % (w, spell(w)), "board",
+                               {"extra_pause": 1.5, "bar": tr, "rate": "-12%"}))
+        return blocks, t
+    if spec_num == 11:
         return build_words(spec_num, title, items)
+    if spec_num == 12:
+        return build_reading(spec_num, title, items)
     return build_sentences(spec_num, title, items)
+
+
+def build_reading(spec_num, title, items):
+    """Review reading: only words whose sounds were introduced in lessons 1-11."""
+    seen, words = set(), []
+    for table in (LETTERS, SOUNDS):
+        for key, it in table.items():
+            w = it["word"]
+            if w.lower() in seen:
+                continue
+            seen.add(w.lower())
+            words.append((w, it["tr"]))
+    words = words[:26]
+    blocks = [("title", "في هذا الدرس نقرأ كلمات تعلمناها في الدروس السابقة فقط. لا صوت جديد ولا كلمة جديدة.",
+               title, "title", {"sub": "الدرس %d · A1.1" % spec_num})]
+    for w, tr in words:
+        blocks.append(("narration", "كلمة %s. استمع ثم كرر." % tr, "استمع وكرر", "board", {"bar": tr}))
+        blocks.append(("target", "%s … %s." % (w, w), "%s = %s" % (w, tr), "board",
+                       {"extra_pause": 1.5, "bar": tr, "rate": "-12%"}))
+        blocks.append(("target", "%s: %s. %s. %s." % (w, spell_latin(w), w, w),
+                       "%s — %s" % (w, spell(w)), "board",
+                       {"extra_pause": 1.5, "bar": tr, "rate": "-12%"}))
+    blocks.append(("narration", "الآن نقرأ الكلمات مرة أخرى، واحدة واحدة، ببطء. استمع وكرر بعد كل كلمة.",
+                   "مراجعة", "board", {"bar": ""}))
+    for w, tr in words:
+        blocks.append(("target", "%s … %s." % (w, w), "%s = %s" % (w, tr), "board",
+                       {"extra_pause": 1.5, "bar": tr, "rate": "-12%"}))
+    blocks.append(("target", " · ".join(w for w, _ in words) + ".",
+                   " · ".join(w for w, _ in words), "wordlist", {"extra_pause": 3.0, "bar": ""}))
+    blocks.append(("narration",
+                   "هذه نهاية المرحلة الأولى: الحروف والأصوات. في الدرس القادم نبدأ بالكلمات الأولى: التحية والتعريف بالنفس.",
+                   "الدرس القادم", "title", {"sub": "إلى اللقاء", "bar": ""}))
+    return blocks, title
 
 
 def to_lesson(num, title, blocks):

@@ -1,0 +1,1038 @@
+{
+ "id": "a11-012",
+ "title": "قراءة مراجعة: كلمات تعلمناها فقط",
+ "lang": "de",
+ "level": "A1.1",
+ "teacher": "teacher_f1",
+ "voice": {
+  "narration": "ar-SY-AmanyNeural",
+  "target": "de-DE-TanjaNeural"
+ },
+ "duration_target_sec": 600,
+ "footer": "الدرس 12 · A1.1",
+ "blocks": [
+  {
+   "n": 1,
+   "speaker": "title",
+   "text": "في هذا الدرس نقرأ كلمات تعلمناها في الدروس السابقة فقط. لا صوت جديد ولا كلمة جديدة.",
+   "onscreen": "قراءة مراجعة: كلمات تعلمناها فقط",
+   "card": "title",
+   "sub": "الدرس 12 · A1.1",
+   "bar": ""
+  },
+  {
+   "n": 2,
+   "speaker": "narration",
+   "text": "كلمة تفاحة. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "تفاحة"
+  },
+  {
+   "n": 3,
+   "speaker": "target",
+   "text": "Apfel … Apfel.",
+   "onscreen": "Apfel = تفاحة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "تفاحة",
+   "rate": "-12%"
+  },
+  {
+   "n": 4,
+   "speaker": "target",
+   "text": "Apfel: Ah, Peh, Ef, Eh, El. Apfel. Apfel.",
+   "onscreen": "Apfel — آه · بيه · إف · إيه · إل",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "تفاحة",
+   "rate": "-12%"
+  },
+  {
+   "n": 5,
+   "speaker": "narration",
+   "text": "كلمة كتاب. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "كتاب"
+  },
+  {
+   "n": 6,
+   "speaker": "target",
+   "text": "Buch … Buch.",
+   "onscreen": "Buch = كتاب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 7,
+   "speaker": "target",
+   "text": "Buch: Beh, Uh, Zeh, Ha. Buch. Buch.",
+   "onscreen": "Buch — بيه · أو · تسيه · ها",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 8,
+   "speaker": "narration",
+   "text": "كلمة حاسوب. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "حاسوب"
+  },
+  {
+   "n": 9,
+   "speaker": "target",
+   "text": "Computer … Computer.",
+   "onscreen": "Computer = حاسوب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "حاسوب",
+   "rate": "-12%"
+  },
+  {
+   "n": 10,
+   "speaker": "target",
+   "text": "Computer: Zeh, Oh, Em, Peh, Uh, Teh, Eh, Er. Computer. Computer.",
+   "onscreen": "Computer — تسيه · أو · إم · بيه · أو · تيه · إيه · إر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "حاسوب",
+   "rate": "-12%"
+  },
+  {
+   "n": 11,
+   "speaker": "narration",
+   "text": "كلمة شكراً. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "شكراً"
+  },
+  {
+   "n": 12,
+   "speaker": "target",
+   "text": "Danke … Danke.",
+   "onscreen": "Danke = شكراً",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "شكراً",
+   "rate": "-12%"
+  },
+  {
+   "n": 13,
+   "speaker": "target",
+   "text": "Danke: Deh, Ah, En, Kah, Eh. Danke. Danke.",
+   "onscreen": "Danke — ديه · آه · إن · كا · إيه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "شكراً",
+   "rate": "-12%"
+  },
+  {
+   "n": 14,
+   "speaker": "narration",
+   "text": "كلمة فيل. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "فيل"
+  },
+  {
+   "n": 15,
+   "speaker": "target",
+   "text": "Elefant … Elefant.",
+   "onscreen": "Elefant = فيل",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "فيل",
+   "rate": "-12%"
+  },
+  {
+   "n": 16,
+   "speaker": "target",
+   "text": "Elefant: Eh, El, Eh, Ef, Ah, En, Teh. Elefant. Elefant.",
+   "onscreen": "Elefant — إيه · إل · إيه · إف · آه · إن · تيه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "فيل",
+   "rate": "-12%"
+  },
+  {
+   "n": 17,
+   "speaker": "narration",
+   "text": "كلمة سمكة. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "سمكة"
+  },
+  {
+   "n": 18,
+   "speaker": "target",
+   "text": "Fisch … Fisch.",
+   "onscreen": "Fisch = سمكة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "سمكة",
+   "rate": "-12%"
+  },
+  {
+   "n": 19,
+   "speaker": "target",
+   "text": "Fisch: Ef, Ih, Es, Zeh, Ha. Fisch. Fisch.",
+   "onscreen": "Fisch — إف · إي · إس · تسيه · ها",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "سمكة",
+   "rate": "-12%"
+  },
+  {
+   "n": 20,
+   "speaker": "narration",
+   "text": "كلمة حديقة. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "حديقة"
+  },
+  {
+   "n": 21,
+   "speaker": "target",
+   "text": "Garten … Garten.",
+   "onscreen": "Garten = حديقة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "حديقة",
+   "rate": "-12%"
+  },
+  {
+   "n": 22,
+   "speaker": "target",
+   "text": "Garten: Geh, Ah, Er, Teh, Eh, En. Garten. Garten.",
+   "onscreen": "Garten — جيه · آه · إر · تيه · إيه · إن",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "حديقة",
+   "rate": "-12%"
+  },
+  {
+   "n": 23,
+   "speaker": "narration",
+   "text": "كلمة بيت. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "بيت"
+  },
+  {
+   "n": 24,
+   "speaker": "target",
+   "text": "Haus … Haus.",
+   "onscreen": "Haus = بيت",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 25,
+   "speaker": "target",
+   "text": "Haus: Ha, Ah, Uh, Es. Haus. Haus.",
+   "onscreen": "Haus — ها · آه · أو · إس",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 26,
+   "speaker": "narration",
+   "text": "كلمة هو. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "هو"
+  },
+  {
+   "n": 27,
+   "speaker": "target",
+   "text": "ist … ist.",
+   "onscreen": "ist = هو",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "هو",
+   "rate": "-12%"
+  },
+  {
+   "n": 28,
+   "speaker": "target",
+   "text": "ist: Ih, Es, Teh. ist. ist.",
+   "onscreen": "ist — إي · إس · تيه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "هو",
+   "rate": "-12%"
+  },
+  {
+   "n": 29,
+   "speaker": "narration",
+   "text": "كلمة نعم. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "نعم"
+  },
+  {
+   "n": 30,
+   "speaker": "target",
+   "text": "Ja … Ja.",
+   "onscreen": "Ja = نعم",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "نعم",
+   "rate": "-12%"
+  },
+  {
+   "n": 31,
+   "speaker": "target",
+   "text": "Ja: Jott, Ah. Ja. Ja.",
+   "onscreen": "Ja — يوت · آه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "نعم",
+   "rate": "-12%"
+  },
+  {
+   "n": 32,
+   "speaker": "narration",
+   "text": "كلمة قطة. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "قطة"
+  },
+  {
+   "n": 33,
+   "speaker": "target",
+   "text": "Katze … Katze.",
+   "onscreen": "Katze = قطة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "قطة",
+   "rate": "-12%"
+  },
+  {
+   "n": 34,
+   "speaker": "target",
+   "text": "Katze: Kah, Ah, Teh, Zett, Eh. Katze. Katze.",
+   "onscreen": "Katze — كا · آه · تيه · تسيت · إيه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "قطة",
+   "rate": "-12%"
+  },
+  {
+   "n": 35,
+   "speaker": "narration",
+   "text": "كلمة مصباح. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "مصباح"
+  },
+  {
+   "n": 36,
+   "speaker": "target",
+   "text": "Lampe … Lampe.",
+   "onscreen": "Lampe = مصباح",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 37,
+   "speaker": "target",
+   "text": "Lampe: El, Ah, Em, Peh, Eh. Lampe. Lampe.",
+   "onscreen": "Lampe — إل · آه · إم · بيه · إيه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 38,
+   "speaker": "narration",
+   "text": "كلمة رجل. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "رجل"
+  },
+  {
+   "n": 39,
+   "speaker": "target",
+   "text": "Mann … Mann.",
+   "onscreen": "Mann = رجل",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "رجل",
+   "rate": "-12%"
+  },
+  {
+   "n": 40,
+   "speaker": "target",
+   "text": "Mann: Em, Ah, En, En. Mann. Mann.",
+   "onscreen": "Mann — إم · آه · إن · إن",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "رجل",
+   "rate": "-12%"
+  },
+  {
+   "n": 41,
+   "speaker": "narration",
+   "text": "كلمة اسم. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "اسم"
+  },
+  {
+   "n": 42,
+   "speaker": "target",
+   "text": "Name … Name.",
+   "onscreen": "Name = اسم",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "اسم",
+   "rate": "-12%"
+  },
+  {
+   "n": 43,
+   "speaker": "target",
+   "text": "Name: En, Ah, Em, Eh. Name. Name.",
+   "onscreen": "Name — إن · آه · إم · إيه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "اسم",
+   "rate": "-12%"
+  },
+  {
+   "n": 44,
+   "speaker": "narration",
+   "text": "كلمة فاكهة. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "فاكهة"
+  },
+  {
+   "n": 45,
+   "speaker": "target",
+   "text": "Obst … Obst.",
+   "onscreen": "Obst = فاكهة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "فاكهة",
+   "rate": "-12%"
+  },
+  {
+   "n": 46,
+   "speaker": "target",
+   "text": "Obst: Oh, Beh, Es, Teh. Obst. Obst.",
+   "onscreen": "Obst — أو · بيه · إس · تيه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "فاكهة",
+   "rate": "-12%"
+  },
+  {
+   "n": 47,
+   "speaker": "narration",
+   "text": "كلمة ورق. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "ورق"
+  },
+  {
+   "n": 48,
+   "speaker": "target",
+   "text": "Papier … Papier.",
+   "onscreen": "Papier = ورق",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "ورق",
+   "rate": "-12%"
+  },
+  {
+   "n": 49,
+   "speaker": "target",
+   "text": "Papier: Peh, Ah, Peh, Ih, Eh, Er. Papier. Papier.",
+   "onscreen": "Papier — بيه · آه · بيه · إي · إيه · إر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "ورق",
+   "rate": "-12%"
+  },
+  {
+   "n": 50,
+   "speaker": "narration",
+   "text": "كلمة مصدر. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "مصدر"
+  },
+  {
+   "n": 51,
+   "speaker": "target",
+   "text": "Quelle … Quelle.",
+   "onscreen": "Quelle = مصدر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصدر",
+   "rate": "-12%"
+  },
+  {
+   "n": 52,
+   "speaker": "target",
+   "text": "Quelle: Kuh, Uh, Eh, El, El, Eh. Quelle. Quelle.",
+   "onscreen": "Quelle — كو · أو · إيه · إل · إل · إيه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصدر",
+   "rate": "-12%"
+  },
+  {
+   "n": 53,
+   "speaker": "narration",
+   "text": "كلمة أحمر. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "أحمر"
+  },
+  {
+   "n": 54,
+   "speaker": "target",
+   "text": "Rot … Rot.",
+   "onscreen": "Rot = أحمر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 55,
+   "speaker": "target",
+   "text": "Rot: Er, Oh, Teh. Rot. Rot.",
+   "onscreen": "Rot — إر · أو · تيه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 56,
+   "speaker": "narration",
+   "text": "كلمة شمس. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "شمس"
+  },
+  {
+   "n": 57,
+   "speaker": "target",
+   "text": "Sonne … Sonne.",
+   "onscreen": "Sonne = شمس",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "شمس",
+   "rate": "-12%"
+  },
+  {
+   "n": 58,
+   "speaker": "target",
+   "text": "Sonne: Es, Oh, En, En, Eh. Sonne. Sonne.",
+   "onscreen": "Sonne — إس · أو · إن · إن · إيه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "شمس",
+   "rate": "-12%"
+  },
+  {
+   "n": 59,
+   "speaker": "narration",
+   "text": "كلمة يوم. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "يوم"
+  },
+  {
+   "n": 60,
+   "speaker": "target",
+   "text": "Tag … Tag.",
+   "onscreen": "Tag = يوم",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "يوم",
+   "rate": "-12%"
+  },
+  {
+   "n": 61,
+   "speaker": "target",
+   "text": "Tag: Teh, Ah, Geh. Tag. Tag.",
+   "onscreen": "Tag — تيه · آه · جيه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "يوم",
+   "rate": "-12%"
+  },
+  {
+   "n": 62,
+   "speaker": "narration",
+   "text": "كلمة ساعة. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "ساعة"
+  },
+  {
+   "n": 63,
+   "speaker": "target",
+   "text": "Uhr … Uhr.",
+   "onscreen": "Uhr = ساعة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "ساعة",
+   "rate": "-12%"
+  },
+  {
+   "n": 64,
+   "speaker": "target",
+   "text": "Uhr: Uh, Ha, Er. Uhr. Uhr.",
+   "onscreen": "Uhr — أو · ها · إر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "ساعة",
+   "rate": "-12%"
+  },
+  {
+   "n": 65,
+   "speaker": "narration",
+   "text": "كلمة أب. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "أب"
+  },
+  {
+   "n": 66,
+   "speaker": "target",
+   "text": "Vater … Vater.",
+   "onscreen": "Vater = أب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أب",
+   "rate": "-12%"
+  },
+  {
+   "n": 67,
+   "speaker": "target",
+   "text": "Vater: Vau, Ah, Teh, Eh, Er. Vater. Vater.",
+   "onscreen": "Vater — فاو · آه · تيه · إيه · إر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أب",
+   "rate": "-12%"
+  },
+  {
+   "n": 68,
+   "speaker": "narration",
+   "text": "كلمة ماء. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "ماء"
+  },
+  {
+   "n": 69,
+   "speaker": "target",
+   "text": "Wasser … Wasser.",
+   "onscreen": "Wasser = ماء",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "ماء",
+   "rate": "-12%"
+  },
+  {
+   "n": 70,
+   "speaker": "target",
+   "text": "Wasser: Weh, Ah, Es, Es, Eh, Er. Wasser. Wasser.",
+   "onscreen": "Wasser — فيه · آه · إس · إس · إيه · إر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "ماء",
+   "rate": "-12%"
+  },
+  {
+   "n": 71,
+   "speaker": "narration",
+   "text": "كلمة سيارة أجرة. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "سيارة أجرة"
+  },
+  {
+   "n": 72,
+   "speaker": "target",
+   "text": "Taxi … Taxi.",
+   "onscreen": "Taxi = سيارة أجرة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "سيارة أجرة",
+   "rate": "-12%"
+  },
+  {
+   "n": 73,
+   "speaker": "target",
+   "text": "Taxi: Teh, Ah, Iks, Ih. Taxi. Taxi.",
+   "onscreen": "Taxi — تيه · آه · إكس · إي",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "سيارة أجرة",
+   "rate": "-12%"
+  },
+  {
+   "n": 74,
+   "speaker": "narration",
+   "text": "كلمة يوغا. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "يوغا"
+  },
+  {
+   "n": 75,
+   "speaker": "target",
+   "text": "Yoga … Yoga.",
+   "onscreen": "Yoga = يوغا",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "يوغا",
+   "rate": "-12%"
+  },
+  {
+   "n": 76,
+   "speaker": "target",
+   "text": "Yoga: Ypsilon, Oh, Geh, Ah. Yoga. Yoga.",
+   "onscreen": "Yoga — إبسيلون · أو · جيه · آه",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "يوغا",
+   "rate": "-12%"
+  },
+  {
+   "n": 77,
+   "speaker": "narration",
+   "text": "كلمة رقم. استمع ثم كرر.",
+   "onscreen": "استمع وكرر",
+   "card": "board",
+   "bar": "رقم"
+  },
+  {
+   "n": 78,
+   "speaker": "target",
+   "text": "Zahl … Zahl.",
+   "onscreen": "Zahl = رقم",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "رقم",
+   "rate": "-12%"
+  },
+  {
+   "n": 79,
+   "speaker": "target",
+   "text": "Zahl: Zett, Ah, Ha, El. Zahl. Zahl.",
+   "onscreen": "Zahl — تسيت · آه · ها · إل",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "رقم",
+   "rate": "-12%"
+  },
+  {
+   "n": 80,
+   "speaker": "narration",
+   "text": "الآن نقرأ الكلمات مرة أخرى، واحدة واحدة، ببطء. استمع وكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 81,
+   "speaker": "target",
+   "text": "Apfel … Apfel.",
+   "onscreen": "Apfel = تفاحة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "تفاحة",
+   "rate": "-12%"
+  },
+  {
+   "n": 82,
+   "speaker": "target",
+   "text": "Buch … Buch.",
+   "onscreen": "Buch = كتاب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "كتاب",
+   "rate": "-12%"
+  },
+  {
+   "n": 83,
+   "speaker": "target",
+   "text": "Computer … Computer.",
+   "onscreen": "Computer = حاسوب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "حاسوب",
+   "rate": "-12%"
+  },
+  {
+   "n": 84,
+   "speaker": "target",
+   "text": "Danke … Danke.",
+   "onscreen": "Danke = شكراً",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "شكراً",
+   "rate": "-12%"
+  },
+  {
+   "n": 85,
+   "speaker": "target",
+   "text": "Elefant … Elefant.",
+   "onscreen": "Elefant = فيل",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "فيل",
+   "rate": "-12%"
+  },
+  {
+   "n": 86,
+   "speaker": "target",
+   "text": "Fisch … Fisch.",
+   "onscreen": "Fisch = سمكة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "سمكة",
+   "rate": "-12%"
+  },
+  {
+   "n": 87,
+   "speaker": "target",
+   "text": "Garten … Garten.",
+   "onscreen": "Garten = حديقة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "حديقة",
+   "rate": "-12%"
+  },
+  {
+   "n": 88,
+   "speaker": "target",
+   "text": "Haus … Haus.",
+   "onscreen": "Haus = بيت",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "بيت",
+   "rate": "-12%"
+  },
+  {
+   "n": 89,
+   "speaker": "target",
+   "text": "ist … ist.",
+   "onscreen": "ist = هو",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "هو",
+   "rate": "-12%"
+  },
+  {
+   "n": 90,
+   "speaker": "target",
+   "text": "Ja … Ja.",
+   "onscreen": "Ja = نعم",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "نعم",
+   "rate": "-12%"
+  },
+  {
+   "n": 91,
+   "speaker": "target",
+   "text": "Katze … Katze.",
+   "onscreen": "Katze = قطة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "قطة",
+   "rate": "-12%"
+  },
+  {
+   "n": 92,
+   "speaker": "target",
+   "text": "Lampe … Lampe.",
+   "onscreen": "Lampe = مصباح",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصباح",
+   "rate": "-12%"
+  },
+  {
+   "n": 93,
+   "speaker": "target",
+   "text": "Mann … Mann.",
+   "onscreen": "Mann = رجل",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "رجل",
+   "rate": "-12%"
+  },
+  {
+   "n": 94,
+   "speaker": "target",
+   "text": "Name … Name.",
+   "onscreen": "Name = اسم",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "اسم",
+   "rate": "-12%"
+  },
+  {
+   "n": 95,
+   "speaker": "target",
+   "text": "Obst … Obst.",
+   "onscreen": "Obst = فاكهة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "فاكهة",
+   "rate": "-12%"
+  },
+  {
+   "n": 96,
+   "speaker": "target",
+   "text": "Papier … Papier.",
+   "onscreen": "Papier = ورق",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "ورق",
+   "rate": "-12%"
+  },
+  {
+   "n": 97,
+   "speaker": "target",
+   "text": "Quelle … Quelle.",
+   "onscreen": "Quelle = مصدر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "مصدر",
+   "rate": "-12%"
+  },
+  {
+   "n": 98,
+   "speaker": "target",
+   "text": "Rot … Rot.",
+   "onscreen": "Rot = أحمر",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أحمر",
+   "rate": "-12%"
+  },
+  {
+   "n": 99,
+   "speaker": "target",
+   "text": "Sonne … Sonne.",
+   "onscreen": "Sonne = شمس",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "شمس",
+   "rate": "-12%"
+  },
+  {
+   "n": 100,
+   "speaker": "target",
+   "text": "Tag … Tag.",
+   "onscreen": "Tag = يوم",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "يوم",
+   "rate": "-12%"
+  },
+  {
+   "n": 101,
+   "speaker": "target",
+   "text": "Uhr … Uhr.",
+   "onscreen": "Uhr = ساعة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "ساعة",
+   "rate": "-12%"
+  },
+  {
+   "n": 102,
+   "speaker": "target",
+   "text": "Vater … Vater.",
+   "onscreen": "Vater = أب",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "أب",
+   "rate": "-12%"
+  },
+  {
+   "n": 103,
+   "speaker": "target",
+   "text": "Wasser … Wasser.",
+   "onscreen": "Wasser = ماء",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "ماء",
+   "rate": "-12%"
+  },
+  {
+   "n": 104,
+   "speaker": "target",
+   "text": "Taxi … Taxi.",
+   "onscreen": "Taxi = سيارة أجرة",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "سيارة أجرة",
+   "rate": "-12%"
+  },
+  {
+   "n": 105,
+   "speaker": "target",
+   "text": "Yoga … Yoga.",
+   "onscreen": "Yoga = يوغا",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "يوغا",
+   "rate": "-12%"
+  },
+  {
+   "n": 106,
+   "speaker": "target",
+   "text": "Zahl … Zahl.",
+   "onscreen": "Zahl = رقم",
+   "card": "board",
+   "extra_pause": 1.5,
+   "bar": "رقم",
+   "rate": "-12%"
+  },
+  {
+   "n": 107,
+   "speaker": "target",
+   "text": "Apfel · Buch · Computer · Danke · Elefant · Fisch · Garten · Haus · ist · Ja · Katze · Lampe · Mann · Name · Obst · Papier · Quelle · Rot · Sonne · Tag · Uhr · Vater · Wasser · Taxi · Yoga · Zahl.",
+   "onscreen": "Apfel · Buch · Computer · Danke · Elefant · Fisch · Garten · Haus · ist · Ja · Katze · Lampe · Mann · Name · Obst · Papier · Quelle · Rot · Sonne · Tag · Uhr · Vater · Wasser · Taxi · Yoga · Zahl",
+   "card": "wordlist",
+   "extra_pause": 3.0,
+   "bar": "كلمات الدرس"
+  },
+  {
+   "n": 108,
+   "speaker": "narration",
+   "text": "هذه نهاية المرحلة الأولى: الحروف والأصوات. في الدرس القادم نبدأ بالكلمات الأولى: التحية والتعريف بالنفس.",
+   "onscreen": "الدرس القادم",
+   "card": "title",
+   "sub": "إلى اللقاء",
+   "bar": ""
+  }
+ ]
+}

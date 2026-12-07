@@ -1,6 +1,6 @@
 {
  "id": "a11-010",
- "title": "أول جمل ألمانية: التحية والتعريف بالنفس",
+ "title": "الحركة القصيرة والطويلة: a · e · i · o · u",
  "lang": "de",
  "level": "A1.1",
  "teacher": "teacher_f1",
@@ -14,524 +14,872 @@
   {
    "n": 1,
    "speaker": "title",
-   "text": "أهلاً بك في الدرس رقم 10. هذا هو الدرس العاشر، ونختم به الحروف ونبدأ الكلام. ستتعلم اليوم أن تحيّي أحداً بالألمانية وتعرّفه بنفسك، عشرة جمل فقط، لكنك تخرج بها من الدرس قادراً على بدء محادثة حقيقية.",
-   "onscreen": "أول جمل ألمانية: التحية والتعريف بالنفس",
+   "text": "أهلاً بك في الدرس رقم 10. نواصل اليوم طريق النطق الألماني، وسنأخذ خمسة عناصر جديدة، نستمع إلى كل واحد منها ونكرره، ثم نهجّيه حرفاً حرفاً كما تفعل في الهاتف.",
+   "onscreen": "الدرس 10: الحركة القصيرة والطويلة: a · e · i · o · u",
    "card": "title",
-   "sub": "الدرس 10 · A1.1",
-   "bar": "الدرس 10"
+   "sub": "A1.1 · النطق",
+   "bar": ""
   },
   {
    "n": 2,
-   "speaker": "narration",
-   "text": "الجملة رقم 1: Guten Tag. معناها طاب نهارك. تحية رسمية تصلح في أي وقت من النهار، في العمل أو في المتجر",
-   "onscreen": "Guten Tag = طاب نهارك",
-   "card": "board",
-   "bar": "طاب نهارك"
+   "speaker": "letter",
+   "text": "نبدأ بالحرف A. يُسمى في الألمانية آه، وصوته آه مفتوحة. أول كلمة: Apfel، ومعناها تفاحة.",
+   "onscreen": "Apfel = تفاحة",
+   "card": "letter",
+   "big": "A a",
+   "heading": "اسم الحرف: آه · A",
+   "bar": "تفاحة"
   },
   {
    "n": 3,
    "speaker": "target",
-   "text": "Guten Tag.",
-   "onscreen": "Guten Tag",
-   "card": "board",
+   "text": "Apfel.",
+   "onscreen": "Apfel — تفاحة",
+   "card": "letter",
+   "big": "A a",
+   "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "طاب نهارك"
+   "bar": "تفاحة"
   },
   {
    "n": 4,
    "speaker": "target",
-   "text": "Guten Tag. Guten Tag.",
-   "onscreen": "Guten Tag",
+   "text": "Apfel … Apfel.",
+   "onscreen": "Apfel = تفاحة",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "طاب نهارك"
+   "extra_pause": 1.5,
+   "bar": "تفاحة",
+   "rate": "-12%"
   },
   {
    "n": 5,
-   "speaker": "narration",
-   "text": "الجملة رقم 2: Guten Morgen. معناها صباح الخير. تُقال من الصباح إلى نحو الساعة العاشرة",
-   "onscreen": "Guten Morgen = صباح الخير",
+   "speaker": "target",
+   "text": "Name … Name.",
+   "onscreen": "Name = اسم",
    "card": "board",
-   "bar": "صباح الخير"
+   "extra_pause": 1.5,
+   "bar": "اسم",
+   "rate": "-12%"
   },
   {
    "n": 6,
    "speaker": "target",
-   "text": "Guten Morgen.",
-   "onscreen": "Guten Morgen",
+   "text": "Mann … Mann.",
+   "onscreen": "Mann = رجل",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "صباح الخير"
+   "bar": "رجل",
+   "rate": "-12%"
   },
   {
    "n": 7,
-   "speaker": "target",
-   "text": "Guten Morgen. Guten Morgen.",
-   "onscreen": "Guten Morgen",
+   "speaker": "narration",
+   "text": "انتبه هنا: للحرف A مدتان، طويلة كما في Name وقصيرة كما في Mann، والمدة تغيّر المعنى.",
+   "onscreen": "انتبه",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "صباح الخير"
+   "bar": ""
   },
   {
    "n": 8,
-   "speaker": "narration",
-   "text": "الجملة رقم 3: Wie heißt du? معناها ما اسمك؟ سؤال مباشر لمن في سنك أو أصغر. وللرسمي: Wie heißen Sie?",
-   "onscreen": "Wie heißt du? = ما اسمك؟",
+   "speaker": "target",
+   "text": "Ah, Peh, Ef, Eh, El. Apfel. Apfel.",
+   "onscreen": "A · P · F · E · L — Apfel",
    "card": "board",
-   "bar": "ما اسمك؟"
+   "extra_pause": 2.0,
+   "bar": "تفاحة",
+   "rate": "-12%"
   },
   {
    "n": 9,
-   "speaker": "target",
-   "text": "Wie heißt du?",
-   "onscreen": "Wie heißt du?",
+   "speaker": "narration",
+   "text": "Apfel فيها خمسة أحرف. أول حرف آه، وبعده بيه وإف وإيه وإل. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "ما اسمك؟"
+   "bar": ""
   },
   {
    "n": 10,
-   "speaker": "target",
-   "text": "Wie heißt du? Wie heißt du?",
-   "onscreen": "Wie heißt du?",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "ما اسمك؟"
+   "speaker": "letter",
+   "text": "ننتقل إلى الحرف E. يُسمى إيه، وصوته إ مفتوحة. وكلمة Elefant معناها فيل.",
+   "onscreen": "Elefant = فيل",
+   "card": "letter",
+   "big": "E e",
+   "heading": "اسم الحرف: إيه · E",
+   "bar": "فيل"
   },
   {
    "n": 11,
-   "speaker": "narration",
-   "text": "الجملة رقم 4: Ich heiße … معناها اسمي … تضع اسمك مكان النقاط: Ich heiße Ahmed",
-   "onscreen": "Ich heiße … = اسمي …",
-   "card": "board",
-   "bar": "اسمي …"
+   "speaker": "target",
+   "text": "Elefant.",
+   "onscreen": "Elefant — فيل",
+   "card": "letter",
+   "big": "E e",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "فيل"
   },
   {
    "n": 12,
    "speaker": "target",
-   "text": "Ich heiße …",
-   "onscreen": "Ich heiße …",
+   "text": "Elefant … Elefant.",
+   "onscreen": "Elefant",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "اسمي …"
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 13,
    "speaker": "target",
-   "text": "Ich heiße … Ich heiße …",
-   "onscreen": "Ich heiße …",
+   "text": "Bett … Bett.",
+   "onscreen": "Bett = سرير",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "اسمي …"
+   "extra_pause": 1.5,
+   "bar": "سرير",
+   "rate": "-12%"
   },
   {
    "n": 14,
-   "speaker": "narration",
-   "text": "الجملة رقم 5: Woher kommst du? معناها من أين أنت؟ تجيبه بـ Ich komme aus … ثم تذكر البلد",
-   "onscreen": "Woher kommst du? = من أين أنت؟",
+   "speaker": "target",
+   "text": "Beet … Beet.",
+   "onscreen": "Beet = حوض نباتات",
    "card": "board",
-   "bar": "من أين أنت؟"
+   "extra_pause": 1.5,
+   "bar": "حوض نباتات",
+   "rate": "-12%"
   },
   {
    "n": 15,
-   "speaker": "target",
-   "text": "Woher kommst du?",
-   "onscreen": "Woher kommst du?",
+   "speaker": "narration",
+   "text": "انتبه هنا: للحرف E ثلاث حالات: طويلة كما في Beet، وقصيرة كما في Bett، وخفيفة في الآخر كما في bitte.",
+   "onscreen": "انتبه",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "من أين أنت؟"
+   "bar": ""
   },
   {
    "n": 16,
    "speaker": "target",
-   "text": "Woher kommst du? Woher kommst du?",
-   "onscreen": "Woher kommst du?",
+   "text": "Eh, El, Eh, Ef, Ah, En, Teh. Elefant. Elefant.",
+   "onscreen": "E · L · E · F · A · N · T — Elefant",
    "card": "board",
    "extra_pause": 2.0,
-   "bar": "من أين أنت؟"
+   "bar": "فيل",
+   "rate": "-12%"
   },
   {
    "n": 17,
    "speaker": "narration",
-   "text": "الجملة رقم 6: Ich komme aus Ägypten. معناها أنا من مصر. aus بمعنى من، وÄgypten هي مصر",
-   "onscreen": "Ich komme aus Ägypten = أنا من مصر",
+   "text": "Elefant فيها سبعة أحرف. أول حرف إيه، وبعده إل وإيه وإف وآه وإن وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "bar": "أنا من مصر"
+   "bar": ""
   },
   {
    "n": 18,
-   "speaker": "target",
-   "text": "Ich komme aus Ägypten.",
-   "onscreen": "Ich komme aus Ägypten",
-   "card": "board",
-   "extra_pause": 1.5,
-   "bar": "أنا من مصر"
+   "speaker": "letter",
+   "text": "ننتقل إلى الحرف I. يُسمى إي، وصوته إ. وكلمة ist معناها هو.",
+   "onscreen": "ist = هو",
+   "card": "letter",
+   "big": "I i",
+   "heading": "اسم الحرف: إي · I",
+   "bar": "هو"
   },
   {
    "n": 19,
    "speaker": "target",
-   "text": "Ich komme aus Ägypten. Ich komme aus Ägypten.",
-   "onscreen": "Ich komme aus Ägypten",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "أنا من مصر"
+   "text": "ist.",
+   "onscreen": "ist — هو",
+   "card": "letter",
+   "big": "I i",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "هو"
   },
   {
    "n": 20,
-   "speaker": "narration",
-   "text": "الجملة رقم 7: Wie geht's? معناها كيف حالك؟ اختصار Wie geht es dir. والرد الشائع: Danke, gut",
-   "onscreen": "Wie geht's? = كيف حالك؟",
+   "speaker": "target",
+   "text": "ist … ist.",
+   "onscreen": "ist",
    "card": "board",
-   "bar": "كيف حالك؟"
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 21,
    "speaker": "target",
-   "text": "Wie geht's?",
-   "onscreen": "Wie geht's?",
+   "text": "Kino … Kino.",
+   "onscreen": "Kino = سينما",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "كيف حالك؟"
+   "bar": "سينما",
+   "rate": "-12%"
   },
   {
    "n": 22,
    "speaker": "target",
-   "text": "Wie geht's? Wie geht's?",
-   "onscreen": "Wie geht's?",
+   "text": "Fisch … Fisch.",
+   "onscreen": "Fisch = سمكة",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "كيف حالك؟"
+   "extra_pause": 1.5,
+   "bar": "سمكة",
+   "rate": "-12%"
   },
   {
    "n": 23,
    "speaker": "narration",
-   "text": "الجملة رقم 8: Danke, gut. معناها شكراً، بخير. الرد المعتاد على Wie geht's، وإن لم تكن بخير: Nicht so gut",
-   "onscreen": "Danke, gut = شكراً، بخير",
+   "text": "انتبه هنا: الحرف I ليس آي كما في الإنجليزية، بل إ قصيرة أو طويلة.",
+   "onscreen": "انتبه",
    "card": "board",
-   "bar": "شكراً، بخير"
+   "bar": ""
   },
   {
    "n": 24,
    "speaker": "target",
-   "text": "Danke, gut.",
-   "onscreen": "Danke, gut",
+   "text": "Ih, Es, Teh. ist. ist.",
+   "onscreen": "I · S · T — ist",
    "card": "board",
-   "extra_pause": 1.5,
-   "bar": "شكراً، بخير"
+   "extra_pause": 2.0,
+   "bar": "هو",
+   "rate": "-12%"
   },
   {
    "n": 25,
-   "speaker": "target",
-   "text": "Danke, gut. Danke, gut.",
-   "onscreen": "Danke, gut",
+   "speaker": "narration",
+   "text": "ist فيها ثلاثة أحرف. أول حرف إي، وبعده إس وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "شكراً، بخير"
+   "bar": ""
   },
   {
    "n": 26,
-   "speaker": "narration",
-   "text": "الجملة رقم 9: Auf Wiedersehen. معناها إلى اللقاء. الوداع الرسمي. وبين الأصدقاء يقولون Tschüss",
-   "onscreen": "Auf Wiedersehen = إلى اللقاء",
-   "card": "board",
-   "bar": "إلى اللقاء"
+   "speaker": "letter",
+   "text": "ننتقل إلى الحرف O. يُسمى أو، وصوته أو. وكلمة Obst معناها فاكهة.",
+   "onscreen": "Obst = فاكهة",
+   "card": "letter",
+   "big": "O o",
+   "heading": "اسم الحرف: أو · O",
+   "bar": "فاكهة"
   },
   {
    "n": 27,
    "speaker": "target",
-   "text": "Auf Wiedersehen.",
-   "onscreen": "Auf Wiedersehen",
-   "card": "board",
+   "text": "Obst.",
+   "onscreen": "Obst — فاكهة",
+   "card": "letter",
+   "big": "O o",
+   "heading": "أعد بعدي",
    "extra_pause": 1.5,
-   "bar": "إلى اللقاء"
+   "bar": "فاكهة"
   },
   {
    "n": 28,
    "speaker": "target",
-   "text": "Auf Wiedersehen. Auf Wiedersehen.",
-   "onscreen": "Auf Wiedersehen",
+   "text": "Obst … Obst.",
+   "onscreen": "Obst",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "إلى اللقاء"
+   "extra_pause": 1.5,
+   "bar": "",
+   "rate": "-12%"
   },
   {
    "n": 29,
-   "speaker": "narration",
-   "text": "الجملة رقم 10: Tschüss. معناها سلام. وداع خفيف بين الأصدقاء، لا يُستعمل في العمل الرسمي",
-   "onscreen": "Tschüss = سلام",
+   "speaker": "target",
+   "text": "Sohn … Sohn.",
+   "onscreen": "Sohn = ابن",
    "card": "board",
-   "bar": "سلام"
+   "extra_pause": 1.5,
+   "bar": "ابن",
+   "rate": "-12%"
   },
   {
    "n": 30,
    "speaker": "target",
-   "text": "Tschüss.",
-   "onscreen": "Tschüss",
+   "text": "Sonne … Sonne.",
+   "onscreen": "Sonne = شمس",
    "card": "board",
    "extra_pause": 1.5,
-   "bar": "سلام"
+   "bar": "شمس",
+   "rate": "-12%"
   },
   {
    "n": 31,
-   "speaker": "target",
-   "text": "Tschüss. Tschüss.",
-   "onscreen": "Tschüss",
+   "speaker": "narration",
+   "text": "انتبه هنا: الحرف O طويل كما في Sohn وقصير كما في Sonne، والفم مستدير.",
+   "onscreen": "انتبه",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "سلام"
+   "bar": ""
   },
   {
    "n": 32,
-   "speaker": "narration",
-   "text": "قبل المحادثة، قاعدة مهمة: du لمن هو قريب منك أو في سنك أو أصغر، وSie للرسمي والكبير والغريب. وإن لم تكن متأكداً فاستعمل Sie، فالخطأ في هذا الباب يُحسّ. لذلك نقول Wie heißt du بين الأصدقاء، وWie heißen Sie في العمل والمصرف والمطار.",
-   "onscreen": "du أم Sie؟",
+   "speaker": "target",
+   "text": "Oh, Beh, Es, Teh. Obst. Obst.",
+   "onscreen": "O · B · S · T — Obst",
    "card": "board",
-   "bar": "du للمقرّب، Sie للرسمي"
+   "extra_pause": 2.0,
+   "bar": "فاكهة",
+   "rate": "-12%"
   },
   {
    "n": 33,
    "speaker": "narration",
-   "text": "والأمر نفسه في الوداع: Auf Wiedersehen في كل مكان رسمي، وTschüss بين الأصدقاء. وإن قال لك أحد Wie geht's فالرد الجاهز Danke, gut، وإن لم تكن بخير فقل Nicht so gut.",
-   "onscreen": "الرد على كيف حالك",
+   "text": "Obst فيها أربعة أحرف. أول حرف أو، وبعده بيه وإس وتيه. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "bar": "Danke, gut = شكراً، بخير"
+   "bar": ""
   },
   {
    "n": 34,
-   "speaker": "narration",
-   "text": "لنركبها في محادثة صغيرة. سأسأل وأنت تجيب بصوت عالٍ. أنا: Guten Tag. أنت: Guten Tag. أنا: Wie heißt du? أنت: Ich heiße … أنا: Woher kommst du? أنت: Ich komme aus Ägypten. أنا: Auf Wiedersehen.",
-   "onscreen": "محادثة كاملة",
-   "card": "board",
-   "bar": "محادثة كاملة"
+   "speaker": "letter",
+   "text": "الحرف التالي U. يُسمى أو، وصوته أو مضمومة. ومثال عليه: Uhr، ومعناها ساعة.",
+   "onscreen": "Uhr = ساعة",
+   "card": "letter",
+   "big": "U u",
+   "heading": "اسم الحرف: أو · U",
+   "bar": "ساعة"
   },
   {
    "n": 35,
    "speaker": "target",
-   "text": "Guten Tag. Wie heißt du? Ich heiße Ahmed. Ich komme aus Ägypten. Auf Wiedersehen.",
-   "onscreen": "Guten Tag · Wie heißt du? · Ich heiße … · Ich komme aus … · Auf Wiedersehen",
-   "card": "board",
-   "extra_pause": 3.0,
-   "bar": "Guten Tag · Wie heißt du? · Ich heiße … · Ich komme aus Ägypten · Auf Wiedersehen"
+   "text": "Uhr.",
+   "onscreen": "Uhr — ساعة",
+   "card": "letter",
+   "big": "U u",
+   "heading": "أعد بعدي",
+   "extra_pause": 1.5,
+   "bar": "ساعة"
   },
   {
    "n": 36,
-   "speaker": "narration",
-   "text": "والآن المحادثة الرسمية نفسها، بالصيغة التي تسمعها في العمل والمصرف. لاحظ الفرق: Sie بدل du.",
-   "onscreen": "المحادثة الرسمية",
+   "speaker": "target",
+   "text": "Uhr … Uhr.",
+   "onscreen": "Uhr = ساعة",
    "card": "board",
-   "bar": "المحادثة الرسمية بـ Sie"
+   "extra_pause": 1.5,
+   "bar": "ساعة",
+   "rate": "-12%"
   },
   {
    "n": 37,
    "speaker": "target",
-   "text": "Guten Tag. Wie heißen Sie? Ich heiße Ahmed. Woher kommen Sie? Ich komme aus Ägypten. Auf Wiedersehen.",
-   "onscreen": "Guten Tag · Wie heißen Sie? · Ich heiße … · Woher kommen Sie? · Auf Wiedersehen",
+   "text": "Mutter … Mutter.",
+   "onscreen": "Mutter = أم",
    "card": "board",
-   "extra_pause": 3.0,
-   "bar": "Guten Tag · Wie heißen Sie? · Ich heiße … · Woher kommen Sie? · Auf Wiedersehen"
+   "extra_pause": 1.5,
+   "bar": "أم",
+   "rate": "-12%"
   },
   {
    "n": 38,
-   "speaker": "narration",
-   "text": "دورك الآن. قف أمام المرآة وقل: اسمك، ومن أين أنت، ثم ودّع. استعمل Ich heiße ثم اسمك، وIch komme aus ثم بلدك. أعدها ثلاث مرات.",
-   "onscreen": "دورك",
+   "speaker": "target",
+   "text": "gut … gut.",
+   "onscreen": "gut = جيد",
    "card": "board",
-   "bar": "Ich heiße … · Ich komme aus …"
+   "extra_pause": 1.5,
+   "bar": "جيد",
+   "rate": "-12%"
   },
   {
    "n": 39,
-   "speaker": "target",
-   "text": "Ich heiße Ahmed. Ich komme aus Ägypten.",
-   "onscreen": "Ich heiße … · Ich komme aus …",
+   "speaker": "narration",
+   "text": "انتبه هنا: الحرف U طويل كما في Uhr وقصير كما في Mutter، والشفتان مستديرتان.",
+   "onscreen": "انتبه",
    "card": "board",
-   "extra_pause": 3.0,
-   "bar": "اسمي … · أنا من …"
+   "bar": ""
   },
   {
    "n": 40,
-   "speaker": "narration",
-   "text": "مراجعة أخيرة: سأقرأ الجمل العشر مرة أخرى بسرعة طبيعية، وأنت تكرر بعد كل جملة.",
-   "onscreen": "مراجعة",
+   "speaker": "target",
+   "text": "Uh, Ha, Er. Uhr. Uhr.",
+   "onscreen": "U · H · R — Uhr",
    "card": "board",
-   "bar": "مراجعة الجمل"
+   "extra_pause": 2.0,
+   "bar": "ساعة",
+   "rate": "-12%"
   },
   {
    "n": 41,
-   "speaker": "target",
-   "text": "Guten Tag.",
-   "onscreen": "Guten Tag — طاب نهارك",
+   "speaker": "narration",
+   "text": "Uhr فيها ثلاثة أحرف. أول حرف أو، وبعده ها وإر. استمع إلى التهجئة، ثم هجِّها بنفسك بصوت عالٍ.",
+   "onscreen": "اُكْتُبِ الْحُرُوفَ بِنَفْسِكَ",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "طاب نهارك"
+   "bar": ""
   },
   {
    "n": 42,
-   "speaker": "target",
-   "text": "Guten Morgen.",
-   "onscreen": "Guten Morgen — صباح الخير",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "صباح الخير"
+   "speaker": "wordlist",
+   "text": "لنجمع الكلمات التي أخذناها في قائمة واحدة. سأقرأ كل كلمة، وأترك لك أن تكرر بعدي.",
+   "onscreen": "كلمات الدرس",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Apfel",
+     "tr": "تفاحة"
+    },
+    {
+     "word": "Elefant",
+     "tr": "فيل"
+    },
+    {
+     "word": "ist",
+     "tr": "هو"
+    },
+    {
+     "word": "Obst",
+     "tr": "فاكهة"
+    },
+    {
+     "word": "Uhr",
+     "tr": "ساعة"
+    }
+   ],
+   "bar": "كلمات الدرس"
   },
   {
    "n": 43,
    "speaker": "target",
-   "text": "Wie heißt du?",
-   "onscreen": "Wie heißt du? — ما اسمك؟",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "ما اسمك؟"
+   "text": "Apfel · Elefant.",
+   "onscreen": "Apfel · Elefant",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Apfel",
+     "tr": "تفاحة"
+    },
+    {
+     "word": "Elefant",
+     "tr": "فيل"
+    }
+   ],
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
   },
   {
    "n": 44,
    "speaker": "target",
-   "text": "Ich heiße …",
-   "onscreen": "Ich heiße … — اسمي …",
-   "card": "board",
-   "extra_pause": 2.0,
-   "bar": "اسمي …"
+   "text": "ist · Obst · Uhr.",
+   "onscreen": "ist · Obst · Uhr",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "ist",
+     "tr": "هو"
+    },
+    {
+     "word": "Obst",
+     "tr": "فاكهة"
+    },
+    {
+     "word": "Uhr",
+     "tr": "ساعة"
+    }
+   ],
+   "extra_pause": 2.5,
+   "bar": "كلمات الدرس"
   },
   {
    "n": 45,
    "speaker": "target",
-   "text": "Woher kommst du?",
-   "onscreen": "Woher kommst du? — من أين أنت؟",
+   "text": "Apfel: Ah, Peh, Ef, Eh, El. Apfel. Apfel.",
+   "onscreen": "Apfel — آه · بيه · إف · إيه · إل",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "من أين أنت؟"
+   "extra_pause": 2.5,
+   "bar": "تفاحة"
   },
   {
    "n": 46,
    "speaker": "target",
-   "text": "Ich komme aus Ägypten.",
-   "onscreen": "Ich komme aus Ägypten — أنا من مصر",
+   "text": "Elefant: Eh, El, Eh, Ef, Ah, En, Teh. Elefant. Elefant.",
+   "onscreen": "Elefant — إيه · إل · إيه · إف · آه · إن · تيه",
    "card": "board",
-   "extra_pause": 2.0,
-   "bar": "أنا من مصر"
+   "extra_pause": 2.5,
+   "bar": "فيل"
   },
   {
    "n": 47,
-   "speaker": "quiz",
-   "text": "السؤال رقم 1: كيف تقول «طاب نهارك» بالألمانية؟",
-   "onscreen": "طاب نهارك = ؟",
-   "card": "quiz",
-   "options": [
-    "Guten Tag",
-    "Guten Morgen",
-    "Wie heißt du?"
-   ],
-   "bar": "اختر الجملة الألمانية"
+   "speaker": "target",
+   "text": "ist: Ih, Es, Teh. ist. ist.",
+   "onscreen": "ist — إي · إس · تيه",
+   "card": "board",
+   "extra_pause": 2.5,
+   "bar": "هو"
   },
   {
    "n": 48,
-   "speaker": "narration",
-   "text": "الإجابة: Guten Tag. قل الجملة كاملة بصوت عالٍ.",
-   "onscreen": "الإجابة: Guten Tag",
+   "speaker": "target",
+   "text": "Staat … Stadt … Staat.",
+   "onscreen": "Staat · Stadt · Staat",
    "card": "board",
-   "bar": "Guten Tag = طاب نهارك"
+   "extra_pause": 3.0,
+   "bar": ""
   },
   {
    "n": 49,
-   "speaker": "quiz",
-   "text": "السؤال رقم 2: كيف تقول «صباح الخير» بالألمانية؟",
-   "onscreen": "صباح الخير = ؟",
-   "card": "quiz",
-   "options": [
-    "Guten Morgen",
-    "Guten Tag",
-    "Wie heißt du?"
-   ],
-   "bar": "اختر الجملة الألمانية"
+   "speaker": "narration",
+   "text": "استمع إلى الفرق: Staat، آه طويلة طويلة، ومعناها دولة. وStadt، آه قصيرة قصيرة، ومعناها مدينة. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
+   "onscreen": "فرق المدة",
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 50,
-   "speaker": "narration",
-   "text": "الإجابة: Guten Morgen. قل الجملة كاملة بصوت عالٍ.",
-   "onscreen": "الإجابة: Guten Morgen",
+   "speaker": "target",
+   "text": "Beet … Bett … Beet.",
+   "onscreen": "Beet · Bett · Beet",
    "card": "board",
-   "bar": "Guten Morgen = صباح الخير"
+   "extra_pause": 3.0,
+   "bar": ""
   },
   {
    "n": 51,
-   "speaker": "quiz",
-   "text": "السؤال رقم 3: كيف تقول «ما اسمك» بالألمانية؟",
-   "onscreen": "ما اسمك؟ = ؟",
-   "card": "quiz",
-   "options": [
-    "Wie heißt du?",
-    "Guten Tag",
-    "Guten Morgen"
-   ],
-   "bar": "اختر الجملة الألمانية"
+   "speaker": "narration",
+   "text": "استمع إلى الفرق: Beet، إيه طويلة طويلة، ومعناها حوض زرع. وBett، إيه قصيرة قصيرة، ومعناها سرير. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
+   "onscreen": "فرق المدة",
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 52,
-   "speaker": "narration",
-   "text": "الإجابة: Wie heißt du? قل الجملة كاملة بصوت عالٍ.",
-   "onscreen": "الإجابة: Wie heißt du?",
+   "speaker": "target",
+   "text": "Miete … Mitte … Miete.",
+   "onscreen": "Miete · Mitte · Miete",
    "card": "board",
-   "bar": "Wie heißt du? = ما اسمك؟"
+   "extra_pause": 3.0,
+   "bar": ""
   },
   {
    "n": 53,
-   "speaker": "quiz",
-   "text": "السؤال رقم 4: كيف تقول «اسمي …» بالألمانية؟",
-   "onscreen": "اسمي … = ؟",
-   "card": "quiz",
-   "options": [
-    "Ich heiße …",
-    "Guten Tag",
-    "Guten Morgen"
-   ],
-   "bar": "اختر الجملة الألمانية"
+   "speaker": "narration",
+   "text": "استمع إلى الفرق: Miete، إي طويلة طويلة، ومعناها إيجار. وMitte، إ قصيرة قصيرة، ومعناها وسط. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
+   "onscreen": "فرق المدة",
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 54,
-   "speaker": "narration",
-   "text": "الإجابة: Ich heiße … قل الجملة كاملة بصوت عالٍ.",
-   "onscreen": "الإجابة: Ich heiße …",
+   "speaker": "target",
+   "text": "Sohn … Sonne … Sohn.",
+   "onscreen": "Sohn · Sonne · Sohn",
    "card": "board",
-   "bar": "Ich heiße … = اسمي …"
+   "extra_pause": 3.0,
+   "bar": ""
   },
   {
    "n": 55,
-   "speaker": "quiz",
-   "text": "السؤال رقم 5: كيف تقول «من أين أنت» بالألمانية؟",
-   "onscreen": "من أين أنت؟ = ؟",
-   "card": "quiz",
-   "options": [
-    "Woher kommst du?",
-    "Guten Tag",
-    "Guten Morgen"
-   ],
-   "bar": "اختر الجملة الألمانية"
+   "speaker": "narration",
+   "text": "استمع إلى الفرق: Sohn، أو طويلة طويلة، ومعناها ابن. وSonne، أو قصيرة قصيرة، ومعناها شمس. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
+   "onscreen": "فرق المدة",
+   "card": "board",
+   "bar": ""
   },
   {
    "n": 56,
-   "speaker": "narration",
-   "text": "الإجابة: Woher kommst du? قل الجملة كاملة بصوت عالٍ.",
-   "onscreen": "الإجابة: Woher kommst du?",
+   "speaker": "target",
+   "text": "Uhr … Mutter … Uhr.",
+   "onscreen": "Uhr · Mutter · Uhr",
    "card": "board",
-   "bar": "Woher kommst du? = من أين أنت؟"
+   "extra_pause": 3.0,
+   "bar": ""
   },
   {
    "n": 57,
    "speaker": "narration",
-   "text": "لنلخص. أخذنا اليوم عشرة جمل للتحية والتعريف بالنفس. القاعدة التي يجب أن تتذكرها: التحية الرسمية Guten Tag تصلح في أي وقت من النهار، وبين الأصدقاء Tschüss. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
+   "text": "استمع إلى الفرق: Uhr، أو طويلة طويلة، ومعناها ساعة. وMutter، أو قصيرة قصيرة، ومعناها أم. المدة وحدها تغيّر الكلمة، فانتبه إلى طول الحركة.",
+   "onscreen": "فرق المدة",
+   "card": "board",
+   "bar": ""
+  },
+  {
+   "n": 58,
+   "speaker": "narration",
+   "text": "جملة تدريب: Apfel beginnt mit A. ومعناها أن كلمة Apfel تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Apfel beginnt mit A.",
+   "card": "board",
+   "bar": "كلمة Apfel تبدأ بحرف A"
+  },
+  {
+   "n": 59,
+   "speaker": "target",
+   "text": "Apfel beginnt mit A.",
+   "onscreen": "Apfel beginnt mit A.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة Apfel تبدأ بحرف A"
+  },
+  {
+   "n": 60,
+   "speaker": "narration",
+   "text": "جملة تدريب: Elefant beginnt mit E. ومعناها أن كلمة Elefant تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "Elefant beginnt mit E.",
+   "card": "board",
+   "bar": "كلمة Elefant تبدأ بحرف E"
+  },
+  {
+   "n": 61,
+   "speaker": "target",
+   "text": "Elefant beginnt mit E.",
+   "onscreen": "Elefant beginnt mit E.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة Elefant تبدأ بحرف E"
+  },
+  {
+   "n": 62,
+   "speaker": "narration",
+   "text": "جملة تدريب: ist beginnt mit I. ومعناها أن كلمة ist تبدأ بالصوت الذي أخذناه. استمع ثم كرر.",
+   "onscreen": "ist beginnt mit I.",
+   "card": "board",
+   "bar": "كلمة ist تبدأ بحرف I"
+  },
+  {
+   "n": 63,
+   "speaker": "target",
+   "text": "ist beginnt mit I.",
+   "onscreen": "ist beginnt mit I.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة ist تبدأ بحرف I"
+  },
+  {
+   "n": 64,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Obst hat vier Buchstaben. ومعناها أن عدد أحرف كلمة Obst هو أربعة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Obst hat vier Buchstaben.",
+   "card": "board",
+   "bar": "كلمة Obst تبدأ بحرف O"
+  },
+  {
+   "n": 65,
+   "speaker": "target",
+   "text": "Das Wort Obst hat vier Buchstaben.",
+   "onscreen": "Das Wort Obst hat vier Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة Obst تبدأ بحرف O"
+  },
+  {
+   "n": 66,
+   "speaker": "narration",
+   "text": "جملة ثانية: Das Wort Uhr hat 3 Buchstaben. ومعناها أن عدد أحرف كلمة Uhr هو ثلاثة. لاحظ أننا نعد الحروف بالألمانية.",
+   "onscreen": "Das Wort Uhr hat 3 Buchstaben.",
+   "card": "board",
+   "bar": "كلمة Uhr تبدأ بحرف U"
+  },
+  {
+   "n": 67,
+   "speaker": "target",
+   "text": "Das Wort Uhr hat 3 Buchstaben.",
+   "onscreen": "Das Wort Uhr hat 3 Buchstaben.",
+   "card": "board",
+   "extra_pause": 2.0,
+   "bar": "كلمة Uhr تبدأ بحرف U"
+  },
+  {
+   "n": 68,
+   "speaker": "narration",
+   "text": "مراجعة سريعة قبل الأسئلة. سأقرأ الكلمات الست مرة أخرى، وأنت تكرر بعد كل كلمة.",
+   "onscreen": "مراجعة",
+   "card": "board",
+   "bar": "الكلمات الست"
+  },
+  {
+   "n": 69,
+   "speaker": "target",
+   "text": "Apfel.",
+   "onscreen": "Apfel — تفاحة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Apfel",
+     "tr": "تفاحة"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "تفاحة"
+  },
+  {
+   "n": 70,
+   "speaker": "target",
+   "text": "Elefant.",
+   "onscreen": "Elefant — فيل",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Elefant",
+     "tr": "فيل"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "فيل"
+  },
+  {
+   "n": 71,
+   "speaker": "target",
+   "text": "ist.",
+   "onscreen": "ist — هو",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "ist",
+     "tr": "هو"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "هو"
+  },
+  {
+   "n": 72,
+   "speaker": "target",
+   "text": "Obst.",
+   "onscreen": "Obst — فاكهة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Obst",
+     "tr": "فاكهة"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "فاكهة"
+  },
+  {
+   "n": 73,
+   "speaker": "target",
+   "text": "Uhr.",
+   "onscreen": "Uhr — ساعة",
+   "card": "wordlist",
+   "rows": [
+    {
+     "word": "Uhr",
+     "tr": "ساعة"
+    }
+   ],
+   "extra_pause": 2.0,
+   "bar": "ساعة"
+  },
+  {
+   "n": 74,
+   "speaker": "quiz",
+   "text": "السؤال رقم 1: ما معنى كلمة Apfel؟",
+   "onscreen": "Apfel = ؟",
+   "card": "quiz",
+   "options": [
+    "تفاحة",
+    "فيل",
+    "هو"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 75,
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: تفاحة. وفيها الحرف A الذي أخذناه.",
+   "onscreen": "الإجابة: تفاحة",
+   "card": "board",
+   "bar": "Apfel = تفاحة"
+  },
+  {
+   "n": 76,
+   "speaker": "quiz",
+   "text": "السؤال رقم 2: ما معنى كلمة Elefant؟",
+   "onscreen": "Elefant = ؟",
+   "card": "quiz",
+   "options": [
+    "فيل",
+    "تفاحة",
+    "هو"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 77,
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: فيل. وفيها الحرف E الذي أخذناه.",
+   "onscreen": "الإجابة: فيل",
+   "card": "board",
+   "bar": "Elefant = فيل"
+  },
+  {
+   "n": 78,
+   "speaker": "quiz",
+   "text": "السؤال رقم 3: ما معنى كلمة ist؟",
+   "onscreen": "ist = ؟",
+   "card": "quiz",
+   "options": [
+    "هو",
+    "تفاحة",
+    "فيل"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 79,
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: هو. وفيها الحرف I الذي أخذناه.",
+   "onscreen": "الإجابة: هو",
+   "card": "board",
+   "bar": "ist = هو"
+  },
+  {
+   "n": 80,
+   "speaker": "quiz",
+   "text": "السؤال رقم 4: ما معنى كلمة Obst؟",
+   "onscreen": "Obst = ؟",
+   "card": "quiz",
+   "options": [
+    "فاكهة",
+    "تفاحة",
+    "فيل"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 81,
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: فاكهة. وفيها الحرف O الذي أخذناه.",
+   "onscreen": "الإجابة: فاكهة",
+   "card": "board",
+   "bar": "Obst = فاكهة"
+  },
+  {
+   "n": 82,
+   "speaker": "quiz",
+   "text": "السؤال رقم 5: ما معنى كلمة Uhr؟",
+   "onscreen": "Uhr = ؟",
+   "card": "quiz",
+   "options": [
+    "ساعة",
+    "تفاحة",
+    "فيل"
+   ],
+   "bar": "اختر معنى الكلمة"
+  },
+  {
+   "n": 83,
+   "speaker": "narration",
+   "text": "الإجابة الصحيحة: ساعة. وفيها الحرف U الذي أخذناه.",
+   "onscreen": "الإجابة: ساعة",
+   "card": "board",
+   "bar": "Uhr = ساعة"
+  },
+  {
+   "n": 84,
+   "speaker": "narration",
+   "text": "لنلخص. أخذنا اليوم A وE وI وO وU. القاعدة التي يجب أن تتذكرها: للحرف A مدتان، طويلة كما في Name وقصيرة كما في Mann، والمدة تغيّر المعنى. وإن نسيت شيئاً فارجع إلى الدقيقة التي شرحناه فيها، لا إلى الدرس كله.",
    "onscreen": "الخلاصة",
    "card": "board",
    "bar": "خلاصة الدرس"
   },
   {
-   "n": 58,
+   "n": 85,
    "speaker": "narration",
-   "text": "واجبك: اكتب الجمل العشر في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
+   "text": "واجبك: اكتب الكلمات الست في ورقة، واقرأ كل واحدة عشر مرات بصوت عالٍ، وسجّل نفسك بالهاتف ثم استمع إلى التسجيل. التسجيل أسرع معلم مجاني لديك.",
    "onscreen": "واجبك",
    "card": "board",
    "bar": "الواجب"
   },
   {
-   "n": 59,
+   "n": 86,
    "speaker": "narration",
    "text": "في الدرس القادم نواصل من دون أن نعود إلى الوراء. إن أفادك هذا الدرس فأكمل، فكل صوت تتقنه يفتح لك عشرين كلمة جديدة تقرأها بنفسك.",
    "onscreen": "الدرس القادم",
