@@ -40,6 +40,67 @@ KIND = {
 }
 
 
+PLURAL = {
+    "Apfel": "die Äpfel", "Äpfel": "die Äpfel", "Ball": "die Bälle", "Baum": "die Bäume",
+    "Beet": "die Beete", "Bett": "die Betten", "Bier": "die Biere", "Blume": "die Blumen",
+    "Box": "die Boxen", "Brücke": "die Brücken", "Buch": "die Bücher", "Bär": "die Bären",
+    "Computer": "die Computer", "Elefant": "die Elefanten", "Fisch": "die Fische",
+    "Frau": "die Frauen", "Garten": "die Gärten", "Haus": "die Häuser", "Hund": "die Hunde",
+    "Häuser": "die Häuser", "Jahr": "die Jahre", "Junge": "die Jungen", "Kaffee": "die Kaffees",
+    "Kamera": "die Kameras", "Katze": "die Katzen", "Kind": "die Kinder", "Kino": "die Kinos",
+    "Kopf": "die Köpfe", "König": "die Könige", "Lampe": "die Lampen", "Liebe": "die Lieben",
+    "Mann": "die Männer", "Matsch": "die Matsche", "Milch": "die Milch", "Mutter": "die Mütter",
+    "Nacht": "die Nächte", "Name": "die Namen", "Obst": "das Obst", "Öl": "die Öle",
+    "Oma": "die Omas", "Papier": "die Papiere", "Pferd": "die Pferde", "Pflanze": "die Pflanzen",
+    "Pilz": "die Pilze", "Plan": "die Pläne", "Qualität": "die Qualitäten", "Quark": "die Quarks",
+    "Quelle": "die Quellen", "Rad": "die Räder", "Reise": "die Reisen", "Schule": "die Schulen",
+    "See": "die Seen", "Sohn": "die Söhne", "Sonne": "die Sonnen", "Spiel": "die Spiele",
+    "Sport": "die Sporte", "Stadt": "die Städte", "Straße": "die Straßen", "System": "die Systeme",
+    "Tag": "die Tage", "Tante": "die Tanten", "Taxi": "die Taxis", "Text": "die Texte",
+    "Tisch": "die Tische", "Typ": "die Typen", "Übung": "die Übungen", "Uhr": "die Uhren",
+    "Vater": "die Väter", "Vogel": "die Vögel", "Wasser": "die Wasser", "Wein": "die Weine",
+    "Yoga": "das Yoga", "Zahl": "die Zahlen", "Zeit": "die Zeiten", "Zucker": "die Zucker",
+    "Zug": "die Züge", "Haar": "die Haare", "Maß": "die Maße", "Wald": "die Wälder",
+    "Matratze": "die Matratzen", "Geschenk": "die Geschenke", "Tasche": "die Taschen",
+    "Mitte": "die Mitten", "Bart": "die Bärte", "Art": "die Arten", "Kälte": "die Kälten",
+    "Ebbe": "die Ebben", "Stadt": "die Städte", "Rad": "die Räder", "Weg": "die Wege",
+    "Reh": "die Rehe", "Meer": "die Meere", "Zeit": "die Zeiten", "Mai": "die Mais",
+    "Leute": "die Leute", "Esel": "die Esel", "Igel": "die Igel", "Tiger": "die Tiger",
+    "Ofen": "die Öfen", "Boot": "die Boote", "Kuh": "die Kühe", "Ufer": "die Ufer",
+    "Bruder": "die Brüder", "Sonne": "die Sonnen", "Quelle": "die Quellen",
+    "Käse": "die Käse", "Zahn": "die Zähne", "Mädchen": "die Mädchen", "Ärger": "der Ärger",
+    "Haus": "die Häuser", "Kopf": "die Köpfe", "Sohn": "die Söhne", "Töchter": "die Töchter",
+    "Küsse": "die Küsse", "Mütter": "die Mütter", "Bühne": "die Bühnen", "Straße": "die Straßen",
+}
+
+# Plurals for the example nouns the letter lessons use. A noun with no common
+# plural (die Liebe) stays absent on purpose: the word list then shows the word
+# alone instead of inventing a form.
+PLURAL.update({
+    "Boot": "die Boote", "Haar": "die Haare", "Maß": "die Maße", "Meer": "die Meere",
+    "Rad": "die Räder", "Reh": "die Rehe", "Taxi": "die Taxis", "Wasser": "die Wasser",
+    "Öl": "die Öle", "Bruder": "die Brüder", "Kopf": "die Köpfe", "Käse": "die Käse",
+    "Mann": "die Männer", "Name": "die Namen", "Ofen": "die Öfen", "Sohn": "die Söhne",
+    "Tag": "die Tage", "Tiger": "die Tiger", "Tisch": "die Tische", "Weg": "die Wege",
+    "Bühne": "die Bühnen", "Ebbe": "die Ebben", "Kuh": "die Kühe", "Küsse": "die Küsse",
+    "Mitte": "die Mitten", "Mutter": "die Mütter", "Quelle": "die Quellen",
+    "Stadt": "die Städte", "Straße": "die Straßen", "Uhr": "die Uhren",
+    "Zahl": "die Zahlen", "Zeit": "die Zeiten", "Übung": "die Übungen",
+    "Köpfe": "die Köpfe", "Räder": "die Räder", "Söhne": "die Söhne", "Zähne": "die Zähne",
+    "Liebe": "",
+})
+
+
+def plural(word):
+    """The plural form for the reviewer's data and the word list, if it is a noun."""
+    w = str(word or "").strip()
+    for art in ("der ", "die ", "das "):
+        if w.startswith(art):
+            w = w[len(art):]
+            break
+    return PLURAL.get(w, "")
+
+
 def shown(word):
     """What goes on the card and into the German voice."""
     if word in ARTICLE:

@@ -25,11 +25,11 @@ CASES = {
     "A": dict(
         kind="vowel",
         sounds=[
-            ("طويل", "/a:/", "صوت طويل، نسمعه في كلمة مثل الاسم"),
-            ("قصير", "/a/", "صوت قصير، نسمعه في كلمة مثل الرجل"),
+            ("طويل", "[aː]", "صوت طويل، نسمعه في كلمة مثل الاسم"),
+            ("قصير", "[a]", "صوت قصير، نسمعه في كلمة مثل الرجل، ويكوّن مع الحرف التالي حركتين مركبتين"),
         ],
         long_rules=[
-            ("das Haar", "الحرف يتضاعف فيطول الصوت", "الشعر"),
+            ("das Haar", "الحركة تُكتب مرتين فتطول", "الشعر"),
             ("die Zahl", "حرف الهاء بعده لا يُنطق فيطول الصوت", "الرقم"),
             ("der Name", "حرف ساكن واحد بين حركتين يترك الحركة طويلة", "الاسم"),
             ("die Oma", "الحركة في آخر الكلمة تُنطق طويلة", "الجدة"),
@@ -69,7 +69,7 @@ CASES = {
         ],
         short_rules=[
             ("das Bett", "حرفان ساكنان يقصّران الحركة", "السرير"),
-            ("das Geschenk", "المقطع غير المشدد يقصّر الحركة", "الهدية"),
+            ("die Tasche", "الياء في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً", "الحقيبة"),
         ],
         neighbours=[
             ("ei", "/ai/", "die Zeit", "إذا جاء بعده صوت الياء صارا صوتاً واحداً", "الوقت"),
@@ -84,7 +84,7 @@ CASES = {
         examples=[
             ("طويل، حرف مضعف", "das Meer", "البحر"),
             ("طويل، هاء بعده", "das Reh", "الغزال"),
-            ("طويل في الوسط", "der Weg", "الطريق"),
+            ("طويل في الوسط", "die Feder", "الريشة"),
             ("قصير", "das Bett", "السرير"),
             ("مع الياء بعده", "die Zeit", "الوقت"),
         ],
@@ -105,9 +105,9 @@ CASES = {
             ("die Mitte", "حرفان ساكنان في الوسط يقصّران الحركة", "الوسط"),
         ],
         neighbours=[
-            ("ie", "/i:/", "das Kino", "إذا جاءت الهاء بعده طال الصوت", "السينما"),
+            ("ie", "[iː]", "das Spiel", "الحرفان معاً يُنطقان ياءً طويلة", "اللعبة"),
             ("ig", "/ich/", "der König", "آخر الكلمة يصير صوتاً رقيقاً كالهمس", "الملك"),
-            ("isch", "/isch/", "der Fisch", "السين والشين بعده تصيران صوتاً واحداً", "السمكة"),
+            ("sch", "[ʃ]", "der Fisch", "الحروف الثلاثة معاً تُنطق شيناً مهموساً", "السمكة"),
         ],
         positions=[
             ("في البداية", "der Igel", "القنفذ"),
@@ -167,7 +167,7 @@ CASES = {
         ],
         short_rules=[
             ("die Mutter", "حرفان ساكنان يقصّران الحركة", "الأم"),
-            ("und", "الكلمة القصيرة المغلقة تقصّر الحركة", "و"),
+            ("und", "كلمة قصيرة تُحفظ كما هي", "و"),
         ],
         neighbours=[
             ("qu", "/kv/", "die Quelle", "الحرف بعده يجعله صوتين: كاف ثم فاء", "النبع"),
@@ -200,7 +200,7 @@ CASES = {
         ],
         short_rules=[
             ("die Äpfel", "حرفان ساكنان يقصّران الحركة", "التفاح"),
-            ("das Mädchen", "حرفان ساكنان يقصّران الحركة", "الفتاة"),
+            ("die Kälte", "حرفان ساكنان يقصّران الحركة", "البرد"),
         ],
         neighbours=[
             ("äu", "/oi/", "die Häuser", "إذا جاء بعده صوت الضمة صارا صوتاً واحداً", "البيوت"),
@@ -278,7 +278,7 @@ CASES = {
     "ß": dict(
         kind="consonant",
         sounds=[
-            ("صوت واحد", "/s/", "سين مهموسة، ولا يأتي هذا الحرف في أول الكلمة أبداً"),
+            ("صوت واحد", "/s/", "سيناً مهموساً، ولا يأتي هذا الحرف في أول الكلمة أبداً"),
         ],
         long_rules=[
             ("die Straße", "يأتي بعد حركة طويلة فيبقى الصوت سيناً مهموسة", "الشارع"),
@@ -360,4 +360,80 @@ CASES = {
             ("مع التاء بعده", "die Stadt", "المدينة"),
         ],
     ),
+}
+
+# The complete vowel-length inventory, checked against the references the
+# reviewer named. The Arabic is spoken by the Arabic voice and therefore never
+# contains a German word: the examples are separate blocks for the German voice.
+# A rule that is not absolute carries its hedge and a counterexample.
+G_G1 = "grammis § 1.1 Laut-Buchstaben-Zuordnung"
+G_G13 = "grammis § 1.3 lange Vokale"
+G_G6 = "grammis § 6 Dehnungs-h"
+G_G8 = "grammis § 8 h vor l m n r"
+G_G9 = "grammis § 9 aa ee oo"
+G_G11 = "grammis § 11 ie"
+G_G25 = "grammis § 25 ß nach langem Vokal"
+G_G2 = "grammis § 2 Konsonanten · Duden Konsonantenverdopplung"
+
+
+def R(label, spoken, word, tr, src, counter=None, counter_tr=None):
+    return dict(label=label, spoken=spoken, word=word, tr=tr, src=src,
+                counter=counter, counter_tr=counter_tr)
+
+
+SHORT_RULES = [
+    R("حرفان ساكنان بعد الحركة",
+      "الحركة القصيرة تُكتب غالباً بحرفين ساكنين يقفلان المقطع. وليست مطّردة، وسنسمع كلمة تخالفها.",
+      "der Mann", "الرجل", G_G2, counter="das Obst", counter_tr="الفاكهة"),
+    R("ß بعد حركة قصيرة",
+      "حرف السين المشددة بعد حركة قصيرة يُكتب حرفين. وبعد حركة طويلة يبقى واحداً.",
+      "das Wasser", "الماء", G_G25, counter="die Straße", counter_tr="الشارع"),
+    R("e في المقطع الأخير",
+      "الياء في المقطع الأخير غير المشدد تُنطق صوتاً خفيفاً لا حركة كاملة.",
+      "die Blume", "الزهرة", G_G1, counter="die Katze", counter_tr="القطة"),
+]
+LONG_RULES = [
+    R("حرفان متطابقان من الحركة",
+      "الحركة تُكتب مرتين فتطول.",
+      "das Haar", "الشعر", G_G9, counter="der See", counter_tr="البحيرة"),
+    R("هاء صامتة بعد الحركة",
+      "الهاء بعد الحركة لا تُنطق وتطول الحركة.",
+      "die Zahl", "الرقم", G_G8, counter="die Uhr", counter_tr="الساعة"),
+    R("ie",
+      "الحرفان معاً يُنطقان ياءً طويلة.",
+      "die Liebe", "الحب", G_G11, counter="das Spiel", counter_tr="اللعبة"),
+    R("مقطع مفتوح",
+      "حرف ساكن واحد بعد الحركة يبدأ المقطع التالي، فالحركة غالباً طويلة. وليست مطّردة، وسنسمع كلمة تخالفها.",
+      "der Name", "الاسم", G_G13, counter="die Kamera", counter_tr="الكاميرا"),
+    R("حركة آخر الكلمة المشددة",
+      "الحركة في آخر الكلمة المشددة تُنطق طويلة.",
+      "die Oma", "الجدة", G_G6, counter="das Kino", counter_tr="السينما"),
+    R("ß بعد حركة طويلة",
+      "حرف السين المشددة بعد حركة طويلة أو مركبة.",
+      "die Straße", "الشارع", G_G25, counter="das Maß", counter_tr="المقياس"),
+]
+SPECIAL_RULES = [
+    R("حركة ثم راء",
+      "الراء بعد الحركة لا تمنع الطول، خلافاً لما يظنه كثيرون.",
+      "der Bart", "اللحية", G_G1, counter="die Uhr", counter_tr="الساعة"),
+    R("النهاية er",
+      "النهاية في آخر الكلمة تُنطق صوتاً خفيفاً.",
+      "der Vater", "الأب", G_G1, counter="die Mutter", counter_tr="الأم"),
+    R("النهاية en",
+      "النهاية في آخر الكلمة تخفّ فيها الحركة.",
+      "sagen", "يقول", G_G1, counter="haben", counter_tr="يملك"),
+    R("au",
+      "الحرفان معاً يُنطقان حركة مركبة واحدة.",
+      "das Haus", "البيت", G_G1, counter=None, counter_tr=None),
+    R("ei · ai",
+      "الحرفان معاً يُنطقان حركة مركبة واحدة.",
+      "der Mai", "شهر مايو", G_G1, counter=None, counter_tr=None),
+    R("eu · äu",
+      "الحرفان معاً يُنطقان حركة مركبة واحدة.",
+      "die Häuser", "البيوت", G_G1, counter=None, counter_tr=None),
+]
+CAVEATS = {}
+SOURCES = {
+    "grammis": "https://grammis.ids-mannheim.de/rechtschreibung/",
+    "duden": "https://www.duden.de/sprachwissen/sprachratgeber/Das-Dehnungs-%E2%80%9Ch%E2%80%9C",
 }

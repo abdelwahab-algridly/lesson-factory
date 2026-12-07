@@ -19,7 +19,7 @@ LANG = {"lang": "de", "level": "A1.1", "teacher": "teacher_f1",
         "voice": {"narration": "ar-SY-AmanyNeural", "target": "de-DE-TanjaNeural"},
         "duration_target_sec": 600}
 
-PHONEMES = {'A': '/a/', 'B': '/b/', 'C': '/ts/ · /k/', 'D': '/d/', 'E': '/e/', 'F': '/f/', 'G': '/g/', 'H': '/h/', 'I': '/i/', 'J': '/j/', 'K': '/k/', 'L': '/l/', 'M': '/m/', 'N': '/n/', 'O': '/o/', 'P': '/p/', 'Q': '/k/', 'R': '/r/', 'S': '/s/', 'T': '/t/', 'U': '/u/', 'V': '/f/', 'W': '/v/', 'X': '/ks/', 'Y': '/y/', 'Z': '/ts/', 'Ä': '/e/', 'Ö': '/ø/', 'Ü': '/y/', 'ß': '/s/'}
+PHONEMES = {'A': '[a]', 'B': '[b]', 'C': '[ts] · [k]', 'D': '[d]', 'E': '[e]', 'F': '[f]', 'G': '[g]', 'H': '[h]', 'I': '[i]', 'J': '[j]', 'K': '[k]', 'L': '[l]', 'M': '[m]', 'N': '[n]', 'O': '[o]', 'P': '[p]', 'Q': '[k]', 'R': '[r]', 'S': '[s]', 'T': '[t]', 'U': '[u]', 'V': '[f]', 'W': '[v]', 'X': '[ks]', 'Y': '[y]', 'Z': '[ts]', 'Ä': '[e]', 'Ö': '[ø]', 'Ü': '[y]', 'ß': '/s/'}
 
 LATIN_NAMES = {'A': 'Ah', 'B': 'Beh', 'C': 'Tseh', 'D': 'Deh', 'E': 'Eh', 'F': 'Ef', 'G': 'Geh', 'H': 'Ha', 'I': 'Ih', 'J': 'Jott', 'K': 'Kah', 'L': 'El', 'M': 'Em', 'N': 'En', 'O': 'Oh', 'P': 'Peh', 'Q': 'Kuh', 'R': 'Err', 'S': 'Es', 'T': 'Teh', 'U': 'Uh', 'V': 'Vau', 'W': 'Weh', 'X': 'Iks', 'Y': 'Ypsilon', 'Z': 'Zett', 'Ä': 'Äh', 'Ö': 'Öh', 'Ü': 'Üh', 'ß': 'Es-zett'}
 

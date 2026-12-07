@@ -14,9 +14,9 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from cases_de import CASES
+from cases_de import CASES, CAVEATS, SHORT_RULES, LONG_RULES, SPECIAL_RULES
 from gen_scripts import LATIN_NAMES, NAMES, PHONEMES
-from words_de import shown as de_shown
+from words_de import shown as de_shown, plural as de_plural
 
 VOWEL_KEYS = set("AEIOUÄÖÜ")
 
@@ -44,7 +44,7 @@ def letter_lesson(key, num):
 
     # 0. title
     add("title",
-        "نأخذ اليوم حرفاً واحداً بكل حالاته: أصواته، وما يجعله طويلاً أو قصيراً، وما يفعله به الحرف المجاور، ثم مواضعه في الكلمة، ومثال لكل حالة." ,
+        "نأخذ اليوم حرفاً واحداً بكل حالاته: أصواته، وما يجعله طويلاً أو قصيراً، وجاره، ومواضعه في الكلمة، ومثال لكل حالة." ,
         "الحرف %s %s" % (NAMES.get(key, key), key), "title",
         {"sub": "الدرس %d · A1.1" % num, "bar": ""}, use_head=False)
 
@@ -67,18 +67,53 @@ def letter_lesson(key, num):
         add("narration", "%s: %s." % (label, note), "", "letter",
             {"heading": "%s · %s · %s" % (latin, ipa, term), "ar_line": label, "bar": ""})
 
-    # 3. the rules that decide long or short (vowels) or the variants
-    rules = c.get("long_rules") or []
-    shorts = c.get("short_rules") or []
-    if rules or shorts:
+    # 3. the rules, each with the reference it comes from. A rule card carries
+    # the rule and its source only: the example words come in one block at the end.
+    def rule_cards(items):
+        """One rule with its source, then straight away the words that show it."""
+        for r in items:
+            card = {"heading": r["label"], "ar_line": r["spoken"], "src": r["src"]}
+            add("narration", "%s." % r["spoken"], "", "board", card, use_head=False)
+            full = de_shown(r["word"])
+            pl = de_plural(r["word"])
+            disp = "%s · %s" % (full, pl) if pl else full
+            add("target", "%s. %s." % (full, full), disp, "board",
+                {"ar_line": r["tr"], "bar": r["tr"], "rate": "-12%", "extra_pause": 0.8},
+                use_head=False)
+            if r.get("counter"):
+                cf = de_shown(r["counter"])
+                cpl = de_plural(r["counter"])
+                cdisp = "%s · %s" % (cf, cpl) if cpl else cf
+                add("target", "%s. %s." % (cf, cf), cdisp, "board",
+                    {"heading": "%s · استثناء" % r["label"], "ar_line": r["counter_tr"],
+                     "bar": r["counter_tr"], "src": r["src"], "rate": "-12%",
+                     "extra_pause": 0.9}, use_head=False)
+
+    if is_v:
         add("narration",
-            "ما الذي يجعل الصوت طويلاً وما الذي يجعله قصيراً؟ كل قاعدة مع مثالها بصوت ألماني.")
-        for word, note, tr in rules + shorts:
+            "الآن القواعد كلها: ما يقصّر الحركة، ثم ما يطوّلها، ثم الحالات الخاصة. "
+            "وكل قاعدة على الشاشة مع مصدرها.")
+        add("narration", "ما يقصّر الحركة:", "", "board", {"ar_line": ""}, use_head=False)
+        rule_cards(SHORT_RULES)
+        add("narration", "ما يطوّل الحركة:", "", "board", {"ar_line": ""}, use_head=False)
+        rule_cards(LONG_RULES)
+        add("narration", "حالات خاصة تغيّر الصوت لا الطول وحده:", "", "board",
+            {"ar_line": ""}, use_head=False)
+        rule_cards(SPECIAL_RULES)
+    else:
+        add("narration",
+            "قواعد طول الحركة وقصرها تخص الحركات وحدها، ولا تنطبق على هذا الحرف لأنه ساكن. "
+            "نأخذ منها الحالات التي تظهر في الكلمات التي فيها هذا الحرف.",
+            "قواعد الحركات", "board",
+            {"heading": "Vokalregeln", "ar_line": "تخص الحركات ولا تنطبق على هذا الحرف"}, use_head=False)
+        rule_cards(SPECIAL_RULES[:3])
+        for word, note, tr in (c.get("long_rules") or []) + (c.get("short_rules") or []):
             full = de_shown(word)
-            card = {"ar_line": note, "bar": tr}
-            add("narration", "%s." % note, full, "board", card, use_head=False)
-            add("target", "%s. %s." % (full, full), full, "board",
-                dict(card, rate="-12%", extra_pause=0.8), use_head=False)
+            pl = de_plural(word)
+            disp = "%s · %s" % (full, pl) if pl else full
+            add("narration", "%s." % note, "", "board", {"ar_line": note}, use_head=False)
+            add("target", "%s. %s." % (full, full), disp, "board",
+                {"ar_line": tr, "bar": tr, "rate": "-12%", "extra_pause": 0.8}, use_head=False)
 
     # 4. what a neighbouring letter does to it
     if c.get("neighbours"):
@@ -99,14 +134,6 @@ def letter_lesson(key, num):
         add("target", "%s. %s." % (full, full), full, "board",
             {"ar_line": tr, "bar": tr, "rate": "-12%", "extra_pause": 0.8}, use_head=False)
 
-    # 6. one example for every case
-    add("narration", "الآن مثال واحد لكل حالة أخذناها. استمع وكرر.")
-    for case, w, tr in c["examples"]:
-        full = de_shown(w)
-        add("narration", "%s:" % case, "", "board", {"ar_line": ""}, use_head=False)
-        add("target", "%s. %s." % (full, full), full, "board",
-            {"ar_line": tr, "bar": tr, "rate": "-12%", "extra_pause": 0.8}, use_head=False)
-
     # 7. practice pass: every example again, with room to repeat it
     add("narration", "نكرر الآن كل الأمثلة مرة أخيرة. بعد كل كلمة لك وقت تكرر فيه بصوت عالٍ.")
     for case, w, tr in c["examples"]:
@@ -115,7 +142,10 @@ def letter_lesson(key, num):
             {"ar_line": tr, "bar": tr, "rate": "-12%", "extra_pause": 2.5}, use_head=False)
 
     # 8. the words on one card
-    rows = [{"word": de_shown(w), "tr": tr} for _case, w, tr in c["examples"]]
+    rows = []
+    for _case, w, tr in c["examples"]:
+        pl = de_plural(w)
+        rows.append({"word": "%s · %s" % (de_shown(w), pl) if pl else de_shown(w), "tr": tr})
     add("narration", "هذه كلمات الدرس في قائمة واحدة. اقرأها بعدي.",
         "كلمات الدرس", "wordlist", {"rows": rows, "bar": "كلمات الدرس"}, use_head=False)
 
