@@ -60,7 +60,7 @@
    "group": "short",
    "rule_ar": "بعد حركة قصيرة يُكتب ss، وبعد حركة طويلة أو مركبة يُكتب ß.",
    "source": "grammis § 25 ß nach langem Vokal",
-   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6150",
+   "source_url": null,
    "example": {
     "word": "das Wasser",
     "plural": "—",
@@ -221,7 +221,7 @@
    "group": "long",
    "rule_ar": "ß بعد حركة طويلة أو مركبة.",
    "source": "grammis § 25 ß nach langem Vokal",
-   "source_url": "https://grammis.ids-mannheim.de/rechtschreibung/6150",
+   "source_url": null,
    "example": {
     "word": "die Straße",
     "plural": "die Straßen",

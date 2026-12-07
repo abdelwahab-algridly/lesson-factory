@@ -449,7 +449,8 @@ SOURCE_URLS = {
 
 
 def source_url(src):
-    for prefix, url in SOURCE_URLS.items():
+    # longest prefix first: "§ 25" must not be answered by "§ 2"
+    for prefix, url in sorted(SOURCE_URLS.items(), key=lambda kv: -len(kv[0])):
         if str(src or "").startswith(prefix):
             return url
     return None
